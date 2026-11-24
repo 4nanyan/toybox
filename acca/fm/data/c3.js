@@ -115,7 +115,7 @@
         "Net investment = $450,000 + $560,000 - $270,000 = $740,000."
       ],
       why: "Each balance is its annual flow times its days ÷ 365; payables are finance from suppliers, so they are deducted.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-02", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -124,7 +124,7 @@
       answer: 1,
       wrong: { 0: "This measures inventory and payables against revenue instead of cost of sales.", 2: "This adds payables instead of deducting them.", 3: "This leaves payables out." },
       why: "Inventory $3,650,000 x 60 ÷ 365 = $600,000; receivables $5,475,000 x 45 ÷ 365 = $675,000; payables $3,650,000 x 30 ÷ 365 = $300,000. Net = $975,000.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-03", o: "c3a", type: "num", marks: 2, diff: 1,
@@ -136,7 +136,7 @@
         "Extra = $1,080,000 - $900,000 = $180,000."
       ],
       why: "With an unchanged cycle, working capital grows in proportion to sales; growth must be financed.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-04", o: "c3a", type: "num", marks: 2, diff: 2,
@@ -147,7 +147,7 @@
         "Saving = $180,000 x 10% = $18,000."
       ],
       why: "Fifteen fewer days of inventory at cost releases $180,000, and the saving is the cost of financing it.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-05", o: "c3a", type: "mc", marks: 2, diff: 1,
@@ -156,7 +156,7 @@
       answer: 0,
       wrong: { 1: "A conservative policy holds high current assets for safety.", 2: "A moderate policy holds about the industry norm.", 3: "Matching is a funding principle, not an investment level." },
       why: "An aggressive investment policy keeps current assets low, raising return on capital but risking stock-outs, lost sales and cash shortages.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-06", o: "c3a", type: "mr", marks: 2, diff: 2,
@@ -171,7 +171,7 @@
       answer: [0, 3],
       wrong: { 1: "Longer supplier credit cuts the net investment.", 2: "JIT cuts inventory and so the investment.", 4: "Cash sales reduce receivables." },
       why: "Longer customer credit lengthens the cycle; growth with an unchanged cycle raises every balance in proportion to sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-07", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -180,7 +180,7 @@
       cols: ["Low or negative net working capital", "Large work in progress", "Large inventory and receivables"],
       answer: [0, 1, 2],
       why: "Supermarkets sell for cash and pay later; shipbuilders spend years on each vessel; wholesalers hold stock and give credit to retailers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-08", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -189,7 +189,7 @@
       answer: 0,
       wrong: { 1: "Statement 2 is wrong: more current assets raise capital employed and lower the return.", 2: "Statement 2 is wrong, so both cannot be correct.", 3: "Statement 1 is correct: high inventory protects against running out." },
       why: "Holding more current assets buys safety (fewer stock-outs and cash shortages) at the cost of more capital tied up and so a lower return.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-09", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -203,7 +203,7 @@
       answer: 0,
       wrong: { 1: "Customer terms do not change supplier terms.", 2: "Credit terms do not change how long stock is held; and lower inventory would not be a risk.", 3: "Tighter credit usually lowers bad debts." },
       why: "Terms of trade are often set by the industry; offering much less credit than rivals risks losing customers and sales.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-10", o: "c3a", type: "mc", marks: 2, diff: 2,
@@ -217,7 +217,7 @@
       answer: 3,
       wrong: { 0: "A longer cycle ties up more working capital.", 1: "Industry credit terms set receivables and payables.", 2: "Risk attitude sets how much buffer inventory and cash are held." },
       why: "Depreciation is an accounting allocation for non-current assets; it does not change inventory, receivables, payables or cash.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-11", o: "c3a", type: "num", marks: 2, diff: 1,
@@ -228,7 +228,7 @@
         "= $9,490,000 x 40 ÷ 365 = $1,040,000."
       ],
       why: "Forty days of credit sales of $26,000 a day are outstanding at any time.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-12", o: "c3a", type: "mc", marks: 2, diff: 3,
@@ -242,7 +242,7 @@
       answer: 2,
       wrong: { 0: "Over-capitalisation means too much working capital and idle funds; here cash is short.", 1: "A conservative policy is a deliberate choice of high, well-funded current assets, not strain.", 3: "Longer inventory and receivables days lengthen the cycle." },
       why: "Fast growth funded by the overdraft and suppliers, with lengthening days and no new long-term capital, are the classic signs of overtrading.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-13", o: "c3a", type: "match", marks: 2, diff: 2,
@@ -256,7 +256,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Each balance is a number of days of sales or costs, so it grows with them. Supplier credit is deducted, so longer credit lowers the net investment. Aggressive means lean; finance cost is the amount tied up times its cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3a-14", o: "c3a", type: "mc", marks: 2, diff: 3,
@@ -270,7 +270,7 @@
       answer: 3,
       wrong: { 0: "Nothing suggests faster turnover; the cycle is unchanged.", 1: "An unchanged cycle on higher sales means higher balances.", 2: "Sales rise by 25%, not 100%." },
       why: "Working capital is 20% of revenue ($1.6m ÷ $8.0m); at $10.0m it becomes $2.0m. Without new long-term finance the extra $0.4m will fall on the overdraft and suppliers.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     // c3b: funding working capital
     {
@@ -280,7 +280,7 @@
       answer: 2,
       wrong: { 0: "Conservative would need long-term finance above $2.8m, covering some fluctuating assets too.", 1: "Matching would need long-term finance of exactly $2.8m.", 3: "There is no 'neutral' policy; the three are conservative, matching and aggressive." },
       why: "Long-term finance of $2.6m is below the long-term need of $2.8m, so $0.2m of permanent current assets is funded by the overdraft: an aggressive policy.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-02", o: "c3b", type: "num", marks: 2, diff: 2,
@@ -291,19 +291,19 @@
         "Overdraft at the peak = $6.9m - $5.4m = $1.5m = $1,500k."
       ],
       why: "Everything not covered by long-term finance falls on the overdraft. Here it funds all fluctuating and $0.6m of permanent current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-03", o: "c3b", type: "num", marks: 2, diff: 3,
-      stem: "Selvoria Co has non-current assets of $4.5m, permanent current assets of $1.5m and fluctuating current assets averaging $0.4m. Long-term finance costs 7% a year and the overdraft 5%. Under a matching policy it would have long-term finance of $6.0m; under an aggressive policy, $5.4m. Taking the overdraft at its average level, how much lower is the annual finance cost under the aggressive policy? Give your answer to the nearest $.",
-      answer: { value: 12000, dp: 0, unit: "$" },
+      stem: "Selvoria Co has non-current assets of $3.2m, permanent current assets of $1.0m and fluctuating current assets averaging $0.3m. Long-term finance costs 8% a year and the overdraft 5.5%. Under a matching policy it would have long-term finance of $4.2m; under an aggressive policy, $3.7m. Taking the overdraft at its average level, how much lower is the annual finance cost under the aggressive policy? Give your answer to the nearest $.",
+      answer: { value: 12500, dp: 0, unit: "$" },
       steps: [
-        "Matching: $6.0m x 7% = $420,000 + average overdraft $0.4m x 5% = $20,000; total $440,000.",
-        "Aggressive: $5.4m x 7% = $378,000 + average overdraft ($0.6m + $0.4m) x 5% = $50,000; total $428,000.",
-        "Saving = $440,000 - $428,000 = $12,000."
+        "Matching: $4.2m x 8% = $336,000 + average overdraft $0.3m x 5.5% = $16,500; total $352,500.",
+        "Aggressive: $3.7m x 8% = $296,000 + average overdraft ($0.5m + $0.3m) x 5.5% = $44,000; total $340,000.",
+        "Saving = $352,500 - $340,000 = $12,500."
       ],
-      why: "Replacing $0.6m of 7% long-term finance with 5% overdraft saves 2% on it: cheaper, but that $0.6m now depends on the bank renewing the overdraft.",
-      rev: []
+      why: "Replacing $0.5m of 8% long-term finance with 5.5% overdraft saves 2.5% on it: cheaper, but that $0.5m now depends on the bank renewing the overdraft.",
+      rev: ['fact']
     },
     {
       id: "c3b-04", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -312,7 +312,7 @@
       cols: ["Long-term funds also cover some fluctuating current assets", "Long-term funds cover exactly the permanent need", "Short-term funds also cover some permanent current assets"],
       answer: [0, 1, 2],
       why: "The policies differ in where the line between long-term and short-term funding is drawn: above, at or below the permanent level of assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-05", o: "c3b", type: "mr", marks: 2, diff: 2,
@@ -327,7 +327,7 @@
       answer: [0, 2],
       wrong: { 1: "Short-term finance is usually cheaper, with a normal upward-sloping yield curve.", 3: "Overdrafts can be repaid at any time; that is a strength.", 4: "Borrowing on overdraft needs no shareholder approval." },
       why: "Short-term finance must be renewed often: the lender may refuse (renewal risk) or charge more (interest rate risk).",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-06", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -336,7 +336,7 @@
       answer: 2,
       wrong: { 0: "Statement 2 is also correct: long-term funds raised for the peak sit idle when fluctuating assets fall.", 1: "Statement 1 is also correct: permanent current assets are a long-term need.", 3: "Both statements are correct." },
       why: "Matching funds the permanent need long term. A conservative policy funds part of the fluctuating need long term too, so in quiet months the spare funds are held as cash or short-term investments.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-07", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -345,7 +345,7 @@
       answer: 1,
       wrong: { 0: "Aggressive relies most on short-term facilities.", 2: "Matching still funds all fluctuating assets short term.", 3: "Funding everything short term would be the riskiest choice." },
       why: "A conservative policy funds even part of the fluctuating need with long-term finance, so the company relies least on short-term renewal, at a higher cost.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-08", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -359,7 +359,7 @@
       answer: 3,
       wrong: { 0: "Liquidity preference: lenders want more to tie up funds for longer.", 1: "An upward-sloping yield curve means longer terms carry higher rates.", 2: "The lender's ability to recall the funds lowers its risk and so the rate." },
       why: "Lenders over longer periods bear more risk, so they demand more; short-term lenders bear less risk. That is why short-term rates are usually lower.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-09", o: "c3b", type: "mc", marks: 2, diff: 1,
@@ -373,7 +373,7 @@
       answer: 0,
       wrong: { 1: "Fluctuating current assets are the part above the core level that comes and goes.", 2: "Net current liabilities means current liabilities exceed current assets.", 3: "Buffer inventory is only the safety part of inventory." },
       why: "Permanent current assets never fall away, so they are a long-term need, like non-current assets.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-10", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -387,7 +387,7 @@
       answer: 0,
       wrong: { 1: "The owners have no real choice; the policy is forced, not chosen for its return.", 2: "The yield curve affects relative costs, not whether long-term funds are available.", 3: "Funding permanent assets on overdraft breaks the matching principle." },
       why: "Small companies often cannot raise long-term debt or equity, so they rely on overdrafts and end up with an aggressive policy whether they want it or not.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-11", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -396,7 +396,7 @@
       answer: 1,
       wrong: { 0: "This leaves out permanent current assets, which are a long-term need.", 2: "This also funds the peak fluctuating assets long term, which is conservative.", 3: "This adds fluctuating instead of permanent current assets." },
       why: "Matching funds non-current and permanent current assets long term: $5.0m + $1.5m = $6.5m; the fluctuating $0.9m is funded short term.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-12", o: "c3b", type: "match", marks: 2, diff: 2,
@@ -410,7 +410,7 @@
       cols: ["True", "False"],
       answer: [0, 1, 0, 0],
       why: "Cheaper short-term finance makes aggressive policies more profitable. A conservative policy funds part of the fluctuating need long term. Existing loans and facilities constrain choices. Suppliers' credit funds inventory.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-13", o: "c3b", type: "mc", marks: 2, diff: 3,
@@ -424,7 +424,7 @@
       answer: 0,
       wrong: { 1: "Relying more on a facility that may be cut would add to the risk.", 2: "The cost saving is outweighed by the renewal and interest rate risks now facing it.", 3: "Longer credit raises receivables and the funding need." },
       why: "With renewal and interest rate risk rising, Brenquist should replace the overdraft funding of permanent assets with long-term finance, accepting a higher cost for security.",
-      rev: []
+      rev: ['solve', 'fact']
     },
     {
       id: "c3b-14", o: "c3b", type: "mc", marks: 2, diff: 2,
@@ -438,13 +438,13 @@
       answer: 2,
       wrong: { 0: "This describes the aggressive policy, not the conservative one.", 1: "A conservative policy relies less on short-term renewals, so its risk is lower.", 3: "Lower risk comes at a cost: dearer long-term funds and idle balances cut profit." },
       why: "Long-term finance is dearer and may sit idle, cutting profit, but it removes renewal and rate risk.",
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   mtq: [
     {
       id: "mtq-c3-01", area: "c", o: ["c3a", "c3b"],
-      scenario: "Harnovex Co makes outdoor clothing. It expects revenue of $10,950,000 next year. Its customers take 60 days to pay. It has non-current assets of $6.0m and permanent current assets, net of trade credit, of $2.0m; seasonal fluctuating current assets rise to $0.8m in the autumn. Its long-term finance (equity and loans) totals $7.2m, and its overdraft covers everything else. The bank has said it will review the overdraft facility next year. The finance director, Siobhan, is considering cutting the credit period to 45 days and raising more long-term finance.",
+      scenario: "Harnovex Co makes outdoor clothing. It expects revenue of $10,950,000 next year. Its customers take 60 days to pay. It has non-current assets of $6.0m and permanent current assets, net of trade credit, of $2.0m; seasonal fluctuating current assets rise to $0.8m in the autumn. Its long-term finance (equity and loans) totals $7.2m, and its overdraft covers everything else. The bank has said it will review the overdraft facility next year. The finance director, Rafael, is considering cutting the credit period to 45 days and raising more long-term finance.",
       items: [
         {
           id: "mtq-c3-01-1", type: "num", marks: 2, diff: 1,
@@ -454,7 +454,7 @@
             "Fall = $10,950,000 x (60 - 45) ÷ 365 = $450,000 = $450k."
           ],
           why: "Fifteen days of credit sales of $30,000 a day would be released.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-2", type: "mc", marks: 2, diff: 2,
@@ -463,7 +463,7 @@
           answer: 2,
           wrong: { 0: "Matching would need long-term finance of $8.0m.", 1: "Conservative would need long-term finance above $8.0m.", 3: "Comparing long-term finance with the long-term need is enough." },
           why: "The long-term need is $6.0m + $2.0m = $8.0m, but long-term finance is only $7.2m, so $0.8m of permanent current assets rests on the overdraft.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-3", type: "num", marks: 2, diff: 2,
@@ -474,7 +474,7 @@
             "Overdraft = $8.8m - $7.2m = $1.6m = $1,600k."
           ],
           why: "The overdraft funds everything above long-term finance: $0.8m of permanent and $0.8m of fluctuating current assets at the peak.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-4", type: "match", marks: 2, diff: 2,
@@ -488,7 +488,7 @@
           cols: ["True", "False"],
           answer: [0, 0, 0, 1],
           why: "Short-term finance is usually cheaper. Part of the permanent need rests on the overdraft. $7.2m + $0.8m = $8.0m equals the long-term need. Faster collection lowers receivables and so the overdraft.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "mtq-c3-01-5", type: "mr", marks: 2, diff: 2,
@@ -503,10 +503,10 @@
           answer: [0, 3],
           wrong: { 1: "Longer credit raises receivables and the overdraft.", 2: "Paying sooner uses cash and raises the overdraft.", 4: "More inventory must be financed, usually by the overdraft." },
           why: "New long-term finance replaces overdraft funding, and faster collection shrinks the receivables the overdraft must fund.",
-          rev: []
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ],
   cr: [
@@ -536,7 +536,7 @@
             "Quick ratio 20X5 = 2,700 ÷ 1,550 = 1.74:1; 20X6 = 3,750 ÷ 4,850 = 0.77:1."
           ],
           why: "Inventory and payables days use cost of sales, receivables days use revenue; the cycle adds inventory and receivables days and deducts payables days; the liquidity ratios include the overdraft in current liabilities.",
-          rev: []
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c3-01-2", type: "write", marks: 6, diff: 2,
@@ -550,29 +550,31 @@
             { p: "The shift is recent: the $1.2m loan repayment was not replaced and growth was funded short term, against the directors' stated preference for caution.", m: 1 },
             { p: "Renewal risk: the overdraft of $2.45m is almost at the $2.5m limit at the year end, before the seasonal peak of about $1.0m more, and the bank reviews it in March, at the peak.", m: 1 },
             { p: "Interest rate risk: the overdraft rate is variable, so rising rates would raise costs.", m: 1 },
-            { p: "Supplier risk: stretched payables are also short-term funding that may be withdrawn, as the supplier demanding payment before delivery shows.", m: 1 }
+            { p: "Supplier risk: stretched payables are also short-term funding that may be withdrawn, as the supplier demanding payment before delivery shows.", m: 1 },
+            { p: "Signs of overtrading: revenue up 25% with no new long-term funds, cash used up ($300,000 to nil), the overdraft up from $0.2m to $2.45m and payables up much faster than cost of sales; liquidity has weakened sharply.", m: 1 }
           ],
-          model: "A company's current assets have a permanent part, the core level of inventory and receivables it always holds, and a fluctuating part that rises and falls with the season. Under a matching policy, long-term finance funds non-current assets and permanent current assets, and short-term finance such as an overdraft funds only the fluctuating part. A conservative policy uses long-term finance for some of the fluctuating need as well: it is safe, but long-term funds cost more and lie idle in quiet months, so profit is lower. An aggressive policy funds fluctuating and part of the permanent current assets short term; it is cheaper and more profitable, but depends on short-term lenders renewing their facilities. At the end of 20X6 Quelbrin's long-term finance of $11.1m (equity $9.3m and loans $1.8m) exceeded its non-current assets of $9.6m by only $1.5m, while current assets at the year end, the quiet time of year, were $6.35m. Most of its permanent current assets therefore rest on an overdraft of $2.45m and on stretched trade payables: an aggressive policy. This is a recent shift, caused by repaying $1.2m of loans without replacing them and funding rapid growth short term, and it sits badly with the directors' preference for caution. The risks are serious. The overdraft is already within $50,000 of its $2.5m limit, yet current assets rise by about $1.0m more at the spring peak, and the bank will review the facility in March, at the peak. If the bank reduced the limit, Quelbrin could not fund its core working capital. The overdraft rate is variable, so a rise in rates would raise costs. Suppliers are a further short-term source that is drying up: one already wants payment before delivery.",
-          rev: []
+          model: "A company's current assets have a permanent part, the core level of inventory and receivables it always holds, and a fluctuating part that rises and falls with the season. Under a matching policy, long-term finance funds non-current assets and permanent current assets, and short-term finance such as an overdraft funds only the fluctuating part. A conservative policy uses long-term finance for some of the fluctuating need as well: it is safe, but long-term funds cost more and lie idle in quiet months, so profit is lower. An aggressive policy funds fluctuating and part of the permanent current assets short term; it is cheaper and more profitable, but depends on short-term lenders renewing their facilities. At the end of 20X6 Quelbrin's long-term finance of $11.1m (equity $9.3m and loans $1.8m) exceeded its non-current assets of $9.6m by only $1.5m, while current assets at the year end, the quiet time of year, were $6.35m. Most of its permanent current assets therefore rest on an overdraft of $2.45m and on stretched trade payables: an aggressive policy. This is a recent shift, caused by repaying $1.2m of loans without replacing them and funding rapid growth short term, and it sits badly with the directors' preference for caution. The risks are serious. The overdraft is already within $50,000 of its $2.5m limit, yet current assets rise by about $1.0m more at the spring peak, and the bank will review the facility in March, at the peak. If the bank reduced the limit, Quelbrin could not fund its core working capital. The overdraft rate is variable, so a rise in rates would raise costs. Suppliers are a further short-term source that is drying up: one already wants payment before delivery. Together, rapid growth with no new long-term funds, cash used up, an overdraft that has grown from $0.2m to $2.45m and payables rising far faster than cost of sales are the signs of overtrading.",
+          rev: ['solve', 'fact']
         },
         {
           id: "cr-c3-01-3", type: "write", marks: 6, diff: 2,
           stem: "Advise the board of Quelbrin Co on how it should fund and manage its working capital in 20X7.",
           guide: [
             { p: "Take the seven-year loan (or raise equity) to fund the permanent increase in working capital and move towards a matching policy; growth in core current assets is a long-term need, not temporary.", m: 1 },
-            { p: "Accept the higher cost (7.5% fixed against 6% variable) as the price of security against the March review and of fixed interest; the managing director's view that the problems are temporary is not supported while growth continues.", m: 1 },
+            { p: "Accept the higher cost (7.5% fixed against 6% variable, about 1.5% a year on the amount switched, e.g. $37,500 on $2.5m) as the price of security against the March review and of fixed interest; the managing director's view that the problems are temporary is not supported while growth continues.", m: 1 },
             { p: "Keep the overdraft for the seasonal peak only, and agree the facility size with the bank before the March review using a cash budget.", m: 1 },
-            { p: "Further 15% growth will need roughly 15% more working capital; plan and fund it before it happens to avoid overtrading.", m: 1 },
+            { p: "Further 15% growth will need roughly 15% more working capital (about $0.6m on the year-end $3.95m of current assets less payables); plan and fund it before it happens, or slow the growth if finance cannot be found, to avoid overtrading.", m: 1 },
             { p: "Tighten credit control: the receivables period has lengthened with the new customers; enforce terms, check new customers, chase overdue debts, perhaps offer a discount if its cost is below the finance cost.", m: 1 },
             { p: "Review inventory: inventory days have risen with growth; better forecasting, EOQ ordering or reduced safety stock could release cash, while keeping enough for the spring peak.", m: 1 },
             { p: "Repair supplier relations: pay within terms, especially small suppliers, to protect supply; consider taking discounts if their cost of refusal exceeds the borrowing rate.", m: 1 },
-            { p: "Consider other finance for receivables, such as invoice discounting or factoring, which grows with sales.", m: 1 }
+            { p: "Consider other finance for receivables, such as invoice discounting or factoring, which grows with sales.", m: 1 },
+            { p: "Shows what tighter control releases: receivables at the competitors' 60 days would be $3.0m (18,250 x 60 ÷ 365), freeing about $750,000; inventory back to its 20X5 rate (1,500 ÷ 10,950 of cost of sales) would be $2.0m, freeing about $600,000.", m: 1 }
           ],
-          model: "Quelbrin's growth has created a permanent need for more working capital, not a temporary one: its core levels of inventory and receivables have risen with revenue and will rise again with the further 15% growth expected in 20X7. The board should therefore fund that permanent need with long-term finance and move towards a matching policy. The bank's seven-year loan at a fixed 7.5% costs more than the 6% overdraft, but it removes the risk of the facility being cut at the March review, at the seasonal peak, and fixes the interest rate. Equity is an alternative if the directors want to keep borrowing low. The overdraft should then be kept for the seasonal peak only, with its size agreed with the bank in advance on the basis of a monthly cash budget for 20X7 that includes the extra working capital growth will need. At the same time, Quelbrin should reduce the working capital it needs. The new customers were won with longer credit, and receivables have grown faster than sales, so credit control should be tightened: check new customers, enforce the agreed terms, chase overdue debts promptly, and consider an early settlement discount if it costs less than the finance it saves. Inventory has also grown faster than sales; better forecasting and ordering could release cash while keeping enough stock for the spring peak. Suppliers, many of them small firms, should be paid within terms to protect supplies; the payables period cannot be stretched further. Finally, invoice discounting or factoring could provide finance that grows with sales, if the cost is acceptable.",
-          rev: []
+          model: "Quelbrin's growth has created a permanent need for more working capital, not a temporary one: its core levels of inventory and receivables have risen with revenue and will rise again with the further 15% growth expected in 20X7. The board should therefore fund that permanent need with long-term finance and move towards a matching policy. The bank's seven-year loan at a fixed 7.5% costs more than the 6% overdraft, about 1.5% a year on the amount switched ($37,500 on $2.5m), but it removes the risk of the facility being cut at the March review, at the seasonal peak, and fixes the interest rate. Equity is an alternative if the directors want to keep borrowing low. The overdraft should then be kept for the seasonal peak only, with its size agreed with the bank in advance on the basis of a monthly cash budget for 20X7 that includes the extra working capital growth will need: about $0.6m, 15% of the year-end $3.95m of current assets less payables. If that finance cannot be found, the board should slow the growth rather than overtrade. At the same time, Quelbrin should reduce the working capital it needs. The new customers were won with longer credit, and receivables have grown faster than sales, so credit control should be tightened: check new customers, enforce the agreed terms, chase overdue debts promptly, and consider an early settlement discount if it costs less than the finance it saves. Collecting in 60 days, the top of the competitors' range, would cut receivables to $3.0m and free about $750,000. Inventory has also grown faster than sales; holding it at the 20X5 rate against cost of sales would cut it to about $2.0m and free $600,000, while better forecasting and ordering keep enough stock for the spring peak. Suppliers, many of them small firms, should be paid within terms to protect supplies; the payables period cannot be stretched further. Finally, invoice discounting or factoring could provide finance that grows with sales, if the cost is acceptable.",
+          rev: ['solve', 'fact']
         }
       ],
-      rev: []
+      rev: ['solve', 'fact']
     }
   ]
 };
