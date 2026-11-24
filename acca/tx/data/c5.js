@@ -13,7 +13,7 @@
         { h: "Taxable income, not total", t: "Use **taxable income** (after the personal allowance) to measure the band used. Someone with income below the personal allowance has the whole £37,700 for gains." },
         { h: "Extending the band", t: "**Gift aid** donations and **personal pension** contributions extend the basic rate band by their **gross** amount (the payment x 100/80), leaving more gains at 18%." },
         { h: "Best use of exemption", t: "The annual exempt amount and losses may be set against gains in the way that saves most tax: against gains taxed at **24%** before those at a lower rate." },
-        { h: "Paying the tax", t: "CGT for 2025/26 is paid by **31 January 2027** under self-assessment, in one sum (it is not included in payments on account)." }
+        { h: "Paying the tax", t: "CGT for 2025/26 is paid by **31 January 2027** under self-assessment, in one sum, not by payments on account (gains on UK residential property have their own earlier payment rule)." }
       ],
       visual: {
         kind: "flow", title: "From gains to capital gains tax",
