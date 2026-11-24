@@ -32,7 +32,7 @@
         { t: "Time apportionment", d: "Sharing an amount between periods in proportion to the number of months in each." }
       ],
       example: {
-        scenario: "Corvelle Ltd prepares accounts for the 15 months from 1 January 2025 to 31 March 2026. Its trading profit before capital allowances is £450,000. On 10 February 2026 it buys second-hand machinery for £300,000. Its main pool was nil on 1 January 2025.",
+        scenario: "Arderra Ltd prepares accounts for the 15 months from 1 January 2025 to 31 March 2026. Its trading profit before capital allowances is £450,000. On 10 February 2026 it buys second-hand machinery for £300,000. Its main pool was nil on 1 January 2025.",
         steps: [
           "Accounting periods: the first 12 months, 1 January 2025 to 31 December 2025, then the remaining 3 months, 1 January 2026 to 31 March 2026.",
           "Trading profit before capital allowances, time-apportioned: £450,000 x 12/15 = £360,000 and £450,000 x 3/15 = £90,000.",
@@ -83,14 +83,14 @@
         { t: "Worldwide profits", d: "Income and gains from every country, on which a UK-resident company pays corporation tax." }
       ],
       example: {
-        scenario: "Three companies: Ardenwick Ltd is incorporated in the UK but its board always meets in Country P. Belmaro Inc is incorporated in Country Q, and its board meets in the UK to set strategy. Cressida SA is incorporated in Country R; its board meets there, but a manager in a UK office runs daily sales.",
+        scenario: "Three companies: Obrira Ltd is incorporated in the UK but its board always meets in Country P. Falessa Inc is incorporated in Country Q, and its board meets in the UK to set strategy. Falunda SA is incorporated in Country R; its board meets there, but a manager in a UK office runs daily sales.",
         steps: [
-          "Ardenwick Ltd: incorporated in the UK, so UK resident. Where the board meets does not matter.",
-          "Belmaro Inc: incorporated abroad, so look at central management and control. Strategy is set by the board in the UK, so it is UK resident.",
-          "Cressida SA: incorporated abroad; the board meets and decides in Country R. Day-to-day management in the UK does not move control, so it is not UK resident.",
-          "Ardenwick and Belmaro pay UK corporation tax on their worldwide profits; Cressida only on certain UK profits."
+          "Obrira Ltd: incorporated in the UK, so UK resident. Where the board meets does not matter.",
+          "Falessa Inc: incorporated abroad, so look at central management and control. Strategy is set by the board in the UK, so it is UK resident.",
+          "Falunda SA: incorporated abroad; the board meets and decides in Country R. Day-to-day management in the UK does not move control, so it is not UK resident.",
+          "Obrira Ltd and Falessa Inc pay UK corporation tax on their worldwide profits; Falunda SA only on certain UK profits."
         ],
-        answer: "Ardenwick Ltd and Belmaro Inc are UK resident; Cressida SA is not."
+        answer: "Obrira Ltd and Falessa Inc are UK resident; Falunda SA is not."
       },
       traps: [
         { wrong: "A UK company run from abroad is not UK resident.", right: "UK incorporation alone makes a company UK resident." },
@@ -109,25 +109,25 @@
   questions: [
     {
       id: "e1a-01", o: "e1a", type: "mc", marks: 2, diff: 1,
-      stem: "Dravenlow Ltd changed its year end and prepared one set of accounts for the 18 months from 1 July 2024 to 31 December 2025. What are its accounting periods?",
+      stem: "Ravanta Ltd changed its year end and prepared one set of accounts for the 18 months from 1 July 2024 to 31 December 2025. What are its accounting periods?",
       options: [
         "1 July 2024 to 31 December 2024 and 1 January 2025 to 31 December 2025",
-        "1 July 2024 to 30 June 2025 and 1 July 2025 to 31 December 2025",
+        "One accounting period of 18 months from 1 July 2024 to 31 December 2025",
         "1 July 2024 to 31 March 2025 and 1 April 2025 to 31 December 2025",
-        "One accounting period of 18 months from 1 July 2024 to 31 December 2025"
+        "1 July 2024 to 30 June 2025 and 1 July 2025 to 31 December 2025"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "The short period comes last: the first accounting period is always the first 12 months.",
-        2: "This splits at the financial year end on 31 March, which does not end an accounting period.",
-        3: "An accounting period can never be longer than 12 months."
+        1: "An accounting period can never be longer than 12 months.",
+        2: "This splits at the financial year end on 31 March, which does not end an accounting period."
       },
       why: "A period of account over 12 months is split into the first 12 months and the remainder: 12 months to 30 June 2025, then 6 months to 31 December 2025.",
       rev: []
     },
     {
       id: "e1a-02", o: "e1a", type: "num", marks: 2, diff: 1,
-      stem: "Elsworth Ltd prepared accounts for the 16 months from 1 December 2024 to 31 March 2026. Its tax-adjusted trading profit before capital allowances for the 16 months is £640,000. What trading profit before capital allowances is allocated to its second accounting period? Give your answer to the nearest £.",
+      stem: "Heveno Ltd prepared accounts for the 16 months from 1 December 2024 to 31 March 2026. Its tax-adjusted trading profit before capital allowances for the 16 months is £640,000. What trading profit before capital allowances is allocated to its second accounting period? Give your answer to the nearest £.",
       answer: { value: 160000, dp: 0, unit: "£" },
       steps: [
         "Accounting periods: 1 December 2024 to 30 November 2025 (12 months), then 1 December 2025 to 31 March 2026 (4 months).",
@@ -138,7 +138,7 @@
     },
     {
       id: "e1a-03", o: "e1a", type: "num", marks: 2, diff: 2,
-      stem: "Fenmoor Ltd prepared accounts for the 16 months to 31 March 2026. In its second accounting period it bought second-hand machinery for £400,000; it bought no other plant in that period. What is the maximum annual investment allowance Fenmoor Ltd can claim for its second accounting period? Give your answer to the nearest £.",
+      stem: "Drenessa Ltd prepared accounts for the 16 months to 31 March 2026. In its second accounting period it bought second-hand machinery for £400,000; it bought no other plant in that period. What is the maximum annual investment allowance Drenessa Ltd can claim for its second accounting period? Give your answer to the nearest £.",
       answer: { value: 333333, dp: 0, unit: "£" },
       steps: [
         "The second accounting period is the last 4 months of the period of account (1 December 2025 to 31 March 2026).",
@@ -187,7 +187,7 @@
     },
     {
       id: "e1a-06", o: "e1a", type: "match", marks: 2, diff: 2,
-      stem: "Gallowmere Ltd prepared accounts for a period of 15 months. Match each item to the way it is allocated between its two accounting periods.",
+      stem: "Tarvessa Ltd prepared accounts for a period of 15 months. Match each item to the way it is allocated between its two accounting periods.",
       rows: [
         "Trading profit before capital allowances",
         "A chargeable gain on the sale of a warehouse",
@@ -201,7 +201,7 @@
     },
     {
       id: "e1a-07", o: "e1a", type: "mc", marks: 2, diff: 2,
-      stem: "Harrowfield Ltd was incorporated on 1 March 2025. It opened an interest-earning bank account on 1 May 2025, began trading on 1 August 2025 and prepared its first accounts to 31 March 2026. On what date did its first accounting period begin?",
+      stem: "Peldeno Ltd was incorporated on 1 March 2025. It opened an interest-earning bank account on 1 May 2025, began trading on 1 August 2025 and prepared its first accounts to 31 March 2026. On what date did its first accounting period begin?",
       options: ["1 March 2025", "1 April 2025", "1 May 2025", "1 August 2025"],
       answer: 2,
       wrong: {
@@ -245,7 +245,7 @@
     },
     {
       id: "e1a-10", o: "e1a", type: "num", marks: 2, diff: 2,
-      stem: "Juniper Hollow Ltd prepared accounts for the 15 months from 1 October 2024 to 31 December 2025. Its property income for the 15 months is £84,000. How much property income is allocated to its first accounting period? Give your answer to the nearest £.",
+      stem: "Falerra Ltd prepared accounts for the 15 months from 1 October 2024 to 31 December 2025. Its property income for the 15 months is £84,000. How much property income is allocated to its first accounting period? Give your answer to the nearest £.",
       answer: { value: 67200, dp: 0, unit: "£" },
       steps: [
         "First accounting period: 1 October 2024 to 30 September 2025 (12 months).",
@@ -256,7 +256,7 @@
     },
     {
       id: "e1a-11", o: "e1a", type: "mc", marks: 2, diff: 3,
-      stem: "Kestrelby Ltd prepared accounts for the 18 months from 1 July 2024 to 31 December 2025. Its tax-adjusted trading profit before capital allowances for the 18 months is £540,000. On 1 September 2025 it bought second-hand plant for £30,000, its only plant; its main pool was nil on 1 July 2024. It claims the maximum allowances. What is its taxable trading profit for its second accounting period?",
+      stem: "Kavento Ltd prepared accounts for the 18 months from 1 July 2024 to 31 December 2025. Its tax-adjusted trading profit before capital allowances for the 18 months is £540,000. On 1 September 2025 it bought second-hand plant for £30,000, its only plant; its main pool was nil on 1 July 2024. It claims the maximum allowances. What is its taxable trading profit for its second accounting period?",
       options: ["£150,000", "£170,000", "£177,300", "£330,000"],
       answer: 0,
       wrong: {
@@ -283,7 +283,7 @@
     },
     {
       id: "e1a-13", o: "e1a", type: "num", marks: 2, diff: 3,
-      stem: "Larkspur Mills Ltd prepared accounts for the 18 months from 1 October 2024 to 31 March 2026. Its tax-adjusted trading profit before capital allowances for the 18 months is £270,000. Its capital allowances for its first accounting period are £20,000. On 10 May 2025 it made a chargeable gain of £45,000. It had no other income or gains. What are its total profits for its first accounting period? Give your answer to the nearest £.",
+      stem: "Yelvetto Ltd prepared accounts for the 18 months from 1 October 2024 to 31 March 2026. Its tax-adjusted trading profit before capital allowances for the 18 months is £270,000. Its capital allowances for its first accounting period are £20,000. On 10 May 2025 it made a chargeable gain of £45,000. It had no other income or gains. What are its total profits for its first accounting period? Give your answer to the nearest £.",
       answer: { value: 205000, dp: 0, unit: "£" },
       steps: [
         "First accounting period: 1 October 2024 to 30 September 2025, which includes the disposal on 10 May 2025.",
@@ -295,7 +295,7 @@
     },
     {
       id: "e1a-14", o: "e1a", type: "mc", marks: 2, diff: 2,
-      stem: "Marlowe Brook Ltd has an accounting period of 12 months ending on 31 December 2025. How many months of that accounting period fall in the financial year 2025?",
+      stem: "Stravanta Ltd has an accounting period of 12 months ending on 31 December 2025. How many months of that accounting period fall in the financial year 2025?",
       options: ["3 months", "9 months", "12 months", "None"],
       answer: 1,
       wrong: {
@@ -308,7 +308,7 @@
     },
     {
       id: "e1a-15", o: "e1a", type: "num", marks: 2, diff: 3,
-      stem: "Nettlecombe Ltd prepared accounts for the 15 months to 31 March 2026. In the last 3 months it bought a new car with zero CO2 emissions for £24,000 and second-hand plant for £16,000; its main pool for that period was nil. It claims the maximum allowances. What are its total capital allowances for its second accounting period? Give your answer to the nearest £.",
+      stem: "Ruskerra Ltd prepared accounts for the 15 months to 31 March 2026. In the last 3 months it bought a new car with zero CO2 emissions for £24,000 and second-hand plant for £16,000; its main pool for that period was nil. It claims the maximum allowances. What are its total capital allowances for its second accounting period? Give your answer to the nearest £.",
       answer: { value: 40000, dp: 0, unit: "£" },
       steps: [
         "Second accounting period: the last 3 months, 1 January 2026 to 31 March 2026.",
@@ -321,25 +321,25 @@
     },
     {
       id: "e1b-01", o: "e1b", type: "mc", marks: 2, diff: 1,
-      stem: "Orrinsford Ltd is incorporated in the UK. All its directors live in Country T, where every board meeting is held and all strategic decisions are taken. Which statement about Orrinsford Ltd is correct?",
+      stem: "Corvanta Ltd is incorporated in the UK. All its directors live in Country T, where every board meeting is held and all strategic decisions are taken. Which statement about Corvanta Ltd is correct?",
       options: [
         "It is not UK resident, as its board meets in Country T",
-        "It is UK resident, as it is incorporated in the UK",
+        "It is UK resident only if its shareholders live in the UK",
         "It is UK resident only if most of its trade is in the UK",
-        "It is UK resident only if its shareholders live in the UK"
+        "It is UK resident, as it is incorporated in the UK"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "Where the board meets decides residence only for a company incorporated overseas.",
-        2: "Where the trade takes place is not a residence test for companies.",
-        3: "The shareholders' residence does not decide a company's residence."
+        1: "The shareholders' residence does not decide a company's residence.",
+        2: "Where the trade takes place is not a residence test for companies."
       },
       why: "A company incorporated in the UK is UK resident, whatever the place of its central management and control.",
       rev: []
     },
     {
       id: "e1b-02", o: "e1b", type: "mc", marks: 2, diff: 1,
-      stem: "Pellamar Inc is incorporated in Country V. Its board of directors meets each month in the UK, where it sets the company's strategy and approves major contracts. Is Pellamar Inc UK resident?",
+      stem: "Sevanta Inc is incorporated in Country V. Its board of directors meets each month in the UK, where it sets the company's strategy and approves major contracts. Is Sevanta Inc UK resident?",
       options: [
         "Yes, because its central management and control is in the UK",
         "No, because it is incorporated in Country V",
@@ -359,10 +359,10 @@
       id: "e1b-03", o: "e1b", type: "match", marks: 2, diff: 2,
       stem: "Is each of the following companies UK resident?",
       rows: [
-        "Quenby Ltd: incorporated in the UK; board meets in Country W",
-        "Rostrevor SA: incorporated in Country W; board meets and decides in Country W; daily operations run from a UK office",
-        "Saltinge Inc: incorporated in Country X; board meets and decides in the UK",
-        "Tamberly AG: incorporated in Country X; board meets in Country X; all its shareholders live in the UK"
+        "Peldira Ltd: incorporated in the UK; board meets in Country W",
+        "Zaveno SA: incorporated in Country W; board meets and decides in Country W; daily operations run from a UK office",
+        "Marvamar Inc: incorporated in Country X; board meets and decides in the UK",
+        "Kaverra AG: incorporated in Country X; board meets in Country X; all its shareholders live in the UK"
       ],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
@@ -390,10 +390,10 @@
     },
     {
       id: "e1b-05", o: "e1b", type: "num", marks: 2, diff: 2,
-      stem: "Umberleigh Ltd is incorporated in the UK. For the year ended 31 March 2026 it has UK trading profit of £210,000, interest of £6,000 on a UK bank account and rental income of £14,000 from a building it owns in Country Y. It has no other income or gains. What are its total profits for the year? Give your answer to the nearest £.",
+      stem: "Ilvamar Ltd is incorporated in the UK. For the year ended 31 March 2026 it has UK trading profit of £210,000, interest of £6,000 on a UK bank account and rental income of £14,000 from a building it owns in Country Y. It has no other income or gains. What are its total profits for the year? Give your answer to the nearest £.",
       answer: { value: 230000, dp: 0, unit: "£" },
       steps: [
-        "Umberleigh Ltd is incorporated in the UK, so it is UK resident and taxed on its worldwide profits.",
+        "Ilvamar Ltd is incorporated in the UK, so it is UK resident and taxed on its worldwide profits.",
         "Total profits = £210,000 + £6,000 + £14,000 overseas rent = £230,000."
       ],
       why: "A UK-resident company pays corporation tax on its income and gains from every country, so the overseas rental income is included in total profits.",
@@ -401,7 +401,7 @@
     },
     {
       id: "e1b-06", o: "e1b", type: "mc", marks: 2, diff: 2,
-      stem: "Vandermere BV is incorporated in Country Z. Its board meets in Country Z and takes all strategic decisions there. It has a sales office in the UK with a UK manager who runs the office day to day. Which statement is correct?",
+      stem: "Briskella BV is incorporated in Country Z. Its board meets in Country Z and takes all strategic decisions there. It has a sales office in the UK with a UK manager who runs the office day to day. Which statement is correct?",
       options: [
         "It is UK resident because its sales office is managed in the UK",
         "It is UK resident because it trades in the UK through a UK office and its staff",
@@ -432,7 +432,7 @@
     },
     {
       id: "e1b-08", o: "e1b", type: "mc", marks: 2, diff: 3,
-      stem: "Wexcombe Inc was incorporated in Country P and was managed and controlled there. On 1 November 2025 its board moved to the UK and from then on met and took all decisions in the UK. It had no UK income before that date. It prepares accounts to 31 March each year. Which is correct?",
+      stem: "Jasterra Inc was incorporated in Country P and was managed and controlled there. On 1 November 2025 its board moved to the UK and from then on met and took all decisions in the UK. It had no UK income before that date. It prepares accounts to 31 March each year. Which is correct?",
       options: [
         "It becomes UK resident on 1 November 2025, and an accounting period begins then",
         "It becomes UK resident on 1 April 2026, at the start of its next period of account",
@@ -464,7 +464,7 @@
     },
     {
       id: "e1b-10", o: "e1b", type: "mr", marks: 2, diff: 2,
-      stem: "Yarrowdale Ltd is incorporated in the UK and is controlled by a board that meets in Country Q. Which TWO of the following statements about Yarrowdale Ltd are correct?",
+      stem: "Rusketto Ltd is incorporated in the UK and is controlled by a board that meets in Country Q. Which TWO of the following statements about Rusketto Ltd are correct?",
       options: [
         "It is UK resident",
         "It pays UK corporation tax only on its UK profits",
@@ -478,12 +478,12 @@
         3: "No length of time abroad changes the residence of a company incorporated in the UK.",
         4: "Shareholders' residence does not decide company residence."
       },
-      why: "Incorporation in the UK makes Yarrowdale Ltd UK resident, and a UK-resident company pays corporation tax on its income and gains wherever they arise.",
+      why: "Incorporation in the UK makes Rusketto Ltd UK resident, and a UK-resident company pays corporation tax on its income and gains wherever they arise.",
       rev: []
     },
     {
       id: "e1b-11", o: "e1b", type: "mc", marks: 2, diff: 2,
-      stem: "Zennor Vale SA is incorporated in Country R. It is NOT UK resident in which of the following situations?",
+      stem: "Quellalto SA is incorporated in Country R. It is NOT UK resident in which of the following situations?",
       options: [
         "Its board meets in the UK and takes all strategic decisions there",
         "Its directors live in Country R but fly to the UK for every board meeting and decide there",
@@ -501,10 +501,10 @@
     },
     {
       id: "e1b-12", o: "e1b", type: "num", marks: 2, diff: 3,
-      stem: "Ashlacombe Inc is incorporated in Country S and its board meets and decides strategy in the UK. For the year ended 31 March 2026 it has trading profit of £180,000, of which £60,000 is earned by a branch in Country S, bank interest of £5,000 from Country S and a chargeable gain of £25,000 on a building in Country S. What are its total profits chargeable to UK corporation tax? Give your answer to the nearest £.",
+      stem: "Tolvarne Inc is incorporated in Country S and its board meets and decides strategy in the UK. For the year ended 31 March 2026 it has trading profit of £180,000, of which £60,000 is earned by a branch in Country S, bank interest of £5,000 from Country S and a chargeable gain of £25,000 on a building in Country S. What are its total profits chargeable to UK corporation tax? Give your answer to the nearest £.",
       answer: { value: 210000, dp: 0, unit: "£" },
       steps: [
-        "Central management and control is in the UK, so Ashlacombe Inc is UK resident and taxed on worldwide profits.",
+        "Central management and control is in the UK, so Tolvarne Inc is UK resident and taxed on worldwide profits.",
         "Total profits = trading profit £180,000 (including the overseas branch) + interest £5,000 + gain £25,000 = £210,000."
       ],
       why: "A company incorporated abroad but controlled from the UK is UK resident, so its overseas income and gains are part of its total profits.",
@@ -514,9 +514,9 @@
   mtq: [
     {
       id: "mtq-e1-01", area: "e", o: ["e1a", "e1b"],
-      scenario: "Brackenholt Inc was incorporated in Country K, where it has a small office. Since it was formed, its board of directors has met in the UK, where all strategic decisions are taken. It trades in the UK and has a branch in Country K. To change its year end, it prepared accounts for the 15 months from 1 January 2025 to 31 March 2026. Figures for the 15 months are below. The new plant was second-hand and was bought on 15 February 2026; the company had no other plant.",
+      scenario: "Narvondo Inc was incorporated in Country K, where it has a small office. Since it was formed, its board of directors has met in the UK, where all strategic decisions are taken. It trades in the UK and has a branch in Country K. To change its year end, it prepared accounts for the 15 months from 1 January 2025 to 31 March 2026. Figures for the 15 months are below. The new plant was second-hand and was bought on 15 February 2026; the company had no other plant.",
       table: {
-        caption: "Brackenholt Inc: 15 months to 31 March 2026",
+        caption: "Narvondo Inc: 15 months to 31 March 2026",
         head: ["Item", "£"],
         rows: [
           ["Tax-adjusted trading profit before capital allowances (15 months)", "525,000"],
@@ -529,7 +529,7 @@
       items: [
         {
           id: "mtq-e1-01-1", type: "mc", marks: 2, diff: 1,
-          stem: "Is Brackenholt Inc UK resident, and why?",
+          stem: "Is Narvondo Inc UK resident, and why?",
           options: [
             "Yes, because its central management and control is in the UK",
             "No, because it is incorporated in Country K",
@@ -547,7 +547,7 @@
         },
         {
           id: "mtq-e1-01-2", type: "mc", marks: 2, diff: 1,
-          stem: "What are Brackenholt Inc's accounting periods for the 15-month period of account?",
+          stem: "What are Narvondo Inc's accounting periods for the 15-month period of account?",
           options: [
             "1 January 2025 to 31 March 2025 and 1 April 2025 to 31 March 2026",
             "1 January 2025 to 31 December 2025 and 1 January 2026 to 31 March 2026",
@@ -565,7 +565,7 @@
         },
         {
           id: "mtq-e1-01-3", type: "num", marks: 2, diff: 2,
-          stem: "What are the total profits (trading profit, property income and gains, before the donation) for Brackenholt Inc's first accounting period? No capital allowances arise in that period. Give your answer to the nearest £.",
+          stem: "What are the total profits (trading profit, property income and gains, before the donation) for Narvondo Inc's first accounting period? No capital allowances arise in that period. Give your answer to the nearest £.",
           answer: { value: 494000, dp: 0, unit: "£" },
           steps: [
             "First accounting period: 1 January 2025 to 31 December 2025 (12 months).",
@@ -578,7 +578,7 @@
         },
         {
           id: "mtq-e1-01-4", type: "num", marks: 2, diff: 2,
-          stem: "What is the maximum annual investment allowance Brackenholt Inc can claim on the plant in its second accounting period? Give your answer to the nearest £.",
+          stem: "What is the maximum annual investment allowance Narvondo Inc can claim on the plant in its second accounting period? Give your answer to the nearest £.",
           answer: { value: 250000, dp: 0, unit: "£" },
           steps: [
             "The plant was bought on 15 February 2026, in the second accounting period of 3 months.",

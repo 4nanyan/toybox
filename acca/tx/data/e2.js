@@ -33,7 +33,7 @@
         { t: "Lease premium", d: "A lump sum paid by a tenant to a landlord for the grant of a lease." }
       ],
       example: {
-        scenario: "Ellerby Forge Ltd's profit before tax for the year ended 31 March 2026 is £300,000. It includes: depreciation £25,000; entertaining customers £3,000; staff party £2,000; food hampers with the company logo given to 40 customers at £30 each, £1,200; bank interest received £4,000; dividends received £6,000. Capital allowances are £18,000.",
+        scenario: "Movriva Ltd's profit before tax for the year ended 31 March 2026 is £300,000. It includes: depreciation £25,000; entertaining customers £3,000; staff party £2,000; food hampers with the company logo given to 40 customers at £30 each, £1,200; bank interest received £4,000; dividends received £6,000. Capital allowances are £18,000.",
         steps: [
           "Start: profit before tax £300,000.",
           "Add back depreciation £25,000 (capital), customer entertaining £3,000 and the food hampers £1,200 (food is never an allowable gift).",
@@ -89,7 +89,7 @@
         { t: "Balancing charge", d: "An amount added to taxable profit when disposal proceeds exceed the allowances still to be given, taking back allowances given." }
       ],
       example: {
-        scenario: "Garnet Rowe Ltd, year ended 31 March 2026. Main pool brought forward £70,000; special rate pool £30,000. It bought a new machine for £160,000, a second-hand lorry for £40,000, a new lighting system (an integral feature) for £90,000 and a car with CO2 of 35 g/km for £18,000. It sold an old machine from the main pool for £6,000, below its cost.",
+        scenario: "Ervira Ltd, year ended 31 March 2026. Main pool brought forward £70,000; special rate pool £30,000. It bought a new machine for £160,000, a second-hand lorry for £40,000, a new lighting system (an integral feature) for £90,000 and a car with CO2 of 35 g/km for £18,000. It sold an old machine from the main pool for £6,000, below its cost.",
         steps: [
           "New machine: full expensing, £160,000.",
           "AIA on the lighting system £90,000 and the lorry £40,000: £130,000, within the £1,000,000 limit.",
@@ -141,7 +141,7 @@
         { t: "Property loss", d: "A loss of a property business, which a company sets against its total profits of the same and later periods." }
       ],
       example: {
-        scenario: "Hollin Grange Ltd lets two buildings. Building A is let all year at £30,000 a year. Building B was first let on 1 October 2025 at £16,000 a year. For the year ended 31 March 2026 its costs are repairs £5,000 and insurance £1,800; it pays interest of £7,000 on the loan used to buy Building B.",
+        scenario: "Obrenza Ltd lets two buildings. Building A is let all year at £30,000 a year. Building B was first let on 1 October 2025 at £16,000 a year. For the year ended 31 March 2026 its costs are repairs £5,000 and insurance £1,800; it pays interest of £7,000 on the loan used to buy Building B.",
         steps: [
           "Rent accrued: Building A £30,000; Building B £16,000 x 6/12 = £8,000; total £38,000.",
           "Allowable costs: repairs £5,000 + insurance £1,800 = £6,800.",
@@ -192,7 +192,7 @@
         { t: "Unrelieved donations", d: "Qualifying charitable donations left with no profits to cover them after loss relief; they are lost." }
       ],
       example: {
-        scenario: "Ingleby Drift Ltd made a trading loss of £80,000 in the year ended 31 March 2026, when it also had loan relationship income of £6,000. In the year ended 31 March 2025 it had trading profit of £90,000, property income of £4,000 and paid a qualifying charitable donation of £1,000. It wants relief as soon as possible.",
+        scenario: "Clavalto Ltd made a trading loss of £80,000 in the year ended 31 March 2026, when it also had loan relationship income of £6,000. In the year ended 31 March 2025 it had trading profit of £90,000, property income of £4,000 and paid a qualifying charitable donation of £1,000. It wants relief as soon as possible.",
         steps: [
           "Current period: set £6,000 of the loss against total profits of the year to 31 March 2026, which become nil.",
           "Loss left: £80,000 − £6,000 = £74,000.",
@@ -247,7 +247,7 @@
         { t: "Loan relationship income", d: "The net of a company's non-trading credits and debits, included in its total profits." }
       ],
       example: {
-        scenario: "Jessamy Brook Ltd's accounts for the year ended 31 March 2026 show: bank deposit interest receivable £9,000; interest on a loan to buy machinery £4,000; interest on a loan to buy a let warehouse £3,500; interest received on overpaid corporation tax £300.",
+        scenario: "Clavasta Ltd's accounts for the year ended 31 March 2026 show: bank deposit interest receivable £9,000; interest on a loan to buy machinery £4,000; interest on a loan to buy a let warehouse £3,500; interest received on overpaid corporation tax £300.",
         steps: [
           "Interest on the machinery loan is for the trade: a trading expense, already deducted in the accounts.",
           "Non-trading credits: bank interest £9,000 + interest on overpaid tax £300 = £9,300.",
@@ -301,7 +301,7 @@
         { t: "Augmented profits", d: "Taxable total profits plus dividends received from companies outside the group, used to find the rate of corporation tax." }
       ],
       example: {
-        scenario: "Kellow Reach Ltd, year ended 31 March 2026: trading profit £210,000; loan relationship income £3,000; property income £12,000; a chargeable gain of £20,000 and a capital loss brought forward of £5,000; a trading loss brought forward of £10,000, claimed in full; qualifying charitable donations paid £4,000; a dividend of £8,000 from an unconnected company.",
+        scenario: "Elkonia Ltd, year ended 31 March 2026: trading profit £210,000; loan relationship income £3,000; property income £12,000; a chargeable gain of £20,000 and a capital loss brought forward of £5,000; a trading loss brought forward of £10,000, claimed in full; qualifying charitable donations paid £4,000; a dividend of £8,000 from an unconnected company.",
         steps: [
           "Net chargeable gains = £20,000 − £5,000 = £15,000.",
           "Total profits = £210,000 + £3,000 + £12,000 + £15,000 = £240,000.",
@@ -328,8 +328,8 @@
   questions: [
     {
       id: "e2a-01", o: "e2a", type: "num", marks: 2, diff: 1,
-      stem: "Lanyard Moss Ltd's profit before tax for the year ended 31 March 2026 is £420,000, after the items in the table. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
-      table: { caption: "Lanyard Moss Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Depreciation", "38,000"], ["Entertaining customers", "6,400"], ["Staff summer party", "5,200"], ["Bank interest received", "3,600"], ["Dividends received", "12,000"], ["Profit on the sale of a van", "4,500"]] },
+      stem: "Dravixa Ltd's profit before tax for the year ended 31 March 2026 is £420,000, after the items in the table. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
+      table: { caption: "Dravixa Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Depreciation", "38,000"], ["Entertaining customers", "6,400"], ["Staff summer party", "5,200"], ["Bank interest received", "3,600"], ["Dividends received", "12,000"], ["Profit on the sale of a van", "4,500"]] },
       answer: { value: 444300, dp: 0, unit: "£" },
       steps: [
         "Add back: depreciation £38,000 and customer entertaining £6,400; the staff party is allowable.",
@@ -341,8 +341,8 @@
     },
     {
       id: "e2a-02", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Marlpit Ltd gave the following gifts to customers in the year ended 31 March 2026, each carrying the company's logo. What amount must be added back in working out its tax-adjusted trading profit?",
-      table: { caption: "Marlpit Ltd: gifts to customers", head: ["Gift", "Number", "Cost each (£)", "Total (£)"], rows: [["Pens", 200, 18, "3,600"], ["Food hampers", 50, 35, "1,750"], ["Leather diaries", 30, 55, "1,650"]] },
+      stem: "Varnondo Ltd gave the following gifts to customers in the year ended 31 March 2026, each carrying the company's logo. What amount must be added back in working out its tax-adjusted trading profit?",
+      table: { caption: "Varnondo Ltd: gifts to customers", head: ["Gift", "Number", "Cost each (£)", "Total (£)"], rows: [["Pens", 200, 18, "3,600"], ["Food hampers", 50, 35, "1,750"], ["Leather diaries", 30, 55, "1,650"]] },
       options: ["£1,650", "£1,750", "£3,400", "£7,000"],
       answer: 2,
       wrong: {
@@ -374,8 +374,8 @@
     },
     {
       id: "e2a-04", o: "e2a", type: "num", marks: 2, diff: 2,
-      stem: "Nethercott Ltd began trading on 1 June 2025. Before that it spent the amounts in the table. What deduction can it claim for pre-trading expenditure in its first accounting period? Give your answer to the nearest £.",
-      table: { caption: "Nethercott Ltd: spending before trading began", head: ["Item", "When", "£"], rows: [["Rent of premises", "January to May 2025", "15,000"], ["Advertising the launch", "March 2025", "6,000"], ["Entertaining potential customers", "April 2025", "2,000"], ["Legal fees on buying the freehold", "February 2025", "4,000"], ["Market research", "May 2017", "3,000"]] },
+      stem: "Fravento Ltd began trading on 1 June 2025. Before that it spent the amounts in the table. What deduction can it claim for pre-trading expenditure in its first accounting period? Give your answer to the nearest £.",
+      table: { caption: "Fravento Ltd: spending before trading began", head: ["Item", "When", "£"], rows: [["Rent of premises", "January to May 2025", "15,000"], ["Advertising the launch", "March 2025", "6,000"], ["Entertaining potential customers", "April 2025", "2,000"], ["Legal fees on buying the freehold", "February 2025", "4,000"], ["Market research", "May 2017", "3,000"]] },
       answer: { value: 21000, dp: 0, unit: "£" },
       steps: [
         "Allowable revenue items within 7 years before trading: rent £15,000 and advertising £6,000.",
@@ -388,7 +388,7 @@
     },
     {
       id: "e2a-05", o: "e2a", type: "mc", marks: 2, diff: 1,
-      stem: "Oakhanger Tools Ltd leases a car with CO2 emissions of 72 grams per kilometre for its sales manager. The lease rental charged in its accounts is £9,600 a year. How much must be added back in working out its tax-adjusted trading profit?",
+      stem: "Kestessa Ltd leases a car with CO2 emissions of 72 grams per kilometre for its sales manager. The lease rental charged in its accounts is £9,600 a year. How much must be added back in working out its tax-adjusted trading profit?",
       options: ["£0", "£1,440", "£8,160", "£9,600"],
       answer: 1,
       wrong: {
@@ -401,7 +401,7 @@
     },
     {
       id: "e2a-06", o: "e2a", type: "num", marks: 2, diff: 2,
-      stem: "On 1 April 2025 Penhallow Ltd paid a premium of £60,000 for a 12-year lease of a shop it uses for its trade. Its accounts charge amortisation of £5,000 for the year ended 31 March 2026. What deduction for the premium is allowed in working out its tax-adjusted trading profit for the year? Give your answer to the nearest £.",
+      stem: "On 1 April 2025 Feskamar Ltd paid a premium of £60,000 for a 12-year lease of a shop it uses for its trade. Its accounts charge amortisation of £5,000 for the year ended 31 March 2026. What deduction for the premium is allowed in working out its tax-adjusted trading profit for the year? Give your answer to the nearest £.",
       answer: { value: 3900, dp: 0, unit: "£" },
       steps: [
         "Amount taxed on the landlord = £60,000 − (£60,000 x 2% x (12 − 1)) = £60,000 − £13,200 = £46,800.",
@@ -413,7 +413,7 @@
     },
     {
       id: "e2a-07", o: "e2a", type: "match", marks: 2, diff: 1,
-      stem: "For each item in Quarrybank Ltd's statement of profit or loss, choose the adjustment needed to arrive at tax-adjusted trading profit.",
+      stem: "For each item in Sevira Ltd's statement of profit or loss, choose the adjustment needed to arrive at tax-adjusted trading profit.",
       rows: [
         "Depreciation of machinery",
         "Interest received on a bank deposit",
@@ -427,7 +427,7 @@
     },
     {
       id: "e2a-08", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Rookwith Ltd provides a car to its sales director, who uses it 30% privately. The running costs of £8,000 are charged in its accounts. What adjustment is needed in working out Rookwith Ltd's tax-adjusted trading profit?",
+      stem: "Stravella Ltd provides a car to its sales director, who uses it 30% privately. The running costs of £8,000 are charged in its accounts. What adjustment is needed in working out Stravella Ltd's tax-adjusted trading profit?",
       options: ["Add back £2,400", "No adjustment", "Add back £8,000", "Deduct £2,400"],
       answer: 1,
       wrong: {
@@ -440,8 +440,8 @@
     },
     {
       id: "e2a-09", o: "e2a", type: "num", marks: 2, diff: 2,
-      stem: "Saltmead Ltd's profit before tax for the year ended 31 March 2026 is £300,000, after charging the items in the table to repairs. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
-      table: { caption: "Saltmead Ltd: costs charged to repairs", head: ["Item", "£"], rows: [["New roof on a second-hand warehouse, needed before it could be used", "25,000"], ["Repainting the existing offices", "7,000"], ["Building an extension to the offices", "40,000"]] },
+      stem: "Vaskova Ltd's profit before tax for the year ended 31 March 2026 is £300,000, after charging the items in the table to repairs. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
+      table: { caption: "Vaskova Ltd: costs charged to repairs", head: ["Item", "£"], rows: [["New roof on a second-hand warehouse, needed before it could be used", "25,000"], ["Repainting the existing offices", "7,000"], ["Building an extension to the offices", "40,000"]] },
       answer: { value: 365000, dp: 0, unit: "£" },
       steps: [
         "The roof was needed to make a newly bought asset usable: capital, add back £25,000.",
@@ -454,7 +454,7 @@
     },
     {
       id: "e2a-10", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Consider these statements about Tolland Ltd, a trading company. 1: A gift aid donation it pays to a national charity is deducted from its total profits, not its trading profit. 2: Interest it pays on a loan used to buy an investment property is deducted in arriving at its trading profit. Which is correct?",
+      stem: "Consider these statements about Liskilda Ltd, a trading company. 1: A gift aid donation it pays to a national charity is deducted from its total profits, not its trading profit. 2: Interest it pays on a loan used to buy an investment property is deducted in arriving at its trading profit. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: {
@@ -485,8 +485,8 @@
     },
     {
       id: "e2a-12", o: "e2a", type: "num", marks: 2, diff: 3,
-      stem: "Umbridge Vale Ltd's profit before tax for the year ended 31 March 2026 is £612,000, after the items in the table. The lease premium was paid on 1 April 2025 for a 10-year lease of its trading premises. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
-      table: { caption: "Umbridge Vale Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Depreciation", "54,000"], ["Amortisation of the lease premium of £40,000", "4,000"], ["Gift aid donation to a national charity", "2,500"], ["Donation to a local school's fair, advertising the company", "200"], ["Legal fees on recovering trade debts", "1,800"], ["Interest receivable", "8,000"], ["Rents receivable", "30,000"]] },
+      stem: "Halveria Ltd's profit before tax for the year ended 31 March 2026 is £612,000, after the items in the table. The lease premium was paid on 1 April 2025 for a 10-year lease of its trading premises. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
+      table: { caption: "Halveria Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Depreciation", "54,000"], ["Amortisation of the lease premium of £40,000", "4,000"], ["Gift aid donation to a national charity", "2,500"], ["Donation to a local school's fair, advertising the company", "200"], ["Legal fees on recovering trade debts", "1,800"], ["Interest receivable", "8,000"], ["Rents receivable", "30,000"]] },
       answer: { value: 631220, dp: 0, unit: "£" },
       steps: [
         "Add back: depreciation £54,000, amortisation £4,000 and the gift aid donation £2,500; the local donation and debt recovery fees are allowable.",
@@ -512,7 +512,7 @@
     },
     {
       id: "e2a-14", o: "e2a", type: "mc", marks: 2, diff: 2,
-      stem: "Vexhurst Ltd charges £40,000 of employer pension contributions in its accounts for the year ended 31 March 2026. Of this, £10,000 was accrued at the year end and paid on 20 April 2026. What adjustment is needed for the year ended 31 March 2026?",
+      stem: "Yelvixa Ltd charges £40,000 of employer pension contributions in its accounts for the year ended 31 March 2026. Of this, £10,000 was accrued at the year end and paid on 20 April 2026. What adjustment is needed for the year ended 31 March 2026?",
       options: ["No adjustment", "Add back £40,000", "Deduct £10,000", "Add back £10,000"],
       answer: 3,
       wrong: {
@@ -525,7 +525,7 @@
     },
     {
       id: "e2a-15", o: "e2a", type: "match", marks: 2, diff: 2,
-      stem: "Is each statement about Wendlebury Ltd's tax-adjusted trading profit true or false?",
+      stem: "Is each statement about Falavia Ltd's tax-adjusted trading profit true or false?",
       rows: [
         "The salaries paid to its directors are allowable",
         "Royalties it pays for using a patent in its trade are allowable",
@@ -539,8 +539,8 @@
     },
     {
       id: "e2b-01", o: "e2b", type: "num", marks: 2, diff: 2,
-      stem: "Arkwright Bell Ltd's main pool was £120,000 on 1 April 2025. In the year ended 31 March 2026 it bought the assets in the table and sold an old machine from the main pool for £8,000, less than its cost. It claims the maximum allowances. What are its total capital allowances for the year? Give your answer to the nearest £.",
-      table: { caption: "Arkwright Bell Ltd: additions in the year ended 31 March 2026", head: ["Asset", "£"], rows: [["New, unused machinery", "200,000"], ["Second-hand van", "30,000"], ["Car with CO2 emissions of 40 g/km", "22,000"]] },
+      stem: "Ruskanta Ltd's main pool was £120,000 on 1 April 2025. In the year ended 31 March 2026 it bought the assets in the table and sold an old machine from the main pool for £8,000, less than its cost. It claims the maximum allowances. What are its total capital allowances for the year? Give your answer to the nearest £.",
+      table: { caption: "Ruskanta Ltd: additions in the year ended 31 March 2026", head: ["Asset", "£"], rows: [["New, unused machinery", "200,000"], ["Second-hand van", "30,000"], ["Car with CO2 emissions of 40 g/km", "22,000"]] },
       answer: { value: 254120, dp: 0, unit: "£" },
       steps: [
         "New machinery: full expensing £200,000.",
@@ -553,7 +553,7 @@
     },
     {
       id: "e2b-02", o: "e2b", type: "mc", marks: 2, diff: 2,
-      stem: "In the year ended 31 March 2026 Bracewell Ltd spent £300,000 on a new heating and electrical system for its factory (integral features). It had no other additions and nothing in its pools. What are its maximum capital allowances on the system for the year?",
+      stem: "In the year ended 31 March 2026 Narveno Ltd spent £300,000 on a new heating and electrical system for its factory (integral features). It had no other additions and nothing in its pools. What are its maximum capital allowances on the system for the year?",
       options: ["£18,000", "£150,000", "£159,000", "£300,000"],
       answer: 3,
       wrong: {
@@ -566,7 +566,7 @@
     },
     {
       id: "e2b-03", o: "e2b", type: "num", marks: 2, diff: 3,
-      stem: "In the year ended 31 March 2026 Copperfold Ltd spent £1,400,000 on new, unused integral features for its factories. It made no other additions and had no balance on its special rate pool. It claims the maximum allowances. What are its capital allowances for the year? Give your answer to the nearest £.",
+      stem: "In the year ended 31 March 2026 Stravorra Ltd spent £1,400,000 on new, unused integral features for its factories. It made no other additions and had no balance on its special rate pool. It claims the maximum allowances. What are its capital allowances for the year? Give your answer to the nearest £.",
       answer: { value: 1200000, dp: 0, unit: "£" },
       steps: [
         "AIA on the first £1,000,000.",
@@ -579,7 +579,7 @@
     },
     {
       id: "e2b-04", o: "e2b", type: "mc", marks: 2, diff: 2,
-      stem: "In the year ended 31 March 2025 Darnley Moor Ltd bought a new machine for £80,000 and claimed full expensing. In the year ended 31 March 2026 it sold the machine for £35,000. What is the effect on its capital allowances for the year ended 31 March 2026?",
+      stem: "In the year ended 31 March 2025 Claveria Ltd bought a new machine for £80,000 and claimed full expensing. In the year ended 31 March 2026 it sold the machine for £35,000. What is the effect on its capital allowances for the year ended 31 March 2026?",
       options: [
         "A balancing charge of £35,000",
         "£35,000 is deducted from the main pool",
@@ -597,7 +597,7 @@
     },
     {
       id: "e2b-05", o: "e2b", type: "mc", marks: 2, diff: 3,
-      stem: "In the year ended 31 March 2025 Elmscott Ltd bought a new air-conditioning system (an integral feature) for £120,000 and claimed the 50% first-year allowance. Its special rate pool on 1 April 2025 was £100,000, including the £60,000 left on the system. In the year ended 31 March 2026 it sold the system for £50,000. What are its balancing charge and its special rate pool WDA for that year?",
+      stem: "In the year ended 31 March 2025 Ervaris Ltd bought a new air-conditioning system (an integral feature) for £120,000 and claimed the 50% first-year allowance. Its special rate pool on 1 April 2025 was £100,000, including the £60,000 left on the system. In the year ended 31 March 2026 it sold the system for £50,000. What are its balancing charge and its special rate pool WDA for that year?",
       options: [
         "Balancing charge £25,000; WDA £4,500",
         "No balancing charge; WDA £3,000",
@@ -615,7 +615,7 @@
     },
     {
       id: "e2b-06", o: "e2b", type: "num", marks: 2, diff: 1,
-      stem: "Farrowdene Ltd has a 9-month accounting period ending on 31 March 2026. Its main pool brought forward is £50,000 and it has no additions or disposals. What is its writing down allowance for the period? Give your answer to the nearest £.",
+      stem: "Tolvessa Ltd has a 9-month accounting period ending on 31 March 2026. Its main pool brought forward is £50,000 and it has no additions or disposals. What is its writing down allowance for the period? Give your answer to the nearest £.",
       answer: { value: 6750, dp: 0, unit: "£" },
       steps: [
         "WDA for 12 months would be £50,000 x 18% = £9,000.",
@@ -626,8 +626,8 @@
     },
     {
       id: "e2b-07", o: "e2b", type: "num", marks: 2, diff: 2,
-      stem: "In the year ended 31 March 2026 Glenholt Ltd bought three cars, all new. It had no balances on its pools. Car C is used 40% privately by a director. It claims the maximum allowances. What are its capital allowances on the cars for the year? Give your answer to the nearest £.",
-      table: { caption: "Glenholt Ltd: cars bought", head: ["Car", "CO2 emissions (g/km)", "Cost (£)"], rows: [["A", 0, "30,000"], ["B", 45, "20,000"], ["C", 110, "35,000"]] },
+      stem: "In the year ended 31 March 2026 Dovasta Ltd bought three cars, all new. It had no balances on its pools. Car C is used 40% privately by a director. It claims the maximum allowances. What are its capital allowances on the cars for the year? Give your answer to the nearest £.",
+      table: { caption: "Dovasta Ltd: cars bought", head: ["Car", "CO2 emissions (g/km)", "Cost (£)"], rows: [["A", 0, "30,000"], ["B", 45, "20,000"], ["C", 110, "35,000"]] },
       answer: { value: 35700, dp: 0, unit: "£" },
       steps: [
         "Car A, new with zero emissions: 100% first-year allowance, £30,000.",
@@ -659,7 +659,7 @@
     },
     {
       id: "e2b-09", o: "e2b", type: "mc", marks: 2, diff: 1,
-      stem: "After additions and disposals, Hawkridge Ltd's main pool for the year ended 31 March 2026 stands at £850. What is the maximum writing down allowance it can claim on the pool?",
+      stem: "After additions and disposals, Pelderra Ltd's main pool for the year ended 31 March 2026 stands at £850. What is the maximum writing down allowance it can claim on the pool?",
       options: ["£0", "£153", "£850", "£1,000"],
       answer: 2,
       wrong: {
@@ -672,7 +672,7 @@
     },
     {
       id: "e2b-10", o: "e2b", type: "num", marks: 2, diff: 2,
-      stem: "In June 2022 Ivelbrook Ltd bought a new machine for £40,000 and claimed the super-deduction. In the year ended 31 March 2026 it sold the machine for £12,000. What balancing charge arises for the year? Give your answer to the nearest £.",
+      stem: "In June 2022 Tolviva Ltd bought a new machine for £40,000 and claimed the super-deduction. In the year ended 31 March 2026 it sold the machine for £12,000. What balancing charge arises for the year? Give your answer to the nearest £.",
       answer: { value: 12000, dp: 0, unit: "£" },
       steps: [
         "The machine had the super-deduction, so it was never added to the main pool.",
@@ -683,7 +683,7 @@
     },
     {
       id: "e2b-11", o: "e2b", type: "num", marks: 2, diff: 2,
-      stem: "Jurby Fold Ltd prepares accounts to 31 March. It bought a newly built factory for £750,000, of which £150,000 was for the land, and brought it into use on 1 July 2025. What structures and buildings allowance can it claim for the year ended 31 March 2026? Give your answer to the nearest £.",
+      stem: "Garranta Ltd prepares accounts to 31 March. It bought a newly built factory for £750,000, of which £150,000 was for the land, and brought it into use on 1 July 2025. What structures and buildings allowance can it claim for the year ended 31 March 2026? Give your answer to the nearest £.",
       answer: { value: 13500, dp: 0, unit: "£" },
       steps: [
         "Qualifying cost excludes the land: £750,000 − £150,000 = £600,000.",
@@ -708,7 +708,7 @@
     },
     {
       id: "e2b-13", o: "e2b", type: "match", marks: 2, diff: 2,
-      stem: "Kirtlebeck Ltd has already used its whole annual investment allowance on other spending. Which allowance can each of these assets, bought in the year, first qualify for?",
+      stem: "Ruskasta Ltd has already used its whole annual investment allowance on other spending. Which allowance can each of these assets, bought in the year, first qualify for?",
       rows: [
         "A new, unused packing machine",
         "A new, unused lighting system (an integral feature)",
@@ -722,8 +722,8 @@
     },
     {
       id: "e2b-14", o: "e2b", type: "num", marks: 2, diff: 3,
-      stem: "Lowerdale Ltd's pools on 1 April 2025 were: main pool £90,000; special rate pool £40,000. In the year ended 31 March 2026 it bought the assets in the table and sold an old machine from the main pool for £5,000, less than its cost. It claims the maximum allowances. What are its total capital allowances for the year? Give your answer to the nearest £.",
-      table: { caption: "Lowerdale Ltd: additions in the year ended 31 March 2026", head: ["Asset", "£"], rows: [["New, unused machinery", "150,000"], ["Second-hand lorry", "60,000"], ["New integral features", "400,000"]] },
+      stem: "Castorra Ltd's pools on 1 April 2025 were: main pool £90,000; special rate pool £40,000. In the year ended 31 March 2026 it bought the assets in the table and sold an old machine from the main pool for £5,000, less than its cost. It claims the maximum allowances. What are its total capital allowances for the year? Give your answer to the nearest £.",
+      table: { caption: "Castorra Ltd: additions in the year ended 31 March 2026", head: ["Asset", "£"], rows: [["New, unused machinery", "150,000"], ["Second-hand lorry", "60,000"], ["New integral features", "400,000"]] },
       answer: { value: 627700, dp: 0, unit: "£" },
       steps: [
         "New machinery: full expensing £150,000.",
@@ -751,7 +751,7 @@
     },
     {
       id: "e2c-01", o: "e2c", type: "num", marks: 2, diff: 2,
-      stem: "Melbridge Ltd bought a building and let it from 1 July 2025 at £24,000 a year, payable quarterly in advance. On 1 July 2025 it paid insurance of £1,200 for the following 12 months. It spent £2,500 on repairs in the year and paid interest of £6,000 on the loan used to buy the building. What is its property business profit for the year ended 31 March 2026? Give your answer to the nearest £.",
+      stem: "Kestanta Ltd bought a building and let it from 1 July 2025 at £24,000 a year, payable quarterly in advance. On 1 July 2025 it paid insurance of £1,200 for the following 12 months. It spent £2,500 on repairs in the year and paid interest of £6,000 on the loan used to buy the building. What is its property business profit for the year ended 31 March 2026? Give your answer to the nearest £.",
       answer: { value: 14600, dp: 0, unit: "£" },
       steps: [
         "Rent accrued for 9 months: £24,000 x 9/12 = £18,000.",
@@ -764,25 +764,25 @@
     },
     {
       id: "e2c-02", o: "e2c", type: "mc", marks: 2, diff: 1,
-      stem: "Netherby Shaw Ltd pays interest on a bank loan taken out to buy a house that it lets to tenants. How is the interest relieved?",
+      stem: "Zavira Ltd pays interest on a bank loan taken out to buy a house that it lets to tenants. How is the interest relieved?",
       options: [
         "As a deduction from its property income",
-        "As a non-trading loan relationship debit",
+        "It is not relieved at all",
         "As a deduction from its trading profit",
-        "It is not relieved at all"
+        "As a non-trading loan relationship debit"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "For a company, interest is never a property business expense.",
-        2: "The loan is not for the trade, so it is not a trading expense.",
-        3: "The interest is relieved, as a loan relationship debit."
+        1: "The interest is relieved, as a loan relationship debit.",
+        2: "The loan is not for the trade, so it is not a trading expense."
       },
       why: "Interest on a loan to buy a let property is a non-trading purpose, so under the loan relationship rules it is a non-trading debit.",
       rev: []
     },
     {
       id: "e2c-03", o: "e2c", type: "num", marks: 2, diff: 2,
-      stem: "On 1 January 2026 Ottervale Ltd granted a 20-year lease of a warehouse for a premium of £50,000. What amount of the premium is property income for the year ended 31 March 2026? Give your answer to the nearest £.",
+      stem: "On 1 January 2026 Wendira Ltd granted a 20-year lease of a warehouse for a premium of £50,000. What amount of the premium is property income for the year ended 31 March 2026? Give your answer to the nearest £.",
       answer: { value: 31000, dp: 0, unit: "£" },
       steps: [
         "Deduction = £50,000 x 2% x (20 − 1) = £19,000.",
@@ -812,7 +812,7 @@
     },
     {
       id: "e2c-05", o: "e2c", type: "num", marks: 2, diff: 2,
-      stem: "Pentrich Hall Ltd lets a furnished house. For the year ended 31 March 2026 its rent is £15,000 and its other allowable costs are £3,200. It replaced the sofa with a new one costing £1,800, selling the old one for £150, and bought a television for £600 for a room that had none before. What is its property business profit? Give your answer to the nearest £.",
+      stem: "Wendonia Ltd lets a furnished house. For the year ended 31 March 2026 its rent is £15,000 and its other allowable costs are £3,200. It replaced the sofa with a new one costing £1,800, selling the old one for £150, and bought a television for £600 for a room that had none before. What is its property business profit? Give your answer to the nearest £.",
       answer: { value: 10150, dp: 0, unit: "£" },
       steps: [
         "Replacement furniture relief on the sofa: £1,800 − £150 = £1,650.",
@@ -824,7 +824,7 @@
     },
     {
       id: "e2c-06", o: "e2c", type: "mc", marks: 2, diff: 2,
-      stem: "Quantock Rise Ltd lets a shop at £24,000 a year, payable quarterly in advance. It received £6,000 on 1 March 2026 for the quarter from 1 March to 31 May 2026. The shop was first let on 1 March 2026. What property income arises for the year ended 31 March 2026?",
+      stem: "Briskixa Ltd lets a shop at £24,000 a year, payable quarterly in advance. It received £6,000 on 1 March 2026 for the quarter from 1 March to 31 May 2026. The shop was first let on 1 March 2026. What property income arises for the year ended 31 March 2026?",
       options: ["£0", "£2,000", "£6,000", "£24,000"],
       answer: 1,
       wrong: {
@@ -837,7 +837,7 @@
     },
     {
       id: "e2c-07", o: "e2c", type: "match", marks: 2, diff: 2,
-      stem: "Is each statement about the property income of Redmire Holdings Ltd, a UK-resident company, true or false?",
+      stem: "Is each statement about the property income of Braviva Ltd, a UK-resident company, true or false?",
       rows: [
         "It may use the cash basis for its rents",
         "Rent-a-room relief is available to it",
@@ -851,7 +851,7 @@
     },
     {
       id: "e2c-08", o: "e2c", type: "num", marks: 2, diff: 1,
-      stem: "Silverholme Ltd lets two buildings. For the year ended 31 March 2026, Building A has rent of £20,000 and allowable costs of £8,000; Building B has rent of £6,000 and allowable costs of £10,500. What is Silverholme Ltd's property business profit for the year? Give your answer to the nearest £.",
+      stem: "Drenamar Ltd lets two buildings. For the year ended 31 March 2026, Building A has rent of £20,000 and allowable costs of £8,000; Building B has rent of £6,000 and allowable costs of £10,500. What is Drenamar Ltd's property business profit for the year? Give your answer to the nearest £.",
       answer: { value: 7500, dp: 0, unit: "£" },
       steps: [
         "All UK lettings are one property business.",
@@ -863,7 +863,7 @@
     },
     {
       id: "e2c-09", o: "e2c", type: "num", marks: 2, diff: 2,
-      stem: "Thurlstone Ltd had a property business loss of £18,000 in the year ended 31 March 2025 which it could not relieve that year. In the year ended 31 March 2026 it has trading profit of £40,000 and property income of £6,000, and no other income. What are its taxable total profits for the year ended 31 March 2026, relieving the loss as soon as possible? Give your answer to the nearest £.",
+      stem: "Ruskenza Ltd had a property business loss of £18,000 in the year ended 31 March 2025 which it could not relieve that year. In the year ended 31 March 2026 it has trading profit of £40,000 and property income of £6,000, and no other income. What are its taxable total profits for the year ended 31 March 2026, relieving the loss as soon as possible? Give your answer to the nearest £.",
       answer: { value: 28000, dp: 0, unit: "£" },
       steps: [
         "Total profits = £40,000 + £6,000 = £46,000.",
@@ -874,7 +874,7 @@
     },
     {
       id: "e2c-10", o: "e2c", type: "num", marks: 2, diff: 3,
-      stem: "On 1 January 2026 Ullswick Ltd granted a 15-year lease of an office for a premium of £80,000 and a rent of £12,000 a year, payable monthly. It had no other lettings. What is its property income for the year ended 31 March 2026, before any expenses? Give your answer to the nearest £.",
+      stem: "On 1 January 2026 Zornasta Ltd granted a 15-year lease of an office for a premium of £80,000 and a rent of £12,000 a year, payable monthly. It had no other lettings. What is its property income for the year ended 31 March 2026, before any expenses? Give your answer to the nearest £.",
       answer: { value: 60600, dp: 0, unit: "£" },
       steps: [
         "Premium taxed: £80,000 − (£80,000 x 2% x 14) = £80,000 − £22,400 = £57,600.",
@@ -886,7 +886,7 @@
     },
     {
       id: "e2c-11", o: "e2c", type: "mc", marks: 2, diff: 1,
-      stem: "Consider these statements about Vardenholt Ltd, which lets offices. 1: Interest on the loan it used to buy the offices is deducted in working out its property income. 2: Its property income is worked out on the accruals basis. Which is correct?",
+      stem: "Consider these statements about Briskamar Ltd, which lets offices. 1: Interest on the loan it used to buy the offices is deducted in working out its property income. 2: Its property income is worked out on the accruals basis. Which is correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
       wrong: {
@@ -917,7 +917,7 @@
     },
     {
       id: "e2c-13", o: "e2c", type: "mc", marks: 2, diff: 1,
-      stem: "Which of the following is NOT an allowable expense in working out Wrexcombe Ltd's property business profit?",
+      stem: "Which of the following is NOT an allowable expense in working out Gorvella Ltd's property business profit?",
       options: [
         "Fees paid to a letting agent",
         "Insurance of the let building",
@@ -935,8 +935,8 @@
     },
     {
       id: "e2d-01", o: "e2d", type: "num", marks: 2, diff: 2,
-      stem: "Yelverton Ash Ltd made a trading loss of £120,000 in the year ended 31 March 2026. Its other results are in the table. It claims relief for the loss as soon as possible. What are its taxable total profits for the year ended 31 March 2025? Give your answer to the nearest £.",
-      table: { caption: "Yelverton Ash Ltd: results", head: ["Item", "Year to 31 March 2025 (£)", "Year to 31 March 2026 (£)"], rows: [["Trading profit (loss)", "200,000", "(120,000)"], ["Loan relationship income", "5,000", "10,000"], ["Chargeable gains", "–", "15,000"], ["Qualifying charitable donations", "3,000", "–"]] },
+      stem: "Tolvanta Ltd made a trading loss of £120,000 in the year ended 31 March 2026. Its other results are in the table. It claims relief for the loss as soon as possible. What are its taxable total profits for the year ended 31 March 2025? Give your answer to the nearest £.",
+      table: { caption: "Tolvanta Ltd: results", head: ["Item", "Year to 31 March 2025 (£)", "Year to 31 March 2026 (£)"], rows: [["Trading profit (loss)", "200,000", "(120,000)"], ["Loan relationship income", "5,000", "10,000"], ["Chargeable gains", "–", "15,000"], ["Qualifying charitable donations", "3,000", "–"]] },
       answer: { value: 107000, dp: 0, unit: "£" },
       steps: [
         "Current period: set £25,000 against total profits of 2026 (£10,000 + £15,000).",
@@ -949,7 +949,7 @@
     },
     {
       id: "e2d-02", o: "e2d", type: "mc", marks: 2, diff: 1,
-      stem: "Zellmore Ltd, which continues to trade, made a trading loss in the year ended 31 March 2026 and has made a claim against its total profits of that year. Against the total profits of which earlier period can the rest of the loss be set?",
+      stem: "Jastora Ltd, which continues to trade, made a trading loss in the year ended 31 March 2026 and has made a claim against its total profits of that year. Against the total profits of which earlier period can the rest of the loss be set?",
       options: [
         "The previous 12 months",
         "The previous 24 months",
@@ -986,7 +986,7 @@
     },
     {
       id: "e2d-04", o: "e2d", type: "num", marks: 2, diff: 3,
-      stem: "Ambrey Cross Ltd stopped trading on 31 March 2026. Its trading loss for the year ended 31 March 2026 is £150,000, and it has no other income in that year. Its taxable total profits, all from trading, were: year to 31 March 2023 £70,000; year to 31 March 2024 £40,000; year to 31 March 2025 £60,000. It claims terminal loss relief. How much of the loss is relieved in the year ended 31 March 2023? Give your answer to the nearest £.",
+      stem: "Dravessa Ltd stopped trading on 31 March 2026. Its trading loss for the year ended 31 March 2026 is £150,000, and it has no other income in that year. Its taxable total profits, all from trading, were: year to 31 March 2023 £70,000; year to 31 March 2024 £40,000; year to 31 March 2025 £60,000. It claims terminal loss relief. How much of the loss is relieved in the year ended 31 March 2023? Give your answer to the nearest £.",
       answer: { value: 50000, dp: 0, unit: "£" },
       steps: [
         "A loss of the final 12 months can be carried back 36 months, later periods first.",
@@ -998,7 +998,7 @@
     },
     {
       id: "e2d-05", o: "e2d", type: "mc", marks: 2, diff: 3,
-      stem: "Birchanger Ltd has no related 51% group companies and receives no dividends. Its taxable total profits for the year ended 31 March 2025 were £200,000. If it carries back £40,000 of a trading loss to that year, how much corporation tax will it save?",
+      stem: "Kestasta Ltd has no related 51% group companies and receives no dividends. Its taxable total profits for the year ended 31 March 2025 were £200,000. If it carries back £40,000 of a trading loss to that year, how much corporation tax will it save?",
       options: ["£7,600", "£9,850", "£10,000", "£10,600"],
       answer: 3,
       wrong: {
@@ -1011,7 +1011,7 @@
     },
     {
       id: "e2d-06", o: "e2d", type: "num", marks: 2, diff: 3,
-      stem: "Cawthorne Ltd has a trading loss of £70,000 brought forward from the year ended 31 March 2025. For the year ended 31 March 2026 it has trading profit of £50,000, property income of £8,000 and a chargeable gain of £6,000, and pays qualifying charitable donations of £4,000. It claims only as much loss relief as it needs while keeping its donations relieved. What loss is carried forward to the year ending 31 March 2027? Give your answer to the nearest £.",
+      stem: "Obrorra Ltd has a trading loss of £70,000 brought forward from the year ended 31 March 2025. For the year ended 31 March 2026 it has trading profit of £50,000, property income of £8,000 and a chargeable gain of £6,000, and pays qualifying charitable donations of £4,000. It claims only as much loss relief as it needs while keeping its donations relieved. What loss is carried forward to the year ending 31 March 2027? Give your answer to the nearest £.",
       answer: { value: 10000, dp: 0, unit: "£" },
       steps: [
         "Total profits = £50,000 + £8,000 + £6,000 = £64,000.",
@@ -1024,7 +1024,7 @@
     },
     {
       id: "e2d-07", o: "e2d", type: "num", marks: 2, diff: 2,
-      stem: "Dunwell Ltd made a trading loss of £130,000 in the year ended 31 March 2026, when its loan relationship income was £12,000. Its total profits for the year ended 31 March 2025 were £90,000. It claims relief against total profits of 2026 and then 2025. How much of the loss is carried forward? Give your answer to the nearest £.",
+      stem: "Ruskova Ltd made a trading loss of £130,000 in the year ended 31 March 2026, when its loan relationship income was £12,000. Its total profits for the year ended 31 March 2025 were £90,000. It claims relief against total profits of 2026 and then 2025. How much of the loss is carried forward? Give your answer to the nearest £.",
       answer: { value: 28000, dp: 0, unit: "£" },
       steps: [
         "Current period: £12,000.",
@@ -1063,25 +1063,25 @@
     },
     {
       id: "e2d-10", o: "e2d", type: "mc", marks: 2, diff: 3,
-      stem: "Elterwater Ltd has no related 51% group companies and no dividend income. In the year ended 31 March 2026 it made a trading loss of £60,000 and had no other income. Its taxable total profits were £230,000 in the year ended 31 March 2025, and are expected to be £400,000 in the year ending 31 March 2027. It wants to save as much tax as possible. What should it do with the loss?",
+      stem: "Gorvova Ltd has no related 51% group companies and no dividend income. In the year ended 31 March 2026 it made a trading loss of £60,000 and had no other income. Its taxable total profits were £230,000 in the year ended 31 March 2025, and are expected to be £400,000 in the year ending 31 March 2027. It wants to save as much tax as possible. What should it do with the loss?",
       options: [
         "Carry it forward to the year ending 31 March 2027",
-        "Carry it back to the year ended 31 March 2025",
+        "Keep it unused until the company stops trading",
         "Carry it back and claim only part to keep the small profits rate",
-        "Keep it unused until the company stops trading"
+        "Carry it back to the year ended 31 March 2025"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "Profits of £400,000 are taxed at 25%; carrying back saves 26.5% and gives relief sooner.",
-        2: "A carry-back claim cannot be restricted, and profits would stay above £50,000.",
-        3: "Waiting delays relief, and terminal relief reaches only the final 12 months' loss."
+        1: "Waiting delays relief, and terminal relief reaches only the final 12 months' loss.",
+        2: "A carry-back claim cannot be restricted, and profits would stay above £50,000."
       },
       why: "Carried back, the loss cuts profits of £230,000 to £170,000, all within the marginal relief band, saving 26.5% (£15,900). Carried forward it would save only 25%, and later.",
       rev: []
     },
     {
       id: "e2d-11", o: "e2d", type: "num", marks: 2, diff: 3,
-      stem: "Fernlow Ltd has no related 51% group companies and receives no dividends. Its taxable total profits for the year ended 31 March 2025 were £230,000. It carries back a trading loss of £60,000 to that year. How much corporation tax does the claim save? Give your answer to the nearest £.",
+      stem: "Drenella Ltd has no related 51% group companies and receives no dividends. Its taxable total profits for the year ended 31 March 2025 were £230,000. It carries back a trading loss of £60,000 to that year. How much corporation tax does the claim save? Give your answer to the nearest £.",
       answer: { value: 15900, dp: 0, unit: "£" },
       steps: [
         "Before: £230,000 x 25% = £57,500 − (£250,000 − £230,000) x 3/200 = £57,500 − £300 = £57,200.",
@@ -1106,7 +1106,7 @@
     },
     {
       id: "e2d-13", o: "e2d", type: "num", marks: 2, diff: 3,
-      stem: "Garsdale Ltd changed its accounting date. Its results are: year ended 30 September 2024, total profits £80,000; 6 months ended 31 March 2025, total profits £30,000; year ended 31 March 2026, trading loss £100,000 and no other income. It claims relief against total profits of the loss period and then carries the loss back. How much of the loss is set against the year ended 30 September 2024? Give your answer to the nearest £.",
+      stem: "Kesteno Ltd changed its accounting date. Its results are: year ended 30 September 2024, total profits £80,000; 6 months ended 31 March 2025, total profits £30,000; year ended 31 March 2026, trading loss £100,000 and no other income. It claims relief against total profits of the loss period and then carries the loss back. How much of the loss is set against the year ended 30 September 2024? Give your answer to the nearest £.",
       answer: { value: 40000, dp: 0, unit: "£" },
       steps: [
         "Current period: no other profits, so nothing is relieved there.",
@@ -1119,7 +1119,7 @@
     },
     {
       id: "e2d-14", o: "e2d", type: "match", marks: 2, diff: 1,
-      stem: "Is each statement about Haverigg Ltd's losses true or false?",
+      stem: "Is each statement about Garreria Ltd's losses true or false?",
       rows: [
         "Its trading loss can be set against its chargeable gains of the same period",
         "Its capital loss can be set against its trading profit",
@@ -1133,7 +1133,7 @@
     },
     {
       id: "e2d-15", o: "e2d", type: "mc", marks: 2, diff: 2,
-      stem: "Ivybridge Lane Ltd wants to relieve a trading loss without wasting its qualifying charitable donations. Which loss relief lets the company choose how much of the loss to set against profits?",
+      stem: "Garressa Ltd wants to relieve a trading loss without wasting its qualifying charitable donations. Which loss relief lets the company choose how much of the loss to set against profits?",
       options: [
         "A claim against total profits of the loss period",
         "A carry-back claim to the previous 12 months",
@@ -1151,8 +1151,8 @@
     },
     {
       id: "e2e-01", o: "e2e", type: "num", marks: 2, diff: 2,
-      stem: "Jarrowfield Ltd, a manufacturer, shows the interest items in the table in its accounts for the year ended 31 March 2026, all on the accruals basis. What is its loan relationship income for the year? Give your answer to the nearest £.",
-      table: { caption: "Jarrowfield Ltd: interest in the accounts", head: ["Item", "£"], rows: [["Interest receivable on a bank deposit", "4,000"], ["Interest receivable on loan notes held", "6,000"], ["Interest payable on a loan to buy an investment property", "3,500"], ["Interest payable on the trading overdraft", "2,200"]] },
+      stem: "Wendiva Ltd, a manufacturer, shows the interest items in the table in its accounts for the year ended 31 March 2026, all on the accruals basis. What is its loan relationship income for the year? Give your answer to the nearest £.",
+      table: { caption: "Wendiva Ltd: interest in the accounts", head: ["Item", "£"], rows: [["Interest receivable on a bank deposit", "4,000"], ["Interest receivable on loan notes held", "6,000"], ["Interest payable on a loan to buy an investment property", "3,500"], ["Interest payable on the trading overdraft", "2,200"]] },
       answer: { value: 6500, dp: 0, unit: "£" },
       steps: [
         "Non-trading credits: £4,000 + £6,000 = £10,000.",
@@ -1165,7 +1165,7 @@
     },
     {
       id: "e2e-02", o: "e2e", type: "mc", marks: 2, diff: 1,
-      stem: "Kelsall Ltd pays interest on a loan it took out to buy new machinery for its trade. How is the interest treated?",
+      stem: "Ilvetto Ltd pays interest on a loan it took out to buy new machinery for its trade. How is the interest treated?",
       options: [
         "As a trading expense",
         "As a non-trading loan relationship debit",
@@ -1183,7 +1183,7 @@
     },
     {
       id: "e2e-03", o: "e2e", type: "num", marks: 2, diff: 2,
-      stem: "On 1 July 2025 Lindhurst Ltd bought £200,000 of 5% loan notes in another company, with interest paid on 30 June and 31 December each year. It received interest on 31 December 2025. What is its loan relationship credit for the loan notes for the year ended 31 March 2026? Give your answer to the nearest £.",
+      stem: "On 1 July 2025 Askealto Ltd bought £200,000 of 5% loan notes in another company, with interest paid on 30 June and 31 December each year. It received interest on 31 December 2025. What is its loan relationship credit for the loan notes for the year ended 31 March 2026? Give your answer to the nearest £.",
       answer: { value: 7500, dp: 0, unit: "£" },
       steps: [
         "Annual interest = £200,000 x 5% = £10,000.",
@@ -1194,7 +1194,7 @@
     },
     {
       id: "e2e-04", o: "e2e", type: "match", marks: 2, diff: 2,
-      stem: "Where is each of these items of Monkhill Ltd, a trading company, dealt with?",
+      stem: "Where is each of these items of Raveria Ltd, a trading company, dealt with?",
       rows: [
         "Interest received on a bank deposit",
         "Interest paid on a loan to buy a factory used in the trade",
@@ -1208,26 +1208,26 @@
     },
     {
       id: "e2e-05", o: "e2e", type: "mc", marks: 2, diff: 1,
-      stem: "Norbreck Ltd paid its corporation tax late and was charged interest by HM Revenue and Customs. How is the interest treated?",
+      stem: "Corvixa Ltd paid its corporation tax late and was charged interest by HM Revenue and Customs. How is the interest treated?",
       options: [
         "As a trading expense",
-        "As a non-trading loan relationship debit",
+        "As a deduction from the corporation tax due",
         "It is disallowed and given no relief",
-        "As a deduction from the corporation tax due"
+        "As a non-trading loan relationship debit"
       ],
-      answer: 1,
+      answer: 3,
       wrong: {
         0: "Interest on late tax is not a cost of the trade.",
-        2: "The interest is relieved, under the loan relationship rules.",
-        3: "Interest is relieved against profits, not set against tax."
+        1: "Interest is relieved against profits, not set against tax.",
+        2: "The interest is relieved, under the loan relationship rules."
       },
       why: "Interest on late-paid corporation tax is a non-trading loan relationship debit; interest received on overpaid tax is a non-trading credit.",
       rev: []
     },
     {
       id: "e2e-06", o: "e2e", type: "num", marks: 2, diff: 3,
-      stem: "Orrell Bank Ltd's profit before tax for the year ended 31 March 2026 is £350,000, after the items in the table. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
-      table: { caption: "Orrell Bank Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Interest receivable on a bank deposit", "8,000"], ["Interest payable on a loan to buy a delivery fleet", "12,000"], ["Interest payable on a loan to buy shares in a subsidiary", "5,000"], ["Arrangement fee for the loan to buy the shares", "1,000"]] },
+      stem: "Nestorra Ltd's profit before tax for the year ended 31 March 2026 is £350,000, after the items in the table. What is its tax-adjusted trading profit before capital allowances? Give your answer to the nearest £.",
+      table: { caption: "Nestorra Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Interest receivable on a bank deposit", "8,000"], ["Interest payable on a loan to buy a delivery fleet", "12,000"], ["Interest payable on a loan to buy shares in a subsidiary", "5,000"], ["Arrangement fee for the loan to buy the shares", "1,000"]] },
       answer: { value: 348000, dp: 0, unit: "£" },
       steps: [
         "Deduct the bank interest receivable: a non-trading credit, £8,000.",
@@ -1240,7 +1240,7 @@
     },
     {
       id: "e2e-07", o: "e2e", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are non-trading loan relationship debits of Pexwood Ltd, a manufacturer?",
+      stem: "Which TWO of the following are non-trading loan relationship debits of Drenalto Ltd, a manufacturer?",
       options: [
         "Interest on a loan to buy an investment property",
         "Interest on the overdraft used to pay suppliers",
@@ -1259,8 +1259,8 @@
     },
     {
       id: "e2e-08", o: "e2e", type: "num", marks: 2, diff: 2,
-      stem: "For the year ended 31 March 2026 Quernmore Ltd has the results in the table. What are its total profits? Give your answer to the nearest £.",
-      table: { caption: "Quernmore Ltd: results", head: ["Item", "£"], rows: [["Tax-adjusted trading profit", "180,000"], ["Bank interest receivable", "3,000"], ["Interest received on overpaid corporation tax", "400"], ["Interest paid on late-paid corporation tax", "250"], ["Property income", "20,000"]] },
+      stem: "For the year ended 31 March 2026 Hevella Ltd has the results in the table. What are its total profits? Give your answer to the nearest £.",
+      table: { caption: "Hevella Ltd: results", head: ["Item", "£"], rows: [["Tax-adjusted trading profit", "180,000"], ["Bank interest receivable", "3,000"], ["Interest received on overpaid corporation tax", "400"], ["Interest paid on late-paid corporation tax", "250"], ["Property income", "20,000"]] },
       answer: { value: 203150, dp: 0, unit: "£" },
       steps: [
         "Loan relationship income = £3,000 + £400 − £250 = £3,150.",
@@ -1284,7 +1284,7 @@
     },
     {
       id: "e2e-10", o: "e2e", type: "mc", marks: 2, diff: 2,
-      stem: "Rathmore Ltd issued loan notes to pay for a new factory for its trade, and paid issue costs of £15,000. How are the issue costs treated?",
+      stem: "Askeento Ltd issued loan notes to pay for a new factory for its trade, and paid issue costs of £15,000. How are the issue costs treated?",
       options: [
         "As capital costs, with no relief",
         "As a non-trading loan relationship debit",
@@ -1302,7 +1302,7 @@
     },
     {
       id: "e2e-11", o: "e2e", type: "num", marks: 2, diff: 3,
-      stem: "On 1 October 2025 Sedgemere Ltd borrowed £300,000 at 6% a year to buy a building that it lets. For the year ended 31 March 2026 it has trading profit of £100,000, rents (before interest) of £25,000 with no other property costs, and bank interest receivable of £12,000. What are its total profits for the year? Give your answer to the nearest £.",
+      stem: "On 1 October 2025 Bravira Ltd borrowed £300,000 at 6% a year to buy a building that it lets. For the year ended 31 March 2026 it has trading profit of £100,000, rents (before interest) of £25,000 with no other property costs, and bank interest receivable of £12,000. What are its total profits for the year? Give your answer to the nearest £.",
       answer: { value: 128000, dp: 0, unit: "£" },
       steps: [
         "Interest accrued on the loan: £300,000 x 6% x 6/12 = £9,000, a non-trading debit.",
@@ -1315,7 +1315,7 @@
     },
     {
       id: "e2e-12", o: "e2e", type: "match", marks: 2, diff: 2,
-      stem: "Is each statement about the loan relationship rules for Tintwistle Ltd, a trading company, true or false?",
+      stem: "Is each statement about the loan relationship rules for Levonia Ltd, a trading company, true or false?",
       rows: [
         "Its interest paid is relieved in the period in which it is paid",
         "Interest on a loan to buy machinery is deducted in arriving at its trading profit",
@@ -1342,8 +1342,8 @@
     },
     {
       id: "e2f-01", o: "e2f", type: "num", marks: 2, diff: 1,
-      stem: "Ulverstone Ltd's results for the year ended 31 March 2026 are in the table. What are its taxable total profits? Give your answer to the nearest £.",
-      table: { caption: "Ulverstone Ltd: results", head: ["Item", "£"], rows: [["Tax-adjusted trading profit", "300,000"], ["Property income", "25,000"], ["Loan relationship income", "4,000"], ["Chargeable gain", "18,000"], ["Dividend received from an unconnected company", "10,000"], ["Qualifying charitable donation paid", "6,000"]] },
+      stem: "Fravanta Ltd's results for the year ended 31 March 2026 are in the table. What are its taxable total profits? Give your answer to the nearest £.",
+      table: { caption: "Fravanta Ltd: results", head: ["Item", "£"], rows: [["Tax-adjusted trading profit", "300,000"], ["Property income", "25,000"], ["Loan relationship income", "4,000"], ["Chargeable gain", "18,000"], ["Dividend received from an unconnected company", "10,000"], ["Qualifying charitable donation paid", "6,000"]] },
       answer: { value: 341000, dp: 0, unit: "£" },
       steps: [
         "Total profits = £300,000 + £25,000 + £4,000 + £18,000 = £347,000; the dividend is exempt.",
@@ -1354,7 +1354,7 @@
     },
     {
       id: "e2f-02", o: "e2f", type: "mc", marks: 2, diff: 1,
-      stem: "Varley Mill Ltd accrued a qualifying charitable donation of £5,000 in its accounts for the year ended 31 March 2026 and paid it on 15 April 2026. In which period is it deducted?",
+      stem: "Jastiva Ltd accrued a qualifying charitable donation of £5,000 in its accounts for the year ended 31 March 2026 and paid it on 15 April 2026. In which period is it deducted?",
       options: [
         "The year ended 31 March 2026",
         "The year ending 31 March 2027",
@@ -1372,7 +1372,7 @@
     },
     {
       id: "e2f-03", o: "e2f", type: "num", marks: 2, diff: 2,
-      stem: "Westerdale Ltd's total profits for the year ended 31 March 2026 are £8,000 after its loss reliefs, and it paid qualifying charitable donations of £10,000 in the year. How much of the donations is left unrelieved? Give your answer to the nearest £.",
+      stem: "Garravia Ltd's total profits for the year ended 31 March 2026 are £8,000 after its loss reliefs, and it paid qualifying charitable donations of £10,000 in the year. How much of the donations is left unrelieved? Give your answer to the nearest £.",
       answer: { value: 2000, dp: 0, unit: "£" },
       steps: [
         "Donations relieved = £8,000, bringing TTP to nil.",
@@ -1383,7 +1383,7 @@
     },
     {
       id: "e2f-04", o: "e2f", type: "match", marks: 2, diff: 1,
-      stem: "Where does each item of Yarnfield Ltd go in working out its taxable total profits?",
+      stem: "Where does each item of Kavenza Ltd go in working out its taxable total profits?",
       rows: [
         "A dividend from another UK company",
         "Interest on a bank deposit",
@@ -1416,8 +1416,8 @@
     },
     {
       id: "e2f-06", o: "e2f", type: "num", marks: 2, diff: 3,
-      stem: "Zouchmere Ltd's results for the year ended 31 March 2026 are in the table. It claims relief for the whole trading loss brought forward. What are its taxable total profits? Give your answer to the nearest £.",
-      table: { caption: "Zouchmere Ltd: results", head: ["Item", "£"], rows: [["Tax-adjusted trading profit", "120,000"], ["Trading loss brought forward", "30,000"], ["Loan relationship income", "6,000"], ["Property income", "14,000"], ["Chargeable gain", "20,000"], ["Capital loss brought forward", "8,000"], ["Qualifying charitable donations paid", "5,000"]] },
+      stem: "Ruskira Ltd's results for the year ended 31 March 2026 are in the table. It claims relief for the whole trading loss brought forward. What are its taxable total profits? Give your answer to the nearest £.",
+      table: { caption: "Ruskira Ltd: results", head: ["Item", "£"], rows: [["Tax-adjusted trading profit", "120,000"], ["Trading loss brought forward", "30,000"], ["Loan relationship income", "6,000"], ["Property income", "14,000"], ["Chargeable gain", "20,000"], ["Capital loss brought forward", "8,000"], ["Qualifying charitable donations paid", "5,000"]] },
       answer: { value: 117000, dp: 0, unit: "£" },
       steps: [
         "Net gains = £20,000 − £8,000 = £12,000.",
@@ -1430,7 +1430,7 @@
     },
     {
       id: "e2f-07", o: "e2f", type: "mc", marks: 2, diff: 1,
-      stem: "Aldersyke Ltd gave £400 to a local hospice, which thanked the company in its newsletter read by many of the company's customers. How is the gift treated?",
+      stem: "Jastamar Ltd gave £400 to a local hospice, which thanked the company in its newsletter read by many of the company's customers. How is the gift treated?",
       options: [
         "As an allowable trading expense",
         "As a qualifying charitable donation deducted from total profits",
@@ -1461,8 +1461,8 @@
     },
     {
       id: "e2f-09", o: "e2f", type: "num", marks: 2, diff: 2,
-      stem: "Beckwith Ltd's profit before tax for the year ended 31 March 2026 is £260,000, after the items in the table. Its capital allowances are £15,000. It has no other income or gains. What are its taxable total profits? Give your answer to the nearest £.",
-      table: { caption: "Beckwith Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Gift aid donation paid to a national charity", "7,000"], ["Dividends received", "9,000"], ["Bank interest receivable", "3,000"], ["Depreciation", "20,000"]] },
+      stem: "Varnavia Ltd's profit before tax for the year ended 31 March 2026 is £260,000, after the items in the table. Its capital allowances are £15,000. It has no other income or gains. What are its taxable total profits? Give your answer to the nearest £.",
+      table: { caption: "Varnavia Ltd: items in the statement of profit or loss", head: ["Item", "£"], rows: [["Gift aid donation paid to a national charity", "7,000"], ["Dividends received", "9,000"], ["Bank interest receivable", "3,000"], ["Depreciation", "20,000"]] },
       answer: { value: 256000, dp: 0, unit: "£" },
       steps: [
         "Trading profit = £260,000 + £7,000 + £20,000 − £9,000 − £3,000 − £15,000 = £260,000.",
@@ -1492,7 +1492,7 @@
     },
     {
       id: "e2f-11", o: "e2f", type: "match", marks: 2, diff: 2,
-      stem: "Is each statement about Cranleigh Moss Ltd's taxable total profits true or false?",
+      stem: "Is each statement about Ardova Ltd's taxable total profits true or false?",
       rows: [
         "Its capital losses reduce its chargeable gains in total profits",
         "Its chargeable gains are taxed at the capital gains tax rates",
@@ -1506,7 +1506,7 @@
     },
     {
       id: "e2f-12", o: "e2f", type: "num", marks: 2, diff: 2,
-      stem: "For the year ended 31 March 2026 Dallowgill Ltd made a trading loss of £40,000, had loan relationship income of £25,000 and a chargeable gain of £30,000, and paid qualifying charitable donations of £3,000. It claims relief for the loss against total profits of the year. What are its taxable total profits for the year? Give your answer to the nearest £.",
+      stem: "For the year ended 31 March 2026 Tarvella Ltd made a trading loss of £40,000, had loan relationship income of £25,000 and a chargeable gain of £30,000, and paid qualifying charitable donations of £3,000. It claims relief for the loss against total profits of the year. What are its taxable total profits for the year? Give your answer to the nearest £.",
       answer: { value: 12000, dp: 0, unit: "£" },
       steps: [
         "Total profits = £25,000 + £30,000 = £55,000.",
@@ -1538,9 +1538,9 @@
   mtq: [
     {
       id: "mtq-e2-01", area: "e", o: ["e2a", "e2b"],
-      scenario: "Sorrelby Ltd makes kitchen units and prepares accounts to 31 March. Its profit before tax for the year ended 31 March 2026 is £380,000, after the items below. The leased car is used by the sales director, partly for private journeys. On 1 April 2025 its main pool was £55,000 and it had no special rate pool. In the year it bought a new, unused cutting machine for £120,000, a second-hand lorry for £45,000 and a car with CO2 emissions of 30 g/km for £26,000, used by the finance director 25% privately. It sold no assets.",
+      scenario: "Ardilda Ltd makes kitchen units and prepares accounts to 31 March. Its profit before tax for the year ended 31 March 2026 is £380,000, after the items below. The leased car is used by the sales director, partly for private journeys. On 1 April 2025 its main pool was £55,000 and it had no special rate pool. In the year it bought a new, unused cutting machine for £120,000, a second-hand lorry for £45,000 and a car with CO2 emissions of 30 g/km for £26,000, used by the finance director 25% privately. It sold no assets.",
       table: {
-        caption: "Sorrelby Ltd: items in the statement of profit or loss, year ended 31 March 2026",
+        caption: "Ardilda Ltd: items in the statement of profit or loss, year ended 31 March 2026",
         head: ["Item", "£"],
         rows: [
           ["Depreciation", "46,000"],
@@ -1555,7 +1555,7 @@
       items: [
         {
           id: "mtq-e2-01-1", type: "num", marks: 2, diff: 2,
-          stem: "What is the total amount to be added back to the profit before tax in working out Sorrelby Ltd's tax-adjusted trading profit? Give your answer to the nearest £.",
+          stem: "What is the total amount to be added back to the profit before tax in working out Ardilda Ltd's tax-adjusted trading profit? Give your answer to the nearest £.",
           answer: { value: 55700, dp: 0, unit: "£" },
           steps: [
             "Depreciation £46,000; customer entertaining £3,800; the environmental fine £5,000.",
@@ -1587,7 +1587,7 @@
         },
         {
           id: "mtq-e2-01-3", type: "num", marks: 2, diff: 2,
-          stem: "What are Sorrelby Ltd's maximum capital allowances for the year ended 31 March 2026? Give your answer to the nearest £.",
+          stem: "What are Ardilda Ltd's maximum capital allowances for the year ended 31 March 2026? Give your answer to the nearest £.",
           answer: { value: 179580, dp: 0, unit: "£" },
           steps: [
             "New cutting machine: full expensing £120,000.",
@@ -1600,7 +1600,7 @@
         },
         {
           id: "mtq-e2-01-4", type: "mc", marks: 2, diff: 2,
-          stem: "How does the finance director's 25% private use of the car affect Sorrelby Ltd's corporation tax?",
+          stem: "How does the finance director's 25% private use of the car affect Ardilda Ltd's corporation tax?",
           options: [
             "It has no effect: the director is taxed on a car benefit instead",
             "Capital allowances on the car are cut by 25%",
@@ -1618,7 +1618,7 @@
         },
         {
           id: "mtq-e2-01-5", type: "mc", marks: 2, diff: 2,
-          stem: "If Sorrelby Ltd sells the cutting machine in a later year for £70,000, what is the effect on its capital allowances in that year?",
+          stem: "If Ardilda Ltd sells the cutting machine in a later year for £70,000, what is the effect on its capital allowances in that year?",
           options: [
             "£70,000 is deducted from the main pool",
             "A balancing allowance of £50,000 arises",
@@ -1639,9 +1639,9 @@
     },
     {
       id: "mtq-e2-02", area: "e", o: ["e2c", "e2d", "e2e", "e2f"],
-      scenario: "Mardlow Ltd has traded for many years and prepares accounts to 31 March. In the year ended 31 March 2026 it made a trading loss of £95,000 after capital allowances. It owns a let office building, bought with a bank loan. It wants relief for the loss as soon as possible. It has no related 51% group companies and receives no dividends. Its results are below.",
+      scenario: "Ulmella Ltd has traded for many years and prepares accounts to 31 March. In the year ended 31 March 2026 it made a trading loss of £95,000 after capital allowances. It owns a let office building, bought with a bank loan. It wants relief for the loss as soon as possible. It has no related 51% group companies and receives no dividends. Its results are below.",
       table: {
-        caption: "Mardlow Ltd: results",
+        caption: "Ulmella Ltd: results",
         head: ["Item", "Year to 31 March 2025 (£)", "Year to 31 March 2026 (£)"],
         rows: [
           ["Tax-adjusted trading profit (loss)", "140,000", "(95,000)"],
@@ -1655,7 +1655,7 @@
       items: [
         {
           id: "mtq-e2-02-1", type: "num", marks: 2, diff: 1,
-          stem: "What is Mardlow Ltd's property business profit for the year ended 31 March 2026? Give your answer to the nearest £.",
+          stem: "What is Ulmella Ltd's property business profit for the year ended 31 March 2026? Give your answer to the nearest £.",
           answer: { value: 22000, dp: 0, unit: "£" },
           steps: [
             "Rents £30,000 less repairs and insurance £8,000 = £22,000.",
@@ -1666,7 +1666,7 @@
         },
         {
           id: "mtq-e2-02-2", type: "num", marks: 2, diff: 2,
-          stem: "What is Mardlow Ltd's loan relationship income for the year ended 31 March 2026? Give your answer to the nearest £.",
+          stem: "What is Ulmella Ltd's loan relationship income for the year ended 31 March 2026? Give your answer to the nearest £.",
           answer: { value: 3000, dp: 0, unit: "£" },
           steps: [
             "Non-trading credit: bank interest £9,000.",
@@ -1678,7 +1678,7 @@
         },
         {
           id: "mtq-e2-02-3", type: "mc", marks: 2, diff: 2,
-          stem: "Which claims will give Mardlow Ltd relief for its loss as soon as possible?",
+          stem: "Which claims will give Ulmella Ltd relief for its loss as soon as possible?",
           options: [
             "Carry the whole loss back to the year ended 31 March 2025",
             "Set it against total profits of 2026, then carry the rest back to 2025",
@@ -1696,7 +1696,7 @@
         },
         {
           id: "mtq-e2-02-4", type: "num", marks: 2, diff: 3,
-          stem: "Using the claims that give relief as soon as possible, what are Mardlow Ltd's taxable total profits for the year ended 31 March 2025? Give your answer to the nearest £.",
+          stem: "Using the claims that give relief as soon as possible, what are Ulmella Ltd's taxable total profits for the year ended 31 March 2025? Give your answer to the nearest £.",
           answer: { value: 87000, dp: 0, unit: "£" },
           steps: [
             "2026 total profits: property £22,000 + loan relationship £3,000 = £25,000, relieved first.",
@@ -1727,9 +1727,9 @@
   cr: [
     {
       id: "cr-e2-01", area: "e", o: ["e2a", "e2b", "e2e", "e2f", "e4a"],
-      scenario: "Quillmarsh Ltd, a UK-resident company, makes garden furniture and prepares accounts to 31 March. It has owned 70% of the shares of Ferndrift Ltd for several years; it has no other related 51% group companies. Its profit before tax for the year ended 31 March 2026 is £214,600, after the items in the first table. Notes: (1) On 1 April 2025 Quillmarsh Ltd paid a premium of £36,000 for a 12-year lease of a showroom it uses for its trade; the accounts amortise it over the lease. (2) The gifts were 120 calendars at £15 each and 40 bottles of wine at £30 each, all carrying the company's logo. (3) The car lease is for a car with CO2 emissions of 95 g/km used by the sales manager. (4) The legal fees are £900 for recovering trade debts and £5,400 for buying a new warehouse. (5) The rents are from a small office building that the company owns and lets; it has no costs. (6) The profit on the sale of an investment gave a chargeable gain, after indexation, of £11,800. (7) The machine sold had been in the main pool; it was sold for £4,500, less than its cost. (8) The bank interest is on a deposit account, on the accruals basis. (9) Quillmarsh Ltd paid the gift aid donation during the year, and it has no losses brought forward. Capital allowance details are in the second table; new assets were unused, and the company claims the maximum allowances.",
+      scenario: "Marvento Ltd, a UK-resident company, makes garden furniture and prepares accounts to 31 March. It has owned 70% of the shares of Kavunda Ltd for several years; it has no other related 51% group companies. Its profit before tax for the year ended 31 March 2026 is £214,600, after the items in the first table. Notes: (1) On 1 April 2025 Marvento Ltd paid a premium of £36,000 for a 12-year lease of a showroom it uses for its trade; the accounts amortise it over the lease. (2) The gifts were 120 calendars at £15 each and 40 bottles of wine at £30 each, all carrying the company's logo. (3) The car lease is for a car with CO2 emissions of 95 g/km used by the sales manager. (4) The legal fees are £900 for recovering trade debts and £5,400 for buying a new warehouse. (5) The rents are from a small office building that the company owns and lets; it has no costs. (6) The profit on the sale of an investment gave a chargeable gain, after indexation, of £11,800. (7) The machine sold had been in the main pool; it was sold for £4,500, less than its cost. (8) The bank interest is on a deposit account, on the accruals basis. (9) Marvento Ltd paid the gift aid donation during the year, and it has no losses brought forward. Capital allowance details are in the second table; new assets were unused, and the company claims the maximum allowances.",
       table: {
-        caption: "Quillmarsh Ltd: items in the statement of profit or loss, year ended 31 March 2026 (£)",
+        caption: "Marvento Ltd: items in the statement of profit or loss, year ended 31 March 2026 (£)",
         head: ["Item", "£"],
         rows: [
           ["Depreciation", "41,200"],
@@ -1741,7 +1741,7 @@
           ["Gift aid donation paid to a national charity", "2,000"],
           ["Car lease (note 3)", "7,200"],
           ["Bank interest receivable (note 8)", "2,600"],
-          ["Dividends received: from Ferndrift Ltd £15,000; from an unconnected company £6,000", "21,000"],
+          ["Dividends received: from Kavunda Ltd £15,000; from an unconnected company £6,000", "21,000"],
           ["Profit on sale of a machine (note 7)", "3,200"],
           ["Profit on sale of an investment (note 6)", "13,000"],
           ["Rents receivable (note 5)", "9,000"]
@@ -1750,7 +1750,7 @@
       items: [
         {
           id: "cr-e2-01-1", type: "fill", marks: 6, diff: 2, unit: "£",
-          stem: "Complete the computation of Quillmarsh Ltd's tax-adjusted trading profit before capital allowances for the year ended 31 March 2026. Enter 0 where no adjustment is needed.",
+          stem: "Complete the computation of Marvento Ltd's tax-adjusted trading profit before capital allowances for the year ended 31 March 2026. Enter 0 where no adjustment is needed.",
           lines: [
             { t: "Profit before tax", v: 214600 },
             { t: "Add back", head: true },
@@ -1787,9 +1787,9 @@
         },
         {
           id: "cr-e2-01-2", type: "fill", marks: 4, diff: 2, unit: "£",
-          stem: "Complete Quillmarsh Ltd's capital allowances for the year ended 31 March 2026, using the second table.",
+          stem: "Complete Marvento Ltd's capital allowances for the year ended 31 March 2026, using the second table.",
           table: {
-            caption: "Quillmarsh Ltd: capital allowance details, year ended 31 March 2026",
+            caption: "Marvento Ltd: capital allowance details, year ended 31 March 2026",
             head: ["Item", "£"],
             rows: [
               ["Main pool at 1 April 2025", "64,000"],
@@ -1822,7 +1822,7 @@
         },
         {
           id: "cr-e2-01-3", type: "fill", marks: 5, diff: 2, unit: "£",
-          stem: "Quillmarsh Ltd's tax-adjusted trading profit after capital allowances for the year ended 31 March 2026 is £63,100. Complete its taxable total profits and its corporation tax liability for the year.",
+          stem: "Marvento Ltd's tax-adjusted trading profit after capital allowances for the year ended 31 March 2026 is £63,100. Complete its taxable total profits and its corporation tax liability for the year.",
           lines: [
             { t: "Tax-adjusted trading profit", v: 63100 },
             { t: "Loan relationship income", gap: { value: 2600, dp: 0 } },
@@ -1840,7 +1840,7 @@
           steps: [
             "Total profits = £63,100 + interest £2,600 + rents £9,000 + gain £11,800 = £86,500.",
             "TTP = £86,500 − donation £2,000 = £84,500.",
-            "Augmented profits add the dividend from the unconnected company only: £84,500 + £6,000 = £90,500 (dividends from Ferndrift Ltd, a 51% subsidiary, are left out).",
+            "Augmented profits add the dividend from the unconnected company only: £84,500 + £6,000 = £90,500 (dividends from Kavunda Ltd, a 51% subsidiary, are left out).",
             "With one related 51% group company the limits are halved: upper £250,000 ÷ 2 = £125,000; lower £25,000.",
             "Augmented profits lie between the limits, so marginal relief applies.",
             "Corporation tax at 25%: £84,500 x 25% = £21,125.",
@@ -1855,9 +1855,9 @@
     },
     {
       id: "cr-e2-02", area: "e", o: ["e2d", "e2f"],
-      scenario: "Ostlemere Ltd, a UK-resident company, has made printed packaging for many years and prepares accounts to 31 March. Until 2025 it traded profitably, supplying cartons to food producers. During the year ended 31 March 2026 its energy costs rose sharply and its largest customer, which had taken about a third of its output, moved its orders to an overseas supplier. As a result the company made a tax-adjusted trading loss, after capital allowances, of £250,000 for that year. Its other income in the year was interest on a deposit account and a chargeable gain on the sale of a small investment. The board has since cut costs and won two new customers, and the finance director expects the company to return to profit in the year ending 31 March 2027, with the forecast results shown in the table; she expects profits at about that level for the following few years too. Cash is tight after the loss, and she would like relief for the loss as soon as possible, but she has asked whether that is also the best use of it, given that the company may lose relief for some of its charitable donations. Ostlemere Ltd has no related 51% group companies, receives no dividends and has no losses brought forward. It continues to pay qualifying charitable donations each year to a local hospice. All its accounting periods are of 12 months, and the directors have no plans to stop trading or to sell the business. Its actual and forecast results are below.",
+      scenario: "Corvamar Ltd, a UK-resident company, has made printed packaging for many years and prepares accounts to 31 March. Until 2025 it traded profitably, supplying cartons to food producers. During the year ended 31 March 2026 its energy costs rose sharply and its largest customer, which had taken about a third of its output, moved its orders to an overseas supplier. As a result the company made a tax-adjusted trading loss, after capital allowances, of £250,000 for that year. Its other income in the year was interest on a deposit account and a chargeable gain on the sale of a small investment. The board has since cut costs and won two new customers, and the finance director expects the company to return to profit in the year ending 31 March 2027, with the forecast results shown in the table; she expects profits at about that level for the following few years too. Cash is tight after the loss, and she would like relief for the loss as soon as possible, but she has asked whether that is also the best use of it, given that the company may lose relief for some of its charitable donations. Corvamar Ltd has no related 51% group companies, receives no dividends and has no losses brought forward. It continues to pay qualifying charitable donations each year to a local hospice. All its accounting periods are of 12 months, and the directors have no plans to stop trading or to sell the business. Its actual and forecast results are below.",
       table: {
-        caption: "Ostlemere Ltd: results (the year ending 31 March 2027 is a forecast)",
+        caption: "Corvamar Ltd: results (the year ending 31 March 2027 is a forecast)",
         head: ["Item", "Year to 31 March 2025 (£)", "Year to 31 March 2026 (£)", "Year to 31 March 2027 (£)"],
         rows: [
           ["Tax-adjusted trading profit (loss)", "168,000", "(250,000)", "90,000"],
@@ -1870,7 +1870,7 @@
       items: [
         {
           id: "cr-e2-02-1", type: "fill", marks: 8, diff: 2, unit: "£",
-          stem: "Complete Ostlemere Ltd's taxable total profits for each of the three years, on the basis that the loss is relieved as soon as possible and that any loss carried forward is claimed only to the extent that leaves the year's donations relieved. Enter 0 where a figure is nil.",
+          stem: "Complete Corvamar Ltd's taxable total profits for each of the three years, on the basis that the loss is relieved as soon as possible and that any loss carried forward is claimed only to the extent that leaves the year's donations relieved. Enter 0 where a figure is nil.",
           lines: [
             { t: "Year ended 31 March 2025", head: true },
             { t: "Total profits", gap: { value: 182000, dp: 0 } },
@@ -1900,7 +1900,7 @@
         },
         {
           id: "cr-e2-02-2", type: "num", marks: 3, diff: 2,
-          stem: "Calculate the corporation tax that Ostlemere Ltd saves for the year ended 31 March 2025 by carrying the loss back to that year. Give your answer to the nearest £.",
+          stem: "Calculate the corporation tax that Corvamar Ltd saves for the year ended 31 March 2025 by carrying the loss back to that year. Give your answer to the nearest £.",
           answer: { value: 43950, dp: 0, unit: "£" },
           steps: [
             "Before the claim: TTP = £168,000 + £10,000 + £4,000 − £2,000 = £180,000.",
@@ -1912,7 +1912,7 @@
         },
         {
           id: "cr-e2-02-3", type: "write", marks: 4, diff: 2,
-          stem: "Explain the ways in which Ostlemere Ltd can relieve its trading loss, and advise whether relieving it as soon as possible is the best use of the loss.",
+          stem: "Explain the ways in which Corvamar Ltd can relieve its trading loss, and advise whether relieving it as soon as possible is the best use of the loss.",
           guide: [
             { p: "The loss can be set against total profits of the year to 31 March 2026 (£30,000), before donations; this claim is all or nothing.", m: 1 },
             { p: "After that claim, the rest can be carried back against total profits of the previous 12 months, the year to 31 March 2025 (£182,000), also all or nothing.", m: 1 },
@@ -1922,7 +1922,7 @@
             { p: "Carrying the whole loss forward would take several years to use against forecast profits of about £96,000 a year, saving tax at no more than about 26.5% and mostly later.", m: 1 },
             { p: "The cost of early relief is that £5,000 of donations (£3,000 in 2026 and £2,000 in 2025) are wasted, and the 2026 claim saves only 19% on £30,000; this is small next to the benefit, so relief as soon as possible is the best choice.", m: 1 }
           ],
-          model: "Ostlemere Ltd can first set the loss against its total profits of the loss-making year to 31 March 2026, which are £30,000 of loan relationship income and gains. Once that claim is made, the rest can be carried back against its total profits of the previous 12 months, the year to 31 March 2025, which are £182,000. Both claims are all or nothing, are given before qualifying charitable donations and must be made within two years of 31 March 2026. Any loss left, here £38,000, or the whole loss if no claims are made, is carried forward against total profits of later periods, where the company chooses how much to claim.\n\nRelieving the loss as soon as possible is the best use of it. The carry-back removes tax of £43,950 for the year to 31 March 2025, most of it saved at an effective 26.5% because those profits fell within the marginal relief band, and the repayment comes now, when the company needs cash after a loss. Carrying the whole loss forward would take more than two years to use against forecast profits of about £96,000 a year, and would save tax later and at no better rate. The cost of early relief is small: the 2026 claim saves only 19% on £30,000 of profits and £5,000 of donations (£3,000 in 2026 and £2,000 in 2025) are wasted, which is minor next to the benefit of the carry-back.",
+          model: "Corvamar Ltd can first set the loss against its total profits of the loss-making year to 31 March 2026, which are £30,000 of loan relationship income and gains. Once that claim is made, the rest can be carried back against its total profits of the previous 12 months, the year to 31 March 2025, which are £182,000. Both claims are all or nothing, are given before qualifying charitable donations and must be made within two years of 31 March 2026. Any loss left, here £38,000, or the whole loss if no claims are made, is carried forward against total profits of later periods, where the company chooses how much to claim.\n\nRelieving the loss as soon as possible is the best use of it. The carry-back removes tax of £43,950 for the year to 31 March 2025, most of it saved at an effective 26.5% because those profits fell within the marginal relief band, and the repayment comes now, when the company needs cash after a loss. Carrying the whole loss forward would take more than two years to use against forecast profits of about £96,000 a year, and would save tax later and at no better rate. The cost of early relief is small: the 2026 claim saves only 19% on £30,000 of profits and £5,000 of donations (£3,000 in 2026 and £2,000 in 2025) are wasted, which is minor next to the benefit of the carry-back.",
           rev: []
         }
       ],
