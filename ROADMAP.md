@@ -4,6 +4,33 @@ Read CLAUDE.md first; its rules always apply. This file says what exists, how ap
 and what to build next, so any new session can continue without the earlier conversation.
 
 
+## Direction (2026-11-25, UTC): subjects with a fixed scope and fixed marking criteria
+
+Owner's decision, after ACCA and the arcade were in place: the platform is a collection of subjects whose scope and
+marking criteria are fixed outside this project (an exam's published syllabus, an official word list). It is not a
+place to learn anything at all, and not a tutor marketplace. Nothing was built for this decision; it sets what may
+be added from here on (the rule is in CLAUDE.md, "What the platform is").
+
+A subject is added only when (a) its scope is published, (b) its answers can be marked by code or against a written
+marking guide (AI marking where the learner turns it on; the rule on requests to other sites stands), and (c) its
+content is written here, original, and reviewed twice before it is used. Subjects without a fixed scope or criteria
+(open writing, practical work) stay out. One subject at a time, when it will really be studied: a subject nobody
+here studies cannot be corrected by use, only by the review steps.
+
+Where the platform stands against this aim (2026-11-25):
+- *In place*: nine ACCA papers, each with 1,384 to 2,000 questions, every item reviewed twice, `check_paper.js`
+  without an error; the frame (syllabus, lesson decks, questions, mock, review) and the way content is written,
+  reviewed and released (acca/tools/PIPELINE.md, FORMAT.md). An exam's shape (time, pass mark, kinds and numbers
+  of questions) is data of the paper, not code.
+- *Not yet*: (1) one family of exams only: the frame lives under `acca/` with ACCA's names, storage keys and kinds
+  of question; a second family needs those made general first. That is done when a second exam is chosen, not
+  before. (2) Nobody has checked the app's mock against a real result: whether passing it foretells passing the
+  exam is unknown (the comparison with ACCA's specimen is listed below as not done). (3) Written answers are marked
+  by the learner against the marking guide; AI marking is not built. (4) Of the language courses only Chinese
+  rests on an official list (HSK); the other five are selections and say so on their pages.
+- The words-first and arcade rules below are the rules of the language courses; they are unchanged.
+
+
 ## Status (2026-11-10, UTC)
 
 All six courses are open and every one has a complete first level on the same template (script and sounds,
