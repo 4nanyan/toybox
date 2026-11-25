@@ -1085,6 +1085,19 @@ area D questions set theorists against each other. Done:
 - Found during the work: acca/bt/data/b1-b3.js had been overwritten with TX-UK content in the working copy (cause not
   found); restored from git before anything reached main.
 
+**Three in a row always finish an outcome (2026-11-25, UTC; live).** Owner, with a screenshot of BT A4(d): after
+three right the page went on to a fourth question, and a miss there emptied the run. Cause: since the BT calibration
+a run must hold a 2-mark question and a case as well as its length, the page steered only its own picks, and a missed
+question coming back for its second try could take the third place; the page then said "3 of 3 in a row" with three
+full dots and asked on without a word. Now each place of a run goes to a question that leaves room for what is still
+missing and for the missed questions waiting for their second try (acca/shared/engine.js: `runLacks`, `runNeeds`,
+`runFits`, `runPick`; study.js `pickFor`, `ask`), so the third right answer always completes the run and a miss still
+comes back after two other questions, before the outcome is learnt. The rule (three right and sure, one of 2 marks,
+one a case) is unchanged. Tested: `node acca/tools/test_score.js` builds runs for all 972 outcomes of the nine papers
+(every kind of question at every place, with and without a miss waiting, and 2,916 runs answered at random: no full
+run that is not finished, no second try left over); `node acca/tools/tests/run.js <paper>` plays six answer patterns
+on the real page for each paper (it fails on the code before the change: 5 of 18 plays on BT). Not tested: a phone.
+
 **ACCA pages read at a glance (2026-11-24, UTC; owner: easier to take in, without calling the pages bad).** Basis:
 common interface-design practice, not a measured result in this app: show state by colour and shape before text
 (pre-attentive attributes; Ware, Information Visualization), one short headline per row with detail under it
