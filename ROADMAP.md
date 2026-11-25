@@ -119,8 +119,12 @@ Steps:
    pages in every UI language at 320 px and in English at 390, 768 and 1280 px, both themes: nothing off the side,
    no errors; `--all` for every combination).
 
-Kept throughout: storage keys, ids and URLs (one new key, `toybox-theme`); the arcade's files (its lobby's picture is
-identical before and after every step); the selectors the scripts use (the tests changed with the pages they test).
+7. **One tab bar (live 2026-11-25, owner's request after the release).** The arcade's floating capsule is gone: the
+   bar is docked in the arcade too, in its dark, at the same place and size as on every other page (measured at
+   320, 390 and 1280 px), so a tab does not move when the arcade is opened.
+
+Kept throughout: storage keys, ids and URLs (one new key, `toybox-theme`); the arcade's files (its lobby's picture was
+identical before and after every step up to 6; step 7 changes its tab bar only); the selectors the scripts use (the tests changed with the pages they test).
 Not checked here: a real iPhone in Safari, and the colour of the installed app's status bar in each theme.
 
 ## App shell (2026-11-13): tab bar, Today, Learn, Me

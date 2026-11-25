@@ -1,87 +1,55 @@
-/* The app shell (shared/app.js): the bottom tab bar on the browsing pages, light on the learning pages and dark in
-   the arcade. Today, Learn, Review and Me switch in place (shared/toybox.js) and the other tab taps load their page;
+/* The app shell (shared/app.js): the bottom tab bar on the browsing pages, in the page's theme on the learning pages
+   and dark in the arcade. Today, Learn, Review and Me switch in place (shared/toybox.js) and the other tab taps load their page;
    neither has a transition (shared/app.js skips the cross-document view transition the pages' <head> still opts in to). */
 
 .tabbar {
-  /* A floating capsule (the common look of current phone apps): it clears the screen edges and the home indicator,
-     the page shows through its frosted glass, and one highlight glides under the tabs to the one that is open */
-  position: fixed; z-index: 50; bottom: calc(8px + env(safe-area-inset-bottom));
-  left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right));
-  max-width: 520px; margin: 0 auto;
+  /* Docked to the bottom edge on every page (2026-11-25): a surface with a hairline above it, the page showing
+     through its frosted glass; the open tab is named by its colour and its filled icon. The learning pages take
+     their colours from shared/ui.css; the arcade (.dark, which does not load ui.css) carries its own */
+  position: fixed; z-index: 50; left: 0; right: 0; bottom: 0;
   display: flex; justify-content: space-around; align-items: stretch;
-  padding: 5px; border-radius: 32px;
-  background: rgba(255, 253, 249, 0.96);
-  box-shadow: 0 0 0 1px rgba(40, 30, 20, 0.08), 0 10px 30px -10px rgba(40, 30, 20, 0.35), 0 2px 6px rgba(40, 30, 20, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  padding: 3px max(8px, env(safe-area-inset-left), calc((100% - 520px) / 2)) calc(3px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-right), calc((100% - 520px) / 2));
+  background: rgba(var(--surface-rgb, 255, 255, 255), 0.97); box-shadow: 0 -1px 0 var(--line, #e0e5ec);
   font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', sans-serif;
 }
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .tabbar { background: rgba(255, 253, 249, 0.78); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); }
+  .tabbar { background: rgba(var(--surface-rgb, 255, 255, 255), 0.86); -webkit-backdrop-filter: saturate(1.8) blur(20px); backdrop-filter: saturate(1.8) blur(20px); }
 }
 .tabbar .tab {
   position: relative; z-index: 1;
-  flex: 1 1 0; min-width: 0; min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  color: #6f6a62; text-decoration: none; font-size: clamp(10px, 2.9vw, 11px); font-weight: 700; line-height: 1.2; letter-spacing: 0;
-  border-radius: 27px; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+  flex: 1 1 0; min-width: 0; min-height: 50px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  color: var(--text-2, #536072); text-decoration: none; font-size: clamp(10px, 2.9vw, 11px); font-weight: 600; line-height: 1.2; letter-spacing: 0;
+  border-radius: 10px; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
 }
-/* The highlight under the open tab: one pill that glides from tab to tab and lands with a small bounce (set and
-   moved by shared/app.js). Its place changes as the page does; only its travel is eased */
-.tabbar .tab-pill {
-  /* Placed by CSS alone (the five tabs are equal in width; shared/app.js only sets --i, the open tab's index), so it
-     is right from the first paint, before any script has measured anything */
-  position: absolute; z-index: 0; top: 5px; bottom: 5px; left: 5px; width: calc((100% - 10px) / 5); border-radius: 27px; pointer-events: none;
-  background: #ece5d6; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
-  transform: translate3d(calc(var(--i, 0) * 100%), 0, 0);
-}
-.tabbar .tab-pill[hidden] { display: none; }
-.tabbar.tb-live .tab-pill { transition: transform 0.34s cubic-bezier(0.3, 1.4, 0.5, 1); }
+/* (shared/app.js still adds the element of the old gliding highlight; the docked bar does not show it) */
+.tabbar .tab-pill { display: none; }
 .tabbar .tab-ic { position: relative; width: 52px; height: 28px; display: grid; place-items: center; transition: transform 0.15s; }
 .tabbar .tab-ic svg { width: 24px; height: 24px; }
 .tabbar .tab-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-/* The open tab: darker, its icon filled in, and it pops once as it opens */
-.tabbar .tab.on { color: #1d1b18; }
+/* The open tab: its colour, its icon filled in, and it pops once as it opens */
+.tabbar .tab.on { color: var(--accent-ink, #2f5d9b); font-weight: 700; }
 .tabbar .tab.on .tab-ic svg { fill: currentColor; fill-opacity: 0.2; stroke-width: 2.3; }
 .tabbar.tb-live .tab.on.pop .tab-ic svg { animation: tab-pop 0.34s cubic-bezier(0.3, 1.4, 0.5, 1); }
 @keyframes tab-pop { from { transform: scale(0.82); } }
 .tabbar .tab:active .tab-ic, .tabbar .tab.press .tab-ic { transform: scale(0.88); }
-.tabbar .tab.press { color: #1d1b18; }
-.tabbar.dark .tab.press { color: #fff; }
-.tabbar .tab:focus-visible { outline: 2px solid #1d1b18; outline-offset: -2px; }
+.tabbar .tab.press { color: var(--text, #0f1b2d); }
+.tabbar .tab:focus-visible { outline: 2px solid var(--text, #0f1b2d); outline-offset: -2px; }
 .tabbar .tab-badge {
   position: absolute; top: -3px; left: 30px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
-  display: grid; place-items: center; background: #c9352b; color: #fff; font-size: 11px; font-weight: 800; line-height: 1;
-  font-variant-numeric: tabular-nums; white-space: nowrap; overflow-wrap: normal; box-shadow: 0 0 0 2px rgba(255, 253, 249, 0.95);
+  display: grid; place-items: center; background: var(--bad-fill, #c2352b); color: #fff; font-size: 11px; font-weight: 800; line-height: 1;
+  font-variant-numeric: tabular-nums; white-space: nowrap; overflow-wrap: normal; box-shadow: 0 0 0 2px var(--surface, #fff);
 }
-/* Every page but the arcade (2026-11-25): the bar is docked to the bottom edge, a surface with a hairline above it;
-   the open tab is named by the accent colour and its filled icon, with no pill under it. The arcade keeps the
-   floating capsule drawn by the rules above. Colours come from shared/ui.css (the arcade does not load it). */
-.tabbar:not(.dark) {
-  left: 0; right: 0; bottom: 0; max-width: none; margin: 0; border-radius: 0;
-  padding: 3px max(8px, env(safe-area-inset-left), calc((100% - 520px) / 2)) calc(3px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-right), calc((100% - 520px) / 2));
-  background: rgba(var(--surface-rgb), 0.97); box-shadow: 0 -1px 0 var(--line);
-}
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar:not(.dark) { background: rgba(var(--surface-rgb), 0.86); } }
-.tabbar:not(.dark) .tab { min-height: 50px; color: var(--text-2); font-weight: 600; border-radius: var(--r-ctl); }
-.tabbar:not(.dark) .tab.on { color: var(--accent-ink); font-weight: 700; }
-.tabbar:not(.dark) .tab.press { color: var(--text); }
-.tabbar:not(.dark) .tab-pill { display: none; }
-.tabbar:not(.dark) .tab:focus-visible { outline-color: var(--text); }
-.tabbar:not(.dark) .tab-badge { background: var(--bad-fill); box-shadow: 0 0 0 2px var(--surface); }
-/* The arcade: dark, with the neon of the lobby */
-.tabbar.dark { background: rgba(22, 20, 34, 0.96); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 10px 30px -8px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.06); }
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar.dark { background: rgba(22, 20, 34, 0.74); } }
+/* The arcade: the same bar in its own dark, the open tab in white */
+.tabbar.dark { background: rgba(14, 13, 22, 0.97); box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.1); }
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar.dark { background: rgba(14, 13, 22, 0.8); } }
 .tabbar.dark .tab { color: #8e88ad; }
-.tabbar.dark .tab.on { color: #fff; }
-.tabbar.dark .tab-pill { background: #2f2850; box-shadow: 0 0 16px rgba(124, 92, 255, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.08); }
+.tabbar.dark .tab.on, .tabbar.dark .tab.press { color: #fff; }
 .tabbar.dark .tab-badge { background: #d61f69; box-shadow: 0 0 0 2px #0e0d16; }
 .tabbar[hidden] { display: none; }
 .tabbar.dark .tab:focus-visible { outline-color: #2ee6d6; }
 /* Room for the bar under the last thing on the page */
 body.has-tabbar { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
-@media (min-width: 1024px) {
-  .tabbar .tab { flex: 1 1 0; }
-}
 @media (prefers-reduced-motion: reduce) {
-  .tabbar.tb-live .tab-pill { transition: none; }
   .tabbar.tb-live .tab.on.pop .tab-ic svg { animation: none; }
 }
 /* Sliding between tabs (shared/app.js): a tap on a tab slides the page out and the next in. The next page's picture
