@@ -183,7 +183,7 @@
     const el = document.createElement('div');
     el.id = 'tb-toast'; el.setAttribute('role', 'status'); el.textContent = text;
     el.style.cssText = 'position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,12px);opacity:0;'
-      + 'padding:10px 16px;border-radius:999px;background:rgba(29,27,24,0.92);color:#fff;font:600 14px/1.3 inherit;font-family:inherit;'
+      + 'padding:10px 16px;border-radius:var(--r-ctl,999px);background:var(--toast-bg,rgba(29,27,24,0.92));color:var(--toast-ink,#fff);font:600 14px/1.3 inherit;font-family:inherit;'
       + 'box-shadow:0 8px 24px rgba(0,0,0,0.25);max-width:calc(100vw - 32px);width:max-content;text-align:center;word-break:keep-all;overflow-wrap:anywhere;pointer-events:none;transition:opacity .25s,transform .25s;';
     document.body.appendChild(el);
     requestAnimationFrame(() => { el.style.opacity = '1'; el.style.transform = 'translate(-50%,0)'; });
@@ -200,10 +200,10 @@
     const wrap = document.createElement('div');
     wrap.setAttribute('role', 'dialog'); wrap.setAttribute('aria-modal', 'true'); wrap.setAttribute('aria-label', m.title);
     wrap.style.cssText = 'position:fixed;inset:0;z-index:70;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,0.35);';
-    wrap.innerHTML = `<div style="width:min(520px,100%);margin:0 0 env(safe-area-inset-bottom);padding:22px 20px 18px;border-radius:22px 22px 0 0;background:#fffdf9;color:#1d1b18;box-shadow:0 -10px 30px rgba(0,0,0,0.2);font-family:inherit">
+    wrap.innerHTML = `<div style="width:min(520px,100%);margin:0 0 env(safe-area-inset-bottom);padding:22px 20px 18px;border-radius:var(--r-sheet,22px) var(--r-sheet,22px) 0 0;background:var(--surface,#fffdf9);color:var(--text,#1d1b18);box-shadow:0 -10px 30px rgba(0,0,0,0.2);font-family:inherit">
       <strong style="display:block;font-size:18px;margin-bottom:10px">${m.title}</strong>
       <ul style="margin:0 0 16px;padding-left:20px;display:grid;gap:8px;font-size:15px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere">${lines.map(x => `<li>${x}</li>`).join('')}</ul>
-      <button type="button" style="width:100%;min-height:48px;border:0;border-radius:999px;background:#1d1b18;color:#fff;font:700 16px inherit;font-family:inherit;cursor:pointer">${m.ok}</button></div>`;
+      <button type="button" style="width:100%;min-height:48px;border:0;border-radius:var(--r-ctl,999px);background:var(--text,#1d1b18);color:var(--bg,#fff);font:700 16px inherit;font-family:inherit;cursor:pointer">${m.ok}</button></div>`;
     const close = () => { wrap.remove(); document.removeEventListener('keydown', onKey, true); };
     const onKey = e => { if (e.key === 'Escape' || e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); close(); } };
     wrap.addEventListener('click', e => { if (e.target === wrap || e.target.closest('button')) close(); });

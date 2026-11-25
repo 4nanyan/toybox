@@ -2449,7 +2449,7 @@
   // A page without the review engine gets it here; once loaded, older mastered items join it and the banner appears
   if (!window.ToyboxReview) {
     const rv = document.createElement('script');
-    rv.src = `${root}shared/review.js?v=2026-11-11.21`;
+    rv.src = `${root}shared/review.js?v=2026-11-25.1`;
     rv.onload = () => {
       pendingReview.splice(0).forEach(([k, m, p]) => ToyboxReview.unpack(k, m, p));
       seedReview();

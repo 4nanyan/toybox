@@ -107,9 +107,22 @@ This repository is public. Never put personal or sensitive information in it:
 - Tab bar (shared/app.js, app.css): only on browsing pages (Today, Learn, Me, Review overview, course and level pages, arcade lobby); practice, lessons, the level test and arcade rounds stay full screen. A new study app calls `ToyboxApp.opened` on open and `ToyboxApp.answered` per answered card (daily goal, Continue). Today, Learn, Review and Me switch in place at once on a tab tap: no slide and no finger swipe (shared/toybox.js, shared/app.js); a new tab page must be drawable by toybox.js or opt out with `data-inplace="off"`.
 - Feel: learning pages are clean, calm and still addictive (every action has weight and a satisfying finish);
   the arcade is dopamine and addictive. Keep the two moods apart.
+- One look for every page but the arcade (owner, 2026-11-25: "Slate", chosen from two mock-ups): a cool neutral
+  ground, white surfaces with a hairline edge, navy ink, small corners. Colours, corners, shadows and fonts are named
+  once in shared/ui.css and nowhere else; a stylesheet or a script uses the names (`var(--surface)`, `var(--r-card)`),
+  never a literal colour. A course's colour is used by role (`--c-fill` behind white text, `--c-bar` for shapes,
+  `--c-ink` as text, `--c-soft` as a tint), never as plain `var(--c)`; green and red likewise (`--good`/`--bad` as
+  text, `--good-fill`/`--bad-fill` behind white). Every page's <head> gets the link to ui.css and the theme script
+  from `node shared/tools/set_head.js` (run it after adding a page; `--check` in doubt). The dark theme is the same
+  names under `:root[data-theme="dark"]`; until it is switched on, only a stored `toybox-theme=dark` shows it.
+  `node shared/tools/tests/contrast.js` must pass after any change of colour (WCAG 2.2 AA). The arcade keeps its own
+  look and its floating tab bar; the shell files it shares (shared/app.css, app.js, review.js) give their colours as
+  `var(--name, old value)` so the arcade, which does not load ui.css, is unchanged. Plan and state: ROADMAP.md
+  "Interface upgrade".
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
-  the version in every page that loads it: the service worker (sw.js) never fetches a versioned file again once it is
+  the version in every page that loads it (`node shared/tools/bump.js <file> ...` does it, also inside the scripts
+  that load a file later; `--same` gives several files one number, as acca/ needs): the service worker (sw.js) never fetches a versioned file again once it is
   kept, so a change without a bump never reaches returning visitors.
   Before each push that changes the site, run `node shared/tools/bump_build.js`: it raises the site's build (`BUILD` in
   shared/app.js, shown on Me) and the `?v=` of shared/app.js in every page, so one number tells whether a phone has

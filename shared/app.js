@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-24.12';
+  const BUILD = '2026-11-25.1';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -348,8 +348,8 @@
     let y0 = -1, dy = 0, busy = false;
     const ind = document.createElement('div');
     ind.setAttribute('aria-hidden', 'true');
-    ind.style.cssText = 'position:fixed;left:50%;top:0;z-index:60;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:#fffdf9;box-shadow:0 4px 14px rgba(0,0,0,.14);display:grid;place-items:center;transform:translateY(-60px);opacity:0;pointer-events:none';
-    ind.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d1b18" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg>';
+    ind.style.cssText = 'position:fixed;left:50%;top:0;z-index:60;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:var(--surface,#fffdf9);color:var(--text,#1d1b18);box-shadow:0 4px 14px rgba(0,0,0,.14);display:grid;place-items:center;transform:translateY(-60px);opacity:0;pointer-events:none';
+    ind.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg>';
     document.body.appendChild(ind);
     const set = (d, t) => { const p = Math.min(1, d / PULL); ind.style.transition = t ? 'transform .2s, opacity .2s' : 'none'; ind.style.opacity = String(p); ind.style.transform = `translateY(${Math.min(d, PULL + 20) - 50}px) rotate(${p * 270}deg)`; };
     const blocked = () => document.body.classList.contains('fit') || window.scrollY > 0 || document.querySelector('dialog[open], .sheet.open');
@@ -608,18 +608,18 @@
     el.id = 'tb-goal'; el.setAttribute('role', 'status');
     const still = calm();
     el.style.cssText = 'position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top));z-index:80;display:flex;align-items:center;gap:12px;'
-      + 'width:max-content;max-width:calc(100vw - 32px);padding:12px 18px 12px 12px;border-radius:20px;background:#fffdf9;color:#1d1b18;'
-      + 'box-shadow:0 0 0 1px rgba(40,30,20,.08),0 14px 34px -12px rgba(40,30,20,.35);font-family:inherit;cursor:pointer;'
+      + 'width:max-content;max-width:calc(100vw - 32px);padding:12px 18px 12px 12px;border-radius:var(--r-card,20px);background:var(--surface,#fffdf9);color:var(--text,#1d1b18);'
+      + 'box-shadow:var(--shadow-2,0 0 0 1px rgba(40,30,20,.08),0 14px 34px -12px rgba(40,30,20,.35));font-family:inherit;cursor:pointer;'
       + `transform:translate(-50%,${still ? '0' : '-16px'});opacity:0;transition:opacity .3s,transform .45s cubic-bezier(.2,.9,.3,1.2);`;
     const C = 2 * Math.PI * 20;
     el.innerHTML = `<svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true" style="flex:none">
-        <circle cx="24" cy="24" r="20" fill="none" stroke="#e8e2d6" stroke-width="5"/>
+        <circle cx="24" cy="24" r="20" fill="none" stroke="#e8e2d6" stroke-width="5" style="stroke:var(--surface-2,#e8e2d6)"/>
         <circle cx="24" cy="24" r="20" fill="none" stroke="#1f8a5b" stroke-width="5" stroke-linecap="round" transform="rotate(-90 24 24)"
-          stroke-dasharray="${C}" stroke-dashoffset="${still ? 0 : C * 0.12}" style="transition:stroke-dashoffset .7s cubic-bezier(.3,.8,.3,1) .25s"/>
+          stroke-dasharray="${C}" stroke-dashoffset="${still ? 0 : C * 0.12}" style="stroke:var(--good,#1f8a5b);transition:stroke-dashoffset .7s cubic-bezier(.3,.8,.3,1) .25s"/>
         <path d="M16.5 24.5l5 5 10-11" fill="none" stroke="#1f8a5b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
-          stroke-dasharray="26" stroke-dashoffset="${still ? 0 : 26}" style="transition:stroke-dashoffset .35s ease-out .85s"/></svg>
+          stroke-dasharray="26" stroke-dashoffset="${still ? 0 : 26}" style="stroke:var(--good,#1f8a5b);transition:stroke-dashoffset .35s ease-out .85s"/></svg>
       <span style="display:grid;gap:2px;min-width:0"><b style="font-size:16px;font-weight:800;letter-spacing:-.01em">${esc(L.momentTitle)}</b>
-      <span style="font-size:13px;color:#6b665d;font-weight:600;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere">${esc(L.cards(t.n))} · ${esc(L.streak(info.days))}${info.earnedToday ? ` · ${esc(L.momentFreeze)}` : ''}</span></span>`;
+      <span style="font-size:13px;color:var(--text-2,#6b665d);font-weight:600;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere">${esc(L.cards(t.n))} · ${esc(L.streak(info.days))}${info.earnedToday ? ` · ${esc(L.momentFreeze)}` : ''}</span></span>`;
     document.body.appendChild(el);
     requestAnimationFrame(() => requestAnimationFrame(() => {
       el.style.opacity = '1'; el.style.transform = 'translate(-50%,0)';

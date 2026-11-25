@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Privacy · Toybox</title>
   <meta name="description" content="What Toybox stores, where, and what it never collects.">
-  <meta name="theme-color" content="#f7f4ee">
+  <meta name="theme-color" content="#f3f5f8">
   <meta name="color-scheme" content="only light">
   <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
   <link rel="manifest" href="/toybox/manifest.webmanifest">
@@ -13,10 +13,10 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
   <script>try{if(localStorage.getItem('toybox-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
-  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-25.1">
+  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-25.2">
   <!-- /head:shared -->
   <style>
-    :root { --bg: #f7f4ee; --surface: #fffdf8; --text: #1c1a17; --text-2: #5d574f; --line: #e6e0d6; }
+    /* (colours: shared/ui.css) */
     * { box-sizing: border-box; }
     body { margin: 0; padding-top: env(safe-area-inset-top); background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; }
     html:lang(zh-Hant) body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif; }
@@ -24,7 +24,7 @@
     a { color: inherit; text-underline-offset: 3px; }
     .top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
     .back { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--text-2); text-decoration: none; }
-    select { min-height: 44px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); padding: 0 12px; font: inherit; font-size: 14px; color: var(--text); }
+    select { min-height: 44px; border-radius: var(--r-ctl); border: 1px solid var(--line); background: var(--surface); padding: 0 12px; font: inherit; font-size: 14px; color: var(--text); }
     h1 { font-size: 28px; letter-spacing: -0.02em; margin: 8px 0 4px; }
     h2 { font-size: 17px; margin: 24px 0 6px; }
     p, li { color: var(--text-2); }
