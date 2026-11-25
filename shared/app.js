@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-25.12';
+  const BUILD = '2026-11-25.13';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -676,8 +676,13 @@
   // course and level pages, progress, Continue and the review counts, and the study apps do not lead on to them.
   // Their files, saved progress and review boxes stay as they are; emptying this list brings everything back.
   // Script and sound parts (kana, Hangul, pinyin and tones, sounds and spelling) are not in it: words cannot be
-  // read without them
-  const OFF_KINDS = ['grammar', 'talk', 'examples', 'reading', 'typing'];
+  // read without them.
+  // For the exam only (owner, 2026-11-25): the language courses are trimmed to what their exam asks. The tone drill
+  // on every word part (the written HSK does not mark spoken tones; the pinyin step keeps the tones themselves),
+  // the idioms and sayings and the everyday and screen expressions are switched off the same way: hidden, nothing
+  // deleted. A step left without any part is left out of the catalog (shared/toybox.js), and its page leads to the
+  // course's page
+  const OFF_KINDS = ['grammar', 'talk', 'examples', 'reading', 'typing', 'tonedrill', 'idioms', 'phrases', 'expressions', 'address', 'screen'];
   // Words to learn (owner, 2026-11-15): the arcade is the way in. A word missed there on EASY (at the faster
   // difficulties one misses words one knows) goes on this list, unless its part already holds it as mastered; a word
   // answered right there comes off it, and so does a word the learner takes off by hand ("I know this one": the

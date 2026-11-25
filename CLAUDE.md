@@ -44,7 +44,12 @@ This repository is public. Never put personal or sensitive information in it:
   in the arcade; it does not try to be a full course. Shown: word parts, the script and sound parts words need
   (kana, Hangul, pinyin and tones, sounds and spelling), the spaced review and the arcade. Grammar, conversation,
   example-sentence practice, reading and typing parts are switched off by `OFF_KINDS` in shared/app.js (hidden, not
-  deleted: files, saved progress and review boxes stay). Do not build new parts of those kinds, and no idiom-only
+  deleted: files, saved progress and review boxes stay). For the exam only (owner, 2026-11-25): a language course
+  is trimmed to what its exam asks, and what else is wanted is a tutor's work. So the tone drill on every Chinese
+  word part, the idioms and sayings and the everyday and screen expressions are off the same way (the arcade's two
+  packs with them: `OFF_TRACKS` in arcade/packs.js); the pinyin step keeps the tones themselves. Do not build tone,
+  pronunciation, conversation, business or culture parts; what an exam does ask beyond words (listening, reading)
+  is built, when it is built, in the exam's own format. Do not build new parts of those kinds, and no idiom-only
   or work-only steps. Exam names (HSK, JLPT, TOPIK, CEFR letters) stay as names of word sets; sets by word frequency
   may be added beside them. Ids and storage keys of live steps never change. Plan and reasons in ROADMAP.md.
 - Chinese is the course done in full (owner, 2026-11-15): its words are the official HSK list and it gets the new

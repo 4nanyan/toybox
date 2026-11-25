@@ -30,6 +30,31 @@ Where the platform stands against this aim (2026-11-25):
   rests on an official list (HSK); the other five are selections and say so on their pages.
 - The words-first and arcade rules below are the rules of the language courses; they are unchanged.
 
+**Next session, first (2026-11-25, UTC).** The entry below was committed to the working branch only, not to main:
+the owner then decided (1) the switched-off parts are to be deleted, not hidden, and (2) the Chinese course is to
+follow the HSK exam's own format (HSK 3 to 6 have a writing section; speaking is the separate HSKK). Decide whether
+to redo the trim as deletion before anything goes to main; check the HSK format against the official syllabus.
+
+**The language courses trimmed to their exam (2026-11-25, UTC; on the working branch, not on main).** Owner: the exam papers are efficient because
+they serve the exam and nothing else, while the language side had been built to be complete; trim it to exam
+preparation (tones need not be dug that deep, business and the like are not needed, a tutor is there for the rest).
+- Switched off, the way grammar and the others were on 2026-11-14 (`OFF_KINDS` in shared/app.js: hidden, nothing
+  deleted, saved progress and review boxes stay, emptying the list brings everything back): the tone drill on every
+  Chinese word part (117 parts; the written HSK does not mark spoken tones, the speaking test is a separate
+  exam), the step "Idioms and sayings" and the step "Everyday and screen". The pinyin step with its tones,
+  initials and finals stays: words cannot be read without it.
+- A step left without a part is left out of the catalogue, and its page leads to the course's page. The arcade no
+  longer lists the two packs (`OFF_TRACKS` in arcade/packs.js); a link to one falls back to a pack that is there.
+- Found on the way and fixed: the review page asked items of switched-off kinds that were already in the boxes
+  (typing, since 2026-11-14), while Today counted without them. It now skips them, as the arcade's own-boxes pack
+  does; the items stay in their boxes.
+- What this does not do: an exam asks more than words (listening and reading; writing at some levels), and none of
+  that is here in the exam's format; the reading and grammar parts that exist are off and are not exam-shaped. A
+  language course is so far the word part of its exam. Only Chinese rests on an official list.
+- Tested (a learner with saved progress and review items in the hidden parts): the course and level pages, the two
+  pages that lead away, a hidden part opened by its own link with its progress, Today's count, the review session
+  (1 of 4 due items asked, the 3 hidden ones kept), the arcade's packs and a link to a hidden pack.
+
 
 ## Status (2026-11-10, UTC)
 

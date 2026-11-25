@@ -82,6 +82,11 @@
   ];
   // Courses not shown here for now (paused in shared/toybox.js, or without word packs yet); nothing is deleted
   const PAUSED = [];
+  // Packs not shown (owner, 2026-11-25: the language courses are trimmed to what their exam asks; the idioms and
+  // sayings and the everyday and screen expressions are off in shared/app.js, OFF_KINDS, too). Their records stay
+  // saved; a link or a saved view that names one falls back to the course's first pack
+  const OFF_TRACKS = ['chengyu', 'spoken'];
+  ALL_COURSES.forEach(c => { c.tracks = c.tracks.filter(t => !OFF_TRACKS.includes(t.id)); });
   const COURSES = ALL_COURSES.filter(c => !PAUSED.includes(c.id));
   const playable = t => !!t && t.kind !== 'soon';
   // My review boxes: one extra pack in front of every course with only what the learner has mastered in the study
@@ -106,7 +111,8 @@
   // The arcade standard, the same in every language: cards are characters, words, idioms and short set sayings,
   // never sentences (grammar blanks, conversation lines and sentence packs stay in the study apps)
   const MINE_PART = [
-    [/^zh-(hsk[1-6]|chengyu|spoken)-(words|idioms|phrases|expressions|address|screen)-(\d{1,2})-v1$/, 'chinese', 'zh'],
+    // (the idioms and the everyday expressions are off, OFF_TRACKS: their items stay in the boxes, unplayed)
+    [/^zh-(hsk[1-6])-(words)-(\d{1,2})-v1$/, 'chinese', 'zh'],
     [/^(hiragana)-studio-v1$/, 'japanese', 'script'],
     [/^(hangul)-studio-v1$/, 'korean', 'script'],
     // Word parts of the sentences app (en-a1-words-3-v1, ja-n5-words-1-v1, ko-topik2-words-4-v1) and its katakana
