@@ -49,7 +49,7 @@ function one(where, opts) {
   if (song.form[song.form.length - 1].kind !== 'drop' && song.gates.length) fail(where, 'does not end in a DROP');
   if (song.endBeat % 4 !== 0 || song.endBeat < (song.gates.length ? song.gates[song.gates.length - 1].beat + 4 : 0)) fail(where, 'END bar');
   if (song.gates.length !== opts.words) fail(where, 'one gate per word');
-  // Music a synth can play and a phone can sound: pitches in range, a silent beat before every DROP after a BUILD
+  // Music a synth can play and a phone can sound: pitches in range, a silent beat before a DROP after a BUILD
   song.hook.forEach(n => { if (n.midi < 60 || n.midi > 88) fail(where, `hook pitch ${n.midi}`); });
   for (let bar = 0; bar < song.bars; bar++) {
     for (let z = 0; z < 4; z++) {
@@ -63,7 +63,8 @@ function one(where, opts) {
       });
     }
     const s = song.sectionAt(bar);
-    if (s.kind === 'build' && bar === s.bar + s.bars - 1 && song.backing(bar, 3).some(e => e.beat >= bar * 4 + 3 && e.part !== 'riser' && e.part !== 'pad')) fail(where, `the beat before the drop is not silent (bar ${bar})`);
+    // (a drop that comes in `through` has its build roll on to the bar line: no silent beat there, by design)
+    if (s.kind === 'build' && bar === s.bar + s.bars - 1 && song.sectionAt(bar + 1).style !== 'through' && song.backing(bar, 3).some(e => e.beat >= bar * 4 + 3 && e.part !== 'riser' && e.part !== 'pad')) fail(where, `the beat before the drop is not silent (bar ${bar})`);
   }
   per[chart.diff].push(chart.stats.perSecond);
   lengths[chart.diff].push(song.duration());

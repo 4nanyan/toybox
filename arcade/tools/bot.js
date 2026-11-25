@@ -163,15 +163,24 @@ async function session() {
       ok(s.errors.length === 0, 'the hand: no errors ' + s.errors.slice(0, 2).join(' | '));
     } finally { await s.browser.close(); }
   }
-  // 5. A note half a beat before a word: a press between the two goes to the nearer one
+  // 5. A note half a beat before a word: a press between the two goes to the nearer one. Played on the first stage
+  // of the pack whose first word has such a note (most have: the tune leads into every word; a long note there
+  // takes its place), with every hint seen, so the first word is on the pads from the start
   {
-    const s = await session();
+    const s = await open({ storage: { 'toybox-lang': 'en', 'arcade-coach-v1': { tap: 1, word: 1, lane: 1, hold: 1, double: 1, fade: 1, flick: 1 } }, context: { viewport: { width: 390, height: 844 }, hasTouch: false } });
     try {
+      await s.page.goto(ORIGIN + '/toybox/arcade/'); await s.page.waitForFunction(() => window.toyboxArcade && window.ARC && window.ARC.game, null, { timeout: 30000 });
+      await s.page.mouse.click(5, 5);
       const r = await s.page.evaluate(([pack]) => new Promise((resolve, reject) => {
         const ARC = window.ARC, T = () => window.toyboxArcade.test();
         let c = null, t = null;
         ARC.packs.COURSES.forEach(x => x.tracks.forEach(y => { if (y.id === pack) { c = x; t = y; } }));
-        Promise.resolve(ARC.game.start({ c, t, diff: 'NORMAL', mode: 'mix' })).catch(reject);
+        const sg = ARC.packs.stages(c, t).find(x => {
+          const song = ARC.song.build({ trackId: t.id, stage: x.n, words: x.size, diff: 'NORMAL', bpmSlot: t.bpm, phrased: ARC.packs.handKind(t.kind) }), g = song.gates[0];
+          return !!g && ARC.chart.build(song).notes.some(n => Math.abs(n.beat - (g.beat - 0.5)) < 1e-6);
+        });
+        if (!sg) return resolve({ none: true });
+        Promise.resolve(ARC.game.start({ c, t, diff: 'NORMAL', stage: sg.n })).catch(reject);
         const t0 = performance.now();
         const tick = () => {
           const st = window.toyboxArcade.state();
@@ -186,7 +195,7 @@ async function session() {
         };
         requestAnimationFrame(tick);
       }), [PACK]);
-      if (r.none) ok(false, 'no note half a beat before the first word of the NORMAL mix');
+      if (r.none) ok(false, 'no stage of the pack has a note half a beat before its first word on NORMAL');
       else {
         const note = r.type === 'flick' ? 'flick' : 'hit';
         ok(r.onNote === note && r.nearNote === note, `a press on the note before a word, or just after it, is the note's (${r.onNote}, ${r.nearNote}; half a beat is ${Math.round(r.half * 1000)} ms, the window ${Math.round(r.win * 1000)} ms)`);

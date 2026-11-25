@@ -36,12 +36,13 @@
   // was too easy (owner, 2026-11-25): NORMAL about 1.8 (was 1.4), HARD about 2.4 (1.8), EXTREME about 2.9 (2.3).
   // No standard exists for these numbers; they are a third more than what the owner called too easy, and this
   // table is where to change them. (Lowered once on 2026-11-25 with the room: the notes now run into a word, so
-  // a slot has more room and the same table would have meant more presses.)
+  // a slot has more room and the same table would have meant more presses; and again when holes longer than a
+  // beat began to be filled.)
   const DENSITY = {
-    EASY:    { intro: 1,   verse: 1.2, build: 1.4, drop: 1.6,  break: 0.9 },
-    NORMAL:  { intro: 2.4, verse: 3.2, build: 3.5, drop: 4.2,  break: 2 },
-    HARD:    { intro: 3.3, verse: 4,   build: 4.3, drop: 5,    break: 2.5 },
-    EXTREME: { intro: 4.2, verse: 4.9, build: 5.1, drop: 5.8,  break: 3.8 }
+    EASY:    { intro: 1,    verse: 1.2,  build: 1.4,  drop: 1.6,  break: 0.9 },
+    NORMAL:  { intro: 2.1,  verse: 2.8,  build: 3.1,  drop: 3.7,  break: 1.8 },
+    HARD:    { intro: 2.8,  verse: 3.3,  build: 3.6,  drop: 4.1,  break: 2.1 },
+    EXTREME: { intro: 3.9,  verse: 4.4,  build: 4.6,  drop: 5.1,  break: 3.5 }
   };
   // Long notes and two-thumb notes, as chances per slot (per accent for DOUBLE, per single tap for FLICK). A long
   // note empties its slot (nothing else may fall near it), so a word every bar (EXTREME) leaves room for few.
@@ -118,12 +119,34 @@
         cand.push({ h, idx, s16, r: rnd() });
       });
       // The tune's long notes first (they are the HOLDs), then the run into the word (song.js: lead), then the
-      // strongest beats; the rest by lot, so two stages of a pack never thin the same way
-      const first = c => (c.h.len >= 1 && c.s16 % 4 === 0 ? 0 : c.h.lead ? 0.5 : c.h.rank);
+      // notes of the stage's own figure in their order (song.js, motifOf: pri), so the hands play that figure and
+      // play it again in every repeat. A note without a place in a figure (a build's) goes by its beat's strength
+      const first = c => (c.h.len >= 1 && c.s16 % 4 === 0 ? 0 : c.h.lead ? 0.5 : c.h.pri != null ? 1 + c.h.pri / 64 : 1 + c.h.rank);
       cand.sort((a, b) => first(a) - first(b) || a.r - b.r);
       let n = Math.floor(want) + (rnd() < want - Math.floor(want) ? 1 : 0);
       n = Math.min(n, cand.length);
       const take = cand.slice(0, n);
+      // HARD and EXTREME play streams: inside a slot no two presses lie more than a beat apart where the tune has a
+      // note to put between them (the words at both ends count as presses). The figure keeps its accents; a hole
+      // takes the best of the notes left out. (Without this a stage whose figure leans off the beat had holes of a
+      // beat and a half, and the longest run of presses fell from 28 beats to 17 on HARD and from 52 to 20 on
+      // EXTREME, measured.) NORMAL breathes with its figure: a beat and a half (a 3 + 3 + 2 stays what it is)
+      const hole = { NORMAL: 1.5, HARD: 1, EXTREME: 1 }[diff];
+      if (hole) {
+        for (let guard = 0; guard < 64; guard++) {
+          const at = take.map(c => c.h.beat).concat(sl.first ? [] : [sl.from], [sl.to]).sort((x, y) => x - y);
+          let best = null;
+          for (let i = 1; i < at.length && !best; i++) {
+            if (at[i] - at[i - 1] <= hole + 1e-6) continue;
+            for (const c of cand) {
+              if (take.includes(c) || c.s16 % 2 !== 0 || c.h.beat <= at[i - 1] + 1e-6 || c.h.beat >= at[i] - 1e-6) continue;
+              if (!best || first(c) < first(best)) best = c;
+            }
+          }
+          if (!best) break;
+          take.push(best);
+        }
+      }
       // A sixteenth off the eighth grid (EXTREME) only counts as the second of a pair: its neighbour must be in
       take.filter(c => c.s16 % 2 !== 0).forEach(c => {
         if (!take.some(x => x.s16 === c.s16 - 1)) { const nb = cand.find(x => x.s16 === c.s16 - 1); if (nb) take.push(nb); else c.cut = true; }

@@ -1186,8 +1186,12 @@
       // A stage: every word of it once. The review boxes: at most 50. The mix: as many words as its 30 bars hold
       dk = P.deck(pack, mix ? { mode: 'mix', limit: ARC.song.mixWords(diff) } : mine ? { mode: 'mix', limit: 50 } : { mode: 'stage', stage: opts.stage });
       if (!dk.total) throw new Error('no words');
-      song = ARC.song.build({ trackId: t.id, stage: mix ? 0 : mine ? 1 : opts.stage, words: dk.total, diff, bpmSlot: t.bpm, mix, date: ARC.save.today(), phrased: !!dk.hand });
+      const make = intro => ARC.song.build({ trackId: t.id, stage: mix ? 0 : mine ? 1 : opts.stage, words: dk.total, diff, bpmSlot: t.bpm, mix, date: ARC.save.today(), phrased: !!dk.hand, intro });
+      song = make(0);
       chart = ARC.chart.build(song);
+      // (a stage with the short intro and a new kind of note to explain: the line of the hint needs the long intro
+      // to be read in, so this one run is built with it)
+      if (!mix && song.gates[0].beat < 12 && hintFor(chart)) { song = make(4); chart = ARC.chart.build(song); }
     } catch (e) { fail(dk && !dk.total ? T.gmNoWords : T.gmLoadFailed, e); }
     const sg = !mix && !mine ? (pack.stages || []).find(s => s.n === opts.stage) : null;
     const meta = { c, t, pack, mode: mix ? 'mix' : 'stage', stage: mix ? 0 : mine ? 1 : opts.stage, stageName: sg ? P.stageName(t, sg) : '', tonight: !!opts.tonight };

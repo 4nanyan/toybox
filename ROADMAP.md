@@ -1410,6 +1410,42 @@ everything else.
   builds -27 to -22, breaks -29 to -23, drops -19.6 to -18.0 as before. Not tested: how any of it sounds (nobody has
   listened; `tools/listen.html` renders a stage to a WAV), a real phone.
 
+**The pattern under the highlights and the starts (2026-11-25, UTC; live).** Owner, after the above: much better,
+they sound like different songs, yet something is alike underneath, in the highlight and at the start. Measured
+(`identity.js` in the session's scratch folder; NORMAL, every stage with a drop of eight bars or more): where the
+notes the hands play in a DROP fall among the sixteen eighths of two bars was 0.94 alike from one stage to another
+(cosine; 1 is the same), and a stage was 0.97 like itself, so a stage had almost no rhythm of its own: every chart
+kept the strong beats first and drew the rest by lot. Besides: every phrase was laid out A A' A B; every track moved
+one chord a bar; every drop came in the same way (a silent beat, then crash and impact); every stage ran four bars
+before its first word, which so landed on beat 16 in all of them.
+- *A figure a stage* (`song.js` `CELLS`, `motifOf`; `chart.js` `first`). Twelve one-bar figures (four to the bar,
+  3 + 3 + 2, every offbeat, pairs, runs ...); a stage draws three, and each of its motifs sets one in each of its
+  two bars. A note keeps its place in its motif's order (`pri`), the figure's notes first, and a chart thins a tune
+  from the end of that order: the hands play the figure, and play it again in every repeat. EASY, which plays
+  whole beats, takes the figure's beats.
+- *Streams stay streams*: on HARD and EXTREME no two presses of a slot lie more than a beat apart where the tune
+  has a note for the hole (NORMAL: a beat and a half, so a 3 + 3 + 2 stays what it is). Without it the longest run
+  of presses in a stage fell from 28 beats to 17 on HARD and from 52 to 20 on EXTREME (measured while building).
+- *Five ways to lay out eight bars* (`PHRASES`: AAAB, ABAB, AABB, ABAC, AABA over three motifs).
+- *Four ways the chords move* (`HARMONY`: one a bar, one every two bars, the first held for two, back to the first).
+- *Three ways a drop comes in* (`STYLES.drop`): the silent beat and the hit; the build rolling on through that beat;
+  the hit and then a bar of bass and chords alone before the drums. The drops of one track take them in turn.
+  check_charts.js asks for the silent beat only where the drop does not come in `through`.
+- *Two lengths of intro* (`introOf`): two bars for about two stages in five, else four, so the first word lands on
+  beat 8 or 16. A stage that drew two bars is built with four for the one run in which a hint for a new kind of
+  note has to be read (`intro: 4`; the lobby's length is then 8 beats short for that run).
+- Measured after: where the notes of a drop fall, stage to stage, 0.94 to 0.87 on NORMAL (a stage against itself
+  0.96) and 0.94 to 0.91 on HARD (0.95): what is left is the frame all stages share on purpose, a word on beat 1
+  or 3 with a beat's rest after it and a run into it. The four busiest places of a drop: 40 different sets among
+  314 stages to 151 on NORMAL. Presses per second 1.80 to 1.87, 2.44 to 2.54, 2.89 to 2.96; the stop around a word
+  and the longest runs as before (17, 30 and 52 beats).
+- Not changed, and alike in every track by design: the tempo of a pack, the sound of the lead (the theme's), the
+  order build then drop, the word on a strong beat.
+- Tested: `check_charts.js` (1,980 charts, no violation); `bot.js` on a Chinese, a Japanese and a kana pack (every
+  check; its press-sorting test now picks a stage instead of the day's mix, whose first word need not have the note
+  it reads); the short-intro stage with and without a hint to show; eight stages rendered: peaks at most 0.59,
+  drops -19.7 to -18 dBFS. Not tested: how it sounds, a real phone.
+
 **Files** (all loaded by `arcade/index.html` with ONE `?v=`: bump every one together): `core.js` (the global
 `ARC`: language, texts, settings, one screen at a time), `packs.js` (packs, stages, cards, learn ids: the demo's
 content plumbing, carried over and checked equal against a dump of the demo for all 15,018 rows in six languages),
