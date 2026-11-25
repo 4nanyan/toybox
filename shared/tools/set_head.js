@@ -8,11 +8,16 @@
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..', '..'), CHECK = process.argv.includes('--check');
 
-// The theme: 'dark' or 'light' when chosen on Me (key toybox-theme, this browser only). Until the dark theme is
-// switched on for everyone, only a stored 'dark' darkens a page.
-const THEME_SCRIPT = "try{if(localStorage.getItem('toybox-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}";
-const THEME_COLOR = '#f3f5f8';        // the browser's bar over a light page (--bg in shared/ui.css)
-const COLOR_SCHEME = 'only light';
+// The theme: 'dark' or 'light' when chosen on Me (key toybox-theme, this browser only); nothing stored follows the
+// device. Dark needs color-mix (the course colours' dark roles in shared/ui.css): a browser without it stays light.
+// The script also keeps the browser bar's colour (theme-color) with the theme, follows the device when its setting
+// changes, and leaves window.toyboxTheme for Me to apply a new choice at once.
+const THEME_COLOR = '#f3f5f8', THEME_COLOR_DARK = '#0b111d';   // --bg in shared/ui.css, light and dark
+const THEME_SCRIPT = "(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));"
+  + "function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');"
+  + `var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'${THEME_COLOR_DARK}':'${THEME_COLOR}')}`
+  + "a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();";
+const COLOR_SCHEME = 'light dark';
 const START = '<!-- head:shared (shared/tools/set_head.js writes this block) -->', END = '<!-- /head:shared -->';
 
 const pages = [];
