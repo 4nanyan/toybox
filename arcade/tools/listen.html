@@ -43,7 +43,7 @@ Every level of the mix is one line of <code>MIX</code> in <code>arcade/synth.js<
   </select></label>
   <label>Listen to <select id="only">
     <option value="">everything</option>
-    <option value="kick,clap,snare,hat,ohat,ride,crash,impact">drums only</option>
+    <option value="kick,clap,snare,hat,ohat,ride,rimshot,shaker,conga,cow,crash,impact">drums only</option>
     <option value="bass">bass only</option>
     <option value="stab,pad,arp">chords only</option>
     <option value="hook">the track's own tune (tape layer) only</option>
@@ -106,7 +106,7 @@ Every level of the mix is one line of <code>MIX</code> in <code>arcade/synth.js<
     fill($('diff'), ARC.DIFF_IDS.map(d => [d, d]));
     fill($('theme'), Object.keys(ARC.synth.TIMBRES).map(t => [t, t]));
     const packs = () => courses[$('course').value].tracks;
-    const setPacks = () => { fill($('pack'), packs().map((t, i) => [i, `${(t.name && t.name.en) || t.id} (${ARC.song.CLUB_BPM[t.bpm] || 120} BPM, ${ARC.song.STYLE_OF[t.bpm] || 'progressive'})`])); setStages(); };
+    const setPacks = () => { fill($('pack'), packs().map((t, i) => [i, `${(t.name && t.name.en) || t.id} (${ARC.song.CLUB_BPM[t.bpm] || 120} BPM)`])); setStages(); };
     const setStages = () => {
       const x = courses[$('course').value], t = packs()[$('pack').value];
       fill($('stage'), P.stages(x.c, t).map(sg => [sg.n, `${sg.n} · ${sg.size} words`]).concat([['mix', '1-minute mix']]));

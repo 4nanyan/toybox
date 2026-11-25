@@ -25,7 +25,7 @@ require(path.join(DIR, 'chart.js'));
 const ARC = window.ARC;
 const DIFFS = ARC.DIFF_IDS;
 // Presses per second, answers included (the design's targets; EASY must not be busier than the demo was)
-const TARGET = { EASY: [0.5, 0.75], NORMAL: [1.1, 1.5], HARD: [1.45, 1.95], EXTREME: [2.2, 3.0] };
+const TARGET = { EASY: [0.5, 0.75], NORMAL: [1.6, 2.0], HARD: [2.15, 2.65], EXTREME: [2.7, 3.4] };
 
 let violations = 0, charts = 0, digest = 2166136261;
 const per = {}, types = {}, lengths = {};

@@ -34,6 +34,9 @@
   const PITCH_LEAD = 4.5, PITCH_UP_ACC = 95, PITCH_DOWN_ACC = 80, PITCH_DOWN_CROWD = 25, PITCH_MAX = 2;
   // A FADE may be caught this long before and after the beat it bends on (seconds)
   const GRACE = 0.12;
+  // A FLICK: the thumb's way up after the press, in CSS pixels (the demo's 30, which the owner played; no standard
+  // exists); on a keyboard Shift is the slide, and a Shift up to 100 ms before the lane key counts too
+  const FLICK_PX = 30, FLICK_EARLY = 0.1;
   const COMBO_CALLS = [50, 100, 200, 300, 500];
   // EASY's answer zone: the last beats before a word lands, where any tap is an answer (chart.js keeps them clear)
   const ZONE = ARC.chart.ANSWER_ZONE;
@@ -66,6 +69,10 @@
   let plan = null;
   // Presses: up to ten pointers (the lane each was pressed in, the column it is over now) and the lane keys
   const PTR = 10, ptrId = new Int32Array(PTR).fill(-1), ptrLane = new Int8Array(PTR), ptrCol = new Int8Array(PTR);
+  // Flicks pressed and not yet slid: one a thumb. note: its index (-1: none); ptr: the pointer (-1: a key); y0: where the
+  // press landed; t, off: the press's time and offset (a flick is graded on its press)
+  const ARM = [0, 1].map(() => ({ note: -1, lane: 0, ptr: -1, y0: 0, t: 0, off: 0 }));
+  let shiftAt = -1;
   const keyDown = new Uint8Array(4), PADS = new Uint8Array(4);
   let keys = {};
   // What the field shows while no session is on: an empty road
@@ -502,7 +509,8 @@
   //                 before the landing the tap is only a choice and a later tap moves it
   //        NORMAL+: inside its GOOD window; the first tap is the answer
   //   3. else the earliest unjudged note in that lane (WIDE: in that deck; END: any lane) whose GOOD window
-  //      holds the tap                                 -> a HIT
+  //      holds the tap                                 -> a HIT; a FLICK is only pressed (armed): it is hit when
+  //      the thumb slides up FLICK_PX before its window closes, graded on the press; never slid, it is a MISS
   //   4. else an EMPTY tap (EASY: nothing at all; NORMAL+: the combo breaks and the crowd loses 1.5; a press in
   //      a lane a held FADE passes through is its next lane being caught, not an empty tap)
   // 2 and 3 never meet: chart.js keeps every note's window clear of the time a gate is answerable (on EASY no
@@ -522,7 +530,7 @@
       const n = r.notes[i], o = t - D.timeOf(n.beat);
       if (o < -lim) break;
       if (o > lim || r.v.ns[i] !== 0) continue;
-      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = 'hit'; S.note = i; S.off = o; return S; }
+      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = n.type === 'flick' ? 'flick' : 'hit'; S.note = i; S.off = o; return S; }
     }
     for (let k = 0; k < 2; k++) {                                                       // 4
       const h = r.hold[k], n = h.id >= 0 ? r.notes[h.id] : null;
@@ -531,12 +539,30 @@
     S.kind = 'empty';
     return S;
   }
-  function tap(lane, t) {
+  // src: where the press came from: { ptr, y } a pointer, { key: 1 } a key (or a test), { plain: 1 } a pad pressed
+  // without a pointer (a screen reader, a switch: no slide is possible, so the press is the flick)
+  function tap(lane, t, src) {
     const S = sortTap(lane, t), kind = S.kind;
     if (kind === 'answer') return answer(S.gate, lane, t, S.off);
     if (kind === 'hit') hitNote(S.note, lane, t, S.off);
+    else if (kind === 'flick') arm(S.note, lane, t, S.off, src || NOSRC);
     else if (kind === 'empty') emptyTap(lane);
     return kind;
+  }
+  const NOSRC = { key: 1 };
+  function arm(i, lane, t, o, src) {
+    if (src.plain || (src.key && shiftAt >= 0 && t - shiftAt <= FLICK_EARLY && t >= shiftAt)) { shiftAt = -1; hitNote(i, lane, t, o); return; }
+    const a = ARM[ARM[0].note < 0 || ARM[0].note === i ? 0 : 1];
+    a.note = i; a.lane = lane; a.ptr = src.ptr == null ? -1 : src.ptr; a.y0 = src.y || 0; a.t = t; a.off = o;
+  }
+  // The slide (or Shift) of an armed flick at time t: a hit while the note is still open, graded on its press
+  function slide(a, t) {
+    const r = R, i = a.note;
+    a.note = -1;
+    if (!r || !r.live || r.paused || r.over || i < 0 || r.v.ns[i] !== 0) return false;
+    if (t > ARC.deck.timeOf(r.notes[i].beat) + r.winD + EPS) return false;
+    hitNote(i, a.lane, a.t, a.off);
+    return true;
   }
 
   // A tap that is an answer (01-design section 2)
@@ -616,8 +642,9 @@
       return ended();
     }
     ARC.deck.hit(n, grade);
-    FXO.lane = n.lane; FXO.deck = n.deck; FXO.wide = n.type === 'wide'; FXO.grade = grade; FXO.early = o < 0;
+    FXO.lane = n.lane; FXO.deck = n.deck; FXO.wide = n.type === 'wide'; FXO.grade = grade; FXO.early = o < 0; FXO.flick = n.type === 'flick';
     ARC.field.fx('hit', FXO);
+    FXO.flick = false;
     if (!(n.len > 0)) { v.ns[i] = 1; return; }
     v.ns[i] = 3;
     const h = r.hold[r.hold[0].id < 0 ? 0 : 1];
@@ -628,6 +655,8 @@
   function missNote(i, beat) {
     const r = R, v = r.v, n = r.notes[i];
     v.ns[i] = 2; v.nt[i] = beat;
+    // (a flick pressed and never slid: the press is forgotten with it)
+    if (n.type === 'flick') ARM.forEach(a => { if (a.note === i) a.note = -1; });
     judge(1, 'MISS', 0);
     if (n.len > 0) judge(1, 'MISS', 0);
     crowd(-CROWD_MISS[r.diff]);
@@ -716,6 +745,7 @@
   }
   function clearInput() {
     ptrId.fill(-1); keyDown.fill(0); keys = {};
+    ARM.forEach(a => { a.note = -1; }); shiftAt = -1;
     PADS.fill(0);
   }
   const lanePressed = lane => {
@@ -740,11 +770,13 @@
     if (k < 0) k = ptrId.indexOf(-1);
     if (k >= 0) { ptrId[k] = e.pointerId; ptrLane[k] = lane; ptrCol[k] = lane; }
     setPads();
-    tap(lane, stamp(e));
+    tap(lane, stamp(e), { ptr: e.pointerId, y: e.clientY });
   }
   function onMove(e) {
     const k = ptrId.indexOf(e.pointerId);
     if (k < 0) return;
+    // (an armed flick under this thumb: far enough up, and it is hit)
+    for (const a of ARM) if (a.note >= 0 && a.ptr === e.pointerId && a.y0 - e.clientY >= FLICK_PX) slide(a, stamp(e));
     const col = ARC.field.laneAt(e.clientX);
     if (col !== ptrCol[k]) { ptrCol[k] = col; setPads(); }
   }
@@ -768,6 +800,14 @@
       e.preventDefault();
       if (e.repeat) return;
       if (R.paused) resume(); else pause();
+      return;
+    }
+    if (code === 'ShiftLeft' || code === 'ShiftRight') {
+      // The slide of a flick on a keyboard: after the lane key, or up to 100 ms before it (a held Shift repeats and
+      // is not counted again)
+      if (e.repeat || !R.live || R.paused || R.over) return;
+      const t = stamp(e), a = ARM.filter(x => x.note >= 0 && x.ptr < 0).sort((x, y) => y.t - x.t)[0];
+      if (a) slide(a, t); else shiftAt = t;
       return;
     }
     const lane = KEYS[code];
@@ -836,7 +876,7 @@
     else if (b.id === 'rd-coach-yes' || b.id === 'rd-coach-no') { if (R.onAnswer) R.onAnswer(b.id === 'rd-coach-yes'); }
     else if (b.dataset.k) setting(b.dataset.k, Number(b.dataset.d));
     // A pad pressed without a pointer (a screen reader's double tap, a switch): a tap now
-    else if (b.classList.contains('rd-pad') && e.detail === 0) tap(Number(b.dataset.lane), stamp(null));
+    else if (b.classList.contains('rd-pad') && e.detail === 0) tap(Number(b.dataset.lane), stamp(null), { plain: 1 });
   }
 
   // ---------- Pause ----------
@@ -1086,11 +1126,11 @@
   }
   // A kind of note the player meets for the first time gets one line in the prompt through the first bars
   function hintFor(chart) {
-    const seen = ARC.save.coach(), has = { lane: false, hold: false, double: false, fade: false };
+    const seen = ARC.save.coach(), has = { lane: false, hold: false, double: false, fade: false, flick: false };
     for (const n of chart.notes) {
-      if (n.type === 'tap') { has.lane = true; if (n.pair >= 0) has.double = true; } else if (n.type === 'hold') has.hold = true; else if (n.type === 'fade') has.fade = true;
+      if (n.type === 'tap') { has.lane = true; if (n.pair >= 0) has.double = true; } else if (n.type === 'hold') has.hold = true; else if (n.type === 'fade') has.fade = true; else if (n.type === 'flick') has.flick = true;
     }
-    return ['lane', 'hold', 'double', 'fade'].find(k => has[k] && !seen[k]) || '';
+    return ['lane', 'flick', 'hold', 'double', 'fade'].find(k => has[k] && !seen[k]) || '';
   }
 
   async function start(opts) {
@@ -1187,6 +1227,10 @@
     up: (lane, t) => { if (keyDown[lane]) keyDown[lane]--; setPads(); if (!lanePressed(lane)) release(lane, Number.isFinite(t) ? t : _test.now()); },
     // A tap ms off the time of a beat
     tap: (lane, ms, beat) => { const t = ARC.deck.timeOf(beat) + (ms || 0) / 1000, kind = _test.down(lane, t); _test.up(lane, t); return kind; },
+    // A flick ms off the time of a beat: the lane pressed, then the slide `after` ms later (default 40)
+    flick: (lane, ms, beat, after) => { const t = ARC.deck.timeOf(beat) + (ms || 0) / 1000, kind = _test.down(lane, t); const a = ARM.find(x => x.note >= 0 && x.lane === lane); const ok = a ? slide(a, t + (after == null ? 40 : after) / 1000) : false; _test.up(lane, t); return kind + (ok ? '+slide' : ''); },
+    arms: () => ARM.map(a => a.note),
+    FLICK_PX,
     // The loop by hand: manual(true) stops the frames, step(ts) plays one
     manual: on => { manual = !!on; if (manual && raf) { cancelAnimationFrame(raf); raf = 0; } else kick(); },
     step: ts => { if (R) step(Number.isFinite(ts) ? ts : performance.now()); },

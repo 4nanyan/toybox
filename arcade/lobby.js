@@ -401,6 +401,8 @@
   }
   const packBtn = (c, t) => `<button type="button" class="lb-pack" id="lb-pack" aria-haspopup="dialog" aria-label="${esc(`${P.trackName(c, t)} · ${T.lbChoosePack}`)}"><span>${esc(P.trackName(c, t))}</span>${ICON.down}</button>`;
   const bpmHtml = t => `<span class="lb-bpm"><b class="num">${bpmOf(t)}</b>BPM</span>`;
+  // (each stage of a pack is its own track: its groove is named beside its length)
+  const grooveName = (t, n) => { try { const G = ARC.song; return (G && G.GROOVE_NAMES[G.grooveOf(t.id, n)]) || ''; } catch (e) { return ''; } };
   const goHtml = on => `<div class="lb-go" data-part="go"><button type="button" class="btn btn-primary btn-big" id="lb-play"${on ? '' : ' disabled'}>${ICON.play}${esc(T.lbPlay)}</button><button type="button" class="btn lb-mix" id="lb-mix"${on ? '' : ' disabled'}>${esc(T.lbMix)}</button></div>`;
   function deckHtml() {
     const { c, t, n } = cur;
@@ -445,7 +447,7 @@
       <div class="lb-cue" data-part="cue">
         <span class="lb-no num" aria-hidden="true">${two(n)}</span>
         <h2 class="lb-title" id="lb-title">${nm.bare ? '' : `<span class="sr">${esc(T.lbStage(n))}: </span>`}<span${langAttr(nm.lang)}>${esc(nm.text)}</span></h2>
-        <p class="lb-meta">${esc(T.lbWords(sg.size))}${secs ? ` · <span class="num">${mmss(secs)}</span>` : ''}</p>
+        <p class="lb-meta">${esc(T.lbWords(sg.size))}${secs ? ` · <span class="num">${mmss(secs)}</span>` : ''}${grooveName(t, n) ? ` · <span lang="en">${esc(grooveName(t, n))}</span>` : ''}</p>
       </div>
       ${ladderHtml(true)}
       ${plus ? '' : `<p class="hint lb-hint" data-part="hint">${esc(T.lbHint)}</p>`}
@@ -775,6 +777,7 @@
       <ol class="st-how">${[T.stHow1, T.stHow2, T.stHow3].map((text, i) => `<li>${HOW[i]}<p>${esc(text)}</p></li>`).join('')}</ol>
       <table class="st-keys"><caption>${esc(T.stKeys)}</caption><tbody>
         <tr><th scope="row"><span>${kbd(['1', '2', '3', '4'])}</span><span>${kbd(['Q', 'W', 'E', 'R'])}</span><span>${kbd(['←', '↑', '↓', '→'])}</span></th><td>${esc(T.stKeyLanes)}</td></tr>
+        <tr><th scope="row"><span>${kbd(['Shift'])}</span></th><td>${esc(T.stKeyFlick)}</td></tr>
         <tr><th scope="row"><span>${kbd(['Space'])}${kbd(['P'])}</span></th><td>${esc(T.stKeyPause)}</td></tr>
         <tr><th scope="row"><span>${kbd(['Esc'])}</span></th><td>${esc(T.stKeyQuit)}</td></tr>
         <tr><th scope="row"><span>${kbd(['↑', '↓'])}</span></th><td>${esc(T.stKeyStage)}</td></tr>

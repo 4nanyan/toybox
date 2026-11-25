@@ -125,6 +125,24 @@
       rr(x, l + rim, t + rim, w - 2 * rim, h - 2 * rim, r - rim); x.fill();
     });
   }
+  // A FLICK: a tap's tube with two gold chevrons pointing up over it (press the lane, slide the thumb up). The
+  // sprite is as tall below the tube as above it, so its centre is still the note's place
+  function flickTube(list, w, h, col, grey) {
+    const up = Math.round(h * 1.7);
+    return spr(list, w + 2 * GLOW, h + 2 * GLOW + 2 * up, x => {
+      const l = GLOW, t = GLOW + up, r = h / 2, rim = Math.max(3.5, h * 0.23), cx = l + w / 2, a = Math.min(w * 0.2, h * 0.85);
+      if (!grey) glowOn(x, col, 12);
+      x.fillStyle = col; rr(x, l, t, w, h, r); x.fill();
+      if (!grey) x.fill();
+      glowOff(x);
+      x.fillStyle = grey ? 'rgba(255, 255, 255, 0.28)' : '#ffffff';
+      rr(x, l + rim, t + rim, w - 2 * rim, h - 2 * rim, r - rim); x.fill();
+      x.strokeStyle = grey ? 'rgba(255, 255, 255, 0.35)' : C.gold; x.lineWidth = Math.max(3, h * 0.2); x.lineCap = 'round'; x.lineJoin = 'round';
+      if (!grey) glowOn(x, C.gold, 8);
+      for (let k = 0; k < 2; k++) { const y = t - h * 0.3 - k * h * 0.62; x.beginPath(); x.moveTo(cx - a, y); x.lineTo(cx, y - a * 0.72); x.lineTo(cx + a, y); x.stroke(); }
+      glowOff(x);
+    });
+  }
   // A bar across the road in four parts, one per lane (the four answers): white for a word, gold and thicker for
   // the drop gate, one piece for the END bar
   function bar(list, h, col, glow, parts) {
@@ -293,6 +311,8 @@
     const hg = Math.max(8, Math.round(g.nh * 0.42));
     S.tap = [tube(nl, g.nw, g.nh, C.a), tube(nl, g.nw, g.nh, C.b)];
     S.tapGrey = tube(nl, g.nw, g.nh, C.grey, true);
+    S.flick = [flickTube(nl, g.nw, g.nh, C.a), flickTube(nl, g.nw, g.nh, C.b)];
+    S.flickGrey = flickTube(nl, g.nw, g.nh, C.grey, true);
     S.wide = [tube(nl, 2 * g.lw - 10, g.nh, C.a), tube(nl, 2 * g.lw - 10, g.nh, C.b)];
     S.wideGrey = tube(nl, 2 * g.lw - 10, g.nh, C.grey, true);
     S.gate = bar(nl, hg, '#ffffff', rgba(C.text, 0.9), true);
@@ -514,6 +534,8 @@
         put(FLASH, 150, X, gi, wide, 0.95);
         put(RING, 300, X, gi, 0.3 * wide, 0.72 * wide, 0.3);
         if (gi === 0) { put(BEAM, 230, X, 0, wide); sparks(X, wide, 5, 0); } else if (gi === 1) sparks(X, wide, 2, 1);
+        // (a flick sends a beam up its lane whatever its grade: the thumb went that way)
+        if (o.flick && gi !== 0) put(BEAM, 230, X, 0, wide);
       }
       say(X, gi);
       // EARLY and LATE are shown for GREAT and GOOD: a dash above the line (early) or below it (late)
@@ -982,19 +1004,19 @@
     for (let i = nLo; i < nHi; i++) {
       const n = notes[i], state = ns ? ns[i] : 0, type = n.type;
       if (state === 5 || type === 'end') continue;
-      const wide = type === 'wide', X = wide ? n.deck * 2 + 1 : n.lane + 0.5, long = n.len > 0;
+      const wide = type === 'wide', flick = type === 'flick', X = wide ? n.deck * 2 + 1 : n.lane + 0.5, long = n.len > 0;
       if (state === 0 || (state === 2 && !long)) {
         // To come, or missed: a missed note goes grey and falls on past the line
         const u = (n.beat - beat) / travel, s = sc(u);
         x.globalAlpha = fade(u);
-        blit(state ? (wide ? S.wideGrey : S.tapGrey) : wide ? S.wide[n.deck] : S.tap[n.deck], px(X, s), py(s), s, s);
+        blit(state ? (wide ? S.wideGrey : flick ? S.flickGrey : S.tapGrey) : wide ? S.wide[n.deck] : flick ? S.flick[n.deck] : S.tap[n.deck], px(X, s), py(s), s, s);
       } else if (state === 1 && !long) {
         // Hit: it bursts where it was hit (above the line when early, on it when on time)
         const age = nt ? beat - nt[i] : 1;
         if (calm || age < 0 || age >= 0.3) continue;
         const f = 1 - age / 0.3, s = sc((n.beat - nt[i]) / travel), z = s * (1 + 0.45 * (1 - f));
         x.globalCompositeOperation = 'lighter'; x.globalAlpha = f;
-        blit(wide ? S.wide[n.deck] : S.tap[n.deck], px(X, s), py(s), z, z);
+        blit(wide ? S.wide[n.deck] : flick ? S.flick[n.deck] : S.tap[n.deck], px(X, s), py(s), z, z);
         x.globalCompositeOperation = 'source-over';
       } else if (long && (state === 3 || state === 1) && beat < n.beat + n.len) {
         // Held: a light rides the line where the ribbon is being eaten
