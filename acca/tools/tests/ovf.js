@@ -9,11 +9,11 @@ const PAPER = process.argv[2] || 'bt', W = Number(process.argv[3] || 320), H = N
   const U = ORIGIN + `/toybox/acca/${PAPER}/`, bad = [], notes = [];
   const check = async name => { const r = await page.evaluate(() => { const w = innerWidth, out = [];
     if (document.documentElement.scrollWidth > w + 1) out.push('page ' + document.documentElement.scrollWidth);
-    document.querySelectorAll('#page *, #app .acca-panel *, #app .acca-info *, #app .ap-area *').forEach(e => { const b = e.getBoundingClientRect();
+    document.querySelectorAll('#page *, #app main.ap *, #mk-dialog *').forEach(e => { const b = e.getBoundingClientRect();
       if (b.width && (b.right > w + 1 || b.left < -1) && !e.closest('.mock-nav, .deck-rail, .aq-table, .fx-scroll')) out.push((e.className || e.tagName) + ' ' + Math.round(b.left) + '-' + Math.round(b.right)); });
     const wide = [...document.querySelectorAll('.aq-table')].filter(t => t.scrollWidth > t.clientWidth + 1).map(t => 'table scrolls ' + t.scrollWidth + '/' + t.clientWidth);
     return { out: out.slice(0, 4), wide }; }); if (r.out.length) bad.push(name + ': ' + r.out.join(' | ')); if (r.wide.length) notes.push(name + ': ' + r.wide.join(' | ')); };
-  await page.goto(U); await page.waitForSelector('.acca-panel'); await page.waitForTimeout(300); await check('level');
+  await page.goto(U); await page.waitForSelector('.ap-areas'); await page.evaluate(() => document.querySelectorAll('details.ap-area, details.ap-plan').forEach(d => { d.open = true; })); await page.waitForTimeout(300); await check('level');
   const picks = await page.evaluate(() => { const P = window.Acca && document.body.dataset.paper; return P; });
   await page.goto(U + 'study/?mode=mixed&areas=a'); await page.waitForTimeout(300);
   const outs = await page.evaluate(() => { const D = window['ACCA_' + document.body.dataset.paper.toUpperCase() + '_DATA'] || {}; const out = [];
@@ -38,7 +38,7 @@ const PAPER = process.argv[2] || 'bt', W = Number(process.argv[3] || 320), H = N
   await page.goto(U + 'mock/'); await page.waitForSelector('#go'); await check('mock intro');
   await page.click('#go'); await page.waitForSelector('.mock-nav'); const n = await page.locator('.mock-nav button').count();
   for (let i = 0; i < n; i++) { await check('mock q' + i); if (i < n - 1) await page.click('#nextq'); }
-  page.once('dialog', d => d.accept()); await page.click('#end'); await page.waitForSelector('.res-card'); await check('result');
+  await page.click('#end'); await page.waitForSelector('#mk-dialog[open]'); await check('submit dialog'); await page.click('#end-yes'); await page.waitForSelector('.res-card'); await check('result');
   await page.click('#answers'); await page.waitForTimeout(200); await check('answers');
   if (notes.length) console.log('wide tables (scroll inside their box, allowed):\n' + notes.join('\n'));
   console.log(bad.length ? bad.join('\n') : `no overflow at ${W} (${PAPER})`, errors);

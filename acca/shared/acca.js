@@ -78,6 +78,14 @@
     // (P: the paper's syllabus; BT is its older name, kept for the pages written before there was a second paper)
     return { P: BT, BT, paper, outcome, part, questions, mtq, cr, lessons };
   }
+  // The syllabus alone (acca/<paper>/data/outcomes.js, already on the page): the same shape as the bank with no
+  // questions in it; a part counts as having content when the syllabus lists its file. Enough for a paper's page
+  // (acca/shared/panel.js), which then needs none of the part files
+  function syllabus(paper) {
+    const pp = paper || PAPER, P = window[`ACCA_${pp.toUpperCase()}`];
+    if (!P || !Array.isArray(P.areas)) return null;
+    return make(P, Object.fromEntries((P.meta.content || []).map(id => [id, {}])), pp);
+  }
   // Areas whose parts all have content count for a mock; the weight of an area is its number of outcomes
   function mockWeight(b) {
     const w = {};
@@ -196,5 +204,5 @@
   // own calibration shown on the paper's page
   const conf = () => { const v = get(CONF); return Array.isArray(v) && v.length === 4 && v.every(n => Number.isFinite(n)) ? v : [0, 0, 0, 0]; };
   function addConf(sure, ok) { const c = conf(); c[(sure ? 0 : 2) + (ok ? 0 : 1)]++; put(CONF, c); }
-  window.Acca = { today, missed, miss, unmiss, dropMissed, conf, addConf, crMarksOf, examMarksOf, secName, passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
+  window.Acca = { today, missed, miss, unmiss, dropMissed, conf, addConf, crMarksOf, examMarksOf, secName, passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, syllabus, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
 })();

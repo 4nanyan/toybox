@@ -39,18 +39,21 @@ async function answer(page, bad, how) {
 (async () => {
   const { browser, page, errors, external, context } = await open({ overrides });
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/`);
-  await page.waitForSelector('.acca-panel');
-  ok((await page.locator('.step.live, .step.done').count()) === parts.length, `${U} page lists ${parts.length} parts with content`);
-  // The paper at a glance: a cell for each part in the banner, a chip for each area above the list, the exam date
-  // as one closed row, the next part named without its kind
-  await page.waitForSelector('.ap-jump');
-  const glance = await page.evaluate(() => ({ cells: document.querySelectorAll('.ap-map i').length, rows: document.querySelectorAll('ol.steps > li.step').length, chips: document.querySelectorAll('.ap-jump .jump-chip').length, heads: document.querySelectorAll('.ap-area').length,
-    plan: !!document.querySelector('details.ap-plan-new:not([open])'), next: document.querySelector('.next-part-name').textContent, desc: document.querySelector('.step .step-desc').textContent,
+  await page.waitForSelector('.ap-areas');
+  ok((await page.locator('.ap-part.live, .ap-part.done').count()) === parts.length, `${U} page lists ${parts.length} parts with content`);
+  // The paper as a dashboard: three figures, a cell for each part in the strip, the next part named by its code, four
+  // ways to practise, the exam date as one closed row, an area that folds for each syllabus area with only the next
+  // part's area open
+  const glance = await page.evaluate(() => ({ cells: document.querySelectorAll('.ap-map i').length, rows: document.querySelectorAll('ol.ap-parts > li.ap-part').length, areas: document.querySelectorAll('details.ap-area').length,
+    open: document.querySelectorAll('details.ap-area[open]').length, nextIn: !!document.querySelector('details.ap-area[open] .ap-part.next'), stats: document.querySelectorAll('.ap-stat').length, quick: document.querySelectorAll('.ap-quick .ap-q').length,
+    plan: !!document.querySelector('details.ap-plan-new:not([open])'), next: document.querySelector('.next-part-name').textContent, head: document.querySelector('.ap-head h1').textContent,
     ovf: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
-  ok(glance.cells === glance.rows && glance.chips === glance.heads && glance.chips > 1 && glance.plan && /^[A-Z]\d+ · /.test(glance.next) && !glance.desc.includes('·') && glance.ovf === 0, `the paper's page shows the syllabus at a glance (${glance.cells} cells, ${glance.chips} areas)`);
-  await page.locator('.ap-jump .jump-chip').last().click(); await page.waitForTimeout(900);
-  ok(await page.evaluate(() => { const h = [...document.querySelectorAll('.ap-area')].pop().getBoundingClientRect(), c = [...document.querySelectorAll('.ap-jump .jump-chip')].pop(); return h.top >= 0 && h.top < window.innerHeight / 2 && c.getAttribute('aria-current') === 'true'; }), 'an area chip goes to its area and is marked');
-  await page.click('.ap-plan-new summary'); ok(await page.locator('#ap-plan-date').isVisible(), 'the exam date row opens to its form');
+  ok(glance.cells === glance.rows && glance.areas > 1 && glance.open === 1 && glance.nextIn && glance.stats === 3 && glance.quick === 4 && glance.plan && /^[A-Z]\d+ · /.test(glance.next) && glance.head.length > 3 && glance.ovf === 0,
+    `the paper's page is a dashboard (${glance.cells} cells for ${glance.rows} parts, ${glance.areas} areas with ${glance.open} open, next "${glance.next}")`);
+  await page.locator('details.ap-area:not([open]) > summary').last().click();
+  ok(await page.locator('details.ap-area').last().locator('.ap-part').first().isVisible(), 'a closed area opens on a tap');
+  await page.click('.ap-stat[data-open]'); await page.waitForTimeout(200);
+  ok(await page.locator('#ap-plan-date').isVisible(), 'the exam date figure opens the date row to its form');
   await page.screenshot({ path: SHOTS + '/level.png', fullPage: true });
 
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?set=${PART}`);
@@ -125,8 +128,8 @@ async function answer(page, bad, how) {
   await page.waitForSelector('.empty');
   ok(/wait/.test(await page.textContent('.empty h2')), 'mistakes wait for the next day');
   const firstId = await page.evaluate(paper => { const k = `acca-${paper}-missed-v1`, m = JSON.parse(localStorage.getItem(k)); Object.keys(m).forEach(id => { m[id][0] = '2000-01-01'; }); localStorage.setItem(k, JSON.stringify(m)); return Object.keys(m).find(id => m[id][1] === 2); }, PAPER);
-  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/`); await page.waitForSelector('.ap-fix');
-  ok(/due today/.test(await page.textContent('.ap-fix')), 'the paper\'s page shows the mistakes to fix');
+  await page.goto(ORIGIN + `/toybox/acca/${PAPER}/`); await page.waitForSelector('.ap-quick');
+  ok(/due today/.test(await page.textContent('.ap-quick .ap-q[href*="missed"]')), 'the paper\'s page shows the mistakes to fix');
   await page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?mode=missed`);
   await page.waitForSelector('.aq-ask');
   const got = await answer(page, false); await page.waitForSelector('#sheet.up');
@@ -149,7 +152,11 @@ async function answer(page, bad, how) {
   await page.reload(); await page.waitForSelector('.mock-nav');
   ok((await page.locator('.mock-nav button.done').count()) === n, 'a reload resumes the paper with its answers');
   page.on('dialog', d => d.accept());
-  await page.click('#end');
+  // Before the paper goes in: the page's own dialog with every question as a square; Keep working goes back, Submit sends
+  await page.click('#end'); await page.waitForSelector('#mk-dialog[open]');
+  ok((await page.locator('#mk-dialog .mk-d-grid button.done').count()) === n && !(await page.locator('#mk-dialog .mk-d-warn').count()), 'the submit dialog shows every question answered');
+  await page.click('#end-no'); ok(!(await page.locator('#mk-dialog').count()) && await page.locator('.mock-nav').count() === 1, 'Keep working closes the dialog');
+  await page.click('#end'); await page.click('#end-yes');
   await page.waitForSelector('.res-num');
   const sc = (await page.textContent('.res-num')).trim(); ok(sc === '100%', 'the keys score 100% (' + sc + ') ' + (await page.textContent('.res-bars')).replace(/\s+/g,' '));
   await page.screenshot({ path: SHOTS + '/result.png', fullPage: true });

@@ -131,9 +131,11 @@ writes to a scratch file in the same format under a temporary key, and the two a
 2. `node acca/tools/check_paper.js` (0 errors, 0 warnings for every paper), then
    `node acca/tools/check_paper.js --paper <paper> --lock` (the new ids into the lock file),
    `node acca/tools/test_score.js`.
-3. Versions (CLAUDE.md): one new `?v=` for every acca/shared file in every acca page, and `DATA_V` in
-   acca/shared/acca.js (data files); a new `?v=` for shared/toybox.js in every page that loads it, including the
-   line in review/index.html that loads it from code; `node shared/tools/bump_build.js`. If new text has new
+3. Versions (CLAUDE.md): `node acca/tools/bump_data.js` when a data file changed (it raises `DATA_V` in
+   acca/shared/acca.js and the `?v=` of data/outcomes.js on each paper's page, which loads the syllabus itself);
+   `node shared/tools/bump.js --same acca/shared/*.css acca/shared/*.js` for one new `?v=` on every acca/shared
+   file; `node shared/tools/bump.js shared/toybox.js` when it changed (the tool also finds the line in
+   review/index.html that loads it from code); `node shared/tools/bump_build.js`. If new text has new
    characters (symbols in formulae), run shared/tools/build_fonts.py with `--check` (see its header).
 4. Tests (Playwright is installed in cloud sessions; each prints ok/FAIL lines and exits non-zero on failure):
    - `node acca/tools/tests/smoke.js <paper>`: learning, review, mixed practice, the mock with the keys

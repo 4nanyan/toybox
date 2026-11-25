@@ -15,6 +15,8 @@
   --surface-rgb: 255, 255, 255;
   --surface-2: #e9edf3;
   --stone: #eef1f5;
+  /* The empty part of a meter, a ring or a row of cells (a little stronger than --surface-2, so it shows on a surface) */
+  --track: #dbe1ea;
   /* Ink: body, secondary, faint (all at least 4.5:1 on --surface) */
   --text: #0f1b2d;
   --text-2: #536072;
@@ -77,6 +79,7 @@
   --surface-rgb: 19, 27, 43;
   --surface-2: #1c273b;
   --stone: #172133;
+  --track: #2b3954;
   --text: #e9eef6;
   --text-2: #9ba8bb;
   --text-3: #7f8ca6;

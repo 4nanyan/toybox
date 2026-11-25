@@ -77,8 +77,26 @@ Steps:
    script studios and the credits and privacy pages on the shared tokens, and the tab bar docked to the bottom edge
    (the arcade keeps its floating capsule: its lobby's picture is unchanged). The dark values are in place but shown
    only with a stored `toybox-theme=dark`. `shared/tools/tests/contrast.js` checks 92 pairs in both themes.
-3. **ACCA (next):** the paper's page as a dashboard (drawn from outcomes.js alone, so it appears with the page), the
-   question screen, the lesson cards, the mock exam.
+3. **ACCA (live 2026-11-25).**
+   - *A paper's page is a dashboard* (acca/shared/panel.js, panel.css): the paper's level and name; three figures
+     (outcomes learnt, days to the exam, the last mock); the syllabus as a strip of cells; the next part with its
+     progress, today's share of the plan and one button; four ways to practise with what waits in each (Review,
+     Mistakes, Mixed practice, Mock exam); the exam date as one row that opens; the syllabus as areas that fold, only
+     the next part's area open; readiness (the five checks, the mock results as bars over the pass mark, how far
+     "Sure" can be trusted). It is drawn from data/outcomes.js alone, which the page now loads itself
+     (`Acca.syllabus()`), so it comes with the first paint instead of after about 2 MB of part files; those are
+     fetched a moment later, only if the service worker has not kept them, so the study pages still open without the
+     network. `node acca/tools/bump_data.js` raises the data version in both places; check_paper.js compares them.
+   - *The question screen* (acca.css): the bar as a surface with a hairline; the case beside a rule, the question in
+     bold; a round key for one answer and a square one for several; chosen, right and wrong marked by a tick or a
+     cross as well as colour (WCAG 1.4.1); I don't know, Not sure and Sure as three buttons of one height; the answer
+     sheet white with the verdict as a tinted band; tables in a hairline frame with banded rows.
+   - *A part's page, the lesson and the reward* in the same flat surfaces (no gradient heroes, no coloured glow).
+   - *The mock exam* (mock.js): before the paper goes in, the page's own dialog shows every question as a numbered
+     square (answered, not answered, flagged; a tap goes back to one) in place of the browser's confirm box; on a
+     screen 1024 px wide or more a case and its questions sit side by side, the case staying in view, as in the
+     exam itself.
+   Tests updated with it (smoke, ovf, mock); all nine papers pass.
 4. **Browsing pages:** Today with the next thing to do on top; Learn, Me, Review, the course and level pages.
 5. **Language apps and the rest:** the shared part of the study pages' own style blocks into one stylesheet; the
    studios; the level test.

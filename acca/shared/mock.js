@@ -119,15 +119,18 @@
     shown = i;
     run.cur = i; save();
     const it = paper.items[i], n = paper.items.length;
+    // (a case and its questions sit side by side on a wide screen, as in the exam: the page takes the room)
+    page.classList.toggle('wide', it.section !== 'A');
     sub.textContent = `Question ${i + 1} of ${n} · Section ${A.secName(b.P.meta.exam, it.section)}`;
     const nav = paper.items.map((_, k) => `<button type="button" data-k="${k}" class="${k === i ? 'cur' : ''} ${isDone(k) ? 'done' : ''} ${run.flags.includes(k) ? 'flag' : ''}" aria-label="Question ${k + 1}${isDone(k) ? ', answered' : ''}${run.flags.includes(k) ? ', flagged' : ''}">${k + 1}</button>`).join('');
     const marks = it.section === 'A' ? it.q.marks : it.m.items.reduce((s, q) => s + q.marks, 0);
     const mk = m => `${m} mark${m > 1 ? 's' : ''}`, flagged = run.flags.includes(i);
     const ask = (q, k) => `${E.stemHtml(q)}<p class="aq-task">${esc(E.task(q))}</p><div id="a${k}"></div>`;
     page.innerHTML = `<nav class="mock-nav" aria-label="Questions">${nav}</nav>
-      <section class="mock-q"><div class="aq-top"><span class="chip ref">Section ${A.secName(b.P.meta.exam, it.section)}</span><span class="chip">${mk(marks)}</span><span class="aq-of">${i + 1} / ${n}</span></div>
+      <section class="mock-q${it.section === 'A' ? '' : ' split'}"><div class="aq-top"><span class="chip ref">Section ${A.secName(b.P.meta.exam, it.section)}</span><span class="chip">${mk(marks)}</span><span class="aq-of">${i + 1} / ${n}</span></div>
       ${it.section === 'A' ? ask(it.q, 0)
-        : `<div class="aq-stem"><p class="aq-case">${esc(it.m.scenario)}</p>${E.figHtml(it.m)}</div>${it.m.items.map((q, k) => `<div class="mtq-part"><div class="aq-top"><span class="chip">Part ${k + 1} of ${it.m.items.length}</span><span class="chip">${mk(q.marks)}</span></div>${ask(q, k)}</div>`).join('')}`}
+        : `<div class="mock-case"><div class="aq-stem"><p class="aq-case">${esc(it.m.scenario)}</p>${E.figHtml(it.m)}</div></div>
+          <div class="mock-parts">${it.m.items.map((q, k) => `<div class="mtq-part"><div class="aq-top"><span class="chip">Part ${k + 1} of ${it.m.items.length}</span><span class="chip">${mk(q.marks)}</span></div>${ask(q, k)}</div>`).join('')}</div>`}
       </section>
       ${i < n - 1 ? '<div class="mock-end"><button type="button" class="btn-text" id="end">Submit the paper</button></div>' : ''}
       <div class="mock-foot"><button type="button" class="btn-soft" id="prev" ${i ? '' : 'disabled'}>Previous</button>
@@ -150,17 +153,37 @@
     document.getElementById('prev').onclick = () => show(i - 1);
     const nx = document.getElementById('nextq'); if (nx) nx.onclick = () => show(i + 1);
     document.getElementById('flag').onclick = () => { A.sound.ui(); run.flags = run.flags.includes(i) ? run.flags.filter(k => k !== i) : run.flags.concat(i); save(); show(i); };
-    document.getElementById('end').onclick = () => {
-      const open = paper.items.filter((_, k) => !isDone(k)).length;
-      if (open && !confirm(`${open} question${open > 1 ? 's are' : ' is'} not answered. Submit anyway?`)) return;
-      submit(false);
-    };
+    document.getElementById('end').onclick = confirmEnd;
     window.scrollTo(0, 0);
+  }
+  // Before the paper goes in: every question as a numbered square (answered, not answered, flagged), a tap on one
+  // goes back to it; then Keep working or Submit. A dialog of the page's own, where the browser has one
+  function closeEnd() { const d = document.getElementById('mk-dialog'); if (d) { if (d.open && d.close) d.close(); d.remove(); } }
+  function confirmEnd() {
+    const n = paper.items.length, open = paper.items.filter((_, k) => !isDone(k)).length, flags = run.flags.length;
+    const d = document.createElement('dialog');
+    if (!d.showModal) { if (!open || confirm(`${open} question${open > 1 ? 's are' : ' is'} not answered. Submit anyway?`)) submit(false); return; }
+    closeEnd();
+    d.id = 'mk-dialog'; d.className = 'mk-dialog'; d.setAttribute('aria-labelledby', 'mk-d-title');
+    d.innerHTML = `<h2 id="mk-d-title">Submit the paper?</h2>
+      <p class="mk-d-line">${n - open} of ${n} answered${flags ? ` · ${flags} flagged` : ''}</p>
+      <div class="mk-d-grid" role="group" aria-label="Questions">${paper.items.map((_, k) => `<button type="button" data-k="${k}" class="${isDone(k) ? 'done' : ''}${run.flags.includes(k) ? ' flag' : ''}" aria-label="Question ${k + 1}${isDone(k) ? ', answered' : ', not answered'}${run.flags.includes(k) ? ', flagged' : ''}">${k + 1}</button>`).join('')}</div>
+      <p class="mk-d-key" aria-hidden="true"><span><i class="done"></i>Answered</span><span><i></i>Not answered</span><span><i class="flag"></i>Flagged</span></p>
+      ${open ? `<p class="mk-d-warn">${open} question${open > 1 ? 's are' : ' is'} not answered. Tap a number to go back to it.</p>` : ''}
+      <div class="btn-row"><button type="button" class="btn-soft" id="end-no">Keep working</button><button type="button" class="btn-solid" id="end-yes">Submit</button></div>`;
+    document.body.appendChild(d);
+    d.querySelector('.mk-d-grid').onclick = e => { const x = e.target.closest('[data-k]'); if (x) { closeEnd(); show(Number(x.dataset.k)); } };
+    d.querySelector('#end-no').onclick = closeEnd;
+    d.querySelector('#end-yes').onclick = () => { closeEnd(); submit(false); };
+    d.addEventListener('cancel', e => { e.preventDefault(); closeEnd(); });
+    // (a tap on the dimmed page around the dialog closes it)
+    d.addEventListener('click', e => { if (e.target === d) closeEnd(); });
+    d.showModal();
   }
 
   function submit(timeUp) {
     if (!run) return;
-    blurNow();
+    blurNow(); closeEnd(); page.classList.remove('wide');
     clearInterval(tick); timeEl.hidden = true;
     const X = b.P.meta.exam, res = E.scoreMock(paper, run.resps, X.passMark);
     const rec = { date: new Date().toISOString().slice(0, 10), full: !!run.full, ...(run.kind ? { kind: run.kind } : {}), pct: res.pct, got: res.got, max: res.max, area: res.area, section: res.section, timeUp: !!timeUp };
