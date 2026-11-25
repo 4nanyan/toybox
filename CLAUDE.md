@@ -123,8 +123,9 @@ This repository is public. Never put personal or sensitive information in it:
   `dark`). `node shared/tools/tests/contrast.js` must pass after any change of colour (WCAG 2.2 AA),
   `node shared/tools/tests/theme.js` after a change to the theme script or Me, and `node shared/tools/tests/ui.js`
   after a change of layout (every kind of page, every UI language, both themes: nothing off the side). The arcade keeps its own
-  look and its floating tab bar; the shell files it shares (shared/app.css, app.js, review.js) give their colours as
-  `var(--name, old value)` so the arcade, which does not load ui.css, is unchanged. Plan and state: ROADMAP.md
+  look; the tab bar is one docked bar on every page (owner, 2026-11-25), dark in the arcade. The shell files the
+  arcade shares (shared/app.css, app.js, review.js) give their colours as `var(--name, fallback)` because the arcade
+  does not load ui.css. Plan and state: ROADMAP.md
   "Interface upgrade".
 - GitHub Pages caches files for about 10 minutes, so pages load shared/*.css, shared/*.js and
   each app's i18n.js with a `?v=YYYY-MM-DD.N` query. Whenever one of those files changes, bump
