@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Credits · Toybox</title>
   <meta name="description" content="Copyright and third-party credits for Toybox.">
-  <meta name="theme-color" content="#f7f4ee">
+  <meta name="theme-color" content="#f3f5f8">
   <meta name="color-scheme" content="only light">
   <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
   <link rel="manifest" href="/toybox/manifest.webmanifest">
   <meta name="mobile-web-app-capable" content="yes">
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
   <script>try{if(localStorage.getItem('toybox-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
-  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-25.1">
+  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-25.2">
   <!-- /head:shared -->
   <style>
-    :root { --bg: #f7f4ee; --surface: #fffdf8; --text: #1c1a17; --text-2: #5d574f; --line: #e6e0d6; }
+    /* (colours: shared/ui.css) */
     * { box-sizing: border-box; }
     body { margin: 0; padding-top: env(safe-area-inset-top); background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
     main { max-width: 680px; margin: 0 auto; padding: 24px 16px 56px; }
@@ -25,7 +25,7 @@
     h2 { font-size: 17px; margin: 28px 0 8px; }
     p, li { color: var(--text-2); }
     ul { padding-left: 20px; }
-    pre { white-space: pre-wrap; font-size: 12.5px; line-height: 1.5; padding: 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); color: var(--text-2); }
+    pre { white-space: pre-wrap; font-size: 12.5px; line-height: 1.5; padding: 14px; border-radius: var(--r-ctl); background: var(--surface); border: 1px solid var(--line); color: var(--text-2); }
       html { touch-action: manipulation; }
   </style>
 </head>

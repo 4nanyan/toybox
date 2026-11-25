@@ -52,6 +52,41 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses, steps and part sizes live in `shared/toybox.js`; part names in `shared/part-names.js` and the goals' can lines in `shared/part-goals.js` (generated; only the level pages load them); the web fonts in `shared/fonts/` with `shared/fonts.css` (see Fonts) |
 | `arcade/` | Arcade | A club rhythm game for every live track: each stage a composed track, each word a gate that lands on the beat; four difficulties, the 1-minute mix, tonight's set; level |
 
+## Interface upgrade (started 2026-11-25, UTC): one design system, the "Slate" look
+
+The pages so far were a prototype (owner, 2026-11-25). The whole interface but the arcade is being rebuilt as one
+design system, ACCA first in care, then the browsing pages. The owner chose the direction from two mock-ups of three
+screens (Today, an ACCA paper's page, an ACCA question): **B "Slate"**, a cool neutral ground, white surfaces with a
+hairline edge, navy ink, small corners, numbers up front; over A "Paper" (the warm look, evolved). A dark theme comes
+with it (follows the device, with Light / Dark / Auto on Me).
+
+Standards used: WCAG 2.2 AA for contrast (text 4.5:1, shapes 3:1), 44 pt touch targets (Apple HIG). The 4 px spacing
+step is only a convention. The course colours' mixes are measured, not picked: the weakest mix that keeps all seven
+colours at 4.5:1 (white on a fill 96% colour, text on the light ground 90%, text on the dark surfaces 68%).
+
+Steps:
+
+1. **Tokens in one file (live 2026-11-25).** `shared/ui.css` names every colour, corner, shadow and font; every page
+   but the arcade links it first. `shared/tools/set_head.js` writes that link and the theme script into each page's
+   head (89 pages; run again after adding a page), `shared/tools/bump.js` raises a file's `?v=` wherever it is
+   loaded. Checked by pictures of 59 pages and states taken before and after: identical pixel for pixel (two studio
+   pictures differ in a part that also differs between two runs of the old site).
+2. **The Slate skin (live 2026-11-25).** The token values, the course colour by role (`--c-fill`, `--c-bar`,
+   `--c-ink`, `--c-soft`), corners by token (card 14, control 10, small 8, chip 6), the old theme's literal colours
+   turned into tokens in the stylesheets, the four pages with their own style blocks and the shell's scripts, the two
+   script studios and the credits and privacy pages on the shared tokens, and the tab bar docked to the bottom edge
+   (the arcade keeps its floating capsule: its lobby's picture is unchanged). The dark values are in place but shown
+   only with a stored `toybox-theme=dark`. `shared/tools/tests/contrast.js` checks 92 pairs in both themes.
+3. **ACCA (next):** the paper's page as a dashboard (drawn from outcomes.js alone, so it appears with the page), the
+   question screen, the lesson cards, the mock exam.
+4. **Browsing pages:** Today with the next thing to do on top; Learn, Me, Review, the course and level pages.
+5. **Language apps and the rest:** the shared part of the study pages' own style blocks into one stylesheet; the
+   studios; the level test.
+6. **Dark theme on:** the choice on Me, Auto by default, the browser bar's colour per theme.
+
+Kept throughout: storage keys, ids and URLs (one new key, `toybox-theme`); the arcade's files; the selectors the tests
+and scripts use. Not checked here: a real iPhone in Safari and the installed app's status bar.
+
 ## App shell (2026-11-13): tab bar, Today, Learn, Me
 
 The site feels like an app on a phone (the owner likes Douyin's interface: immersive, minimal chrome, big tap

@@ -11,7 +11,7 @@ const ROOT = path.join(__dirname, '..', '..'), CHECK = process.argv.includes('--
 // The theme: 'dark' or 'light' when chosen on Me (key toybox-theme, this browser only). Until the dark theme is
 // switched on for everyone, only a stored 'dark' darkens a page.
 const THEME_SCRIPT = "try{if(localStorage.getItem('toybox-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}";
-const THEME_COLOR = '#f7f4ee';        // the browser's bar over a light page (--bg in shared/ui.css)
+const THEME_COLOR = '#f3f5f8';        // the browser's bar over a light page (--bg in shared/ui.css)
 const COLOR_SCHEME = 'only light';
 const START = '<!-- head:shared (shared/tools/set_head.js writes this block) -->', END = '<!-- /head:shared -->';
 
