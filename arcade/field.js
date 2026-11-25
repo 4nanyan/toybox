@@ -113,43 +113,49 @@
 
   // A note: a tube of its deck's colour with a white-hot core. Grey: what is left of a missed one
   const GLOW = 14;
-  function tube(list, w, h, col, grey, solid) {
-    return spr(list, w + 2 * GLOW, h + 2 * GLOW, x => {
-      const l = GLOW, t = GLOW, r = h / 2, rim = Math.max(3.5, h * 0.23);
-      if (!grey) glowOn(x, col, 12);
-      x.fillStyle = col; rr(x, l, t, w, h, r); x.fill();
-      if (!grey) x.fill();
-      glowOff(x);
-      if (solid) return;
-      x.fillStyle = grey ? 'rgba(255, 255, 255, 0.28)' : '#ffffff';
-      rr(x, l + rim, t + rim, w - 2 * rim, h - 2 * rim, r - rim); x.fill();
-    });
+  // The tube itself, at (l, t): tube() and flickTube() both paint it, so a flick's bar is a tap's bar to the pixel
+  function pill(x, l, t, w, h, col, grey, solid) {
+    const r = h / 2, rim = Math.max(3.5, h * 0.23);
+    if (!grey) glowOn(x, col, 12);
+    x.fillStyle = col; rr(x, l, t, w, h, r); x.fill();
+    if (!grey) x.fill();
+    glowOff(x);
+    if (solid) return;
+    x.fillStyle = grey ? 'rgba(255, 255, 255, 0.28)' : '#ffffff';
+    rr(x, l + rim, t + rim, w - 2 * rim, h - 2 * rim, r - rim); x.fill();
   }
-  // A FLICK (press the lane, slide the thumb up): one neon tube bent upward in its middle, so the note itself points
-  // the way, with a beam of the deck's light above the peak. One shape in the notes' own material, not a tap with
-  // a sign over it (owner, 2026-11-25: the two gold chevrons over a tap looked added on). The sprite is as tall
-  // below the tube as above it, so its centre is still the note's place
-  const FLICK_UP = 3.1, FLICK_PEAK = 1.25;   // the beam's and the peak's height above the tube, in tube heights
+  function tube(list, w, h, col, grey, solid) {
+    return spr(list, w + 2 * GLOW, h + 2 * GLOW, x => pill(x, GLOW, GLOW, w, h, col, grey, solid));
+  }
+  // A FLICK (press the lane, slide the thumb up): a tap's own bar with an arrow of the same neon tube standing
+  // clear above it, and a faint beam of the deck's light over the arrow. The bar is what tells the moment, as on
+  // every other note: it lies on the line exactly when a tap would. (Owner, 2026-11-25, of the version before, one
+  // tube bent upward: pretty, but hard to tell when to hit. Measured on the page: no row of it was white across
+  // 80 % of the note's width, where a tap's bar is for 9 px, and its ink sat 12 px above its place: set on the
+  // line by its middle it is pressed 23 to 34 ms late, by its tip 45 to 68 ms.) The sprite is as tall below the
+  // bar as above it, so its centre is still the note's place
+  const FLICK_UP = 2.1, FLICK_GAP = 0.3;   // the beam's height and the arrow's foot above the bar, in bar heights
+  const flickArm = (w, h) => Math.min(w * 0.24, h * 0.9);   // half the arrow's width
   function flickTube(list, w, h, col, grey) {
     const up = Math.round(h * FLICK_UP);
     return spr(list, w + 2 * GLOW, h + 2 * GLOW + 2 * up, x => {
-      const l = GLOW, t = GLOW + up, mid = t + h / 2, rim = Math.max(3.5, h * 0.23), cx = l + w / 2;
-      const a = Math.min(w * 0.2, h * 0.75), tip = mid - h * FLICK_PEAK;
-      const bent = () => { x.beginPath(); x.moveTo(l + h / 2, mid); x.lineTo(cx - a * 1.25, mid); x.lineTo(cx, tip); x.lineTo(cx + a * 1.25, mid); x.lineTo(l + w - h / 2, mid); };
+      const l = GLOW, t = GLOW + up, cx = l + w / 2, a = flickArm(w, h), foot = t - h * FLICK_GAP, tip = foot - a * 0.9;
+      const arrow = () => { x.beginPath(); x.moveTo(cx - a, foot); x.lineTo(cx, tip); x.lineTo(cx + a, foot); };
       x.lineCap = 'round'; x.lineJoin = 'round';
       if (!grey) {
         // the beam: the way the thumb goes
         const gr = x.createLinearGradient(0, t, 0, t - up);
         gr.addColorStop(0, col); gr.addColorStop(1, rgba(col, 0));
-        x.globalAlpha = 0.34; x.fillStyle = gr;
-        x.beginPath(); x.moveTo(cx - a, mid); x.lineTo(cx + a, mid); x.lineTo(cx + a * 0.3, t - up); x.lineTo(cx - a * 0.3, t - up); x.closePath(); x.fill();
+        x.globalAlpha = 0.26; x.fillStyle = gr;
+        x.beginPath(); x.moveTo(cx - a * 0.9, t); x.lineTo(cx + a * 0.9, t); x.lineTo(cx + a * 0.3, t - up); x.lineTo(cx - a * 0.3, t - up); x.closePath(); x.fill();
         x.globalAlpha = 1;
-        glowOn(x, col, 12);
+        glowOn(x, col, 10);
       }
-      x.strokeStyle = col; x.lineWidth = h; bent(); x.stroke();
+      x.strokeStyle = col; x.lineWidth = h * 0.54; arrow(); x.stroke();
       if (!grey) x.stroke();
       glowOff(x);
-      x.strokeStyle = grey ? rgba('#ffffff', 0.28) : '#ffffff'; x.lineWidth = h - 2 * rim; bent(); x.stroke();
+      x.strokeStyle = grey ? 'rgba(255, 255, 255, 0.28)' : '#ffffff'; x.lineWidth = h * 0.22; arrow(); x.stroke();
+      pill(x, l, t, w, h, col, grey);
     });
   }
   // The echo of a flick's arrow: a small chevron that rises off the tip and fades, twice a beat (frame() moves it)
@@ -1034,7 +1040,7 @@
         if (flick && !state && !calm) {
           const ph = (beat * 2) % 1, f = ph < 0 ? ph + 1 : ph;
           x.globalAlpha = fade(u) * (1 - f) * 0.9;
-          blit(S.flickEcho[n.deck], px(X, s), py(s) - g.nh * (FLICK_PEAK + 0.55 + 1.2 * f) * s, s, s);
+          blit(S.flickEcho[n.deck], px(X, s), py(s) - (g.nh * (0.5 + FLICK_GAP + 0.45 + 1.1 * f) + flickArm(g.nw, g.nh) * 0.9) * s, s, s);
         }
       } else if (state === 1 && !long) {
         // Hit: it bursts where it was hit (above the line when early, on it when on time)

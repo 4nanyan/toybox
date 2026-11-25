@@ -65,7 +65,7 @@ This repository is public. Never put personal or sensitive information in it:
   `node arcade/tools/check_charts.js` when song.js or chart.js changes (every chart must keep the two-thumb rules:
   never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
   read after every word, a flick's lane free a beat either side and a beat before a word) and `node arcade/tools/bot.js` after a change to
-  the game, the charts or the input (a bot plays every difficulty on the real page; a perfect run is 1,000,000); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
+  the game, the charts, the input or a note's picture (a bot plays every difficulty on the real page; a perfect run is 1,000,000; on every note the bar tells the moment, so a flick must show a tap's bar in the same rows: what marks a note's kind stands above the bar, never in its place); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
   sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
 - ACCA exam prep (`acca/`, owner 2026-11-19; a course in the list since 2026-11-20): the one course that is not a
   language. It prepares for the ACCA exams, one paper at a time: Business and Technology (BT, complete) and

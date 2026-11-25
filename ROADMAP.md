@@ -1351,10 +1351,17 @@ notes, stop, word".
   across and back; there was one). A stage's tune is drawn from its own two accent shapes and two contours of
   the six, so its phrases belong together. A character a stage (`chart.js` `CHARACTERS`: even, long notes,
   flicks, doubles, plain taps) scales the chances of the note kinds. A long note for every eight beats of a slot.
-- *The flick* (`field.js` `flickTube`): one neon tube bent upward in its middle, in the notes' own material (the
-  deck's colour outside, white inside), a beam of light above the peak and a small echo that rises off it twice a
-  beat. Chosen from seven drawn candidates; the two gold chevrons over a tap are gone. The hint calls it an
-  arrow-shaped note.
+- *The flick* (`field.js` `flickTube`): a tap's own bar with an arrow of the same neon tube (the deck's colour
+  outside, white inside) standing clear above it, a faint beam over the arrow and a small echo that rises off it
+  twice a beat; the two thin gold chevrons are gone. The first redraw of the day was one tube bent upward in its
+  middle; the owner found it pretty but could not tell when to hit it. Measured on the page (the note drawn just
+  before the line, read row by row): a tap is white across 80 % of its width for 9 px around its place; the bent
+  tube nowhere (58 % at most, 5 px above its place), and its ink sat 12 px above its place. At the speed a note has
+  on the line (2.5 road lengths per travel: 443, 531 and 664 px/s on NORMAL, HARD and EXTREME on a 390 x 844
+  screen) a player who sets it on the line by its middle presses 23 to 34 ms late, by its tip 45 to 68 ms; EXTREME's
+  PERFECT is 60 ms. So the bar came back, painted by the function that paints a tap (`pill`), and the measure now
+  reads the same rows for a flick as for a tap. The rule this leaves: the bar tells the moment on every note;
+  whatever marks a note's kind stands above the bar and never replaces it.
 - Measured after (every stage): the stop around a word 3.5 to 2 beats on NORMAL, 2.5 to 1.5 on HARD, 2 to 1.5 on
   EXTREME; 70 to 78 % of the words have the run into them; the longest run of presses in a stage 6 to 16 beats on
   NORMAL, 20 to 28 on HARD, 30 to 52 on EXTREME; time spent in rests longer than a beat 55 to 39 %, 33 to 25 %,

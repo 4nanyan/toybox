@@ -7,6 +7,8 @@
 // Then the hand (packs.js: the four answers stay from word to word): every word of a stage dealt exactly once,
 // four different words on the pads, three of them unchanged from one card to the next, the place asked not to be
 // foreseen; and the sorting of a press where a note runs into a word (game.js, sortTap).
+// And the picture of a flick: drawn just before the line, it must show the same white bar as a tap in the same rows
+// (the bar is what tells the moment; a flick drawn without one was pressed late, 2026-11-25).
 // The four rounds run side by side, in real time (the game follows the audio clock): about 80 seconds.
 // Needs Playwright; no server (acca/tools/tests/site.js serves the repository to the browser).
 'use strict';
@@ -191,6 +193,40 @@ async function session() {
         ok(r.nearGate === 'answer' && r.afterGate === 'answer', `a press nearer to the word, or after its beat, is the answer (${r.nearGate}, ${r.afterGate})`);
         ok(r.otherLane === 'answer', `an early press in another lane is the answer (${r.otherLane})`);
       }
+    } finally { await s.browser.close(); }
+  }
+  // 6. The bar that tells the moment: a tap and a flick drawn just before the line, read row by row in the note's
+  // own width (white: the tube's core). Lengths in CSS px at the note's size on the line, from the note's place
+  {
+    const s = await open({ storage: { 'toybox-lang': 'en', 'arcade-coach-v1': { tap: 1, word: 1 } }, context: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: false } });
+    try {
+      await s.page.goto(ORIGIN + '/toybox/arcade/'); await s.page.waitForFunction(() => window.toyboxArcade && window.ARC && window.ARC.game, null, { timeout: 30000 });
+      await s.page.mouse.click(5, 5);
+      await s.page.evaluate(pack => { const ARC = window.ARC; let c, t; ARC.packs.COURSES.forEach(x => x.tracks.forEach(y => { if (y.id === pack) { c = x; t = y; } })); ARC.game.start({ c, t, diff: 'NORMAL', mode: 'mix' }); }, PACK);
+      await s.page.waitForFunction(() => { const st = window.toyboxArcade.state(); return st && st.on && st.live; }, null, { timeout: 30000 });
+      const bar = {};
+      for (const type of ['tap', 'flick']) {
+        bar[type] = await s.page.evaluate(type => {
+          const ARC = window.ARC, h = window.toyboxArcade.test(), R = h.session(), notes = R.chart.notes, U = 0.12;
+          h.manual(true);
+          const n = notes.find((x, k) => x.type === type && k > 4 && notes.every((m, j) => j === k || m.lane !== x.lane || Math.abs(m.beat - x.beat) > 1.5) && R.chart.gates.every(g => Math.abs(g.beat - x.beat) > 1.5));
+          if (!n) return null;
+          R.v.beat = n.beat - U * R.chart.travel; R.v.now = performance.now(); ARC.field.frame(R.v);
+          const c = document.getElementById('rd-fx'), k0 = c.width / c.clientWidth, P = ARC.field.project(n.lane + 0.5, U), A = ARC.field.project(n.lane, U), B = ARC.field.project(n.lane + 1, U);
+          const sc = P.s, k = k0 * sc, nw = (B.x - A.x) / sc - 10, x0 = Math.round((P.x - nw * sc / 2) * k0), x1 = Math.round((P.x + nw * sc / 2) * k0), y0 = Math.round((P.y - 70 * sc) * k0), y1 = Math.round((P.y + 30 * sc) * k0);
+          const d = c.getContext('2d').getImageData(x0, y0, x1 - x0, y1 - y0).data, W = x1 - x0, H = y1 - y0, rows = [];
+          for (let y = 0; y < H; y++) { let white = 0; for (let x = 0; x < W; x++) { const o = (y * W + x) * 4; if (d[o + 3] > 200 && d[o] > 215 && d[o + 1] > 215 && d[o + 2] > 215) white++; } rows.push(white / W); }
+          const band = rows.map((f, y) => (f >= 0.8 ? (y0 + y) / k - P.y / sc : null)).filter(v => v !== null);
+          return band.length ? [band[0], band[band.length - 1]] : [];
+        }, type);
+      }
+      const t = bar.tap, f = bar.flick, px = v => v.toFixed(1);
+      if (!t || !f) ok(false, 'no tap or no flick standing alone in the NORMAL mix to read');
+      else {
+        ok(t.length === 2 && Math.abs((t[0] + t[1]) / 2) <= 1, `a tap's bar lies on its place (white across 80% of the note from ${t.length ? px(t[0]) + ' to ' + px(t[1]) : 'nowhere'} px)`);
+        ok(f.length === 2 && t.length === 2 && Math.abs(f[0] - t[0]) <= 1 && Math.abs(f[1] - t[1]) <= 1, `a flick shows the same bar in the same rows (${f.length ? px(f[0]) + ' to ' + px(f[1]) : 'nowhere'} px)`);
+      }
+      ok(s.errors.length === 0, 'the bar: no errors ' + s.errors.slice(0, 2).join(' | '));
     } finally { await s.browser.close(); }
   }
   console.log(fails ? `${fails} FAILED` : 'all passed');
