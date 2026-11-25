@@ -4,6 +4,9 @@
 // by lane, doubles, flicks (the lane pressed, then the slide). A perfect run must end with no MISS and 1,000,000.
 // Then, on NORMAL: flicks that are only tapped must be misses and nothing else; and one flick is played with a real
 // pointer (pressed on its pad and moved up), to check the path a thumb takes.
+// Then the hand (packs.js: the four answers stay from word to word): every word of a stage dealt exactly once,
+// four different words on the pads, three of them unchanged from one card to the next, the place asked not to be
+// foreseen; and the sorting of a press where a note runs into a word (game.js, sortTap).
 // The four rounds run side by side, in real time (the game follows the audio clock): about 80 seconds.
 // Needs Playwright; no server (acca/tools/tests/site.js serves the repository to the browser).
 'use strict';
@@ -111,6 +114,85 @@ async function session() {
   ok(b.before === 0 && b.after === 1, `NORMAL, a flick by pointer: not hit after 20 px (state ${b.before}), hit once the pointer is 44 px up (state ${b.after})`);
   ok(b.st.counts.MISS === 0, `NORMAL, the rest of that run: ${b.st.counts.MISS} misses`);
   ok(a.errors.length + b.errors.length === 0, 'no errors in those runs ' + a.errors.concat(b.errors).slice(0, 2).join(' | '));
+  // 4. The hand: a stage of the pack dealt 60 times
+  {
+    const s = await session();
+    try {
+      const h = await s.page.evaluate(async pack => {
+        const ARC = window.ARC, P = ARC.packs;
+        let c = null, t = null;
+        P.COURSES.forEach(x => x.tracks.forEach(y => { if (y.id === pack) { c = x; t = y; } }));
+        const pk = await P.load(c, t), sg = pk.stages[0], out = { hand: false, runs: 0, total: sg.size, once: true, four: true, three: true, fresh: true, clash: false, lanes: [0, 0, 0, 0], oldest: 0, cards: 0, decoys: 0 };
+        for (let run = 0; run < 60; run++) {
+          const d = P.deck(pk, { mode: 'stage', stage: sg.n }), seen = new Set(), born = [0, 0, 0, 0];
+          out.hand = d.hand; out.runs++;
+          // (a pack whose answers cannot stay, kana or tones: its deck is the plain one)
+          if (!d.hand) { out.kind = t.kind; break; }
+          let prev = null, k = 0;
+          for (let card = d.next(); card; card = d.next(), k++) {
+            if (seen.has(card.idx) || card.opts[card.lane] !== card.right) out.once = false;
+            seen.add(card.idx);
+            if (new Set(card.opts).size !== 4 || card.opts.some(o => !o)) out.four = false;
+            if (prev) {
+              const same = card.opts.filter((o, i) => o === prev.opts[i]).length;
+              if (same !== 3 || card.opts[prev.lane] === prev.opts[prev.lane]) out.three = false;
+              if (card.fresh.length !== 1 || card.fresh[0] !== prev.lane) out.fresh = false;
+              born[prev.lane] = k;
+            }
+            // (how often the place asked is the one that has waited longest: by lot it is about one time in four)
+            if (k >= 4 && born[card.lane] === Math.min(...born) && born.filter(b => b === born[card.lane]).length === 1) out.oldest++;
+            if (k >= 4) out.cards++;
+            out.lanes[card.lane]++;
+            prev = card;
+          }
+          if (seen.size !== sg.size) out.once = false;
+        }
+        return out;
+      }, PACK);
+      const n = h.lanes.reduce((a, b) => a + b, 0), share = h.lanes.map(x => x / n);
+      if (!h.hand) ok(!['words', 'zh'].includes(h.kind), `${PACK} (${h.kind}): not a word pack, so no hand: four new answers with every card`);
+      else {
+      ok(h.hand, `${PACK}: a word pack deals a hand`);
+      ok(h.once, `the hand: every one of the stage's ${h.total} words asked exactly once, the word asked is on the pad named (${h.runs} runs)`);
+      ok(h.four && h.three && h.fresh, 'the hand: four different words on the pads, three stay from one card to the next, the place asked takes a new word');
+      ok(share.every(x => x > 0.2 && x < 0.3), `the hand: each lane is asked about a quarter of the time (${share.map(x => (100 * x).toFixed(1) + '%').join(' ')})`);
+      ok(h.oldest / h.cards < 0.4, `the hand: the word that has waited longest is asked ${(100 * h.oldest / h.cards).toFixed(0)}% of the time (by lot: a quarter; always: 100%)`);
+      }
+      ok(s.errors.length === 0, 'the hand: no errors ' + s.errors.slice(0, 2).join(' | '));
+    } finally { await s.browser.close(); }
+  }
+  // 5. A note half a beat before a word: a press between the two goes to the nearer one
+  {
+    const s = await session();
+    try {
+      const r = await s.page.evaluate(([pack]) => new Promise((resolve, reject) => {
+        const ARC = window.ARC, T = () => window.toyboxArcade.test();
+        let c = null, t = null;
+        ARC.packs.COURSES.forEach(x => x.tracks.forEach(y => { if (y.id === pack) { c = x; t = y; } }));
+        Promise.resolve(ARC.game.start({ c, t, diff: 'NORMAL', mode: 'mix' })).catch(reject);
+        const t0 = performance.now();
+        const tick = () => {
+          const st = window.toyboxArcade.state();
+          if (!st || !st.on || !st.live) { if (performance.now() - t0 > 30000) return reject(new Error('the round never started')); return requestAnimationFrame(tick); }
+          const h = T(), ch = h.chart(), card = h.card();
+          const g = ch.gates[0], lead = ch.notes.find(n => Math.abs(n.beat - (g.beat - 0.5)) < 1e-6);
+          if (!lead || !card) return resolve({ none: true });
+          const gt = h.timeOf(g.beat), nt = h.timeOf(lead.beat), other = (lead.lane + 2) % 4, win = ch.win[2] / 1000;
+          resolve({ half: gt - nt, win,
+            nearNote: h.sort(lead.lane, nt + 0.04).kind, nearGate: h.sort(lead.lane, gt - 0.04).kind, otherLane: h.sort(other, gt - win + 0.01).kind,
+            onNote: h.sort(lead.lane, nt).kind, afterGate: h.sort(lead.lane, gt + 0.03).kind, type: lead.type });
+        };
+        requestAnimationFrame(tick);
+      }), [PACK]);
+      if (r.none) ok(false, 'no note half a beat before the first word of the NORMAL mix');
+      else {
+        const note = r.type === 'flick' ? 'flick' : 'hit';
+        ok(r.onNote === note && r.nearNote === note, `a press on the note before a word, or just after it, is the note's (${r.onNote}, ${r.nearNote}; half a beat is ${Math.round(r.half * 1000)} ms, the window ${Math.round(r.win * 1000)} ms)`);
+        ok(r.nearGate === 'answer' && r.afterGate === 'answer', `a press nearer to the word, or after its beat, is the answer (${r.nearGate}, ${r.afterGate})`);
+        ok(r.otherLane === 'answer', `an early press in another lane is the answer (${r.otherLane})`);
+      }
+    } finally { await s.browser.close(); }
+  }
   console.log(fails ? `${fails} FAILED` : 'all passed');
   process.exit(fails ? 1 : 0);
 })();

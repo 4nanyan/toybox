@@ -77,13 +77,15 @@ for (const c of ARC.packs.COURSES) {
     const sizes = PACK_SIZES[t.file || t.id];
     if (!sizes || t.kind === 'mine' || t.kind === 'soon') continue;
     for (const diff of DIFFS) {
-      sizes.forEach((words, i) => one(`${t.id}/${i + 1}/${diff}`, { trackId: t.id, stage: i + 1, words, diff, bpmSlot: t.bpm }));
-      one(`${t.id}/mix/${diff}`, { trackId: t.id, stage: 0, words: ARC.song.mixWords(diff), diff, bpmSlot: t.bpm, mix: true, date: '2026-11-16' });
+      // (phrased: the packs whose answers stay on the pads, as game.js asks packs.js)
+      const phrased = ARC.packs.handKind(t.kind);
+      sizes.forEach((words, i) => one(`${t.id}/${i + 1}/${diff}`, { trackId: t.id, stage: i + 1, words, diff, bpmSlot: t.bpm, phrased }));
+      one(`${t.id}/mix/${diff}`, { trackId: t.id, stage: 0, words: ARC.song.mixWords(diff), diff, bpmSlot: t.bpm, mix: true, date: '2026-11-16', phrased });
     }
   }
 }
 // Odd sizes: every word count from 1 to 70 (a review-box run can be any size up to 50)
-for (let words = 1; words <= 70; words++) for (const diff of DIFFS) one(`size${words}/${diff}`, { trackId: 'mine-chinese', stage: 1, words, diff, bpmSlot: 110 });
+for (let words = 1; words <= 70; words++) for (const diff of DIFFS) for (const phrased of [false, true]) one(`size${words}/${diff}${phrased ? '/phrased' : ''}`, { trackId: 'mine-chinese', stage: 1, words, diff, bpmSlot: 110, phrased });
 
 const stat = a => { const s = a.slice().sort((x, y) => x - y); return { min: s[0], med: s[Math.floor(s.length / 2)], max: s[s.length - 1] }; };
 const mmss = s => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, '0')}`;

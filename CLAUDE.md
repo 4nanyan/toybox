@@ -58,9 +58,13 @@ This repository is public. Never put personal or sensitive information in it:
   hashes (`#<courseId>`, `#<trackId>`, `#<trackId>/<n>`) and track ids never change. Every stage is its own track: its groove, mode, key and sounds come from its place in its pack (`GROOVES`,
   `MODES` in song.js; kits in synth.js), so two stages next to each other never sound alike; the tempo stays the
   pack's. Run
+  A word must not stop the round (owner, 2026-11-25): in a word pack the four answers stay on the pads and only the
+  place asked takes a new word (the hand: `handDeck` in packs.js), above EASY the notes run into a word (the last
+  half a beat before it) and each section has its own rhythm of words (`RHYTHMS` in song.js), and a stage has its
+  own form, build figure and character (`FORMS`, `BUILDS`; `CHARACTERS` in chart.js); EASY keeps 8 beats a word.
   `node arcade/tools/check_charts.js` when song.js or chart.js changes (every chart must keep the two-thumb rules:
   never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
-  read around every word, a flick's lane free a beat either side) and `node arcade/tools/bot.js` after a change to
+  read after every word, a flick's lane free a beat either side and a beat before a word) and `node arcade/tools/bot.js` after a change to
   the game, the charts or the input (a bot plays every difficulty on the real page; a perfect run is 1,000,000); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
   sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
 - ACCA exam prep (`acca/`, owner 2026-11-19; a course in the list since 2026-11-20): the one course that is not a

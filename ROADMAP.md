@@ -1316,6 +1316,60 @@ of the notes above EASY were plain taps.
   hit at 20 px, hit at 44 px). Not tested: a real phone, the Home gesture, and how any of it sounds (nobody has
   listened; `tools/listen.html` renders a stage to a WAV).
 
+**The word inside the rhythm, a frame a track, the flick redrawn (2026-11-25, UTC; live).** Owner, after playing
+the above: the flick works but looks worse than the old one, made too roughly; the tracks sound different but their
+basic frame is the same, and so is what the hands do; and the question stops the flow each time, which is a big
+thing in a rhythm game, so a way to blend the two has to be found. Measured first (every stage, `flow.js` in the
+session's scratch folder; a "stop" is the time from the last press before a word to the first press after it): on
+NORMAL 3.5 beats of nothing around every word and the longest run of presses in a stage 6 beats; on HARD 2.5 and
+20; on EXTREME 2 and 30. Every stage had one form (verse 4, build 4, drop 16, break 4 ...), one word rhythm (a word
+every 8 beats, 6-6-4, or 4) and one build figure. The three complaints had one root: the fixed cycle of "a few
+notes, stop, word".
+- *The hand* (`packs.js`, `handDeck`; `game.js`; `round.css`). In a word pack the four answers no longer change all
+  at once with every word: they stay on the pads, one of the four is asked, and only its place takes a new word
+  (it comes in with a short move, the other three hold still; each word keeps its own type size). One meaning and
+  one new answer to read per word where there were five things. Every word of the run is still asked exactly once;
+  which of the four is asked is drawn by lot (a place that has waited eight words goes first), so neither the lane
+  nor the turn can be foreseen; two words that share a text or a meaning are never on the pads together; when the
+  run's words are used up, a free place takes a word of the pack the run does not ask. A wrongly tapped word stays
+  on its pad and is asked later. Not for kana and script packs (they ask both ways round), tones (a row brings its
+  own four) and the review box (mixed kinds): those keep four new answers a word. Way back: `HAND = false`.
+- *The notes run into the word* (`chart.js` `FIRST`, `LAST`; `song.js`; `game.js` `sortTap`). Above EASY the last
+  note may fall half a beat before a gate (was a whole beat) and the first one a beat after it (NORMAL: was a beat
+  and a half), and the tune itself leads into every word with two eighths, so the answer is the note the phrase
+  lands on. Where a note and a gate are that close their timing windows overlap: a press before the gate's beat
+  goes to the nearer of the two, from the beat on the word comes first. A flick keeps a beat before a word.
+- *A word rhythm a section* (`song.js` `RHYTHMS`, `layout`). Above EASY, in packs with a hand, the words no longer
+  come at one fixed distance. Over four bars NORMAL has five rhythms (8-8, 4-12, 12-4, 6-10, 10-6) and HARD six
+  (6-6-4, 4-4-8, 8-4-4, 4-8-4, 4-6-6, 6-4-6): the same number of words, but two close together and then a long
+  run of notes. A section draws its own (never the one before it; a DROP mostly those with a long run, a BUILD
+  those that end on close words). The shortest gap is four beats, the time EXTREME has always given for four new
+  answers. EXTREME keeps a word a bar; EASY keeps 8 beats (the owner's pace, 2026-11-14).
+- *A form a stage* (`FORMS`): five ways to lay a track out (the classic; short drops twice as often; a long
+  verse; straight into a drop; a long build), taken in the pack's own order so that two stages next to each
+  other are built differently. Five build figures (`BUILDS`: climb, fall, thumb to thumb, edges to the middle,
+  across and back; there was one). A stage's tune is drawn from its own two accent shapes and two contours of
+  the six, so its phrases belong together. A character a stage (`chart.js` `CHARACTERS`: even, long notes,
+  flicks, doubles, plain taps) scales the chances of the note kinds. A long note for every eight beats of a slot.
+- *The flick* (`field.js` `flickTube`): one neon tube bent upward in its middle, in the notes' own material (the
+  deck's colour outside, white inside), a beam of light above the peak and a small echo that rises off it twice a
+  beat. Chosen from seven drawn candidates; the two gold chevrons over a tap are gone. The hint calls it an
+  arrow-shaped note.
+- Measured after (every stage): the stop around a word 3.5 to 2 beats on NORMAL, 2.5 to 1.5 on HARD, 2 to 1.5 on
+  EXTREME; 70 to 78 % of the words have the run into them; the longest run of presses in a stage 6 to 16 beats on
+  NORMAL, 20 to 28 on HARD, 30 to 52 on EXTREME; time spent in rests longer than a beat 55 to 39 %, 33 to 25 %,
+  20 to 11 %; 39 distinct forms of all stages to 113. Presses per second were kept near where they were (the
+  density table was lowered with the larger room): 1.74 to 1.80, 2.33 to 2.44, 2.71 to 2.89.
+- *EASY is not changed* except for the hand: 8 beats a word, two beats to read, the answer zone, about 0.58
+  presses a second. It is where the words are marked, and its sparseness (about one note in four beats) is its
+  pace, not an effect of the gates. Whether EASY should carry more notes is the owner's call.
+- Tested: `check_charts.js` (1,980 charts with and without word rhythms, no violation); `bot.js` on a Chinese, a
+  Korean and a kana pack (every difficulty 1,000,000 with no miss; the hand dealt 60 times: every word once, three
+  answers staying, each lane a quarter of the time; a press between a note and a word sorted to the nearer); the
+  lobby in six languages; six stages rendered to sound (drop -19.3 to -18.0 dBFS, peaks at most 0.59). Not tested:
+  a real phone, a real player (whether one meaning can be read in four beats on NORMAL is argued above, not
+  played), and how it sounds.
+
 **Files** (all loaded by `arcade/index.html` with ONE `?v=`: bump every one together): `core.js` (the global
 `ARC`: language, texts, settings, one screen at a time), `packs.js` (packs, stages, cards, learn ids: the demo's
 content plumbing, carried over and checked equal against a dump of the demo for all 15,018 rows in six languages),
