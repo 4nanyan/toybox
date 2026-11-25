@@ -6,7 +6,7 @@
   <title>Review · Toybox</title>
   <meta name="description" content="Review what you have mastered in every Toybox course, spaced out over days and weeks.">
   <meta name="theme-color" content="#f3f5f8">
-  <meta name="color-scheme" content="only light">
+  <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Review · Toybox">
   <meta property="og:description" content="Review what you have mastered in every Toybox course, spaced out over days and weeks.">
@@ -23,10 +23,10 @@
        page from the start, so they never show before shared/toybox.js draws it -->
   <script>if (!/[?&]course=/.test(location.search)) document.head.appendChild(Object.assign(document.createElement('style'), { textContent: 'body > header.bar, body > #page { display: none; }' }));</script>
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
-  <script>try{if(localStorage.getItem('toybox-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+  <script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'#0b111d':'#f3f5f8')}a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();</script>
   <link rel="stylesheet" href="../shared/ui.css?v=2026-11-25.3">
   <!-- /head:shared -->
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-25.3">
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-25.4">
   <style>
     :root {
       --c: #0f8b6c;
@@ -42,13 +42,12 @@
       position: sticky; top: 0; z-index: 5;
       display: flex; align-items: center; gap: 10px;
       padding: 12px max(16px, env(safe-area-inset-right)) 12px max(16px, env(safe-area-inset-left));
-      background: rgba(var(--bg-rgb, 247, 244, 238), 0.92);
-      background: var(--bg);
+      background: var(--surface);
       border-bottom: 1px solid var(--line);
     }
     .icon-btn {
       flex: none; width: 38px; height: 38px; display: grid; place-items: center;
-      border-radius: 50%; background: var(--surface); box-shadow: var(--shadow-1); color: var(--text-2);
+      border-radius: var(--r-ctl); background: none; color: var(--text-2);
     }
     .icon-btn svg { width: 18px; height: 18px; }
     .bar-title { flex: 1; min-width: 0; }
@@ -75,8 +74,8 @@
     .link-btn { color: var(--bad); font-weight: 600; font-size: 14px; }
 
     .page { max-width: 720px; margin: 0 auto; padding: 14px 16px 64px; }
-    .tabs { display: flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--surface-2); margin-bottom: 14px; }
-    .tabs button { flex: 1; padding: 8px; border-radius: 999px; font-weight: 700; font-size: 14px; color: var(--text-2); }
+    .tabs { display: flex; gap: 4px; padding: 4px; border-radius: var(--r-ctl); background: var(--surface-2); margin-bottom: 14px; }
+    .tabs button { flex: 1; padding: 8px; border-radius: var(--r-sm); font-weight: 700; font-size: 14px; color: var(--text-2); }
     .tabs button[aria-selected="true"] { background: var(--surface); color: var(--text); box-shadow: var(--shadow-1); }
     .progress { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--text-2); margin-bottom: 14px; }
     .progress .meter { flex: 1; }
@@ -144,7 +143,7 @@
     .q-mean { font-size: 22px; font-weight: 700; }
     .q-sub { font-size: 15px; color: var(--text-2); }
     .q-py { font-size: 16px; color: var(--c-ink); font-weight: 600; }
-    .speak { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; background: var(--c-soft); color: var(--c-ink); font-weight: 700; font-size: 14px; }
+    .speak { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: var(--r-ctl); background: var(--c-soft); color: var(--c-ink); font-weight: 700; font-size: 14px; }
     .speak svg { width: 18px; height: 18px; }
     .speak.big { padding: 18px 26px; font-size: 16px; }
     .speak.big svg { width: 28px; height: 28px; }
@@ -192,7 +191,7 @@
     .feedback.bad { color: var(--bad); }
     .after { padding: 14px; border-radius: var(--r-ctl); background: var(--surface-2); font-size: 14px; display: grid; gap: 4px; }
     .after .zh { font-size: 18px; }
-    .next-btn { justify-self: center; padding: 12px 28px; border-radius: 999px; background: var(--c-fill); color: #fff; font-weight: 700; }
+    .next-btn { justify-self: center; padding: 12px 28px; border-radius: var(--r-ctl); background: var(--c-fill); color: #fff; font-weight: 700; }
     .hint { text-align: center; font-size: 12px; color: var(--text-3); }
     .hint kbd { font-family: inherit; padding: 1px 5px; border-radius: 5px; background: var(--surface-2); }
     @media (hover: none) { .hint { display: none; } }
@@ -201,8 +200,8 @@
     .done h2 { margin: 0; font-size: 22px; }
     .done p { margin: 0; color: var(--text-2); font-size: 14px; }
     .actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
-    .btn-solid { padding: 11px 20px; border-radius: 999px; background: var(--c-fill); color: #fff; font-weight: 700; }
-    .btn-soft { padding: 11px 20px; border-radius: 999px; background: var(--c-soft); color: var(--c-ink); font-weight: 700; }
+    .btn-solid { padding: 11px 20px; border-radius: var(--r-ctl); background: var(--c-fill); color: #fff; font-weight: 700; }
+    .btn-soft { padding: 11px 20px; border-radius: var(--r-ctl); background: var(--c-soft); color: var(--c-ink); font-weight: 700; }
     .msg { text-align: center; color: var(--text-2); padding: 40px 0; }
     @media (max-width: 420px) { .q-zh { font-size: 44px; } .opt.zh-opt { font-size: 21px; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
@@ -237,16 +236,15 @@
     .tabs button { min-height: 44px; font-size: 15px; }
     .card .py, .q-py, .after-py, .speak, .sit-head, .how summary { color: var(--c-ink); }
     .btn-solid, .next-btn { background: var(--c-fill); }
-    @supports (color: color-mix(in srgb, red 50%, blue)) { .btn-solid, .next-btn { background: color-mix(in srgb, var(--c-fill) 80%, #000); } }
     .how summary { min-height: 44px; display: flex; align-items: center; }
   
     /* Music and sound live in the settings panel (the top bar keeps back, the tabs and settings);
        each button shows its own localized label next to the icon */
     .set-sounds { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-start; }
-    .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: 999px; }
+    .set-sounds .icon-btn { width: auto; min-width: 44px; height: 44px; padding: 0 14px; gap: 6px; display: inline-flex; align-items: center; border-radius: var(--r-ctl); }
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
-  <link rel="stylesheet" href="../shared/study.css?v=2026-11-25.2">
+  <link rel="stylesheet" href="../shared/study.css?v=2026-11-25.3">
   <script src="../shared/study.js?v=2026-11-12.40" defer></script>
 </head>
 <body>
@@ -263,7 +261,7 @@
   <main class="page" id="page"><p class="msg">…</p></main>
   <script src="i18n.js?v=2026-11-24.13"></script>
   <script src="../shared/review.js?v=2026-11-25.1"></script>
-  <script src="../shared/app.js?v=2026-11-25.3"></script>
+  <script src="../shared/app.js?v=2026-11-25.4"></script>
   <script>
   (() => {
     'use strict';
@@ -293,7 +291,7 @@
       css.rel = 'stylesheet'; css.href = '../shared/app.css?v=2026-11-25.1';
       document.head.appendChild(css);
       const tb = document.createElement('script');
-      tb.src = '../shared/toybox.js?v=2026-11-25.1';
+      tb.src = '../shared/toybox.js?v=2026-11-25.2';
       document.body.appendChild(tb);
       return;
     }

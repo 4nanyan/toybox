@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-25.3';
+  const BUILD = '2026-11-25.4';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -43,6 +43,7 @@
       myCourses: 'My courses', notStarted: 'Not started',
       install: 'Keep your progress: add Toybox to your Home Screen. Tap Share, then “Add to Home Screen”.', close: 'Close',
       learnTitle: 'Learn', now: s => `Now: ${s}`, levelTest: 'Level test', levelTestSub: 'Find where to start in about 3 minutes', levelTestPick: 'Choose a language',
+      themeTitle: 'Appearance', themeAuto: 'Auto', themeLight: 'Light', themeDark: 'Dark', themeNote: 'Auto follows this device’s setting.',
       meTitle: 'Me', streakNow: 'Current streak', days: n => (n === 1 ? '1 day' : `${n} days`), bestStreak: s => `Best: ${s}`,
       freezes: 'Streak freezes', freezeHave: (n, m) => `${n} of ${m}`,
       freezeNote: 'You earn one for every 7 days in a row you reach your goal (you can hold 2). A missed day uses one by itself, so one off day does not reset your streak.',
@@ -68,6 +69,7 @@
       myCourses: 'Meine Kurse', notStarted: 'Noch nicht begonnen',
       install: 'Damit dein Fortschritt bleibt: Füge Toybox zum Home-Bildschirm hinzu. Tippe auf Teilen, dann auf „Zum Home-Bildschirm“.', close: 'Schließen',
       learnTitle: 'Lernen', now: s => `Jetzt: ${s}`, levelTest: 'Einstufungstest', levelTestSub: 'In etwa 3 Minuten herausfinden, wo du anfängst', levelTestPick: 'Wähle eine Sprache',
+      themeTitle: 'Darstellung', themeAuto: 'Automatisch', themeLight: 'Hell', themeDark: 'Dunkel', themeNote: '„Automatisch“ folgt der Einstellung dieses Geräts.',
       meTitle: 'Ich', streakNow: 'Aktuelle Serie', days: n => (n === 1 ? '1 Tag' : `${n} Tage`), bestStreak: s => `Rekord: ${s}`,
       freezes: 'Serienschutz', freezeHave: (n, m) => `${n} von ${m}`,
       freezeNote: 'Für je 7 Tage in Folge mit erreichtem Ziel bekommst du einen (höchstens 2). Ein verpasster Tag verbraucht automatisch einen, so setzt ein schlechter Tag deine Serie nicht zurück.',
@@ -93,6 +95,7 @@
       myCourses: '我的课程', notStarted: '还没开始',
       install: '想保住进度，就把 Toybox 添加到主屏幕：点“分享”，再点“添加到主屏幕”。', close: '关闭',
       learnTitle: '学习', now: s => `当前：${s}`, levelTest: '水平测试', levelTestSub: '大约 3 分钟，找到适合你的起点', levelTestPick: '选择语言',
+      themeTitle: '外观', themeAuto: '自动', themeLight: '浅色', themeDark: '深色', themeNote: '“自动”跟随这台设备的设置。',
       meTitle: '我的', streakNow: '当前连续', days: n => `${n} 天`, bestStreak: s => `最长：${s}`,
       freezes: '补签卡', freezeHave: (n, m) => `${n}/${m} 张`,
       freezeNote: '每连续 7 天达成目标就得到一张（最多 2 张）。漏掉一天时会自动用掉一张，所以偶尔一天没练，连续记录也不会清零。',
@@ -118,6 +121,7 @@
       myCourses: 'マイコース', notStarted: 'まだ始めていません',
       install: '進み具合を残すには、Toyboxをホーム画面に追加しましょう。共有をタップして「ホーム画面に追加」を選びます。', close: '閉じる',
       learnTitle: '学ぶ', now: s => `いま：${s}`, levelTest: 'レベルテスト', levelTestSub: '約3分で、どこから始めるかがわかります', levelTestPick: '言語を選ぶ',
+      themeTitle: '外観', themeAuto: '自動', themeLight: 'ライト', themeDark: 'ダーク', themeNote: '「自動」はこの端末の設定に合わせます。',
       meTitle: 'マイページ', streakNow: '連続記録', days: n => `${n}日`, bestStreak: s => `最長：${s}`,
       freezes: '連続記録の保護', freezeHave: (n, m) => `${n}/${m}枚`,
       freezeNote: '目標を7日続けて達成するごとに1枚もらえます（最大2枚）。できなかった日には自動で1枚使われるので、1日休んでも連続記録は途切れません。',
@@ -143,6 +147,7 @@
       myCourses: '내 과정', notStarted: '아직 시작 전',
       install: '진행 기록을 지키려면 Toybox를 홈 화면에 추가하세요. 공유를 누른 뒤 ‘홈 화면에 추가’를 고르면 돼요.', close: '닫기',
       learnTitle: '배우기', now: s => `지금 ${s}`, levelTest: '레벨 테스트', levelTestSub: '3분이면 어디서 시작할지 알 수 있어요', levelTestPick: '언어 고르기',
+      themeTitle: '화면 모드', themeAuto: '자동', themeLight: '밝게', themeDark: '어둡게', themeNote: '‘자동’은 이 기기의 설정을 따릅니다.',
       meTitle: '나', streakNow: '연속 기록', days: n => `${n}일`, bestStreak: s => `최고: ${s}`,
       freezes: '연속 기록 보호권', freezeHave: (n, m) => `${n}/${m}개`,
       freezeNote: '7일 연속으로 목표를 달성할 때마다 1개를 받아요(최대 2개). 못 한 날에는 자동으로 1개가 쓰여서, 하루 쉬어도 연속 기록이 끊기지 않아요.',

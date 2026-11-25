@@ -104,12 +104,24 @@ Steps:
    strip, and the courses as a list with each level and its progress. No new texts were needed. Learn, Me, Review and
    the course and level pages keep their structure in the new tokens. 39 rules of 17 classes that no script or page
    uses any more left shared/toybox.css (the pictures of every other page are identical before and after).
-5. **Language apps and the rest:** the shared part of the study pages' own style blocks into one stylesheet; the
-   studios; the level test.
-6. **Dark theme on:** the choice on Me, Auto by default, the browser bar's colour per theme.
+5. **Language apps and the rest (live 2026-11-25).** The study pages (chinese/study, review, sentences), the level
+   test and the two script studios take the new shapes: the bar as a surface with a hairline, plain icon buttons,
+   tabs and buttons with the control corner instead of pills; a course's fill is used wherever white text sits on
+   its colour. *Not done:* moving the rules the three study pages share (108 are identical) into one stylesheet.
+   It changes nothing a learner sees, and putting them ahead of each page's own rules can change which rule wins in
+   states no picture here covers; it waits for a check of every state.
+6. **Dark theme on (live 2026-11-25).** Every page but the arcade follows the device (Auto), and Me has Appearance:
+   Auto, Light, Dark (kept in this browser as `toybox-theme`; nothing stored means Auto). The script in each page's
+   head sets the theme before the first paint, keeps the browser bar's colour with it, follows the device when its
+   setting changes while a page is open, and gives Me `window.toyboxTheme` to apply a choice at once. A browser
+   without `color-mix` stays light (the course colours' dark roles need it). New tests:
+   `node shared/tools/tests/theme.js` (the choice, on every kind of page) and `node shared/tools/tests/ui.js` (39
+   pages in every UI language at 320 px and in English at 390, 768 and 1280 px, both themes: nothing off the side,
+   no errors; `--all` for every combination).
 
-Kept throughout: storage keys, ids and URLs (one new key, `toybox-theme`); the arcade's files; the selectors the tests
-and scripts use. Not checked here: a real iPhone in Safari and the installed app's status bar.
+Kept throughout: storage keys, ids and URLs (one new key, `toybox-theme`); the arcade's files (its lobby's picture is
+identical before and after every step); the selectors the scripts use (the tests changed with the pages they test).
+Not checked here: a real iPhone in Safari, and the colour of the installed app's status bar in each theme.
 
 ## App shell (2026-11-13): tab bar, Today, Learn, Me
 

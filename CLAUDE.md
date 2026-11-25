@@ -118,8 +118,11 @@ This repository is public. Never put personal or sensitive information in it:
   `--c-ink` as text, `--c-soft` as a tint), never as plain `var(--c)`; green and red likewise (`--good`/`--bad` as
   text, `--good-fill`/`--bad-fill` behind white). Every page's <head> gets the link to ui.css and the theme script
   from `node shared/tools/set_head.js` (run it after adding a page; `--check` in doubt). The dark theme is the same
-  names under `:root[data-theme="dark"]`; until it is switched on, only a stored `toybox-theme=dark` shows it.
-  `node shared/tools/tests/contrast.js` must pass after any change of colour (WCAG 2.2 AA). The arcade keeps its own
+  names under `:root[data-theme="dark"]`: every page follows the device unless Me's Appearance (Auto, Light, Dark;
+  key `toybox-theme`) says otherwise, so anything new must read well in both (look at it with the key set to
+  `dark`). `node shared/tools/tests/contrast.js` must pass after any change of colour (WCAG 2.2 AA),
+  `node shared/tools/tests/theme.js` after a change to the theme script or Me, and `node shared/tools/tests/ui.js`
+  after a change of layout (every kind of page, every UI language, both themes: nothing off the side). The arcade keeps its own
   look and its floating tab bar; the shell files it shares (shared/app.css, app.js, review.js) give their colours as
   `var(--name, old value)` so the arcade, which does not load ui.css, is unchanged. Plan and state: ROADMAP.md
   "Interface upgrade".

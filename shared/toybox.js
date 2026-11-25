@@ -1872,6 +1872,11 @@
         </details>` : ''}
       </main>`;
   }
+  // Light, dark, or as the device is set (the default): kept in this browser under toybox-theme ('light' or 'dark';
+  // nothing stored means auto). The script in every page's head (shared/tools/set_head.js) reads it before the first
+  // paint and leaves window.toyboxTheme to apply a change at once
+  const THEME_KEY = 'toybox-theme';
+  const themeChoice = () => { let t = null; try { t = localStorage.getItem(THEME_KEY); } catch (e) {} return t === 'dark' || t === 'light' ? t : 'auto'; };
   // Me: streak and freezes, totals, the daily goal, language, installing, backup, and about
   function renderMe() {
     const T = TEXT[lang], L = A();
@@ -1902,6 +1907,9 @@
           <p class="me-note">${L.goalSetNote}</p></section>
         <section class="me-sec"><h2 id="lang-title">${T.language}</h2>
           <div class="lang-pick" role="radiogroup" aria-labelledby="lang-title">${SHOWN.map(l => `<button type="button" role="radio" aria-checked="${l.id === lang}" data-lang="${l.id}" lang="${l.id}">${l.name}</button>`).join('')}</div></section>
+        <section class="me-sec"><h2 id="theme-title">${L.themeTitle}</h2>
+          <div class="lang-pick theme-pick" role="radiogroup" aria-labelledby="theme-title">${[['auto', L.themeAuto], ['light', L.themeLight], ['dark', L.themeDark]].map(([id, name]) => `<button type="button" role="radio" aria-checked="${id === themeChoice()}" data-theme-pick="${id}">${name}</button>`).join('')}</div>
+          <p class="me-note">${L.themeNote}</p></section>
         ${install}
         <section class="me-sec">
         <details class="backup" ${backupMessage || backupOpen ? 'open' : ''}>
@@ -2173,6 +2181,14 @@
       try { localStorage.setItem(LANG_KEY, lang); } catch (err) {}
       render();
       const again = document.querySelector(`#app [data-lang="${lang}"]`); if (again) again.focus();
+    }));
+    // The theme, under Me: applied at once, to this page and every one opened after
+    app.querySelectorAll('[data-theme-pick]').forEach(b => b.addEventListener('click', () => {
+      const v = b.dataset.themePick;
+      try { if (v === 'auto') localStorage.removeItem(THEME_KEY); else localStorage.setItem(THEME_KEY, v); } catch (err) {}
+      if (window.toyboxTheme) window.toyboxTheme();
+      render();
+      const again = document.querySelector(`#app [data-theme-pick="${v}"]`); if (again) again.focus();
     }));
     // The daily goal: picked once on Today, changed under Me
     app.querySelectorAll('[data-goal]').forEach(b => b.addEventListener('click', () => {
