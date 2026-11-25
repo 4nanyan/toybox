@@ -64,7 +64,10 @@ This repository is public. Never put personal or sensitive information in it:
   own form, build figure and character (`FORMS`, `BUILDS`; `CHARACTERS` in chart.js); EASY keeps 8 beats a word.
   No part of a track is the same in every track (owner, 2026-11-25): the intro, every build and every break are
   played in a way their stage draws (`STYLES` in song.js), a verse has its groove's bass, the intro announces the
-  stage's own tune; a new kind of section gets a list of ways too, never one fixed pattern.
+  stage's own tune; a new kind of section gets a list of ways too, never one fixed pattern. A stage has a rhythm of
+  its own as well: its tune is built on its own figures (`CELLS`), a chart keeps the figure's notes first (`pri`),
+  and the phrases, the pace of the chords, the way a drop comes in and the intro's length are drawn a stage
+  (`PHRASES`, `HARMONY`, `STYLES.drop`, `introOf`).
   `node arcade/tools/check_charts.js` when song.js or chart.js changes (every chart must keep the two-thumb rules:
   never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
   read after every word, a flick's lane free a beat either side and a beat before a word) and `node arcade/tools/bot.js` after a change to
