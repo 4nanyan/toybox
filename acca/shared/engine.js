@@ -90,6 +90,42 @@
   // exams; a measuring choice, no standard exists)
   const CASE_WORDS = 40;
   const isCase = q => String(q.stem || '').split(/\s+/).filter(Boolean).length > CASE_WORDS;
+  // ---------- The run that learns an outcome (acca/shared/study.js) ----------
+  // An outcome is learnt after RUN different questions right and sure in a row. The run must also hold a 2-mark
+  // question and, in a paper whose exam opens a share of its questions with a case (cases), a case question, where the
+  // outcome has such questions. So that RUN in a row always finish it, each place goes to a question that leaves
+  // room for what is still missing (runPick, runFits): the learner never meets a full run that asks for more.
+  const RUN = 3;
+  // The tests the run (ids of its questions) does not pass yet
+  function runLacks(pool, run, cases) {
+    const got = pool.filter(q => run.includes(q.id)), two = q => q.marks === 2, out = [];
+    if (!got.some(two) && pool.some(two)) out.push(two);
+    if (cases && !got.some(isCase) && pool.some(isCase)) out.push(isCase);
+    return out;
+  }
+  // How many more questions the run needs at the least: none, one (one thing is missing, or one question outside the
+  // run brings both), or two
+  function runNeeds(pool, run, cases) {
+    const lack = runLacks(pool, run, cases);
+    return lack.length < 2 ? lack.length : pool.some(q => !run.includes(q.id) && lack.every(f => f(q))) ? 1 : 2;
+  }
+  // Whether q may take the run's next place: with q, and with the questions a place is kept for (keep: ids of missed
+  // questions waiting for their second try), what is still missing fits in the places left
+  function runFits(pool, run, q, cases, keep) {
+    const k = keep || [];
+    return runNeeds(pool, run.concat(q.id, k), cases) <= RUN - run.length - 1 - k.length;
+  }
+  // The questions that may take the run's next place: of cands if any of them may, else of the whole pool. A place is
+  // kept for each question waiting for its second try (wait: ids), as far as the run has places besides this one; if
+  // nothing fits beside them, beside fewer. Empty only for a run that is already full
+  function runPick(pool, run, cands, cases, wait) {
+    const w = (wait || []).filter(id => !run.includes(id)).slice(0, Math.max(0, RUN - run.length - 1));
+    for (let keep = w; ; keep = keep.slice(0, -1)) {
+      const free = q => !run.includes(q.id) && !keep.includes(q.id) && runFits(pool, run, q, cases, keep);
+      const a = cands.filter(free), b = a.length ? a : pool.filter(free);
+      if (b.length || !keep.length) return b;
+    }
+  }
   function buildMock(bank, plan, seed) {
     const rnd = rng(seed), items = [];
     // (spread over outcomes: one question per outcome before any outcome gets a second)
@@ -195,7 +231,7 @@
     if (q.type === 'write') return q.model;
     return q.answer.value.toFixed(q.answer.dp) + (q.answer.unit && !/^[$£€]$/.test(q.answer.unit) ? q.answer.unit : '');
   }
-  const api = { isCase, rng, shuffle, live, parseNum, gapsOf, gapRight, writeGot, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
+  const api = { isCase, RUN, runLacks, runNeeds, runFits, runPick, rng, shuffle, live, parseNum, gapsOf, gapRight, writeGot, right, score, partial, fixedOrder, blank, ready, task, keyText, share, buildMock, scoreMock };
   if (typeof module !== 'undefined' && module.exports) { module.exports = api; return; }
 
   // ---------- Drawing (pages only) ----------

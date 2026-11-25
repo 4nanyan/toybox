@@ -140,6 +140,8 @@ writes to a scratch file in the same format under a temporary key, and the two a
 4. Tests (Playwright is installed in cloud sessions; each prints ok/FAIL lines and exits non-zero on failure):
    - `node acca/tools/tests/smoke.js <paper>`: learning, review, mixed practice, the mock with the keys
      (it stamps copies of every part file, so it also works on drafts);
+   - `node acca/tools/tests/run.js <paper>`: the run that learns an outcome (three right in a row always finish it,
+     a miss comes back after two other questions), after a change to the study page or to the run rule in engine.js;
    - `node acca/tools/tests/mock.js <paper>`: the live mock answered with its keys scores 100%;
    - `node acca/tools/tests/deck.js <paper>`: every live lesson at 390 and 320 px without overflow;
    - `node acca/tools/tests/ovf.js <paper> 320 568` and `... 390 844`: no screen scrolls sideways;

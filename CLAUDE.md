@@ -87,7 +87,8 @@ This repository is public. Never put personal or sensitive information in it:
   `acca-<paper>-conf-v1`), the key points recalled from memory near the end of a lesson, an unfinished lesson
   reopened where it was left (`acca-<paper>-lesson-v1`); keep these when changing the study page or the deck. An outcome is
   learnt after three different questions right and sure in a row (a 2-mark one, and a case where `exam.caseShare` is
-  set); it counts as kept for the exam only once recalled again on a later day. A paper's
+  set; the rule is in acca/shared/engine.js, `runPick`, which gives each place to a question that lets the third
+  right answer finish, so a full run never asks for more: `node acca/tools/tests/run.js <paper>`); it counts as kept for the exam only once recalled again on a later day. A paper's
   page shows its syllabus at a glance (acca/shared/panel.js: a cell per part in the banner, a chip per area above the
   list), and a part's page heads each outcome with its lesson's short name (`cap`). The study
   pages mark the paper's terms; a tap shows a plain-English definition (acca/shared/gloss.js, data/glossary.js, built

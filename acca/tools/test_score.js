@@ -84,5 +84,83 @@ const crq = (id, area, marks) => ({ m: { id, items: [{ id: id + '-1', type: 'wri
 const crBank = { questions: [], mtq: [], weight: {}, cr: [crq('c30a', 'b', 30), crq('c20a', 'c', 20), crq('c20b', 'd', 20), crq('c20c', 'c', 20)] };
 const crP = E.buildMock(crBank, { otq2: 0, otq1: 0, mtq: 0, cr: 3, crMarksList: [30, 20, 20] }, 7);
 ok(crP && crP.items.length === 3 && crP.items.map(it => it.m.items[0].marks).sort().join() === '20,20,30' && new Set(crP.items.map(it => it.m.id)).size === 3, 'constructed-response questions of 30, 20 and 20 marks');
+
+// The run that learns an outcome (runLacks, runNeeds, runFits, runPick): three right in a row always finish it
+{
+  const long = Array(45).fill('word').join(' ');
+  const mk = (id, marks, kase) => ({ id, marks, stem: kase ? long : 'A short stem.' });
+  const ids = l => l.map(q => q.id).join();
+  // (plain 1-mark p1..p3, 2-mark t1 t2, a 1-mark case c1, a 2-mark case b1)
+  const P = [mk('p1', 1), mk('p2', 1), mk('p3', 1), mk('t1', 2), mk('t2', 2), mk('c1', 1, true)];
+  ok(E.RUN === 3, 'a run is three');
+  ok(E.runLacks(P, [], true).length === 2 && E.runLacks(P, ['t1'], true).length === 1 && E.runLacks(P, ['t1', 'c1'], true).length === 0, 'what a run lacks');
+  ok(E.runLacks(P, ['p1'], false).length === 1 && E.runLacks(P.slice(0, 3), [], true).length === 0, 'no case without cases in the exam; nothing asked that the outcome does not have');
+  ok(E.runNeeds(P, ['p1'], true) === 2 && E.runNeeds(P.concat(mk('b1', 2, true)), ['p1'], true) === 1, 'two more questions, or one that brings both');
+  ok(ids(E.runPick(P, [], P, true)) === ids(P), 'the first place: any question');
+  ok(ids(E.runPick(P, ['p1'], P, true)) === 't1,t2,c1', 'after a plain 1-mark question: a 2-mark one or a case');
+  ok(ids(E.runPick(P, ['p1', 't1'], P, true)) === 'c1' && ids(E.runPick(P, ['t1', 't2'], P, true)) === 'c1', 'the last place: what is still missing');
+  ok(ids(E.runPick(P, ['t1', 'c1'], P, true)) === 'p1,p2,p3,t2', 'nothing missing: any question outside the run');
+  ok(ids(E.runPick(P, ['p1', 't1'], [P[1], P[2]], true)) === 'c1', 'no candidate fits: the pool is searched');
+  ok(!E.runFits(P, ['t1', 't2'], P[0], true) && E.runFits(P, ['t1', 'c1'], P[0], true), 'a second try takes the last place only if the run is whole with it');
+  ok(ids(E.runPick(P, [], P, true, ['p1'])) === 't1,t2,c1' && ids(E.runPick(P, ['t1'], P, true, ['p1'])) === 'c1', 'a place kept for a missed question');
+  ok(ids(E.runPick(P, ['p2'], P, true, ['p1'])) === 't1,t2,c1', 'no room to keep it: the run comes first');
+  ok(E.runPick(P, ['p1', 't1', 'c1'], P, true).length === 0, 'a full run takes nothing more');
+
+  // Every outcome of every paper: a run built place by place is whole at three, whatever was picked, with or without
+  // a missed question waiting; and learners answering at random never see a full run that is not finished
+  const fs = require('fs'), path = require('path'), vm = require('vm'), ROOT = path.join(__dirname, '..');
+  const papers = fs.readdirSync(ROOT).filter(d => fs.existsSync(path.join(ROOT, d, 'data', 'outcomes.js'))).sort();
+  let pools = 0, small = 0, plays = 0, held = 0, waited = 0;
+  papers.forEach(paper => {
+    const ctx = vm.createContext({ window: {} }), dir = path.join(ROOT, paper, 'data'), U = paper.toUpperCase();
+    fs.readdirSync(dir).filter(f => f === 'outcomes.js' || /^[a-i]\d+[a-z]?\.js$/.test(f)).forEach(f => vm.runInContext(fs.readFileSync(path.join(dir, f), 'utf8'), ctx));
+    const cases = !!ctx.window[`ACCA_${U}`].meta.exam.caseShare, by = {};
+    Object.values(ctx.window[`ACCA_${U}_DATA`] || {}).forEach(d => (d.questions || []).forEach(q => { if (!q.off && E.live(q)) (by[q.o] = by[q.o] || []).push(q); }));
+    Object.entries(by).forEach(([o, pool]) => {
+      if (pool.length < E.RUN) { small++; return; }
+      pools++;
+      // (the rule sees only a question's kind, so one question of each kind stands for the rest at every place)
+      const kind = q => (q.marks === 2 ? 2 : 0) + (E.isCase(q) ? 1 : 0), each = l => [0, 1, 2, 3].map(k => l.find(q => kind(q) === k)).filter(Boolean);
+      let whole = true, keeps = true;
+      each(pool).forEach(a => each(E.runPick(pool, [a.id], pool, cases)).forEach(b => {
+        const last = E.runPick(pool, [a.id, b.id], pool, cases);
+        if (!last.length || last.some(c => E.runLacks(pool, [a.id, b.id, c.id], cases).length)) whole = false;
+      }));
+      each(pool).forEach(w => each(E.runPick(pool, [], pool, cases, [w.id])).forEach(a => each(E.runPick(pool, [a.id], pool, cases, [w.id])).forEach(b => {
+        if (a.id === w.id || b.id === w.id || !E.runFits(pool, [a.id, b.id], w, cases) || E.runLacks(pool, [a.id, b.id, w.id], cases).length) keeps = false;
+      })));
+      ok(whole, `${paper} ${o}: three in a row finish the outcome`);
+      ok(keeps, `${paper} ${o}: a missed question finds its place in the next run`);
+      // The page's order of questions (study.js, ask and pickFor) with answers at random: right and sure, right and
+      // not sure, wrong
+      for (let seed = 1; seed <= 3; seed++) {
+        const rnd = E.rng(seed * 7919 + pools);
+        let run = [], again = [], count = 0, last = null, bad = '', done = false;
+        const asked = new Set();
+        for (let step = 0; step < 60 && !done && !bad; step++) {
+          const due = again.find(x => count >= x.at && !run.includes(x.q.id) && E.runFits(pool, run, x.q, cases));
+          let q = due && due.q;
+          if (!q) {
+            let c = pool.filter(x => !run.includes(x.id) && x.id !== last);
+            const fresh = c.filter(x => !asked.has(x.id));
+            if (fresh.length) c = fresh;
+            const fit = E.runPick(pool, run, c, cases, again.map(x => x.q.id));
+            if (fit.length) c = fit;
+            q = c[Math.floor(rnd() * c.length)];
+          }
+          if (again.some(x => x.q.id === q.id)) { if (due) held++; }
+          again = again.filter(x => x.q.id !== q.id); asked.add(q.id); count++; last = q.id;
+          const r = rnd();
+          if (r < 0.25) { run = []; again.push({ q, at: count + 2 }); } else if (r < 0.85) run.push(q.id);
+          if (run.length > E.RUN) bad = 'a run longer than three';
+          else if (run.length === E.RUN) { if (E.runLacks(pool, run, cases).length) bad = 'a full run that is not whole'; else { done = true; waited += again.length; } }
+        }
+        plays++;
+        ok(!bad, `${paper} ${o} seed ${seed}: ${bad}`);
+      }
+    });
+  });
+  console.log(`runs: ${pools} outcomes of ${papers.length} papers (${small} with fewer than three questions left out), ${plays} played at random: ${held} second tries given, ${waited} still waiting when the outcome was learnt`);
+}
 console.log(`${n - bad}/${n} passed`);
 process.exit(bad ? 1 : 0);

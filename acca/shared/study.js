@@ -22,8 +22,8 @@
   // two other questions and again another day, a try comes before the lesson (the pretesting effect: Richland,
   // Kornell and Kao 2009), and each answer is given with how sure the learner is (sure, not sure, don't know), so a
   // lucky guess never passes for knowing and an error made with confidence is met again first
-  const NEED = 3, MIXED = 20;
   const A = window.Acca, E = window.AccaEngine, R = window.ToyboxReview;
+  const NEED = E.RUN, MIXED = 20;
   const page = document.getElementById('page'), title = document.getElementById('title'), sub = document.getElementById('subtitle'), lessonBtn = document.getElementById('lesson-btn');
   const qs = new URLSearchParams(location.search), esc = E.esc;
   const mode = qs.get('mode') === 'mixed' ? 'mixed' : qs.get('mode') === 'review' ? 'review' : qs.get('mode') === 'missed' ? 'missed' : 'set';
@@ -178,8 +178,11 @@
     AccaLesson.render(document.getElementById('deck-box'), { o, L, start,
       action: ready ? { label: first ? 'Start the questions' : 'Back to the questions', go: () => { A.sound.page(); ask(); } } : null });
   }
-  // The next question of the outcome: one not in the current run of right answers and not the last one asked;
-  // the last place of a run goes to a 2-mark question if the run has none
+  // The next question of the outcome: one not in the current run of right answers and not the last one asked.
+  // In a part, the run of three must also hold a 2-mark question and, where the exam has them, a case: each place
+  // goes to a question that leaves room for what is still missing and for the missed questions waiting for their
+  // second try (acca/shared/engine.js, runPick), so three right in a row always finish the outcome (owner,
+  // 2026-11-25: a run stood at "3 of 3" and went on to a fourth question without saying why)
   function pickFor(o, avoid) {
     const pool = poolOf(o), last = A.progress(keyOfOutcome(o)).last[o];
     let c = pool.filter(q => !avoid.has(q.id) && q.id !== last);
@@ -188,38 +191,29 @@
     const fresh = c.filter(q => !asked.has(q.id));
     if (fresh.length) c = fresh;
     if (mode === 'set') {
-      // (what the run still lacks, given the places left in it: a 2-mark question, and a case where the exam has them)
-      const lack = runLacks(o, streak), left = NEED - streak.length;
-      if (lack.length && left <= lack.length) {
-        const fit = q => lack.filter(f => f(q)).length, best = Math.max(...c.map(fit));
-        if (best > 0) c = c.filter(q => fit(q) === best);
-      }
+      const fit = E.runPick(pool, streak, c, cases(), again.map(a => a.q.id));
+      if (fit.length) c = fit;
     }
     return c[Math.floor(Math.random() * c.length)];
   }
-  // What a run of right answers on an outcome must hold besides its length: a 2-mark question, and, for a paper whose
-  // exam opens a share of its questions with a case (exam.caseShare), one case question when the outcome has any.
-  // Returns the tests the run does not yet pass
-  function runLacks(o, run) {
-    const pool = poolOf(o), got = run.map(id => pool.find(q => q.id === id)).filter(Boolean), out = [];
-    const two = q => q.marks === 2, kase = q => E.isCase(q);
-    if (!got.some(two) && pool.some(two)) out.push(two);
-    if (b.P.meta.exam.caseShare && !got.some(kase) && pool.some(kase)) out.push(kase);
-    return out;
-  }
-  // Questions on the outcome until three different ones are right and sure in a row (one worth 2 marks). A right
-  // answer given as "not sure" leaves the run where it is; a miss starts it again and comes back for a second try
-  // after two other questions. An outcome learnt before is practised the same way and stays learnt
+  // (whether the paper's exam opens a share of its questions with a case: exam.caseShare)
+  const cases = () => !!b.P.meta.exam.caseShare;
+  // Questions on the outcome until three different ones are right and sure in a row (one worth 2 marks, one a case
+  // where the exam has cases; the questions are chosen so that the third always completes it). A right answer given
+  // as "not sure" leaves the run where it is; a miss starts it again and comes back for a second try after two
+  // other questions. An outcome learnt before is practised the same way and stays learnt
   function ask() {
     onOverview = false;
     sub.textContent = `${cur.ref} · Questions`;
-    const k = again.findIndex(a => count >= a.at && !streak.includes(a.q.id)), second = k >= 0;
+    // (a missed question comes back when it is due and the run has room for it; pickFor keeps it a place, so it waits
+    // only where two misses are waiting and the run cannot hold both)
+    const pool = poolOf(cur.id), k = again.findIndex(a => count >= a.at && !streak.includes(a.q.id) && E.runFits(pool, streak, a.q, cases())), second = k >= 0;
     const q = second ? again[k].q : pickFor(cur.id, new Set(streak)), was = learnt().includes(cur.id);
     again = again.filter(a => a.q.id !== q.id);
     asked.add(q.id); count++;
     question(q, (ok, how) => {
       if (!ok) { streak = []; again.push({ q, at: count + 2 }); } else if (how === 'sure') streak.push(q.id);
-      const done = streak.length >= NEED && !runLacks(cur.id, streak).length;
+      const done = streak.length >= NEED && !E.runLacks(pool, streak, cases()).length;
       if (done && !was) {
         const p = A.progress(part.storageKey);
         if (!p.mastered.includes(cur.id)) p.mastered.push(cur.id);
