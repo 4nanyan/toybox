@@ -62,20 +62,24 @@
     { first: [['verse', 4], ['build', 4], ['drop', 8]], next: [['break', 4], ['build', 4], ['drop', 8], ['verse', 4], ['build', 4], ['drop', 8]] },   // short drops, twice as often
     { first: [['verse', 8], ['build', 4], ['drop', 12]], next: [['break', 4], ['verse', 4], ['build', 4], ['drop', 12]] },   // a long verse
     { first: [['drop', 8], ['break', 4], ['build', 4], ['drop', 16]], next: [['verse', 4], ['build', 4], ['drop', 16]] },   // straight in
-    { first: [['verse', 4], ['build', 8], ['drop', 12]], next: [['break', 4], ['verse', 4], ['build', 4], ['drop', 16]] }   // a long build
+    { first: [['verse', 4], ['build', 8], ['drop', 12]], next: [['break', 4], ['verse', 4], ['build', 4], ['drop', 16]] },   // a long build
+    // (owner, 2026-11-25: the order "build, then drop" was the same in every track)
+    { first: [['verse', 8], ['drop', 16]], next: [['break', 4], ['drop', 16]] },   // no build: the drop comes straight out of the verse, later out of each break
+    // (a third entry: this section stands by itself even after one of its kind)
+    { first: [['verse', 4], ['build', 4], ['drop', 8], ['drop', 8, true]], next: [['break', 4], ['build', 4], ['drop', 8], ['drop', 8, true]] }   // the double drop: it lands a second time
   ];
   // Sections after the intro, for W bars from the first gate's bar to the END bar, in form v
   function formOf(W, v) {
     const F = FORMS[v] || FORMS[0], out = [], len = c => c.reduce((n, x) => n + x[1], 0);
-    const push = (kind, bars) => {
+    const push = (kind, bars, apart) => {
       if (bars <= 0) return;
       const l = out[out.length - 1];
-      if (l && l.kind === kind) l.bars += bars; else out.push({ kind, bars });
+      if (l && l.kind === kind && !apart) l.bars += bars; else out.push({ kind, bars });
     };
     let r = W;
     if (r >= len(F.first)) {
-      F.first.forEach(x => push(x[0], x[1])); r -= len(F.first);
-      while (r >= len(F.next)) { F.next.forEach(x => push(x[0], x[1])); r -= len(F.next); }
+      F.first.forEach(x => push(x[0], x[1], x[2])); r -= len(F.first);
+      while (r >= len(F.next)) { F.next.forEach(x => push(x[0], x[1], x[2])); r -= len(F.next); }
     }
     // What is left when no whole cycle fits: it always ends in a DROP
     const begun = out.length > 0;
@@ -148,6 +152,18 @@
   // How long a track runs before its first word: four bars, or two (about two stages in five; a mix always two), by
   // the stage's place in its pack. Every stage used to bring its first word on beat 16
   const introOf = (trackId, turn, mix) => (mix || ARC.hash32('intro|' + trackId + '|' + turn) % 5 < 2 ? 2 : 4);
+  // A stage's own tempo: its pack's, give or take up to TEMPO_SWING BPM by the stage's place in its pack, inside the
+  // range the packs themselves span (112 to 124: a word every 8 beats on EASY then takes 3.9 to 4.3 s, the pace
+  // the owner played). Until 2026-11-25 every stage of a pack had its pack's tempo; the owner chose to let it move.
+  // Two stages next to each other never share a tempo
+  const TEMPO_MIN = 112, TEMPO_MAX = 124, TEMPO_SWING = 5;
+  function bpmOf(slot, trackId, turn) {
+    const base = CLUB_BPM[slot] || 120, list = [];
+    for (let b = Math.max(TEMPO_MIN, base - TEMPO_SWING); b <= Math.min(TEMPO_MAX, base + TEMPO_SWING); b++) list.push(b);
+    const r = ARC.rng(ARC.hash32('tempo|' + trackId));
+    for (let i = list.length - 1; i > 0; i--) { const k = Math.floor(r() * (i + 1)); [list[i], list[k]] = [list[k], list[i]]; }
+    return list[(Math.max(0, turn) % list.length + list.length) % list.length];
+  }
   const tagOf = (trackId, stage, mix, date) => 'toybox-arcade|c' + V + '|' + trackId + '|' + (mix ? 'mix|' + (date || '') : stage);
   const turnOf = (trackId, stage, mix, date) => (mix ? ARC.hash32('mix|' + trackId + '|' + (date || '')) : Math.max(0, stage - 1));
   const formTurn = (trackId, stage, mix, date) => { const o = formOrder(trackId); return o[turnOf(trackId, stage, mix, date) % o.length]; };
@@ -437,6 +453,8 @@
   };
   // The chords of a four-bar loop, as the bars play them: [which chord each bar, how often a stage draws it]
   const HARMONY = [[[0, 1, 2, 3], 8], [[0, 0, 1, 1, 2, 2, 3, 3], 5], [[0, 0, 2, 3], 4], [[0, 1, 0, 3], 3]];
+  // (the leads of synth.js, named here so that a song can be built without the synth: the charts' checker does)
+  const LEAD_IDS = ['plain', 'pluck', 'soft', 'bright', 'wide', 'sub'];
   function styleTurn(kind, trackId, n) {
     const r = ARC.rng(ARC.hash32('style|' + kind + '|' + trackId)), a = Array.from({ length: n }, (_, i) => i);
     for (let i = a.length - 1; i > 0; i--) { const k = Math.floor(r() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; }
@@ -569,6 +587,10 @@
     if (drop && zone >= 3) arps(0.5);
     else if ((intro && (style === 'arp' || (style === 'pad' && half))) || (brk && style === 'arp')) arps(brk ? 0.55 : 0.42);
 
+    // A drop that is followed by another drop stops for its last beat, so the second one can land (not where that
+    // one comes in `through`): only the sweep into the word sounds there
+    const again = drop && last && song.sectionAt(bar + 1).kind === 'drop' && song.sectionAt(bar + 1) !== sec && song.sectionAt(bar + 1).style !== 'through';
+    if (again) for (let i = out.length - 1; i >= 0; i--) if (out[i].beat >= b0 + 3 - 1e-6) out.splice(i, 1);
     // Rises and falls
     if (build && left === 1) ev(0, 'riser', { len: through ? 8 : 7, vel: 0.8 });
     if (!build && !tight) {
@@ -583,7 +605,8 @@
     const trackId = String(o.trackId || ''), stage = mix ? 0 : Math.floor(o.stage) || 0;
     const tag = tagOf(trackId, stage, mix, o.date);
     const seed = ARC.hash32(tag), rnd = ARC.rng(seed);
-    const bpm = CLUB_BPM[o.bpmSlot] || 120;
+    // (o.bpm: an exact tempo, for the coach's plain beat)
+    const bpm = o.bpm > 0 ? o.bpm : bpmOf(o.bpmSlot, trackId, turnOf(trackId, stage, mix, o.date));
     // (o.intro: 4 asks for the long intro whatever the stage drew: game.js, when a hint has to be read first)
     const introBars = o.intro === 4 && !mix ? 4 : introOf(trackId, turnOf(trackId, stage, mix, o.date), mix);
     const formNo = Number.isInteger(o.form) && FORMS[o.form] ? o.form : formTurn(trackId, stage, mix, o.date);
@@ -604,6 +627,9 @@
     const key = { root: ROOTS[ki], name: NAMES[ki] + ' ' + MODES[mode].name, mode };
     const one = a => a[Math.floor(snd() * a.length)];
     const kit = { kick: G.kit.kick, clap: G.kit.clap, hat: G.kit.hat, bass: one(G.kit.bass), stab: one(G.kit.stab), arp: G.kit.arp || 'saw' };
+    // The voice of the lead, the notes the player plays (synth.js LEADS, over the theme's own colour): the next of
+    // the pack's turn, so two stages next to each other are not played on the same instrument
+    kit.lead = LEAD_IDS[styleTurn('lead', trackId, LEAD_IDS.length)[turn % LEAD_IDS.length]];
     // How fast the chords move (HARMONY): one a bar, one every two bars, the first held for two, or back to the first
     let hr = snd() * HARMONY.reduce((t, x) => t + x[1], 0), harm = HARMONY[0][0];
     for (const [pat, wt] of HARMONY) { harm = pat; if ((hr -= wt) <= 0) break; }
@@ -683,7 +709,7 @@
 
   // A plain beat for the coach's steps: no tune of its own, gates and notes as the coach gives them
   function plain({ bars, gateBeats, diff }) {
-    const song = build({ trackId: 'coach', stage: 0, words: 0, diff: diff || 'EASY', bpmSlot: 110, groove: 'house', mode: 'minor' });
+    const song = build({ trackId: 'coach', stage: 0, words: 0, diff: diff || 'EASY', bpmSlot: 110, bpm: 120, groove: 'house', mode: 'minor' });
     const gates = (gateBeats || []).map((beat, i) => ({ k: i + 1, beat, slot: i ? beat - gateBeats[i - 1] : beat, drop: false }));
     const endBeat = bars * 4, form = [{ kind: 'verse', bar: 0, bars: bars + 1 }];
     Object.assign(song, { gates, endBeat, bars: bars + 1, beats: (bars + 1) * 4, form, hook: [], introBars: 0, coach: true,
@@ -699,5 +725,5 @@
 
   // The groove of a stage of a pack, as build() draws it (the lobby names it before any song is built)
   const grooveOf = (trackId, stage) => { const o = grooveOrder(String(trackId || '')); return o[Math.max(0, (Math.floor(stage) || 1) - 1) % o.length]; };
-  ARC.song = { V, CLUB_BPM, SLOTS, RHYTHMS, FORMS, STYLES, CELLS, PHRASES, HARMONY, introOf, GROOVES, GROOVE_NAMES, MODES, build, plain, formOf, gatesOf, layout, endBeatOf, mixWords, grooveOrder, grooveOf, formOrder };
+  ARC.song = { V, CLUB_BPM, SLOTS, RHYTHMS, FORMS, STYLES, CELLS, PHRASES, HARMONY, LEAD_IDS, introOf, bpmOf, turnOf, GROOVES, GROOVE_NAMES, MODES, build, plain, formOf, gatesOf, layout, endBeatOf, mixWords, grooveOrder, grooveOf, formOrder };
 })();

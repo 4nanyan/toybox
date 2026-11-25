@@ -92,6 +92,19 @@
     ocean:  { wave: 'triangle', cut: 2400, q: 1,   decay: 0.3,  sus: 0.4,  echo: 1.15, gain: 0.59 },
     volt:   { wave: 'square',   cut: 3600, q: 2,   decay: 0.15, sus: 0.24, echo: 0.75, gain: 0.72 }
   };
+  // The voice of the lead, a stage's own (song.js: kit.lead), laid over the theme's colour: the theme keeps its wave,
+  // the stage changes how the note is cut, how it dies and what it is made of. Until 2026-11-25 the player's notes
+  // were the same instrument in every track.
+  //   cut, decay, sus: times the theme's; q: added to it; att: the attack in seconds
+  //   oscs: [frequency as a multiple of the note's, detune in cents, level] (plain: the note and a copy 9 cents up)
+  const LEADS = {
+    plain:  { cut: 1,    q: 0,   att: 0.004, decay: 1,    sus: 1,    oscs: [[1, 0, 0.6], [1, 9, 0.3]] },
+    pluck:  { cut: 1.25, q: 0.5, att: 0.003, decay: 0.5,  sus: 0.3,  oscs: [[1, 0, 0.6], [1, 9, 0.3]] },             // struck, soon gone
+    soft:   { cut: 0.55, q: 0,   att: 0.014, decay: 1.3,  sus: 1.25, oscs: [[1, 0, 0.6], [1, 7, 0.3]] },             // dark, a slower start
+    bright: { cut: 1.7,  q: 1,   att: 0.004, decay: 0.9,  sus: 1,    oscs: [[1, 0, 0.55], [1, 9, 0.25], [2, 0, 0.16]] },    // open, with its octave above
+    wide:   { cut: 1.1,  q: 0,   att: 0.005, decay: 1,    sus: 1,    oscs: [[1, -14, 0.34], [1, 0, 0.34], [1, 14, 0.34]] }, // three of it, spread
+    sub:    { cut: 0.9,  q: 0,   att: 0.004, decay: 1,    sus: 1,    oscs: [[1, 0, 0.55], [1, 9, 0.2], [0.5, 0, 0.3]] }     // with its octave below
+  };
   // (gain: measured, so that one live note is RMS 0.035 over its first 250 ms in every theme; a rounder wave
   // carries more energy under the same peak)
 
@@ -337,17 +350,17 @@
       off(out, t + len, 0.03);
       osc(c, 'triangle', f, t, t + len + 0.2).connect(lp).connect(out);
     },
-    // The player's live layer of the same note: bright, in the theme's colour
+    // The player's live layer of the same note: bright, in the theme's colour, in the stage's own voice (LEADS)
     lead(c, t, dest, p) {
-      const T = TIMBRES[p.timbre] || TIMBRES.neon, f = hz(p.midi || 72), len = Math.max(0.08, p.len || 0.2), end = t + len + 0.3;
-      const lp = biq(c, 'lowpass', T.cut, T.q);
-      lp.frequency.setValueAtTime(T.cut, t);
-      lp.frequency.setTargetAtTime(Math.max(f * 1.5, T.cut * 0.3), t + 0.004, T.decay * 0.6);
-      const out = env(c, dest, t, 0.004, vel(p), T.decay / 3, T.sus);
+      const T = TIMBRES[p.timbre] || TIMBRES.neon, K = LEADS[p.kit] || LEADS.plain, f = hz(p.midi || 72), len = Math.max(0.08, p.len || 0.2), end = t + len + 0.3;
+      const cut = T.cut * K.cut, decay = T.decay * K.decay;
+      const lp = biq(c, 'lowpass', cut, Math.max(0.5, T.q + K.q));
+      lp.frequency.setValueAtTime(cut, t);
+      lp.frequency.setTargetAtTime(Math.max(f * 1.5, cut * 0.3), t + K.att, decay * 0.6);
+      const out = env(c, dest, t, K.att, vel(p), decay / 3, Math.min(0.9, T.sus * K.sus));
       off(out, t + len, 0.045);
       lp.connect(out);
-      osc(c, T.wave, f, t, end).connect(gain(c, 0.6)).connect(lp);
-      osc(c, T.wave, f, t, end, 9).connect(gain(c, 0.3)).connect(lp);
+      K.oscs.forEach(([ratio, cents, g]) => osc(c, T.wave, f * ratio, t, end, cents).connect(gain(c, g)).connect(lp));
     },
     // Noise swept upward, growing, cut off at its end (a build, a pitch step up)
     riser(c, t, dest, p) {
@@ -583,6 +596,20 @@
     for (const [k, e] of old) { if (total <= LIMIT) break; STORE.delete(k); total -= e.sec; }
   }
 
+  // What a lead's voice needs to be as loud as the plain one of its theme (the rule of MIX.level.lead: one live note
+  // alone, RMS over its first 250 ms). Measured by rendering every voice in every theme at four pitches (60, 67, 72,
+  // 79). A gain is held where the voice's peak would pass 1.25 times the plain voice's: a pluck, which is soon
+  // gone, would need 1.5 to match by RMS and would then peak 1.6 times as high, so it is left about 2 dB under by
+  // RMS, and the wide voice 0.2 dB under. (The 1.25 is a choice for headroom; no standard exists.)
+  const LEAD_GAIN = {
+    pluck:  { neon: 1.21, sunset: 1.25, aurora: 1.24, gold: 1.24, ocean: 1.25, volt: 1.21 },
+    soft:   { neon: 0.85, sunset: 0.86, aurora: 0.85, gold: 0.83, ocean: 0.83, volt: 0.83 },
+    bright: { neon: 1.06, sunset: 1.12, aurora: 1.12, gold: 1.06, ocean: 1.13, volt: 1.13 },
+    wide:   { neon: 1.12, sunset: 1.12, aurora: 1.11, gold: 1.12, ocean: 1.12, volt: 1.08 },
+    sub:    { neon: 0.94, sunset: 1.07, aurora: 1.06, gold: 0.94, ocean: 1.06, volt: 1.08 }
+  };
+  const leadGain = (kit, theme) => (LEAD_GAIN[kit] && LEAD_GAIN[kit][theme]) || 1;
+
   // Everything one song needs, as { slot name -> definition }. The drums and the small sounds are the same for
   // every song; the pitched ones follow the song's chords, its bass line and its tune; a chart adds the long
   // notes of its holds and fades
@@ -629,8 +656,10 @@
       tones.add(n.midi);
       if (n.len > 0) long.set(n.midi, Math.max(long.get(n.midi) || 0, sec(n.len)));
     });
-    tones.forEach(m => put('lead:' + m, 'lead', `lead|${th}|${m}`, { midi: m, len: 0.2, timbre: th }, 'lead', TIMBRES[th].gain));
-    long.forEach((len, m) => put('leadL:' + m, 'lead', `leadL|${th}|${m}|${len}`, { midi: m, len, timbre: th }, 'leadL', TIMBRES[th].gain));
+    // (the lead in the stage's voice, at the level measured for that voice in that theme: LEAD_GAIN)
+    const kl = LEADS[kit.lead] ? kit.lead : 'plain', lg = TIMBRES[th].gain * leadGain(kl, th);
+    tones.forEach(m => put('lead:' + m, 'lead', `lead|${th}|${kl}|${m}`, { midi: m, len: 0.2, timbre: th, kit: kl }, 'lead', lg));
+    long.forEach((len, m) => put('leadL:' + m, 'lead', `leadL|${th}|${kl}|${m}|${len}`, { midi: m, len, timbre: th, kit: kl }, 'leadL', lg));
     return slots;
   }
 
@@ -762,7 +791,7 @@
   }
 
   ARC.synth = {
-    MIX, TIMBRES, voices, bank, live, hz, lenOf, NATIVE,
+    MIX, TIMBRES, LEADS, LEAD_GAIN, voices, bank, live, hz, lenOf, NATIVE,
     _store: STORE, _slots: slotsOf, _banks: BANKS, _noOffline(on) { noOffline = !!on; }
   };
 })();

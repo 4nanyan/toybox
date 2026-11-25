@@ -1446,6 +1446,34 @@ before its first word, which so landed on beat 16 in all of them.
   it reads); the short-intro stage with and without a hint to show; eight stages rendered: peaks at most 0.59,
   drops -19.7 to -18 dBFS. Not tested: how it sounds, a real phone.
 
+**The lead's voice, the tempo and the order of build and drop, a stage each (2026-11-25, UTC; live).** The owner
+asked why the four things listed above as "alike by design" had been left, and chose three of them to change (the
+fourth, the word on beat 1 or 3, stays: it is what makes a word land on the beat as its chord). Before: every stage
+of a pack had its pack's tempo (273 of 273 neighbouring stages the same); the notes the player plays were one
+instrument in all 314 stages (the theme's); 5 % of all drops did not follow a build (the first drop of the
+"straight in" form only), and two drops never followed each other.
+- *The lead's voice* (`synth.js` `LEADS`, `song.kit.lead`): six voices laid over the theme's own colour (the theme
+  keeps its wave): plain (what there was), pluck (struck, soon gone), soft (dark, a slower start), bright (open,
+  with its octave above), wide (three of it, spread), sub (with its octave below). A stage takes the next of its
+  pack's turn. Levels (`LEAD_GAIN`): all 36 of theme and voice rendered at four pitches and set to the plain
+  voice's RMS over the first 250 ms (the rule the lead's level already follows); measured after: soft, bright and
+  sub within 0.04 dB. A gain is held where the peak would pass 1.25 times the plain voice's (a choice for headroom,
+  no standard): the pluck stays 1.6 to 2.2 dB under by RMS, the wide voice up to 0.45 dB.
+- *The tempo* (`song.js` `bpmOf`): a stage plays at its pack's tempo give or take up to 5 BPM, inside 112 to 124,
+  the range the packs already spanned, so a word every 8 beats on EASY still takes 3.9 to 4.3 s. Two stages next
+  to each other never share a tempo; the mix draws its own by the day. The lobby shows the cued stage's tempo and
+  counts its length with it. The tempo still follows the player by 4 % steps from there. CLAUDE.md said "the tempo
+  stays the pack's": changed at the owner's word.
+- *Drops without a build, and the double drop* (`FORMS`, seven now): one form goes from the verse straight into
+  the drop and later from each break; one lands its drop a second time after eight bars (a drop followed by a drop
+  stops for its last beat, the second takes the next way of coming in). `formOf` keeps such a section apart.
+- Measured after: tempos within a pack 1 to a median of 6, no two neighbouring stages at the same tempo; the six
+  lead voices on 50 to 55 stages each; 26 % of the drops do not follow a build.
+- Tested: the 36 lead levels (above); `check_charts.js` (1,980 charts, no violation; presses per second 1.86, 2.55
+  and 3.01, inside the targets); `bot.js` on a Chinese, a Korean and a kana pack (every check); six stages
+  rendered (peaks at most 0.58, drops -19.6 to -18.4 dBFS); the lobby in six languages and its tempo against the
+  song's for three stages. Not tested: how the six voices sound (levels are matched by number only), a real phone.
+
 **Files** (all loaded by `arcade/index.html` with ONE `?v=`: bump every one together): `core.js` (the global
 `ARC`: language, texts, settings, one screen at a time), `packs.js` (packs, stages, cards, learn ids: the demo's
 content plumbing, carried over and checked equal against a dump of the demo for all 15,018 rows in six languages),

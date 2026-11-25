@@ -56,8 +56,10 @@ This repository is public. Never put personal or sensitive information in it:
   audio, synth, deck, field, game, lobby, result, main, four stylesheets, i18n.js), each adding one entry to the
   global `ARC`; arcade/index.html loads them all with ONE `?v=`: bump every one together. Saved keys and formats,
   hashes (`#<courseId>`, `#<trackId>`, `#<trackId>/<n>`) and track ids never change. Every stage is its own track: its groove, mode, key and sounds come from its place in its pack (`GROOVES`,
-  `MODES` in song.js; kits in synth.js), so two stages next to each other never sound alike; the tempo stays the
-  pack's. Run
+  `MODES` in song.js; kits in synth.js), so two stages next to each other never sound alike; a stage's tempo is its
+  pack's give or take 5 BPM inside 112 to 124 (`bpmOf`; owner, 2026-11-25: until then the pack's own), and the notes
+  the player plays have a voice a stage laid over the theme's colour (`LEADS` in synth.js; a new voice needs its
+  level measured into `LEAD_GAIN`). Run
   A word must not stop the round (owner, 2026-11-25): in a word pack the four answers stay on the pads and only the
   place asked takes a new word (the hand: `handDeck` in packs.js), above EASY the notes run into a word (the last
   half a beat before it) and each section has its own rhythm of words (`RHYTHMS` in song.js), and a stage has its
