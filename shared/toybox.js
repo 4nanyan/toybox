@@ -1689,17 +1689,14 @@
         <div class="goal-opts" role="group" aria-labelledby="goal-ask-title">${ToyboxApp.GOALS.map(g => `<button type="button" class="goal-opt${g === t.goal ? ' rec' : ''}" data-goal="${g}"><b>${g}</b><span>${L.unit}</span></button>`).join('')}</div>
       </section>`;
     }
-    const wk = ToyboxApp.week();
+    // The day in three figures: cards against the goal, the streak (opens Me), the week as seven marks
+    const wk = ToyboxApp.week(), st = ToyboxApp.streak();
     const wd = (iso, style) => { try { return new Intl.DateTimeFormat(lang, { weekday: style, timeZone: 'UTC' }).format(new Date(iso + 'T12:00:00Z')); } catch (e) { return iso; } };
     const p = Math.min(1, t.n / t.goal);
-    return `<section class="goal-card${t.met ? ' met' : ''}" aria-label="${L.goalTitle}">
-      <span class="goal-ring" style="--p:${p.toFixed(3)}" role="img" aria-label="${L.ring(t.n, t.goal)}"><b>${t.met ? ICON_CHECK : `${t.n}<small>/${t.goal}</small>`}</b></span>
-      <span class="goal-text">
-        <span class="goal-kicker">${L.goalTitle}</span>
-        <span class="goal-big">${t.met ? L.goalMet : L.goalMore(t.left)}</span>
-        ${t.met ? `<span class="goal-sub">${L.goalMetSub}</span>` : ''}
-        <span class="week" role="list" aria-label="${L.week}">${wk.map(d => `<span role="listitem" class="wd${d.met ? ' on' : ''}${d.frozen ? ' ice' : ''}${d.today ? ' today' : ''}${d.future ? ' later' : ''}" aria-label="${wd(d.iso, 'long')}${d.today ? ` (${L.dayToday})` : ''}${d.met ? `: ${L.dayMet}` : d.frozen ? `: ${L.dayFrozen}` : ''}"><span aria-hidden="true">${wd(d.iso, 'narrow')}</span></span>`).join('')}</span>
-      </span>
+    return `<section class="t-stats" aria-label="${L.goalTitle}">
+      <div class="t-stat${t.met ? ' met' : ''}" role="img" aria-label="${L.ring(t.n, t.goal)}"><b class="num">${t.n}<small>/${t.goal}</small></b><span>${L.goalTitle}</span><i class="t-meter"><i style="width:${Math.round(p * 100)}%"></i></i></div>
+      <a class="t-stat${st.days ? '' : ' zero'}" href="${root}me/" aria-label="${L.streak(st.days)}"><b class="num">${ICON_FLAME}${st.days}</b><span>${L.streakNow}</span></a>
+      <div class="t-stat"><span class="week" role="list" aria-label="${L.week}">${wk.map(d => `<span role="listitem" class="wd${d.met ? ' on' : ''}${d.frozen ? ' ice' : ''}${d.today ? ' today' : ''}${d.future ? ' later' : ''}" aria-label="${wd(d.iso, 'long')}${d.today ? ` (${L.dayToday})` : ''}${d.met ? `: ${L.dayMet}` : d.frozen ? `: ${L.dayFrozen}` : ''}"></span>`).join('')}</span><span>${L.week}</span></div>
     </section>`;
   }
   // The name of the part to continue: the study app saves it with the record (shared/app.js), so Today needs no part
@@ -1739,12 +1736,11 @@
       const p = savedProgress(u), href = rec.url && /^[a-z]/.test(rec.url) ? `${root}${rec.url}` : `${root}${u.href}`;
       const name = contName(u, rec);
       return `<a class="cont-card" href="${href}" style="${colorVars(c)}">
-        <span class="cont-glyph ${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>
-        <span class="cont-kicker">${L.cont}</span>
+        <span class="cont-kicker">${pick(c.name)}</span>
         <span class="cont-title">${pick(step.name)} · ${partLabel(u)}</span>
         <span class="cont-sub">${name ? `${esc(pick(name))} · ` : ''}<span class="num">${p.done}/${p.total}</span></span>
-        <span class="cont-bar" aria-hidden="true"><i style="width:${p.total ? Math.max(2, pct(p.done, p.total)) : 0}%"></i></span>
-        <span class="cont-go" aria-hidden="true">${ICON_ARROW}</span>
+        <span class="cont-row" aria-hidden="true"><span class="cont-bar"><i style="width:${p.total ? Math.max(2, pct(p.done, p.total)) : 0}%"></i></span><span class="num">${p.total ? pct(p.done, p.total) : 0}%</span></span>
+        <span class="cont-btn">${L.cont}</span>
       </a>`;
     }
     const list = shownCourses();
@@ -1752,12 +1748,10 @@
     const hasTest = x => x.steps.some(s => s.href && s.parts && s.parts.some(part => part.kind === 'words'));
     const first = one && one.steps.find(s => s.href);
     const href = one ? (hasTest(one) ? `${root}placement/?c=${one.id}` : `${root}${first.href}`) : `${root}learn/#level-test`;
-    return `<a class="cont-card start" href="${href}" style="${colorVars(one || { color: '#3f8f6b' })}">
-      ${one ? `<span class="cont-glyph ${one.glyphClass}" lang="${GLYPH_LANG[one.id] || 'en'}" aria-hidden="true">${one.glyph}</span>` : ''}
-      <span class="cont-kicker">${L.startKicker}</span>
+    return `<a class="cont-card start" href="${href}"${one ? ` style="${colorVars(one)}"` : ''}>
       <span class="cont-title">${L.startTitle}</span>
       <span class="cont-sub">${L.startSub}</span>
-      <span class="cont-go" aria-hidden="true">${ICON_ARROW}</span>
+      <span class="cont-btn">${L.startKicker}</span>
     </a>`;
   }
   // Courses that have something in today's review, with how many
@@ -1773,10 +1767,10 @@
     const any = R && R.ids().some(id => shownCourses().some(c => inCourse(c.id)(id)));
     const done = R && shownCourses().some(c => R.doneToday(c.id));
     const href = due.length === 1 ? reviewHref(due[0][0]) : `${root}review/`;
-    return `<a class="t-tile" href="${href}">
-      <span class="t-num${n ? '' : ' zero'}">${n}</span>
-      <span class="t-label">${L.reviewDue}</span>
-      <span class="t-go">${n ? `${L.reviewGo} →` : !any ? L.reviewSoon : done ? `${ICON_CHECK} ${L.reviewClear}` : L.reviewRest}</span>
+    return `<a class="t-line" href="${href}">
+      <span class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-3-6.2"/><path d="M20 4v5h-5"/></svg></span>
+      <span class="t-text"><b>${L.tabs.review}</b><small>${n ? (due.length > 1 ? due.map(([c, x]) => `${pick(c.name)} ${x}`).join(' · ') : L.reviewDue) : !any ? L.reviewSoon : done ? L.reviewClear : L.reviewRest}</small></span>
+      <span class="t-n num${n ? '' : ' zero'}">${n}</span>${ICON_CHEVRON}
     </a>`;
   }
   // The best arcade rank so far (any pack, difficulty or mode), with the pack it was won in
@@ -1807,10 +1801,10 @@
   }
   function arcadeTile() {
     const L = A(), b = arcadeBest(), name = b ? packName(b.track) : '';
-    return `<a class="t-tile arc" href="${root}arcade/">
-      <span class="t-num">${b ? b.rank : '▶'}</span>
-      <span class="t-label">${b ? `${L.arcadeBest}${name ? ` · ${name}` : ''}` : L.arcadeNew}</span>
-      <span class="t-go">${b ? L.arcadeAgain : L.arcadePlay} →</span>
+    return `<a class="t-arc" href="${root}arcade/">
+      <span class="t-arc-ic${b ? ' rank' : ''}" aria-hidden="true">${b ? b.rank : '<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>'}</span>
+      <span class="t-text"><b>${L.tabs.arcade}</b><small>${b ? `${L.arcadeBest}${name ? ` · ${name}` : ''}` : L.arcadeNew}</small></span>
+      <span class="t-arc-go">${L.arcadePlay}</span>
     </a>`;
   }
   // A course's level now and how far through that level the learner is
@@ -1822,13 +1816,12 @@
   function miniCourses() {
     const L = A();
     return `<h2 class="today-h2">${L.myCourses}</h2>
-      <div class="mini-row">${shownCourses().map(c => {
+      <div class="t-list">${shownCourses().map(c => {
         const n = courseNow(c);
-        return `<a class="mini" href="${root}${c.id}/" style="${colorVars(c)}">
+        return `<a class="t-line t-course" href="${root}${c.id}/" style="${colorVars(c)}">
           <span class="tile ${c.glyphClass}" lang="${GLYPH_LANG[c.id] || 'en'}" aria-hidden="true">${c.glyph}</span>
-          <span class="mini-name">${pick(c.name)}</span>
-          <span class="mini-lv">${n.startedAny && n.s ? pick(n.s.name) : L.notStarted}</span>
-          <span class="mini-bar" aria-hidden="true"><i style="width:${n.startedAny ? Math.max(3, n.pct) : 0}%"></i></span>
+          <span class="t-text"><b>${pick(c.name)}</b><small>${n.startedAny && n.s ? pick(n.s.name) : L.notStarted}</small></span>
+          <span class="t-pc" aria-hidden="true"><b class="num">${n.startedAny ? n.pct : 0}%</b><i class="t-meter"><i style="width:${n.startedAny ? Math.max(3, n.pct) : 0}%"></i></i></span>${ICON_CHEVRON}
         </a>`;
       }).join('')}</div>`;
   }
@@ -1840,9 +1833,10 @@
       <main class="today">
         ${fresh ? `<section class="hero brand"><p class="hero-title" lang="en">${BRAND_SVG}</p></section>` : ''}
         ${installBanner()}
-        ${goalCard()}
         ${continueCard()}
-        <div class="t-row">${reviewTile()}${arcadeTile()}</div>
+        ${goalCard()}
+        <div class="t-list">${reviewTile()}</div>
+        ${arcadeTile()}
         ${miniCourses()}
       </main>`;
   }

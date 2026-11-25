@@ -97,7 +97,13 @@ Steps:
      screen 1024 px wide or more a case and its questions sit side by side, the case staying in view, as in the
      exam itself.
    Tests updated with it (smoke, ovf, mock); all nine papers pass.
-4. **Browsing pages:** Today with the next thing to do on top; Learn, Me, Review, the course and level pages.
+4. **Browsing pages (live 2026-11-25).** Today leads with the next thing to do: the part opened last as a card with
+   its progress and one button in its course's colour (before anything is begun: the level test). Under it the day
+   in three figures (cards against the goal, the streak, the week as seven marks; the one-time question about the
+   goal sits here until it is answered), the review as one row with what is due by course, the arcade as one dark
+   strip, and the courses as a list with each level and its progress. No new texts were needed. Learn, Me, Review and
+   the course and level pages keep their structure in the new tokens. 39 rules of 17 classes that no script or page
+   uses any more left shared/toybox.css (the pictures of every other page are identical before and after).
 5. **Language apps and the rest:** the shared part of the study pages' own style blocks into one stylesheet; the
    studios; the level test.
 6. **Dark theme on:** the choice on Me, Auto by default, the browser bar's colour per theme.

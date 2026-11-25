@@ -59,11 +59,11 @@ a.home-link:hover { background: var(--surface-2); }
 .home-link svg.back { width: 16px; height: 16px; color: var(--text-2); }
 .back-link { gap: 4px; padding-left: 8px; font-size: 15px; font-weight: 600; color: var(--text-2); }
 .back-link:hover { color: var(--text); }
-.logo-only { padding: 10px; }
-.top-wordmark { padding: 6px 4px; }
-.top-wordmark .wordmark { display: block; height: 30px; width: auto; color: var(--text); }
-.logo-only .logo { grid-template-columns: repeat(2, 10px); gap: 3px; }
-.logo-only .logo span { width: 10px; height: 10px; }
+
+
+
+
+
 
 .logo {
   display: grid;
@@ -196,39 +196,15 @@ main {
 
 .feature:hover { transform: translateY(-2px); box-shadow: 0 24px 40px -20px var(--c-ink); }
 
-.feature-glyph {
-  position: absolute;
-  right: -6px;
-  bottom: -28px;
-  z-index: -1;
-  font-size: 150px;
-  line-height: 1;
-  color: rgba(255, 255, 255, 0.16);
-  pointer-events: none;
-}
 
-.feature-label {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  opacity: 0.85;
-}
 
-.feature-title {
-  font-size: 24px;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-}
 
-.feature-sub { font-size: 14px; opacity: 0.9; }
 
-.feature-foot {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-top: 14px;
-}
+
+
+
+
+
 
 .feature .meter { flex: 1; background: rgba(255, 255, 255, 0.25); }
 .feature .meter-fill { background: #fff; }
@@ -299,14 +275,7 @@ main {
   color: var(--text-2);
 }
 
-.course-card-steps {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 6px;
-  font-size: 12px;
-  color: var(--text-3);
-}
+
 
 .dots { display: inline-flex; gap: 4px; }
 
@@ -600,8 +569,7 @@ a.step-row:hover .chevron { color: var(--text); }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 
-/* Arcade entry points: a neon card on the home page, a small button on course pages */
-.arcade-card {
+/* Arcade entry points: a neon card on the home page {
   position: relative;
   display: grid;
   gap: 4px;
@@ -613,10 +581,10 @@ a.step-row:hover .chevron { color: var(--text); }
   background: radial-gradient(ellipse at 90% 120%, rgba(255, 79, 163, 0.45), transparent 60%), linear-gradient(135deg, #15131f, #2a1f5c);
   box-shadow: inset 0 0 0 2px rgba(124, 92, 255, 0.7), 0 10px 30px rgba(124, 92, 255, 0.25);
 }
-.arcade-card:hover { box-shadow: inset 0 0 0 2px #2ee6d6, 0 10px 34px rgba(46, 230, 214, 0.3); }
-.arcade-title { font-size: 30px; font-weight: 900; font-style: italic; letter-spacing: -0.02em; background: linear-gradient(90deg, #2ee6d6, #a58bff, #ff4fa3); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.arcade-sub { color: #cfc9ee; font-size: 14px; line-height: 1.4; }
-.arcade-play { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(135deg, #7c5cff, #ff4fa3); color: #fff; font-size: 16px; }
+
+
+
+
 /* Course page: the way to the arcade stays quiet, a hairline link in the page's own ink (the arcade itself is the loud place) */
 .arcade-mini { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; padding: 8px 14px; border-radius: 999px; background: transparent; color: var(--text-2); font-weight: 600; font-size: 14px; text-decoration: none; box-shadow: inset 0 0 0 1px var(--line-strong); transition: color 0.15s, box-shadow 0.15s; }
 .arcade-mini .arrow { width: 13px; height: 13px; transition: transform 0.15s; }
@@ -635,10 +603,8 @@ a.step-row:hover .chevron { color: var(--text); }
   .course-card:hover, a.step-row:hover, .card:hover, .opt:hover, .wtile:hover { transform: none; }
 }
 
-/* Home: Continue and Arcade side by side on wide screens (6 : 4) */
-.hero-row { display: grid; gap: 12px; margin-top: 18px; }
-.hero-row .feature, .hero-row .arcade-card { margin: 0; }
-@media (min-width: 640px) { .hero-row.two { grid-template-columns: 6fr 4fr; align-items: stretch; } .hero-row.two .arcade-card { padding-right: 20px; padding-bottom: 64px; } .hero-row.two .arcade-play { top: auto; bottom: 16px; transform: none; } }
+
+
 
 /* Language cards: one slim bar and one line instead of dots and a ring */
 .course-card-bar { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 12px; color: var(--text-3); }
@@ -661,8 +627,8 @@ a.step-row:hover .chevron { color: var(--text); }
 /* (tokens: shared/ui.css) */
 
 /* Typography: tighter headlines, tabular numbers */
-.hero h1, .banner h1, .course-card-title, .feature-title, .step-name, .arcade-title { letter-spacing: -0.025em; }
-.course-card-meta, .step-pct, .step-desc, .feature-sub, .banner-progress, .backup-msg, .meter + span { font-variant-numeric: tabular-nums; }
+.hero h1, .banner h1, .course-card-title, .step-name { letter-spacing: -0.025em; }
+.course-card-meta, .step-pct, .step-desc, .banner-progress, .backup-msg, .meter + span { font-variant-numeric: tabular-nums; }
 
 /* Continue: a deep, desaturated tone of the course colour with a faint diagonal gradient */
 [style*="--c"] { --c-ed: var(--c-deep); --c-ed2: var(--c-deep); }
@@ -671,11 +637,10 @@ a.step-row:hover .chevron { color: var(--text); }
 }
 .feature { background: linear-gradient(135deg, var(--c-ed), var(--c-ed2)); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08), 0 14px 30px -14px rgba(0, 0, 0, 0.45), inset 0 1px 0 var(--hi); }
 .feature:hover { box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.1), 0 18px 36px -14px rgba(0, 0, 0, 0.5), inset 0 1px 0 var(--hi); }
-.feature-glyph { color: rgba(255, 255, 255, 0.07); font-family: var(--ff-serif); font-weight: 400; }
+
 .feature .meter { background: rgba(255, 255, 255, 0.18); }
 
-/* Arcade: matte onyx, an aurora glow only in the corners, and a hairline gradient border */
-.arcade-card {
+/* Arcade: matte onyx, an aurora glow only in the corners {
   padding: 22px 20px;
   color: #fff;
   border: 1px solid transparent;
@@ -686,12 +651,12 @@ a.step-row:hover .chevron { color: var(--text); }
     linear-gradient(135deg, rgba(167, 139, 255, 0.75), rgba(255, 79, 163, 0.35) 50%, rgba(46, 230, 214, 0.5)) border-box;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1), 0 14px 30px -14px rgba(17, 16, 24, 0.6);
 }
-.arcade-card:hover { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12), 0 18px 36px -14px rgba(17, 16, 24, 0.7); }
-.arcade-title { font-size: 26px; font-weight: 800; font-style: normal; background: linear-gradient(90deg, #f4f2ff, #c9b8ff 60%, #ff9acb); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.arcade-sub { color: rgba(255, 255, 255, 0.85); }
-.arcade-cta { margin-top: 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); }
-.arcade-card:hover .arcade-cta { color: rgba(255, 255, 255, 0.9); }
-.hero-row.two .arcade-card { padding: 22px 20px; }
+
+
+
+
+
+
 
 /* Language tiles: warm stone, a hairline, and the glyph set in a serif (Mincho / Song / Myeongjo) */
 .tile { background: var(--stone); color: var(--text); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), inset 0 1px 0 var(--hi); }
@@ -712,9 +677,9 @@ a.step-row:hover .chevron { color: var(--text); }
 .tile.glyph-ja { font-family: 'Hiragino Mincho ProN', 'Hiragino Mincho Pro', 'YuMincho', 'Yu Mincho', 'Noto Serif JP', 'Noto Serif CJK JP', 'Source Han Serif JP', serif; }
 .tile.glyph-zh { font-family: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'SimSun', 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', serif; }
 .tile.glyph-ko { font-family: 'AppleMyungjo', 'Nanum Myeongjo', 'NanumMyeongjo', 'Batang', 'Noto Serif KR', 'Noto Serif CJK KR', 'Source Han Serif K', serif; }
-.course-card-sub, .course-card-meta, .step-desc, .arcade-sub { word-break: keep-all; overflow-wrap: anywhere; }
-.arcade-cta { justify-self: start; display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.1); color: rgba(255, 255, 255, 0.9); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); letter-spacing: 0.06em; }
-.arcade-card:hover .arcade-cta { background: rgba(255, 255, 255, 0.16); color: #fff; }
+.course-card-sub, .course-card-meta, .step-desc { word-break: keep-all; overflow-wrap: anywhere; }
+
+
 /* Closed, the backup card matches its neighbours' height; open, it grows to fit its contents */
 .backup summary { height: auto; }
 .course-grid .backup:not([open]) summary { height: 100%; }
@@ -729,12 +694,12 @@ a.step-row:hover .chevron { color: var(--text); }
   .hero h1 { font-size: 56px; }
   .hero .hero-title { font-size: 48px; }
   .hero .hero-title .brand-line { width: 680px; }
-  .top-wordmark .wordmark { height: 36px; }
+  
   .tagline { font-size: 17px; }
-  .hero-row { margin-top: 26px; gap: 16px; }
-  .hero-row.two { grid-template-columns: 3fr 2fr; }
-  .hero-row .feature { min-height: 196px; padding: 22px 24px 18px; }
-  .hero-row .arcade-card { min-height: 196px; align-content: center; }
+  
+  
+  
+  
   .course-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; }
   .course-card { padding: 18px 20px 18px 18px; }
   .section-title { margin-top: 40px; }
@@ -763,7 +728,7 @@ a.step-row:hover .chevron { color: var(--text); }
 .review-done { display: flex; align-items: center; gap: 6px; margin: 14px 2px 0; font-size: 13px; font-weight: 600; color: var(--text-2); }
 .review-done svg { width: 14px; height: 14px; color: var(--good); }
 .split-side .review-bar, .split-side .review-done { margin-top: 0; }
-main > .review-bar + .hero-row { margin-top: 12px; }
+
 .review-dist { display: grid; gap: 6px; margin-top: 14px; padding: 14px 16px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); }
 .split-side .review-dist { margin-top: 0; }
 .review-dist-title { font-size: 12px; font-weight: 700; color: var(--text-3); letter-spacing: 0.04em; }
@@ -789,7 +754,7 @@ main > .review-bar + .hero-row { margin-top: 12px; }
 .review-state { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 14px; font-weight: 600; color: var(--text-2); }
 .review-state svg { width: 14px; height: 14px; color: var(--good); flex: none; }
 .review-foot { margin: 0; font-size: 13px; color: var(--text-3); word-break: keep-all; overflow-wrap: anywhere; }
-main > .review-card + .hero-row { margin-top: 14px; }
+
 .review-ahead { margin: 0; font-size: 13px; font-weight: 600; color: var(--text-2); }
 .review-ahead a { color: var(--c-ink); text-decoration: underline; text-underline-offset: 3px; }
 .review-how { margin-top: 8px; padding: 0 4px; font-size: 13px; color: var(--text-2); }
@@ -798,7 +763,7 @@ main > .review-card + .hero-row { margin-top: 14px; }
 .split-side .review-how { margin-top: -6px; }
 
 /* ---------- Readability for every age: 13 px minimum for labels, 44 px touch targets (WCAG 2.5.5) ---------- */
-.section-title, .course-card-meta, .banner-progress, .step-pct, .review-dist-title, .arcade-cta, .backup-note { font-size: 13px; }
+.section-title, .course-card-meta, .banner-progress, .step-pct, .review-dist-title, .backup-note { font-size: 13px; }
 .pill { font-size: 12.5px; padding: 4px 10px; }
 .review-dist-nums { font-size: 12px; }
 .step-desc { font-size: 14px; }
@@ -834,7 +799,7 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 /* Course colour as text or as a background under white text: a deeper shade so both pass 4.5:1 */
 .pill.go, .review-how summary { color: var(--c-ink); }
 .jump-chip[aria-current="true"], .next-part-go { background: var(--c-fill); }
-.review-dist-empty { font-size: 13px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
+
 
 /* First visit: how Toybox works in three steps */
 .intro { display: grid; gap: 12px; margin-top: 18px; padding: 16px 16px 14px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); }
@@ -851,7 +816,7 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 @media (min-width: 1024px) { .intro-steps { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
 .legal { margin: 14px 0 0; font-size: 12px; color: var(--text-3); }
 .legal a { color: inherit; text-underline-offset: 3px; display: inline-block; padding: 12px 2px; margin: -12px 0; }
-.intro-again { min-height: 44px; margin-top: 4px; padding: 0 12px; border: 0; background: none; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
 
 /* iPhone and iPad in Safari: keep progress by adding Toybox to the Home Screen */
 .ios-keep { display: flex; align-items: flex-start; gap: 12px; margin-top: 18px; padding: 14px 12px 14px 14px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1), inset 0 0 0 1.5px var(--good); }
@@ -859,7 +824,7 @@ main:not(.split) .next-part, .split-side + .split-main .jump:first-child { margi
 .ios-keep-icon svg { width: 20px; height: 20px; }
 .ios-keep-text { flex: 1; display: grid; gap: 3px; font-size: 14px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
 .ios-keep-text b { color: var(--text); font-size: 15px; }
-.ios-keep-how { color: var(--text); font-weight: 600; }
+
 .ios-keep .intro-close { margin: -8px -4px 0 0; }
 /* Korean breaks lines between words (어절), as Korean typesetting does */
 :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
@@ -960,26 +925,27 @@ main.today > * { min-width: 0; }
 .install-hint-text { flex: 1; min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .install-hint-x { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: var(--text-2); font: inherit; font-size: 22px; line-height: 1; cursor: pointer; }
 
-/* Today's goal: the ring fills toward the goal, the week below the words */
-.goal-card { display: flex; align-items: center; gap: 16px; padding: 18px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); }
-.goal-ring { flex: none; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center;
-  background: conic-gradient(var(--good) calc(var(--p, 0) * 360deg), var(--surface-2) 0); }
-.goal-ring b { width: 66px; height: 66px; border-radius: 50%; background: var(--surface); display: flex; flex-direction: column; align-items: center; justify-content: center;
-  font-size: 22px; font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
-.goal-ring small { font-size: 12px; font-weight: 700; color: var(--text-2); letter-spacing: 0; }
-.goal-ring svg { width: 30px; height: 30px; color: var(--good); }
-.goal-card.met .goal-ring b { background: var(--surface); background: color-mix(in srgb, var(--good) 12%, var(--surface)); }
-.goal-text { flex: 1; min-width: 0; display: grid; gap: 1px; }
-.goal-kicker { font-size: 14px; font-weight: 600; color: var(--text-2); }
-.goal-big { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; overflow-wrap: anywhere; }
-.goal-sub { font-size: 13px; color: var(--text-2); }
-.week { display: grid; grid-template-columns: repeat(7, minmax(0, 28px)); gap: 6px; margin-top: 10px; }
-.wd { aspect-ratio: 1; width: 100%; border-radius: 50%; display: grid; place-items: center; background: var(--surface-2); color: var(--text-2); font-size: 11px; font-weight: 700; }
-.wd.on { background: #f4b63c; color: #3b2a00; }
-.wd.ice { background: #cfe6f7; color: #1d4f73; }
-.wd.today { outline: 2px solid #e09a12; outline-offset: 2px; }
-.wd.later { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
-@media (max-width: 370px) { .goal-card { gap: 12px; padding: 14px; } .goal-ring { width: 72px; height: 72px; } .goal-ring b { width: 56px; height: 56px; font-size: 19px; } .week { gap: 4px; } }
+/* The day in three figures: cards against the goal, the streak, the week as seven marks */
+.t-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.t-stat { display: grid; align-content: start; gap: 2px; min-height: 78px; padding: 11px 12px 10px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); color: var(--text); }
+a.t-stat:active { box-shadow: var(--shadow-press); }
+.t-stat b { display: flex; align-items: center; gap: 4px; font-size: 24px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-stat b small { font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--text-2); align-self: flex-end; padding-bottom: 2px; }
+.t-stat b .flame { width: 20px; height: 20px; margin-left: -2px; }
+.t-stat.zero .flame { filter: grayscale(1); opacity: 0.45; }
+.t-stat > span:not(.week) { font-size: 12px; line-height: 1.3; font-weight: 600; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
+.t-meter { display: block; height: 4px; border-radius: 2px; background: var(--track); overflow: hidden; }
+.t-meter i { display: block; height: 100%; border-radius: 2px; background: var(--accent); }
+.t-stat .t-meter { margin-top: 6px; }
+.t-stat.met .t-meter i { background: var(--good); }
+/* (the week: a mark a day, Monday first; gold for a day whose goal was met, pale blue for a day a freeze covered) */
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; height: 28px; align-items: center; }
+.wd { height: 16px; border-radius: 3px; background: var(--track); }
+.wd.on { background: #f4b63c; }
+.wd.ice { background: #9fd0f0; }
+.wd.today { box-shadow: 0 0 0 2px var(--surface), 0 0 0 3.5px var(--text-2); }
+.wd.later { background: none; box-shadow: inset 0 0 0 1px var(--line-strong); }
+.goal-card { padding: 16px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); }
 /* First use: the goal is picked once (it can be changed under Me) */
 .goal-ask { display: grid; gap: 8px; }
 .goal-ask h2 { margin: 0; font-size: 19px; letter-spacing: -0.01em; }
@@ -992,47 +958,46 @@ main.today > * { min-width: 0; }
 .goal-opt.rec { box-shadow: inset 0 0 0 2px var(--good); }
 .goal-opt:active, .seg-pick button:active { transform: scale(0.95); }
 
-/* Continue: the part opened last, in its course colour; Start before anything is begun */
-.cont-card { position: relative; overflow: hidden; display: grid; gap: 2px; padding: 18px 78px 18px 18px; border-radius: var(--r-card); color: #fff;
-  background: var(--c-fill); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15), 0 14px 28px -14px var(--c-ink); transition: transform 0.15s var(--ease); }
-.cont-card:active { transform: scale(0.985); }
-.cont-kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.9; }
-.cont-title { font-size: 21px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.25; overflow-wrap: anywhere; }
-.cont-sub { font-size: 14px; opacity: 0.92; word-break: keep-all; overflow-wrap: anywhere; }
-.cont-sub .num { font-variant-numeric: tabular-nums; font-weight: 700; }
-.cont-bar { position: relative; height: 6px; margin-top: 12px; border-radius: var(--r-sm); background: rgba(255, 255, 255, 0.3); }
-.cont-bar i { position: absolute; inset: 0 auto 0 0; border-radius: var(--r-sm); background: #fff; }
-.cont-go { position: absolute; right: 16px; top: 18px; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--c-fill); }
-.cont-go svg { width: 20px; height: 20px; }
-.cont-glyph { position: absolute; right: -4px; bottom: -28px; font-size: 118px; line-height: 1; opacity: 0.14; pointer-events: none; }
+/* Continue: the part opened last, with one button in its course's colour; Start before anything is begun */
+.cont-card { display: grid; gap: 4px; padding: 16px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); color: var(--text); }
+.cont-card:active { box-shadow: var(--shadow-press); }
+.cont-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-ink); }
+.cont-title { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; overflow-wrap: anywhere; text-wrap: balance; }
+.cont-sub { font-size: 14px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
+.cont-sub .num, .cont-row .num { font-variant-numeric: tabular-nums; }
+.cont-row { display: flex; align-items: center; gap: 12px; margin-top: 6px; font-size: 13px; font-weight: 600; color: var(--text-2); }
+.cont-bar { flex: 1; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
+.cont-bar i { display: block; height: 100%; border-radius: 3px; background: var(--c-bar); }
+.cont-btn { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 10px; border-radius: var(--r-ctl); background: var(--c-fill); color: var(--on-c); font-size: 16px; font-weight: 700; }
 
-/* Two tiles: today's review and the arcade */
-.t-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.t-tile { display: flex; flex-direction: column; gap: 2px; min-width: 0; min-height: 124px; padding: 14px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); transition: transform 0.15s var(--ease); }
-.t-tile:active { transform: scale(0.97); }
-.t-num { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; font-variant-numeric: tabular-nums; }
-.t-num.zero { color: var(--text-3); }
-.t-label { font-size: 13px; font-weight: 600; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
-.t-go { margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 700; color: var(--good); word-break: keep-all; overflow-wrap: anywhere; display: flex; align-items: center; gap: 4px; }
-.t-go svg { width: 14px; height: 14px; flex: none; }
-.t-tile.arc { color: #fff; background: radial-gradient(90% 80% at 100% 100%, rgba(255, 79, 163, 0.28), transparent 60%), linear-gradient(140deg, #1b1530, #0e0d16 60%, #2d1530);
-  box-shadow: 0 0 0 1px rgba(124, 92, 255, 0.25), 0 12px 26px -14px rgba(17, 16, 24, 0.6); }
-.t-tile.arc .t-num { font-style: italic; font-weight: 900; background: linear-gradient(90deg, #f4f2ff, #c9b8ff 60%, #ff9acb); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.t-tile.arc .t-label { color: #c9c0ee; }
-.t-tile.arc .t-go { color: #ff9acb; }
-
-/* My courses: one row to swipe */
-.today-h2 { margin: 8px 2px -4px; font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
-.mini-row { display: flex; gap: 10px; overflow-x: auto; margin: 0 -16px; padding: 4px 16px 8px; scroll-snap-type: x proximity; scrollbar-width: none; }
-.mini-row::-webkit-scrollbar { display: none; }
-.mini { flex: none; width: 128px; display: flex; flex-direction: column; gap: 1px; padding: 12px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); scroll-snap-align: start; transition: transform 0.15s var(--ease); }
-.mini:active { transform: scale(0.96); }
-.mini .tile { width: 42px; height: 42px; border-radius: var(--r-ctl); font-size: 22px; }
-.mini-name { margin-top: 8px; font-size: 14px; font-weight: 700; }
-.mini-lv { font-size: 12px; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.mini-bar { position: relative; height: 4px; margin-top: 6px; border-radius: var(--r-sm); background: rgba(var(--c-rgb), 0.14); }
-.mini-bar i { position: absolute; inset: 0 auto 0 0; border-radius: var(--r-sm); background: var(--c-bar); }
-@media (min-width: 640px) { .mini-row { flex-wrap: wrap; overflow: visible; } }
+/* Lists on Today: the review, then each course; one row a line, a hairline between */
+.t-list { border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); overflow: hidden; }
+.t-line { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 12px; min-height: 60px; padding: 9px 12px 9px 14px; color: var(--text); }
+.t-line + .t-line { border-top: 1px solid var(--line); }
+.t-line:active { background: var(--surface-2); }
+.t-line .chevron { width: 16px; height: 16px; color: var(--text-3); }
+.t-ic, .t-line .tile { width: 34px; height: 34px; border-radius: var(--r-sm); display: grid; place-items: center; }
+.t-ic { background: rgba(var(--accent-rgb), 0.1); color: var(--accent-ink); }
+.t-ic svg { width: 20px; height: 20px; }
+.t-line .tile { font-size: 19px; }
+.t-text { display: grid; gap: 1px; min-width: 0; }
+.t-text b { font-size: 15px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.t-text small { font-size: 13px; line-height: 1.35; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
+.t-n { font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--bad); }
+.t-n.zero { color: var(--text-3); }
+.t-pc { display: grid; gap: 5px; justify-items: end; width: 64px; }
+.t-pc b { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.t-pc .t-meter { width: 100%; }
+.t-pc .t-meter i { background: var(--c-bar); }
+/* The arcade: its own dark, in one strip */
+.t-arc { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 64px; padding: 10px 16px 10px 14px; border-radius: var(--r-card); color: #f5f3ff;
+  background: radial-gradient(circle at 100% 120%, rgba(255, 79, 163, 0.5), transparent 60%), linear-gradient(135deg, #171327, #0b0912); }
+.t-arc-ic { width: 34px; height: 34px; border-radius: var(--r-sm); display: grid; place-items: center; background: rgba(255, 255, 255, 0.1); font-size: 15px; font-weight: 900; font-style: italic; }
+.t-arc-ic svg { width: 15px; height: 15px; fill: #fff; }
+.t-arc .t-text small { color: #c9c0ee; }
+.t-arc-go { font-size: 14px; font-weight: 700; color: #ff9acb; white-space: nowrap; }
+@media (max-width: 340px) { .t-pc { width: 48px; } .t-line { gap: 10px; padding-left: 12px; } .t-stat { padding: 10px 9px 9px; } .t-stat b { font-size: 21px; } }
+.today-h2 { margin: 8px 2px -4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-3); }
 
 /* Learn: the course cards, then the level test */
 main.learn .course-card .chevron { flex: none; width: 16px; height: 16px; color: var(--text-3); }
@@ -1088,8 +1053,8 @@ main.review-hub .review-card { margin-top: 4px; }
 .hub-course .section-title { margin: 24px 2px 8px; font-size: 16px; }
 .hub-course .review-dist { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
-  .streak-chip, .goal-opt, .seg-pick button, .cont-card, .t-tile, .mini, .lang-pick button { transition: none; }
-  .streak-chip:active, .goal-opt:active, .seg-pick button:active, .cont-card:active, .t-tile:active, .mini:active, .lang-pick button:active { transform: none; }
+  .streak-chip, .goal-opt, .seg-pick button, .lang-pick button { transition: none; }
+  .streak-chip:active, .goal-opt:active, .seg-pick button:active, .lang-pick button:active { transform: none; }
 }
 /* Laptops: Today, Me and Review stay one calm column; Learn spreads its cards like the old home page */
 @media (min-width: 1024px) {
@@ -1101,14 +1066,12 @@ main.review-hub .review-card { margin-top: 4px; }
 /* Course glyphs of two capitals (EN, ES, FR) are wider than one character: smaller in the tiles and in the big faint
    glyphs, so they take about the room 汉 or 日 take */
 .tile.glyph-latin { font-size: 25px; }
-.mini .tile.glyph-latin { font-size: 17px; }
+.t-line .tile.glyph-latin { font-size: 15px; }
 .banner-glyph.glyph-latin { font-size: 70px; top: -6px; }
-.cont-glyph.glyph-latin { font-size: 84px; bottom: -16px; }
 /* ACCA: four capitals in the room of two */
 .tile.glyph-acca { font-size: 14px; letter-spacing: 0.02em; }
-.mini .tile.glyph-acca { font-size: 10px; }
+.t-line .tile.glyph-acca { font-size: 9px; }
 .banner-glyph.glyph-acca { font-size: 48px; top: 4px; }
-.cont-glyph.glyph-acca { font-size: 56px; bottom: -8px; }
 /* The drawn glyph fills its whole square (a letter leaves room above itself), so the big faint one sits lower and
    a little smaller to stay inside the banner */
 .banner-glyph .glyph-svg { transform: translateY(16%) scale(0.84); }
