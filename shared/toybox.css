@@ -1,28 +1,5 @@
 /* Shared styles for the Toybox home and course pages */
-:root {
-  color-scheme: only light;
-  --bg: #f7f4ee;
-  --surface: #fffdf9;
-  --surface-2: #efebe3;
-  --text: #1d1b18;
-  --text-2: #6b665d;
-  --text-3: #6f6a62;
-  --line: #e7e1d6;
-  --line-strong: #cfc8bb;
-  --good: #1f8a5b;
-  --bad: #c9352b;
-  /* Tactile cards: --edge is the 1px outline, --hi a highlight on the top edge, --bevel the pressable bottom */
-  --edge: rgba(40, 30, 20, 0.09);
-  --hi: rgba(255, 255, 255, 0.75);
-  --bevel: rgba(40, 30, 20, 0.08);
-  --shadow-1: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 2px 0 var(--bevel), 0 4px 12px -8px rgba(40, 30, 20, 0.18);
-  --shadow-press: inset 0 1px 0 var(--hi), 0 0 0 1px var(--edge), 0 1px 0 var(--bevel);
-  --shadow-2: 0 18px 36px -18px rgba(40, 30, 20, 0.28), 0 2px 6px rgba(40, 30, 20, 0.06);
-  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK SC', sans-serif;
-}
-/* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
-:root:lang(zh-Hant) { --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
+/* The colours, fonts and shadows used below are named in shared/ui.css, which every page links first. */
 
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -692,14 +669,7 @@ a.step-row:hover .chevron { color: var(--text); }
    Editorial refresh: quieter colour, serif glyphs and layered surfaces.
    Overrides the rules above; course colours stay only in progress bars.
    ========================================================================== */
-:root {
-  --ff-serif: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'Yu Mincho', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif CJK SC', 'Noto Serif CJK JP', 'Noto Serif CJK KR', 'Source Han Serif', Georgia, 'Times New Roman', serif;
-  --stone: #f1ece3;
-  /* Layered surface: hairline ring, two soft drops and a highlight on the top edge */
-  --shadow-1: 0 0 0 1px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 16px rgba(0, 0, 0, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-  --shadow-2: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.05), 0 14px 30px rgba(0, 0, 0, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-  --shadow-press: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.5);
-}
+/* (tokens: shared/ui.css) */
 
 /* Typography: tighter headlines, tabular numbers */
 .hero h1, .banner h1, .course-card-title, .feature-title, .step-name, .arcade-title { letter-spacing: -0.025em; }
