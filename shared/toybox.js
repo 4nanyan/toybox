@@ -1106,6 +1106,9 @@
   }
   // What a step still plans to add: only kinds that are on
   COURSES.forEach(c => c.steps.forEach(st => { if (st.soon) st.soon = st.soon.filter(k => !OFF_KINDS.includes(k)); }));
+  // A step whose kinds are all switched off has no part left: it is left out (its page sends the visitor to the
+  // course's page, see renderLevel). Steps still to come (soon) and steps that are one app (no parts) stay
+  COURSES.forEach(c => { c.steps = c.steps.filter(st => !(Array.isArray(st.parts) && !st.parts.length && !(st.soon && st.soon.length))); });
   window.ToyboxCatalog = { courses: COURSES };
   if (page === 'placement') return;
   const units = step => step.parts || (step.storageKey ? [step] : []);
@@ -2097,6 +2100,8 @@
   function renderLevel() {
     const T = TEXT[lang];
     const step = course.steps.find(s => s.id === document.body.dataset.step);
+    // (a level whose parts are all switched off is no longer in the catalog: its page leads to the course)
+    if (!step) { location.replace('../'); return; }
     const p = progressOf(step);
     document.title = `${pick(step.name)} · ${pick(course.name)} · Toybox`;
     const kinds = [...new Set(step.parts.map(part => part.kind))];

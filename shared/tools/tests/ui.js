@@ -7,7 +7,7 @@
 const path = require('path');
 const { open, ORIGIN } = require(path.join(__dirname, '..', '..', '..', 'acca', 'tools', 'tests', 'site.js'));
 const LANGS = ['en', 'de', 'zh-Hans', 'zh-Hant', 'ja', 'ko'], WIDTHS = [320, 390, 768, 1280], THEMES = ['light', 'dark'];
-const PAGES = ['', 'learn/', 'me/', 'review/', 'chinese/', 'chinese/hsk1/', 'chinese/hsk6/', 'chinese/pinyin/', 'chinese/chengyu/', 'chinese/spoken/', 'japanese/', 'japanese/n5/', 'japanese/kana/',
+const PAGES = ['', 'learn/', 'me/', 'review/', 'chinese/', 'chinese/hsk1/', 'chinese/hsk6/', 'chinese/pinyin/', 'chinese/hsk3/', 'japanese/', 'japanese/n5/', 'japanese/kana/',
   'korean/', 'korean/topik1/', 'korean/hangul/', 'english/', 'english/a1/', 'english/sounds/', 'french/', 'french/a1/', 'spanish/', 'spanish/a1/', 'acca/', 'acca/bt/', 'acca/fr/', 'acca/tx/', 'acca/review/',
   'acca/fr/study/?set=a1', 'acca/fr/mock/', 'chinese/study/?set=zh-hsk1-words-1', 'chinese/study/?set=zh-hsk1-tonedrill-1', 'review/?course=chinese', 'sentences/?set=ja-n5-words-1',
   'hangul/', 'hiragana/', 'placement/?c=chinese', 'privacy/', 'credits/'];

@@ -261,7 +261,7 @@
   <main class="page" id="page"><p class="msg">…</p></main>
   <script src="i18n.js?v=2026-11-24.13"></script>
   <script src="../shared/review.js?v=2026-11-25.1"></script>
-  <script src="../shared/app.js?v=2026-11-25.12"></script>
+  <script src="../shared/app.js?v=2026-11-25.13"></script>
   <script>
   (() => {
     'use strict';
@@ -291,7 +291,7 @@
       css.rel = 'stylesheet'; css.href = '../shared/app.css?v=2026-11-25.2';
       document.head.appendChild(css);
       const tb = document.createElement('script');
-      tb.src = '../shared/toybox.js?v=2026-11-25.2';
+      tb.src = '../shared/toybox.js?v=2026-11-25.3';
       document.body.appendChild(tb);
       return;
     }
@@ -541,7 +541,12 @@
       }
     ];
     const sourceOf = pk => { for (const s of SOURCES) { const m = s.re.exec(pk); if (m) return { s, m }; } return null; };
-    const inCourse = id => { const f = sourceOf(id.slice(0, id.indexOf('|'))); return !!f && f.s.course(f.m) === courseId; };
+    // Items of kinds that are switched off (shared/app.js, OFF_KINDS) stay in their boxes and are not asked: the
+    // review asks what the course shows. (Until 2026-11-25 Today counted without them and this page asked them.)
+    // A part's kind is the word before its number: zh-hsk1-typing-2-v1, en-a1-words-3-v1
+    const OFF = (window.ToyboxApp && ToyboxApp.offKinds) || [];
+    const kindOf = pk => { const m = /-([a-zA-Z]+)-\d{1,2}-v1$/.exec(pk); return m ? m[1] : ''; };
+    const inCourse = id => { const pk = id.slice(0, id.indexOf('|')), f = sourceOf(pk); return !!f && !OFF.includes(kindOf(pk)) && f.s.course(f.m) === courseId; };
 
     // ---------- Session ----------
     const parts = {}; // part key -> { src, m, items, byKey }
