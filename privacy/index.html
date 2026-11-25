@@ -11,6 +11,10 @@
   <link rel="manifest" href="/toybox/manifest.webmanifest">
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
+  <!-- head:shared (shared/tools/set_head.js writes this block) -->
+  <script>try{if(localStorage.getItem('toybox-theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}</script>
+  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-25.1">
+  <!-- /head:shared -->
   <style>
     :root { --bg: #f7f4ee; --surface: #fffdf8; --text: #1c1a17; --text-2: #5d574f; --line: #e6e0d6; }
     * { box-sizing: border-box; }

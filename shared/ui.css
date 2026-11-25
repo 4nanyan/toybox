@@ -1,0 +1,31 @@
+/* Design tokens for every page but the arcade: colours, type, shadows and motion live here and nowhere else.
+   Linked first by every page (shared/tools/set_head.js writes the link and the theme script into each <head>);
+   a page's own stylesheet uses the names and never repeats the values. The dark theme is the same names under
+   :root[data-theme="dark"], set before the first paint by the theme script. */
+:root {
+  color-scheme: only light;
+  --bg: #f7f4ee;
+  --surface: #fffdf9;
+  --surface-2: #efebe3;
+  --text: #1d1b18;
+  --text-2: #6b665d;
+  --text-3: #6f6a62;
+  --line: #e7e1d6;
+  --line-strong: #cfc8bb;
+  --stone: #f1ece3;
+  --good: #1f8a5b;
+  --bad: #c9352b;
+  /* Tactile cards: --edge is the 1px outline, --hi a highlight on the top edge, --bevel the pressable bottom */
+  --edge: rgba(40, 30, 20, 0.09);
+  --hi: rgba(255, 255, 255, 0.75);
+  --bevel: rgba(40, 30, 20, 0.08);
+  /* Layered surface: hairline ring, two soft drops and a highlight on the top edge */
+  --shadow-1: 0 0 0 1px rgba(0, 0, 0, 0.07), 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 16px rgba(0, 0, 0, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --shadow-2: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.05), 0 14px 30px rgba(0, 0, 0, 0.07), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --shadow-press: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 1px 1px rgba(0, 0, 0, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK SC', sans-serif;
+  --ff-serif: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'Yu Mincho', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif CJK SC', 'Noto Serif CJK JP', 'Noto Serif CJK KR', 'Source Han Serif', Georgia, 'Times New Roman', serif;
+}
+/* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
+:root:lang(zh-Hant) { --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
