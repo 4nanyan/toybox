@@ -37,8 +37,11 @@
   // The pack's tempo: its stored slot read as a club tempo (ARC.song); one tempo for all four difficulties
   const bpmOf = t => { const m = ARC.song && ARC.song.CLUB_BPM; return (m && m[t.bpm]) || 120; };
   // How long a stage plays: from the first downbeat to the end of the END bar, at the pack's tempo
-  function lengthOf(t, words, diff) {
-    try { const g = ARC.song.gatesOf(words, diff, 4); return Number.isFinite(g.endBeat) ? (g.endBeat + 4) * 60 / bpmOf(t) : 0; } catch (e) { return 0; }
+  function lengthOf(t, words, diff, stage) {
+    try {
+      const end = ARC.song.endBeatOf({ trackId: t.id, stage: t.kind === 'mine' ? 1 : stage, words, diff, phrased: P.handKind(t.kind) });
+      return Number.isFinite(end) ? (end + 4) * 60 / bpmOf(t) : 0;
+    } catch (e) { return 0; }
   }
   // A grade comes out of storage, and a restored backup or a damaged record can put anything there: only a rank
   // letter and a mark are ever drawn or used as a class name (the old SS and SSS read as S); anything else is
@@ -434,7 +437,7 @@
     }
     const list = stagesOf(c, t), sg = list[n - 1];
     if (!sg) return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}${bpmHtml(t)}</div><h2 class="sr" id="lb-title" data-part="title">${esc(P.trackName(c, t))}</h2>${goHtml(false)}`;
-    const nm = nameOf(c, t, sg, list.length > 1), secs = lengthOf(t, sg.size, prefs.diff);
+    const nm = nameOf(c, t, sg, list.length > 1), secs = lengthOf(t, sg.size, prefs.diff, sg.n);
     const known = !!learn && learn.id === t.id;
     const back = S.back(t.id, n), words = known ? learn.count[n] || 0 : 0, part = known ? learn.part[n] : '';
     const plus = plusOn(t, n);

@@ -242,8 +242,9 @@
       setLang(F.w[i], c.opts ? c.optLang || c.lang : '');
       F.r[i].textContent = rd;
       setLang(F.r[i], rd ? c.readLang : '');
-      // Every cell keeps the reading's line free when the card has a reading, so nothing moves when it shows
-      F.f[i].className = `rd-face ${F.cls}${c.opts && c.read ? ' rd' : ''}`;
+      // Every cell keeps the reading's line free when the card has a reading, so nothing moves when it shows.
+      // (new: in a hand, the place whose word has just changed; it comes in as the face is shown)
+      F.f[i].className = `rd-face ${F.cls}${c.opts && c.read ? ' rd' : ''}${c.fresh && c.fresh.includes(i) ? ' new' : ''}`;
     }
     fit(F, c);
   }
@@ -264,25 +265,34 @@
       // At most two lines; three for long phrases in a script with spaces (Latin, Korean). A phrase too long for
       // that at any size (32 characters in a 66 px cell of a small phone) takes the lines the cell has at 14 or
       // 13 px rather than being cut
-      const lines = c.opts.some(o => o && o.length > 14 && /\s/.test(o)) ? 3 : 2;
+      const long = o => !!o && o.length > 14 && /\s/.test(o);
+      const lines = c.opts.some(long) ? 3 : 2;
       const room = L.ah - (c.read ? L.readH : 0);
+      const one = (i, s, max) => { const w = F.w[i]; w.style.fontSize = `${s}px`; return !(w.scrollWidth > w.clientWidth + 1 || w.offsetHeight > Math.min(room, max * s * A_LH) + 1); };
       const fits = (s, max) => {
         for (let i = 0; i < 4; i++) F.w[i].style.fontSize = `${s}px`;
-        for (let i = 0; i < 4; i++) {
-          const w = F.w[i];
-          if (w.scrollWidth > w.clientWidth + 1 || w.offsetHeight > Math.min(room, max * s * A_LH) + 1) return false;
-        }
+        for (let i = 0; i < 4; i++) if (!one(i, s, max)) return false;
         return true;
       };
-      size = A_SIZES.find(s => fits(s, lines)) || [14, 13].find(s => fits(s, 9)) || A_SIZES[A_SIZES.length - 1];
-      for (let i = 0; i < 4; i++) F.w[i].style.fontSize = `${size}px`;
+      if (c.hand) {
+        // A hand: each word at its own size, so the three that stay never change size when the fourth is new
+        for (let i = 0; i < 4; i++) {
+          const max = long(c.opts[i]) ? 3 : 2;
+          const sz = A_SIZES.find(s => one(i, s, max)) || [14, 13].find(s => one(i, s, 9)) || A_SIZES[A_SIZES.length - 1];
+          F.w[i].style.fontSize = `${sz}px`;
+        }
+      } else {
+        size = A_SIZES.find(s => fits(s, lines)) || [14, 13].find(s => fits(s, 9)) || A_SIZES[A_SIZES.length - 1];
+        for (let i = 0; i < 4; i++) F.w[i].style.fontSize = `${size}px`;
+      }
     }
     el.deck.classList.remove('ma', 'mb');
   }
   // The one class that says what is under the line: which face, the state of the word, the lanes that are lit
   //   state: idle | text | ask | armed (EASY: the answer zone is open) | ok | miss
   function setDeck(state, o) {
-    let c = `rd-deck f-${face ? 'b' : 'a'} s-${state}`;
+    // (hd: the answers are a hand, they stay from word to word: round.css keeps them lit between words)
+    let c = `rd-deck f-${face ? 'b' : 'a'} s-${state}${R && R.o.hand ? ' hd' : ''}`;
     if (o) {
       if (o.chosen >= 0) c += ` c${o.chosen}`;
       if (o.right >= 0) c += ` r${o.right}`;
@@ -339,7 +349,8 @@
   }
 
   // ---------- A session: a coach step or the round ----------
-  // o: { song, chart, deal(k) -> card, coach: '' | 'tap' | 'word', meta: the round's own facts | null }
+  // o: { song, chart, deal(k) -> card, coach: '' | 'tap' | 'word', meta: the round's own facts | null, hand: the
+  // answers stay on the pads from word to word (packs.js) }
   function makeSession(o) {
     const chart = o.chart, N = chart.notes.length, G = chart.gates.length, diff = chart.diff;
     return {
@@ -507,14 +518,16 @@
   //   2. a gate is answerable now                     -> the tap is an ANSWER, whatever its lane
   //        EASY:    inside its answer zone (from 2 beats before the landing to the end of its GOOD window);
   //                 before the landing the tap is only a choice and a later tap moves it
-  //        NORMAL+: inside its GOOD window; the first tap is the answer
+  //        NORMAL+: inside its GOOD window; the first tap is the answer. Above EASY the notes run into a word
+  //                 (chart.js: the last one half a beat before the gate), so the two windows can overlap: a press
+  //                 BEFORE the gate's beat is the note's when a note of its lane is still open and nearer to the
+  //                 press than the gate is; from the gate's beat on, the word comes first
   //   3. else the earliest unjudged note in that lane (WIDE: in that deck; END: any lane) whose GOOD window
   //      holds the tap                                 -> a HIT; a FLICK is only pressed (armed): it is hit when
   //      the thumb slides up FLICK_PX before its window closes, graded on the press; never slid, it is a MISS
   //   4. else an EMPTY tap (EASY: nothing at all; NORMAL+: the combo breaks and the crowd loses 1.5; a press in
   //      a lane a held FADE passes through is its next lane being caught, not an empty tap)
-  // 2 and 3 never meet: chart.js keeps every note's window clear of the time a gate is answerable (on EASY no
-  // note in the answer zone nor on the beat before it).
+  // On EASY 2 and 3 never meet: chart.js keeps every note's window clear of the answer zone.
   // Pure: it decides and changes nothing. t: the tap's time on the judging clock (seconds)
   const SORT = { kind: 'ignored', gate: -1, note: -1, off: 0 };
   function sortTap(lane, t) {
@@ -522,16 +535,24 @@
     S.kind = 'ignored'; S.gate = -1; S.note = -1; S.off = 0;
     if (!r || !r.live || r.paused || r.over || r.modal) return S;                       // 1
     const D = ARC.deck, lim = r.winD + EPS, deck = lane < 2 ? 0 : 1;
+    let gate = false, go = 0;
     if (r.gi < r.gates.length && r.shown >= r.gi) {                                     // 2
-      const g = r.gates[r.gi], o = t - D.timeOf(g.beat);
-      if ((r.easy ? t >= D.timeOf(g.beat - ZONE) : o >= -lim) && o <= lim) { S.kind = 'answer'; S.gate = r.gi; S.off = o; return S; }
+      const g = r.gates[r.gi];
+      go = t - D.timeOf(g.beat);
+      gate = (r.easy ? t >= D.timeOf(g.beat - ZONE) : go >= -lim) && go <= lim;
+      if (gate && (r.easy || go >= 0)) { S.kind = 'answer'; S.gate = r.gi; S.off = go; return S; }
     }
     for (let i = r.ni; i < r.notes.length; i++) {                                       // 3
       const n = r.notes[i], o = t - D.timeOf(n.beat);
       if (o < -lim) break;
       if (o > lim || r.v.ns[i] !== 0) continue;
-      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) { S.kind = n.type === 'flick' ? 'flick' : 'hit'; S.note = i; S.off = o; return S; }
+      if (n.type === 'end' || (n.type === 'wide' ? n.deck === deck : n.lane === lane)) {
+        // (early for the gate, and a note of this lane is open: the nearer of the two takes the press)
+        if (gate && Math.abs(o) >= -go) break;
+        S.kind = n.type === 'flick' ? 'flick' : 'hit'; S.note = i; S.off = o; return S;
+      }
     }
+    if (gate) { S.kind = 'answer'; S.gate = r.gi; S.off = go; return S; }
     for (let k = 0; k < 2; k++) {                                                       // 4
       const h = r.hold[k], n = h.id >= 0 ? r.notes[h.id] : null;
       if (n && n.path && n.path.includes(lane)) return S;
@@ -1165,7 +1186,7 @@
       // A stage: every word of it once. The review boxes: at most 50. The mix: as many words as its 30 bars hold
       dk = P.deck(pack, mix ? { mode: 'mix', limit: ARC.song.mixWords(diff) } : mine ? { mode: 'mix', limit: 50 } : { mode: 'stage', stage: opts.stage });
       if (!dk.total) throw new Error('no words');
-      song = ARC.song.build({ trackId: t.id, stage: mix ? 0 : mine ? 1 : opts.stage, words: dk.total, diff, bpmSlot: t.bpm, mix, date: ARC.save.today() });
+      song = ARC.song.build({ trackId: t.id, stage: mix ? 0 : mine ? 1 : opts.stage, words: dk.total, diff, bpmSlot: t.bpm, mix, date: ARC.save.today(), phrased: !!dk.hand });
       chart = ARC.chart.build(song);
     } catch (e) { fail(dk && !dk.total ? T.gmNoWords : T.gmLoadFailed, e); }
     const sg = !mix && !mine ? (pack.stages || []).find(s => s.n === opts.stage) : null;
@@ -1181,7 +1202,7 @@
         coached = true;
         if (how === 'skip') break;
       }
-      const r = makeSession({ song, chart, deal: () => dk.next(), coach: '', meta });
+      const r = makeSession({ song, chart, deal: () => dk.next(), coach: '', meta, hand: !!dk.hand });
       r.onEnd = () => finish(false);
       install(r);
       const hint = !mix && r.gates[0].beat >= 12 ? hintFor(chart) : '';

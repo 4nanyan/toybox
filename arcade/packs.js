@@ -483,6 +483,11 @@
     }).filter(x => !only || x.part === only).sort((a, b) => pos(a) - pos(b) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
   }
 
+  // The kinds of pack whose answers are the words themselves and so can stay on the pads from one word to the next
+  // (the hand, below): word packs. Kana and script packs ask both ways round, a tone row brings its own four
+  // options, and the review box mixes kinds
+  const handKind = kind => kind === 'words' || kind === 'zh';
+
   // ---------- Decks ----------
   // The cards of one run, in a shuffled order, each row once. Modes: 'stage' (opts.stage: a stage object or its
   // number; every word of the stage), 'mix' (opts.limit words drawn from the whole pack; all if it holds fewer),
@@ -506,12 +511,74 @@
     }
     const order = shuffle(Array.from({ length: to - from }, (_, k) => from + k), typeof opts.rnd === 'function' ? opts.rnd : Math.random);
     if (opts.mode === 'mix' && Number.isFinite(opts.limit) && opts.limit >= 1) order.length = Math.min(order.length, Math.floor(opts.limit));
-    const d = { total: order.length, done: 0, left: () => order.length - d.done, next: () => (d.done < order.length ? cardAt(pack, order[d.done++]) : null) };
+    if (HAND && opts.hand !== false && pack.t && handKind(pack.t.kind) && n >= 4 && order.length > 1) return handDeck(pack, order);
+    const d = { total: order.length, done: 0, hand: false, left: () => order.length - d.done, next: () => (d.done < order.length ? cardAt(pack, order[d.done++]) : null) };
+    return d;
+  }
+  // THE HAND (owner, 2026-11-25: every word stopped the flow of the round). In a word pack the four answers no
+  // longer change all at once with every word. They stay on the pads: one of the four is asked, and only its place
+  // takes a new word. So a word brings one meaning and one new answer to read where it brought five things, the row
+  // of answers holds still, and the eye can stay on the road. Every word of the run still comes exactly once, and
+  // which of the four is asked is drawn by lot, so neither the lane nor the turn can be foreseen (a place that has
+  // waited eight words is taken first). A place never takes a word that shares its text or its meaning with one of
+  // the other three. When all the run's words are asked or on the pads, a free place takes a word of the pack that
+  // this run does not ask (a decoy), so there are always four words to choose from.
+  // A card is what cardAt gives, with opts: the four words on the pads, lane: the place asked, hand: true and
+  // fresh: the places whose word is new since the card before (game.js shows them coming in)
+  // (HAND: false deals four new answers with every word again, as until 2026-11-25; the songs then keep the even
+  // word rhythm, because game.js asks for the word rhythms only for a hand)
+  const HAND = true, HAND_WAIT = 8;
+  function handDeck(pack, order) {
+    const rows = pack.pool.rows.length, asked = new Set(order), queue = order.slice();
+    const cells = [null, null, null, null];
+    const clash = (a, b) => !!a && !!b && (a.right === b.right || a.html === b.html);
+    const free = (card, i) => cells.every((c, k) => k === i || !c || !clash(c.card, card));
+    // A new word for place i: the next of the run that fits beside the other three, else a decoy
+    function fill(i) {
+      cells[i] = null;
+      for (let k = 0; k < queue.length; k++) {
+        const card = cardAt(pack, queue[k]);
+        if (free(card, i)) { queue.splice(k, 1); cells[i] = { card, ask: true, age: 0 }; return; }
+      }
+      const on = new Set(cells.filter(Boolean).map(c => c.card.idx));
+      // (first a word this run does not ask; a pack with nothing else left gives one it has asked)
+      for (const own of [false, true]) {
+        const start = Math.floor(Math.random() * rows);
+        for (let k = 0; k < rows; k++) {
+          const idx = (start + k) % rows;
+          if (on.has(idx) || asked.has(idx) !== own || queue.includes(idx)) continue;
+          const card = cardAt(pack, idx);
+          if (free(card, i)) { cells[i] = { card, ask: false, age: 0 }; return; }
+        }
+      }
+    }
+    for (let i = 0; i < 4; i++) fill(i);
+    let fresh = [];
+    const d = { total: order.length, done: 0, hand: true, left: () => order.length - d.done, next: () => {
+      if (d.done >= order.length) return null;
+      let can = [0, 1, 2, 3].filter(i => cells[i] && cells[i].ask);
+      if (!can.length) {
+        // (only where the words left all clash with what is on the pads: the next one takes a place, and whatever
+        // it clashes with gives way)
+        const i = Math.floor(Math.random() * 4), card = cardAt(pack, queue.shift());
+        cells[i] = { card, ask: true, age: 0 };
+        for (let k = 0; k < 4; k++) if (k !== i && cells[k] && clash(cells[k].card, card)) { fill(k); fresh.push(k); }
+        fresh.push(i); can = [i];
+      }
+      const old = can.filter(i => cells[i].age >= HAND_WAIT), from = old.length ? old : can;
+      const i = from[Math.floor(Math.random() * from.length)];
+      const card = Object.assign({}, cells[i].card, { opts: cells.map(c => (c ? c.card.right : '')), lane: i, hand: true, fresh });
+      cells.forEach(c => { if (c) c.age++; });
+      d.done++;
+      // (the place asked takes its next word now: it shows with the next card)
+      fill(i); fresh = [i];
+      return card;
+    } };
     return d;
   }
 
   ARC.packs = {
-    MARK_DIFF, LEARN_DIFFS, COURSES, course, find, playable, firstTrack, trackName,
+    MARK_DIFF, LEARN_DIFFS, COURSES, course, find, playable, firstTrack, trackName, handKind,
     stages, stageName, count, load, loaded, deck,
     partOfStage, studyHref, noteWords, learnList, learnCount,
     mine: { list: mineList, boxes: mineBoxes, allOn: allBoxesOn, ALL_BOXES },

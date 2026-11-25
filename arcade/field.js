@@ -125,21 +125,40 @@
       rr(x, l + rim, t + rim, w - 2 * rim, h - 2 * rim, r - rim); x.fill();
     });
   }
-  // A FLICK: a tap's tube with two gold chevrons pointing up over it (press the lane, slide the thumb up). The
-  // sprite is as tall below the tube as above it, so its centre is still the note's place
+  // A FLICK (press the lane, slide the thumb up): one neon tube bent upward in its middle, so the note itself points
+  // the way, with a beam of the deck's light above the peak. One shape in the notes' own material, not a tap with
+  // a sign over it (owner, 2026-11-25: the two gold chevrons over a tap looked added on). The sprite is as tall
+  // below the tube as above it, so its centre is still the note's place
+  const FLICK_UP = 3.1, FLICK_PEAK = 1.25;   // the beam's and the peak's height above the tube, in tube heights
   function flickTube(list, w, h, col, grey) {
-    const up = Math.round(h * 1.7);
+    const up = Math.round(h * FLICK_UP);
     return spr(list, w + 2 * GLOW, h + 2 * GLOW + 2 * up, x => {
-      const l = GLOW, t = GLOW + up, r = h / 2, rim = Math.max(3.5, h * 0.23), cx = l + w / 2, a = Math.min(w * 0.2, h * 0.85);
-      if (!grey) glowOn(x, col, 12);
-      x.fillStyle = col; rr(x, l, t, w, h, r); x.fill();
-      if (!grey) x.fill();
+      const l = GLOW, t = GLOW + up, mid = t + h / 2, rim = Math.max(3.5, h * 0.23), cx = l + w / 2;
+      const a = Math.min(w * 0.2, h * 0.75), tip = mid - h * FLICK_PEAK;
+      const bent = () => { x.beginPath(); x.moveTo(l + h / 2, mid); x.lineTo(cx - a * 1.25, mid); x.lineTo(cx, tip); x.lineTo(cx + a * 1.25, mid); x.lineTo(l + w - h / 2, mid); };
+      x.lineCap = 'round'; x.lineJoin = 'round';
+      if (!grey) {
+        // the beam: the way the thumb goes
+        const gr = x.createLinearGradient(0, t, 0, t - up);
+        gr.addColorStop(0, col); gr.addColorStop(1, rgba(col, 0));
+        x.globalAlpha = 0.34; x.fillStyle = gr;
+        x.beginPath(); x.moveTo(cx - a, mid); x.lineTo(cx + a, mid); x.lineTo(cx + a * 0.3, t - up); x.lineTo(cx - a * 0.3, t - up); x.closePath(); x.fill();
+        x.globalAlpha = 1;
+        glowOn(x, col, 12);
+      }
+      x.strokeStyle = col; x.lineWidth = h; bent(); x.stroke();
+      if (!grey) x.stroke();
       glowOff(x);
-      x.fillStyle = grey ? 'rgba(255, 255, 255, 0.28)' : '#ffffff';
-      rr(x, l + rim, t + rim, w - 2 * rim, h - 2 * rim, r - rim); x.fill();
-      x.strokeStyle = grey ? 'rgba(255, 255, 255, 0.35)' : C.gold; x.lineWidth = Math.max(3, h * 0.2); x.lineCap = 'round'; x.lineJoin = 'round';
-      if (!grey) glowOn(x, C.gold, 8);
-      for (let k = 0; k < 2; k++) { const y = t - h * 0.3 - k * h * 0.62; x.beginPath(); x.moveTo(cx - a, y); x.lineTo(cx, y - a * 0.72); x.lineTo(cx + a, y); x.stroke(); }
+      x.strokeStyle = grey ? rgba('#ffffff', 0.28) : '#ffffff'; x.lineWidth = h - 2 * rim; bent(); x.stroke();
+    });
+  }
+  // The echo of a flick's arrow: a small chevron that rises off the tip and fades, twice a beat (frame() moves it)
+  function flickEcho(list, w, h, col) {
+    const a = Math.min(w * 0.15, h * 0.56), pad = 8;
+    return spr(list, 2 * a + 2 * pad, a + 2 * pad, x => {
+      x.lineCap = 'round'; x.lineJoin = 'round';
+      glowOn(x, col, 7); x.strokeStyle = '#ffffff'; x.lineWidth = Math.max(2, h * 0.2);
+      x.beginPath(); x.moveTo(pad, pad + a * 0.85); x.lineTo(pad + a, pad); x.lineTo(pad + 2 * a, pad + a * 0.85); x.stroke();
       glowOff(x);
     });
   }
@@ -313,6 +332,7 @@
     S.tapGrey = tube(nl, g.nw, g.nh, C.grey, true);
     S.flick = [flickTube(nl, g.nw, g.nh, C.a), flickTube(nl, g.nw, g.nh, C.b)];
     S.flickGrey = flickTube(nl, g.nw, g.nh, C.grey, true);
+    S.flickEcho = [flickEcho(nl, g.nw, g.nh, C.a), flickEcho(nl, g.nw, g.nh, C.b)];
     S.wide = [tube(nl, 2 * g.lw - 10, g.nh, C.a), tube(nl, 2 * g.lw - 10, g.nh, C.b)];
     S.wideGrey = tube(nl, 2 * g.lw - 10, g.nh, C.grey, true);
     S.gate = bar(nl, hg, '#ffffff', rgba(C.text, 0.9), true);
@@ -1010,6 +1030,12 @@
         const u = (n.beat - beat) / travel, s = sc(u);
         x.globalAlpha = fade(u);
         blit(state ? (wide ? S.wideGrey : flick ? S.flickGrey : S.tapGrey) : wide ? S.wide[n.deck] : flick ? S.flick[n.deck] : S.tap[n.deck], px(X, s), py(s), s, s);
+        // (a flick to come: its echo leaves the arrow's tip and fades, twice a beat; still in calm mode)
+        if (flick && !state && !calm) {
+          const ph = (beat * 2) % 1, f = ph < 0 ? ph + 1 : ph;
+          x.globalAlpha = fade(u) * (1 - f) * 0.9;
+          blit(S.flickEcho[n.deck], px(X, s), py(s) - g.nh * (FLICK_PEAK + 0.55 + 1.2 * f) * s, s, s);
+        }
       } else if (state === 1 && !long) {
         // Hit: it bursts where it was hit (above the line when early, on it when on time)
         const age = nt ? beat - nt[i] : 1;

@@ -126,7 +126,7 @@ Every level of the mix is one line of <code>MIX</code> in <code>arcade/synth.js<
   async function render(courses) {
     const x = courses[$('course').value], t = x.tracks[$('pack').value], diff = $('diff').value, mix = $('stage').value === 'mix';
     const sg = mix ? null : ARC.packs.stages(x.c, t).find(s => String(s.n) === $('stage').value);
-    const song = ARC.song.build({ trackId: t.id, stage: mix ? 0 : sg.n, words: mix ? ARC.song.mixWords(diff) : sg.size, diff, bpmSlot: t.bpm, mix, date: today() });
+    const song = ARC.song.build({ trackId: t.id, stage: mix ? 0 : sg.n, words: mix ? ARC.song.mixWords(diff) : sg.size, diff, bpmSlot: t.bpm, mix, date: today(), phrased: ARC.packs.handKind(t.kind) });
     const chart = ARC.chart.build(song);
     const whole = $('len').value === '0', seconds = whole ? song.duration(-2) + 3 : 60;
     // ('bar': the deck's own bar-line work, the bass filter of a cold room and the silent beat of a build)
