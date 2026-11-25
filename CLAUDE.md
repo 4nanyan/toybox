@@ -28,7 +28,14 @@ This repository is public. Never put personal or sensitive information in it:
   (japanese/, chinese/, korean/, english/, french/, spanish/) render from it. A new app gets its own folder and an entry
   there; a series of similar parts (e.g. HSK word lists) shares one app that takes the part from the URL.
   Keep each app small (about 50 cards) so progress stays easy to finish.
-- The core, above everything else on this list about what to build (owner, 2026-11-15): (1) learning words as fast
+- What the platform is (owner, 2026-11-25): a collection of subjects whose scope and marking criteria are fixed outside
+  this project: an exam's published syllabus, an official word list. Language word courses and exam papers are both
+  such subjects. A subject is added only when (a) its scope is published, (b) its answers can be marked by code or
+  against a written marking guide (AI marking where the learner turns it on), and (c) its content is written here,
+  original, and reviewed twice before it is used. It is not a place to learn anything at all: subjects without a
+  fixed scope or criteria (open writing, practical work) stay out. Add a subject when it will really be studied, one
+  at a time. State against this aim: ROADMAP.md, "Direction".
+- For the language courses, the core, above everything else on this list about what to build (owner, 2026-11-15): (1) learning words as fast
   as possible, and (2) using those words in the arcade. Nothing else matters next to these two. Language-teaching
   research and papers are followed as far as they can be, but they come second: when they and speed of learning
   words pull apart, speed wins. Before building anything, ask whether it makes words go in faster or makes the
@@ -75,8 +82,8 @@ This repository is public. Never put personal or sensitive information in it:
   read after every word, a flick's lane free a beat either side and a beat before a word) and `node arcade/tools/bot.js` after a change to
   the game, the charts, the input or a note's picture (a bot plays every difficulty on the real page; a perfect run is 1,000,000; on every note the bar tells the moment, so a flick must show a tap's bar in the same rows: what marks a note's kind stands above the bar, never in its place); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
   sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
-- ACCA exam prep (`acca/`, owner 2026-11-19; a course in the list since 2026-11-20): the one course that is not a
-  language. It prepares for the ACCA exams, one paper at a time: Business and Technology (BT, complete) and
+- ACCA exam prep (`acca/`, owner 2026-11-19; a course in the list since 2026-11-20): the first exam course (others
+  may follow the same frame). It prepares for the ACCA exams, one paper at a time: Business and Technology (BT, complete) and
   Management Accounting (MA, from 2026-11-21), then FA, LW and FR (the first Applied Skills paper, with Section C
   written answers marked by the learner against a marking guide: FORMAT.md "Write") and AA (sections named by
   `exam.sections`, Section B of 30 + 20 + 20 marks by `exam.crMarksList`) PM (`crAreas: ['e', 'cd']`: one
