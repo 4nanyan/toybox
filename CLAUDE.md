@@ -94,8 +94,12 @@ This repository is public. Never put personal or sensitive information in it:
   agents' briefs, the review tools (acca/tools/review/), the browser tests (acca/tools/tests/) and the current state
   and next step: acca/tools/PIPELINE.md (read it first when continuing ACCA work). Run `node acca/tools/check_paper.js`
   and `node acca/tools/test_score.js` after any change to acca/; an item is used only once two reviews have stamped
-  it (`rev: ['solve', 'fact']`). acca/ files share one `?v=` (and `DATA_V` in acca/shared/acca.js for the data
-  files): bump them together.
+  it (`rev: ['solve', 'fact']`). acca/ files share one `?v=`
+  (`node shared/tools/bump.js --same acca/shared/*.css acca/shared/*.js`); the data files' version is `DATA_V` in
+  acca/shared/acca.js, raised by `node acca/tools/bump_data.js` (it also sets it on the syllabus script tag of each
+  paper's page, which check_paper.js compares). A paper's page is a dashboard drawn by acca/shared/panel.js from
+  data/outcomes.js alone (loaded by the page itself, so the dashboard comes with the first paint); it must never
+  need the part files.
 - Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.

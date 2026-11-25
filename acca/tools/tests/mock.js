@@ -16,7 +16,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     const k = q => (q.type === 'num' ? String(q.answer.value) : q.type === 'write' ? { text: 'answer', ticks: q.guide.map((_, i) => i) } : q.type === 'fill' ? q.lines.map(l => (!l.gap ? null : l.gap.choose ? l.gap.answer : String(l.gap.value))) : q.answer);
     r.resps = r.items.map(it => (it.s === 'A' ? k(by[it.id]) : by[it.id].items.map(k))); localStorage.setItem(key, JSON.stringify(r)); });
   await page.reload(); await page.waitForSelector('.mock-nav');
-  await page.locator('.mock-nav button').last().click(); page.once('dialog', d => d.accept()); await page.click('#end'); await page.waitForSelector('.res-card');
+  await page.locator('.mock-nav button').last().click(); await page.click('#end'); await page.click('#end-yes'); await page.waitForSelector('.res-card');
   const num = (await page.textContent('.res-num')).trim(), line = await page.textContent('.res-line');
   ok(num === '100%' && new RegExp(`${plan.marks} of ${plan.marks}`).test(line), `the keys score ${num} (${line.trim()})`);
   const bars = await page.locator('.res-bar').count(); ok(bars === (plan.otq ? 1 : 0) + (plan.mtq ? 1 : 0) + (plan.cr ? 1 : 0) + plan.areas, `bars: sections and areas (${bars}, want ${(plan.otq ? 1 : 0) + (plan.mtq ? 1 : 0) + (plan.cr ? 1 : 0) + plan.areas})`);

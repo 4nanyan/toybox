@@ -308,6 +308,15 @@ for (const f of PAPER === 'bt' ? partFiles : []) {
   }
 }
 
+// The paper's page loads the syllabus with the page itself (a script tag): its ?v= is the data version (DATA_V in
+// acca/shared/acca.js), so one copy is kept and a change of the data reaches the page
+{
+  const dv = (/const DATA_V = '([^']+)'/.exec(fs.readFileSync(path.join(ROOT, 'shared', 'acca.js'), 'utf8')) || [])[1];
+  const pg = fs.readFileSync(path.join(ROOT, PAPER, 'index.html'), 'utf8'), tag = /<script src="data\/outcomes\.js\?v=([^"]+)"><\/script>/.exec(pg);
+  if (!tag) err(`${PAPER}/index.html`, 'no script tag for data/outcomes.js (the paper\'s page draws from it)');
+  else if (tag[1] !== dv) err(`${PAPER}/index.html`, `data/outcomes.js?v=${tag[1]} differs from DATA_V ${dv} (run node acca/tools/bump_data.js)`);
+}
+
 // The pages load exactly the parts listed in meta.content
 const listed = (BT.meta.content || []).slice().sort(), have = partFiles.map(f => f.replace('.js', ''));
 have.filter(x => !listed.includes(x)).forEach(x => err('outcomes.js', `part file ${x}.js is not in meta.content`));
