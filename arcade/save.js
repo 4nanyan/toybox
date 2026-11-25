@@ -371,7 +371,7 @@
     if (out && JSON.stringify(out) !== JSON.stringify(store.get(LAST_KEY))) store.set(LAST_KEY, out);
   }
   // arcade-coach-v1: the steps of the first-run coach, 1 once passed or skipped
-  const COACH_STEPS = ['tap', 'word', 'lane', 'hold', 'double', 'fade'];
+  const COACH_STEPS = ['tap', 'word', 'lane', 'hold', 'double', 'fade', 'flick'];
   function coach() {
     const v = store.get(COACH_KEY), out = {};
     COACH_STEPS.forEach(s => { out[s] = isObj(v) && v[s] ? 1 : 0; });

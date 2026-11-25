@@ -7,14 +7,16 @@
   'use strict';
   const ARC = window.ARC;
 
-  // A pack's stored tempo slot (packs.js: bpm) names its style and its club tempo. 112-124 keeps the reading time
-  // of EASY where the owner played it (a word every 8 beats: 3.9-4.3 s); the level of a pack never sets its tempo
+  // A pack's stored tempo slot (packs.js: bpm) gives its club tempo. 112-124 keeps the reading time of EASY where the
+  // owner played it (a word every 8 beats: 3.9-4.3 s); the level of a pack never sets its tempo. The style is no
+  // longer the pack's: each stage has its own groove (GROOVES below), so the stages of a pack are different tracks
+  // (owner, 2026-11-25: "the songs are all the same")
   const CLUB_BPM = { 100: 112, 105: 116, 110: 120, 120: 118, 125: 124, 130: 122 };
-  const STYLE_OF = { 100: 'house', 105: 'disco', 110: 'progressive', 120: 'future', 125: 'electro', 130: 'trance' };
   // Beats from one gate to the next, repeating. HARD's 6-6-4 is the 3-3-2 of dance music at the size of four bars:
   // three words every four bars, each on beat 1 or 3
   const SLOTS = { EASY: [8], NORMAL: [8], HARD: [6, 6, 4], EXTREME: [4] };
-  const V = 1;
+  // (2: grooves, modes, kits and generated hooks, 2026-11-25; every stage's tune and chart changed once with it)
+  const V = 2;
 
   // ---------- Gates and form ----------
   function gatesOf(words, diff, introBars) {
@@ -62,54 +64,114 @@
   }
 
   // ---------- Harmony ----------
-  // Natural minor. Tonics low enough for a bass and high enough for a phone speaker's harmonics (A1 to G2)
-  const SCALE = [0, 2, 3, 5, 7, 8, 10];
+  // Tonics low enough for a bass and high enough for a phone speaker's harmonics (A1 to G2)
   const ROOTS = [33, 35, 36, 38, 40, 41, 43], NAMES = ['A', 'B', 'C', 'D', 'E', 'F', 'G'];
-  // Chords of the key by their distance from the tonic: [semitones, third]
-  const CH = { i: [0, 3], III: [3, 4], iv: [5, 3], v: [7, 3], VI: [8, 4], VII: [10, 4] };
-  // Four-bar loops (one chord a bar). Curated: each sits well under a four-on-the-floor kick
-  const LOOPS = [
-    ['i', 'VI', 'III', 'VII'], ['i', 'VII', 'VI', 'VII'], ['i', 'iv', 'VI', 'v'], ['VI', 'VII', 'i', 'i'],
-    ['i', 'III', 'VII', 'iv'], ['i', 'VI', 'iv', 'v'], ['VI', 'III', 'VII', 'i'], ['i', 'v', 'VI', 'VII']
-  ];
-  function chordOf(key, name) {
-    const [d, third] = CH[name];
+  // Six modes, each with the chords it is known by ([semitones above the tonic, third]) and four-bar loops (one
+  // chord a bar) that sit well under a dance beat. `w`: how often a stage draws the mode (minor stays the most
+  // common: it is the club's home; the others are what makes two stages of a pack different songs)
+  const MODES = {
+    minor:    { name: 'min', w: 28, ch: { i: [0, 3], III: [3, 4], iv: [5, 3], v: [7, 3], VI: [8, 4], VII: [10, 4] },
+      loops: [['i', 'VI', 'III', 'VII'], ['i', 'VII', 'VI', 'VII'], ['i', 'iv', 'VI', 'v'], ['VI', 'VII', 'i', 'i'], ['i', 'III', 'VII', 'iv'], ['i', 'VI', 'iv', 'v'], ['VI', 'III', 'VII', 'i'], ['i', 'v', 'VI', 'VII']] },
+    major:    { name: 'maj', w: 24, ch: { I: [0, 4], ii: [2, 3], iii: [4, 3], IV: [5, 4], V: [7, 4], vi: [9, 3] },
+      loops: [['I', 'V', 'vi', 'IV'], ['vi', 'IV', 'I', 'V'], ['I', 'vi', 'IV', 'V'], ['I', 'IV', 'vi', 'V'], ['IV', 'V', 'vi', 'I'], ['I', 'iii', 'IV', 'V'], ['I', 'IV', 'ii', 'V']] },
+    dorian:   { name: 'dor', w: 16, ch: { i: [0, 3], ii: [2, 3], III: [3, 4], IV: [5, 4], v: [7, 3], VII: [10, 4] },
+      loops: [['i', 'IV', 'i', 'IV'], ['i', 'VII', 'IV', 'i'], ['i', 'III', 'IV', 'VII'], ['i', 'ii', 'IV', 'VII'], ['i', 'IV', 'VII', 'III']] },
+    harmonic: { name: 'h.min', w: 12, ch: { i: [0, 3], III: [3, 4], iv: [5, 3], V: [7, 4], VI: [8, 4] },
+      loops: [['i', 'VI', 'iv', 'V'], ['i', 'iv', 'V', 'V'], ['VI', 'V', 'i', 'i'], ['i', 'V', 'VI', 'V'], ['i', 'III', 'iv', 'V']] },
+    mixo:     { name: 'mix', w: 11, ch: { I: [0, 4], IV: [5, 4], v: [7, 3], vi: [9, 3], bVII: [10, 4] },
+      loops: [['I', 'bVII', 'IV', 'I'], ['I', 'IV', 'bVII', 'IV'], ['I', 'v', 'bVII', 'IV'], ['I', 'bVII', 'vi', 'IV']] },
+    phrygian: { name: 'phr', w: 9, ch: { i: [0, 3], bII: [1, 4], iv: [5, 3], VI: [8, 4], bvii: [10, 3] },
+      loops: [['i', 'bII', 'i', 'bvii'], ['i', 'bII', 'VI', 'bII'], ['i', 'iv', 'bII', 'i'], ['i', 'bvii', 'bII', 'i']] }
+  };
+  const MODE_IDS = Object.keys(MODES);
+  // The four lanes play the chord's root, third, fifth and top. `sev`: the top is the seventh instead of the octave
+  // (minor seventh on a minor chord and on V, major seventh on the other major chords): disco, funk, garage
+  function chordOf(key, mode, name, sev) {
+    const [d, third] = MODES[mode].ch[name];
     // Bass root within an octave above the tonic's own low register; lead tones from middle C up
     const root = 33 + ((key.root + d - 33) % 12 + 12) % 12;
     const r = 60 + (key.root + d) % 12;
-    return { root, tones: [r, r + third, r + 7, r + 12], name, third };
+    const top = !sev ? 12 : third === 3 || d === 7 ? 10 : 11;
+    return { root, tones: [r, r + third, r + 7, r + top], name, third, tonic: d === 0 };
   }
 
   // ---------- The hook ----------
-  // A motif is two bars on a sixteenth grid: [step 0..31, length in sixteenths, move]. `move` walks over the four
-  // chord tones (lane = tone): the first note of a motif starts from the seed, every other note steps by `move`.
-  // Templates by section: a verse is sparse, a drop runs in eighths with a few sixteenth pairs, a build climbs,
-  // a break holds long notes. Long notes (4 sixteenths and more, with air around them) are what charts turn into
-  // HOLDs and FADEs. Beat 4 of the second bar is left open in most: the phrase breathes before it repeats.
-  const MOTIFS = {
-    verse: [
-      [[0, 2, 0], [6, 2, 1], [8, 4, 1], [16, 2, -1], [20, 2, 0], [22, 2, 1], [24, 4, -1]],
-      [[0, 4, 0], [8, 2, 1], [10, 2, 0], [12, 2, -1], [16, 4, 1], [24, 2, 1], [26, 2, -1]],
-      [[0, 2, 0], [4, 2, 1], [8, 2, 1], [14, 2, -1], [16, 2, -1], [20, 4, 1], [28, 2, 0]],
-      [[2, 2, 0], [4, 2, 1], [8, 4, -1], [16, 2, 1], [18, 2, 1], [20, 2, -1], [24, 4, 0]]
-    ],
-    drop: [
-      [[0, 2, 0], [2, 2, 1], [4, 2, 1], [6, 2, -1], [8, 2, 1], [10, 2, -1], [12, 4, -1], [16, 2, 1], [18, 2, 1], [20, 2, -1], [22, 1, 1], [23, 1, -1], [24, 2, 1], [26, 2, -1]],
-      [[0, 2, 0], [4, 2, 1], [6, 2, 1], [8, 2, -1], [10, 1, 1], [11, 1, -1], [12, 2, -1], [16, 4, 1], [20, 2, 1], [22, 2, -1], [24, 2, 1], [26, 2, -1], [28, 2, 0]],
-      [[0, 2, 0], [2, 2, 1], [4, 4, 1], [8, 2, -1], [10, 2, -1], [12, 2, 1], [14, 1, 1], [15, 1, -1], [16, 2, 1], [18, 2, -1], [20, 2, 1], [24, 4, -1]],
-      [[0, 2, 0], [2, 2, -1], [4, 2, 1], [6, 2, 1], [8, 4, 1], [16, 2, -1], [18, 2, 1], [20, 2, -1], [22, 2, 1], [24, 2, 1], [26, 1, -1], [27, 1, 1], [28, 2, -1]]
-    ],
-    // (a build is written per bar below: it climbs from the lowest tone to the highest and tightens)
-    break: [
-      [[0, 8, 0], [8, 8, 1], [16, 8, 1], [24, 4, -1]],
-      [[0, 8, 0], [12, 4, 1], [16, 8, -1], [24, 8, 1]]
-    ]
-  };
+  // The tune is made, not picked from a list: a motif is two bars on a sixteenth grid, { s: step 0..31, l: length
+  // in sixteenths, t: tone 0..3 (the lane) }. Its rhythm is drawn slot by slot from one of a few accent shapes,
+  // its melody from one of a few contours, so two stages rarely share a tune (the first version had four
+  // templates a section). What the charts need is kept by construction:
+  //   - notes start on eighths; a sixteenth only as the second half of a pair, and the pair crosses the middle
+  //     (lanes of different thumbs), so a chart can keep both;
+  //   - a long note (a beat or more, on a beat) has nothing after it until it ends: charts turn these into HOLDs;
+  //   - beat 4 of the second bar is left open in most motifs: the phrase breathes before it repeats.
   const rankOf = step => (step % 4 !== 0 ? (step % 2 !== 0 ? 4 : 3) : (step % 8 === 0 ? 1 : 2));
+  // How likely each eighth of a bar carries a note, by accent shape (eight weights: beats 1, 1+, 2, 2+ ...)
+  const SHAPES = [
+    [9, 5, 7, 5, 8, 5, 7, 4],   // straight: the beats first
+    [8, 7, 3, 7, 4, 7, 3, 7],   // offbeat: pushed between the beats
+    [9, 3, 3, 8, 3, 3, 8, 3],   // 3 + 3 + 2 at the size of a bar
+    [9, 6, 8, 2, 2, 6, 8, 6],   // front and back, a hole in the middle
+    [4, 8, 8, 4, 8, 4, 4, 8],   // syncopated
+    [9, 8, 8, 8, 3, 2, 7, 5]    // a run, then air
+  ];
+  const CONTOURS = ['walk', 'up', 'down', 'pedal', 'leap', 'wave'];
+  // Notes per two bars by section [from, to], long notes, sixteenth pairs. A harder difficulty plays a busier
+  // arrangement of its stage (BUSY): its tune has more notes to cut a chart from, and breathes less often
+  const MOTIF = [
+    { verse: { n: [6, 9], long: [1, 2], pairs: [0, 0] },   drop: { n: [11, 15], long: [1, 2], pairs: [0, 1] }, break: { n: [3, 4], long: [3, 4], pairs: [0, 0] }, open: 0.7 },
+    { verse: { n: [8, 11], long: [1, 2], pairs: [0, 0] },  drop: { n: [12, 15], long: [1, 2], pairs: [0, 1] }, break: { n: [4, 5], long: [3, 4], pairs: [0, 0] }, open: 0.6 },
+    { verse: { n: [10, 13], long: [1, 2], pairs: [0, 1] }, drop: { n: [13, 16], long: [1, 1], pairs: [1, 2] }, break: { n: [5, 7], long: [2, 3], pairs: [0, 0] }, open: 0.4 },
+    { verse: { n: [12, 15], long: [0, 1], pairs: [2, 3] }, drop: { n: [15, 16], long: [0, 1], pairs: [3, 5] }, break: { n: [6, 9], long: [2, 3], pairs: [0, 1] }, open: 0.25 }
+  ];
+  const BUSY = { EASY: 0, NORMAL: 1, HARD: 2, EXTREME: 3 };
+  function motifOf(kind, rnd, busy) {
+    const set = MOTIF[busy || 0], M = set[kind] || set.verse, int = (a, b) => a + Math.floor(rnd() * (b - a + 1));
+    const shape = SHAPES[Math.floor(rnd() * SHAPES.length)], open = rnd() < set.open;
+    // 1. The rhythm: n of the sixteen eighths, drawn by weight; the first downbeat nearly always sounds
+    const w = [];
+    for (let e = 0; e < 16; e++) w.push((open && e >= 14 ? 0 : shape[e % 8]) * (e === 0 ? 3 : 1) + 0.01);
+    const on = new Set(), want = Math.min(int(M.n[0], M.n[1]), open ? 14 : 16);
+    while (on.size < want) {
+      let r = rnd() * w.reduce((a, b) => a + b, 0), e = 0;
+      while (e < 15 && (r -= w[e]) > 0) e++;
+      on.add(e); w[e] = 0;
+    }
+    const notes = [...on].sort((a, b) => a - b).map(e => ({ s: e * 2, l: 2, t: 0 }));
+    // 2. Long notes: on a beat, a beat long (a break: two), and what would sound under them is taken out
+    let longs = int(M.long[0], M.long[1]);
+    const beats = notes.filter(n => n.s % 4 === 0 && n.s <= 24);
+    for (let k = 0; k < longs && beats.length; k++) {
+      const n = beats.splice(Math.floor(rnd() * beats.length), 1)[0], len = kind === 'break' || rnd() < 0.25 ? 8 : 4;
+      n.l = Math.min(len, 32 - n.s);
+      for (let i = notes.length - 1; i >= 0; i--) if (notes[i] !== n && notes[i].s > n.s && notes[i].s < n.s + n.l) notes.splice(i, 1);
+    }
+    // 3. Sixteenth pairs: an eighth splits in two where the next eighth is free
+    let pairs = int(M.pairs[0], M.pairs[1]);
+    const short = notes.filter(n => n.l === 2 && !notes.some(x => x.s === n.s + 2 && x.l !== 2));
+    for (let k = 0; k < pairs && short.length; k++) {
+      const n = short.splice(Math.floor(rnd() * short.length), 1)[0];
+      n.l = 1; notes.push({ s: n.s + 1, l: 1, t: 0, second: n });
+    }
+    notes.sort((a, b) => a.s - b.s);
+    // 4. The melody: a contour over the four lanes
+    const contour = CONTOURS[Math.floor(rnd() * CONTOURS.length)], home = Math.floor(rnd() * 4);
+    let t = home, dir = rnd() < 0.5 ? 1 : -1, i = 0;
+    for (const n of notes) {
+      if (n.second) { n.t = (n.second.t + 2) % 4; t = n.t; continue; }
+      if (i++ > 0) {
+        if (contour === 'up' || contour === 'down') { t += contour === 'up' ? 1 : -1; if (t > 3) t = 0; if (t < 0) t = 3; }
+        else if (contour === 'pedal') t = i % 2 ? home : (home + 1 + Math.floor(rnd() * 3)) % 4;
+        else if (contour === 'leap') t = (t + (rnd() < 0.6 ? 2 : 1) * dir + 4) % 4;
+        else if (contour === 'wave') { if (t + dir > 3 || t + dir < 0) dir = -dir; t += dir; }
+        else { const r = rnd(); t += r < 0.42 ? 1 : r < 0.84 ? -1 : 0; if (t > 3) t = 2; if (t < 0) t = 1; }
+      }
+      n.t = t;
+    }
+    return notes.map(n => ({ s: n.s, l: n.l, t: n.t }));
+  }
 
   function composeHook(song, rnd) {
     const hook = [];
-    const pick = a => a[Math.floor(rnd() * a.length)];
     const add = (beat, lenS, tone) => {
       const bar = Math.floor(beat / 4);
       hook.push({ beat, len: lenS / 4, tone, midi: 0, rank: rankOf(Math.round(beat * 4) % 16), bar });
@@ -133,25 +195,16 @@
         }
         continue;
       }
-      // A A' A B over eight bars, again for longer sections; A' changes one note, B is another template
-      const bank = MOTIFS[sec.kind] || MOTIFS.verse;
-      const A = pick(bank);
-      let B = pick(bank);
-      if (bank.length > 1) while (B === A) B = pick(bank);
-      const start = Math.floor(rnd() * 3), twist = Math.floor(rnd() * A.length), turn = rnd() < 0.5 ? 1 : -1;
+      // A A' A B over eight bars, again for longer sections: A' changes one note's lane, B is another motif
+      const A = motifOf(sec.kind, rnd, BUSY[song.diff]), B = motifOf(sec.kind, rnd, BUSY[song.diff]);
+      const twist = Math.floor(rnd() * A.length), turn = rnd() < 0.5 ? 1 : 3;
       for (let u = 0; u * 2 < sec.bars; u++) {
         const kind = u % 4, m = kind === 3 ? B : A, b = (sec.bar + u * 2) * 4;
         // A phrase that would run past the section's end is cut at its bar line
         const room = Math.min(2, sec.bars - u * 2) * 16;
-        let tone = start;
-        m.forEach(([s, l, mv], i) => {
-          if (s >= room) return;
-          let step = mv;
-          if (kind === 1 && i === twist) step = mv === 0 ? turn : -mv;
-          tone += step;
-          // Bounce off the outer lanes instead of sticking to them
-          if (tone > 3) tone = 2; if (tone < 0) tone = 1;
-          add(b + s / 4, Math.min(l, room - s), tone);
+        m.forEach((n, i) => {
+          if (n.s >= room) return;
+          add(b + n.s / 4, Math.min(n.l, room - n.s), kind === 1 && i === twist ? (n.t + turn) % 4 : n.t);
         });
       }
     }
@@ -159,22 +212,67 @@
   }
 
   // ---------- The backing, bar by bar ----------
-  // Steps are sixteenths of a bar. Each style has its own hats, bass and stab rhythm in a drop; the kick is four
-  // on the floor in every drop: that is the club
-  const STYLES = {
-    house:       { hat: [2, 6, 10, 14], shuffle: [3, 11],          bass: [2, 6, 10, 14],                  stab: [3, 6, 11, 14], bassLen: 1.5 },
-    disco:       { hat: [2, 6, 10, 14], shuffle: [],               bass: [0, 2, 4, 6, 8, 10, 12, 14],     stab: [0, 6, 12],     bassLen: 1.5, octave: true },
-    progressive: { hat: [2, 6, 10, 14], shuffle: [],               bass: [0, 8],                          stab: [0, 10],        bassLen: 7 },
-    future:      { hat: [2, 6, 10, 14], shuffle: [7, 15],          bass: [0, 3, 6, 10, 12],               stab: [0, 3, 6, 12],  bassLen: 2 },
-    electro:     { hat: [2, 6, 10, 14], shuffle: [],               bass: [0, 2, 3, 6, 8, 10, 11, 14],     stab: [2, 6, 10, 14], bassLen: 1.5 },
-    trance:      { hat: [2, 6, 10, 14], shuffle: [1, 5, 9, 13],    bass: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15], stab: [0, 6, 12], bassLen: 1 }
+  // A groove is the beat of a stage: where the kick, the backbeat, the hats and the percussion fall, how the bass
+  // and the chords move, and which sounds play them. Steps are sixteenths of a bar.
+  //   kick                 its steps (four on the floor, or broken: breaks, garage, half-time, funk)
+  //   back: [part, steps]  the backbeat: a clap or a snare
+  //   ghost: [part, steps] soft strokes around it, from a warm floor (zone 2) on
+  //   hat / fine / open    closed hats (zone 1 on), softer ones between them and open hats (a drop from zone 2 on)
+  //   perc: { part: steps } rim shots, shakers, congas, a cowbell (a drop from zone 1 on, a verse from zone 2 on)
+  //   bass: [[step, semitones above the chord's root, length in sixteenths]]
+  //   stab / stabLen       the chord rhythm of a drop and how long each chord rings (beats)
+  //   arp                  the arpeggio of a hot drop (zone 3): its steps
+  //   kit                  the sounds (synth.js): one kick, clap and hat; the bass and the chords are drawn per stage
+  //   sev                  seventh chords;  modes: the modes its stages draw from
+  //   mix: { kick, bass }  a trim of their velocity, so every groove's drop comes out near the same loudness
+  //                        (measured on offline renders: -18 dBFS RMS within 1.5 dB; a groove with two kicks a bar
+  //                        is quieter than one with four, a deep kick under a busy bass louder)
+  // The numbers are patterns each style is known by, written down here; nobody has listened to them (tools/listen.html)
+  const E8 = [0, 2, 4, 6, 8, 10, 12, 14], OFF = [2, 6, 10, 14], FOUR = [0, 4, 8, 12], S16 = [1, 3, 5, 7, 9, 11, 13, 15];
+  const GROOVES = {
+    house:       { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [3, 11], bass: OFF.map(x => [x, 0, 1.5]), stab: [3, 6, 11, 14], stabLen: 0.5,
+      kit: { kick: 'club', clap: 'clap', hat: 'tight', bass: ['saw', 'sub'], stab: ['saw', 'organ'] }, modes: MODE_IDS },
+    disco:       { kick: FOUR, back: ['clap', [4, 12]], hat: E8, open: OFF, fine: S16, bass: E8.map((x, k) => [x, k % 2 ? 12 : 0, 1.5]), stab: [0, 6, 12], stabLen: 0.5, sev: true,
+      kit: { kick: 'club', clap: 'clap', hat: 'tight', bass: ['pick', 'saw'], stab: ['clav', 'organ', 'saw'] }, modes: ['major', 'dorian', 'minor', 'mixo'] },
+    progressive: { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [], bass: [[0, 0, 7], [8, 0, 7]], stab: [0, 10], stabLen: 0.75,
+      kit: { kick: 'club', clap: 'clap', hat: 'tight', bass: ['sub', 'reese'], stab: ['pluck', 'saw'] }, modes: ['minor', 'dorian', 'major'] },
+    future:      { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [7, 15], bass: [0, 3, 6, 10, 12].map(x => [x, 0, 2]), stab: [0, 3, 6, 12], stabLen: 0.5, sev: true,
+      kit: { kick: 'punch', clap: 'snap', hat: 'tight', bass: ['square', 'sub'], stab: ['saw', 'bell'] }, modes: ['major', 'minor', 'mixo'] },
+    electro:     { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [], bass: [[0, 0, 1.5], [2, 0, 1.5], [3, 12, 1], [6, 0, 1.5], [8, 0, 1.5], [10, 0, 1.5], [11, 12, 1], [14, 0, 1.5]], stab: OFF, stabLen: 0.4,
+      kit: { kick: 'punch', clap: 'snap', hat: 'tight', bass: ['acid', 'square'], stab: ['clav', 'saw'] }, modes: ['minor', 'phrygian', 'dorian'] },
+    trance:      { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [1, 5, 9, 13], bass: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15].map(x => [x, 0, 1]), stab: [0, 6, 12], stabLen: 0.5, arp: E8.concat(S16).sort((a, b) => a - b),
+      kit: { kick: 'club', clap: 'clap', hat: 'tight', bass: ['saw', 'reese'], stab: ['saw', 'pluck'] }, modes: ['minor', 'harmonic', 'phrygian'] },
+    breaks:      { kick: [0, 10], back: ['snare', [4, 12]], ghost: ['kick', [7]], hat: E8, fine: [3, 11], bass: [[0, 0, 3], [6, 0, 2], [10, 0, 4]], stab: [0, 7], stabLen: 0.5,
+      kit: { kick: 'punch', clap: 'clap', hat: 'tight', bass: ['reese', 'square'], stab: ['saw', 'clav'] }, modes: ['minor', 'dorian', 'phrygian'], mix: { kick: 1, bass: 1.25 } },
+    garage:      { kick: [0, 10], back: ['clap', [4, 12]], ghost: ['rimshot', [7, 15]], hat: OFF, fine: [5, 13], bass: [[0, 0, 2], [3, 12, 1], [6, 0, 2], [10, 0, 2], [11, 7, 1]], stab: [3, 8, 11], stabLen: 0.4, sev: true,
+      kit: { kick: 'punch', clap: 'snap', hat: 'tight', bass: ['sub', 'square'], stab: ['organ', 'bell'] }, modes: ['minor', 'major', 'dorian'], mix: { kick: 1, bass: 1.25 } },
+    dembow:      { kick: FOUR, back: ['clap', [6, 14]], hat: OFF, fine: [], perc: { rimshot: [3, 11] }, bass: [[0, 0, 3], [3, 0, 2], [6, 0, 2], [8, 0, 3], [11, 0, 2], [14, 0, 2]], stab: [0, 6], stabLen: 0.5,
+      kit: { kick: 'deep', clap: 'snap', hat: 'shaker', bass: ['sub', 'pick'], stab: ['pluck', 'bell', 'brass'] }, modes: ['minor', 'harmonic', 'phrygian', 'major'], mix: { kick: 0.85, bass: 0.7 } },
+    halftime:    { kick: [0, 10], back: ['clap', [8]], ghost: ['kick', [3]], hat: E8, fine: [5, 13, 15], open: [14], bass: [[0, 0, 7], [10, 0, 5]], stab: [0], stabLen: 1.5,
+      kit: { kick: 'deep', clap: 'big', hat: 'tight', bass: ['sub'], stab: ['bell', 'pluck', 'brass'] }, modes: ['minor', 'phrygian', 'harmonic', 'dorian'] },
+    synthwave:   { kick: FOUR, back: ['snare', [4, 12]], hat: E8, fine: [], bass: E8.map((x, k) => [x, k === 3 || k === 7 ? 12 : 0, 1.5]), stab: [0, 8], stabLen: 1.75, arp: E8.concat(S16).sort((a, b) => a - b),
+      kit: { kick: 'club', clap: 'big', hat: 'tight', bass: ['saw', 'pick'], stab: ['brass', 'saw'], arp: 'bell' }, modes: ['minor', 'major', 'dorian'] },
+    latin:       { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [], perc: { rimshot: [0, 3, 6, 10, 12], conga: [2, 7, 11, 15], shaker: E8 }, bass: [[0, 0, 2], [6, 7, 2], [12, 12, 3]], stab: [0, 3, 6, 10, 12], stabLen: 0.4,
+      kit: { kick: 'club', clap: 'clap', hat: 'shaker', bass: ['pick', 'sub'], stab: ['organ', 'bell', 'pluck'] }, modes: ['harmonic', 'major', 'minor', 'dorian'] },
+    funk:        { kick: [0, 6, 8], back: ['snare', [4, 12]], ghost: ['rimshot', [15]], hat: E8, fine: S16, perc: { cow: [2, 10] }, bass: [[0, 0, 2], [3, 0, 1], [6, 12, 1], [7, 0, 1], [10, 0, 2], [14, 12, 1]], stab: [2, 5, 10, 13], stabLen: 0.3, sev: true,
+      kit: { kick: 'punch', clap: 'clap', hat: 'tight', bass: ['pick', 'square'], stab: ['clav', 'organ'] }, modes: ['dorian', 'mixo', 'minor', 'major'], mix: { kick: 1, bass: 1.25 } }
   };
-  const KICK = [0, 4, 8, 12];
+  const GROOVE_IDS = Object.keys(GROOVES);
+  // What the lobby calls each groove (the names the styles go by, the same in every language)
+  const GROOVE_NAMES = { house: 'House', disco: 'Disco', progressive: 'Progressive', future: 'Future house', electro: 'Electro', trance: 'Trance', breaks: 'Breaks',
+    garage: 'Garage', dembow: 'Dembow', halftime: 'Half-time', synthwave: 'Synthwave', latin: 'Latin house', funk: 'Funk' };
+  // The grooves in the order a pack plays them: stage n takes the n-th (then round again), so two stages next to
+  // each other never share a groove and the first thirteen stages of a pack are thirteen different beats
+  function grooveOrder(trackId) {
+    const r = ARC.rng(ARC.hash32('groove|' + trackId)), a = GROOVE_IDS.slice();
+    for (let i = a.length - 1; i > 0; i--) { const k = Math.floor(r() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; }
+    return a;
+  }
 
   function backing(song, bar, zone) {
     const out = [];
     if (bar < 0 || bar >= song.bars) return out;
-    const sec = song.sectionAt(bar), kind = sec.kind, st = STYLES[song.style];
+    const sec = song.sectionAt(bar), kind = sec.kind, st = GROOVES[song.groove] || GROOVES.house;
     const b0 = bar * 4, ch = song.chordAt(bar), inSec = bar - sec.bar, left = sec.bar + sec.bars - 1 - bar;
     const ev = (step, part, o) => out.push(Object.assign({ beat: b0 + step / 4, part, midi: 0, len: 0.25, vel: 1 }, o));
     if (bar === song.endBeat / 4) {
@@ -193,50 +291,54 @@
     const gateAt = song.gateBeats, breath = step => gateAt.has(b0 + (step - step % 4) / 4 + 1);
     const tight = song.slotPattern.length === 1 && song.slotPattern[0] <= 4;
 
-    // Drums
+    // Drums. A groove's own kick in a drop, a verse and the intro; a build is always four on the floor, thinning
     if (drop || verse || intro) {
-      KICK.forEach(s => { if (!(breath(s) && !tight)) ev(s, 'kick', { vel: drop ? 1 : intro ? 0.7 : 0.85 }); });
+      st.kick.forEach(x => { if (!(breath(x) && !tight)) ev(x, 'kick', { vel: (drop ? 1 : intro ? 0.7 : 0.85) * ((st.mix && st.mix.kick) || 1) }); });
     } else if (build) {
       // The kick thins out and stops: every beat, then beats 1 and 3, then nothing in the last bar
-      if (left >= 2) KICK.forEach(s => ev(s, 'kick', { vel: 0.85 }));
-      else if (left === 1) [0, 8].forEach(s => ev(s, 'kick', { vel: 0.8 }));
+      if (left >= 2) FOUR.forEach(x => ev(x, 'kick', { vel: 0.85 }));
+      else if (left === 1) [0, 8].forEach(x => ev(x, 'kick', { vel: 0.8 }));
     } else if (brk && inSec === 0) ev(0, 'kick', { vel: 0.7 });
-    if (drop || (verse && zone >= 1)) [4, 12].forEach(s => ev(s, 'clap', { vel: drop ? 0.9 : 0.6 }));
+    if (drop || (verse && zone >= 1)) st.back[1].forEach(x => ev(x, st.back[0], { vel: drop ? 0.9 : 0.6 }));
+    if (drop && zone >= 2 && st.ghost) st.ghost[1].forEach(x => { if (!(st.ghost[0] === 'kick' && breath(x))) ev(x, st.ghost[0], { vel: 0.45 }); });
     if (build) {
       // Snare roll: eighths, then sixteenths that grow; the last beat is silent, so the drop has room to land
       const from = left === 0 ? 0 : left === 1 ? 0 : 16;
-      for (let s = from; s < (left === 0 ? 12 : 16); s += left === 0 ? 1 : 2) {
-        ev(s, 'snare', { vel: 0.35 + 0.5 * ((sec.bars - 1 - left) * 16 + s) / (sec.bars * 16) });
+      for (let x = from; x < (left === 0 ? 12 : 16); x += left === 0 ? 1 : 2) {
+        ev(x, 'snare', { vel: 0.35 + 0.5 * ((sec.bars - 1 - left) * 16 + x) / (sec.bars * 16) });
       }
     }
     if ((intro || verse || drop) && zone >= 1) {
-      st.hat.forEach(s => ev(s, drop && zone >= 3 ? 'ohat' : 'hat', { vel: 0.7 }));
-      if (drop && zone >= 2) st.shuffle.forEach(s => ev(s, 'hat', { vel: 0.4 }));
-      if (drop && zone >= 3) [0, 4, 8, 12].forEach(s => ev(s, 'hat', { vel: 0.35 }));
+      // (no step sounds two hats: the open ones and the soft ones give way to the closed ones' places)
+      const open = drop && zone >= 2 ? (st.open || (zone >= 3 ? st.hat : [])) : [];
+      st.hat.forEach(x => { if (!open.includes(x)) ev(x, 'hat', { vel: 0.7 }); });
+      open.forEach(x => ev(x, 'ohat', { vel: 0.7 }));
+      if (drop && zone >= 2) st.fine.forEach(x => { if (!st.hat.includes(x) && !open.includes(x)) ev(x, 'hat', { vel: 0.4 }); });
+      if (drop && zone >= 3) FOUR.forEach(x => { if (!st.hat.includes(x) && !open.includes(x) && !st.fine.includes(x)) ev(x, 'hat', { vel: 0.35 }); });
+    }
+    if (st.perc && ((drop && zone >= 1) || (verse && zone >= 2))) {
+      for (const part in st.perc) st.perc[part].forEach((x, k) => ev(x, part, { vel: drop ? 0.8 : 0.55, midi: k % 2 }));
     }
     if (drop && inSec === 0) { ev(0, 'crash', { len: 2, vel: 0.9 }); ev(0, 'impact', { len: 1, vel: 0.9 }); }
     else if (drop && inSec % 8 === 0 && zone >= 2) ev(0, 'crash', { len: 2, vel: 0.5 });
 
     // Bass: a COLD floor still has one (duller, see `vel`), so a player who misses often still hears a song
-    const bv = zone === 0 ? 0.55 : 1;
+    const bv = (zone === 0 ? 0.55 : 1) * ((st.mix && st.mix.bass) || 1);
     if (drop) {
-      st.bass.forEach((s, i) => {
-        const up = st.octave && i % 2 === 1 ? 12 : 0;
-        ev(s, 'bass', { midi: ch.root + up, len: st.bassLen / 4, vel: bv * (s % 4 === 0 ? 1 : 0.85) });
-      });
+      st.bass.forEach(([x, up, len]) => ev(x, 'bass', { midi: ch.root + up, len: len / 4, vel: bv * (x % 4 === 0 ? 1 : 0.85) }));
     } else if (verse) {
-      [0, 8].forEach(s => ev(s, 'bass', { midi: ch.root, len: 1.75, vel: bv * 0.9 }));
+      [0, 8].forEach(x => ev(x, 'bass', { midi: ch.root, len: 1.75, vel: bv * 0.9 }));
     } else if (brk) {
       ev(0, 'bass', { midi: ch.root, len: 3.5, vel: bv * 0.6 });
     } else if (intro && left === 0) {
-      [8, 12].forEach(s => ev(s, 'bass', { midi: ch.root, len: 0.75, vel: bv * 0.8 }));
+      [8, 12].forEach(x => ev(x, 'bass', { midi: ch.root, len: 0.75, vel: bv * 0.8 }));
     }
 
     // Chords
     const ci = song.chordIndex(bar);
-    if (drop && zone >= 2) st.stab.forEach(s => { if (!breath(s)) ev(s, 'stab', { midi: ch.tones[0], chord: ci, len: 0.5, vel: s === 0 ? 1 : 0.8 }); });
+    if (drop && zone >= 2) st.stab.forEach(x => { if (!breath(x)) ev(x, 'stab', { midi: ch.tones[0], chord: ci, len: st.stabLen, vel: x === 0 ? 1 : 0.8 }); });
     if ((verse && zone >= 2) || brk || build) ev(0, 'pad', { midi: ch.tones[0], chord: ci, len: build && left === 0 ? 3 : 4, vel: build ? 0.5 + 0.4 * (inSec / sec.bars) : 0.7 });
-    if (drop && zone >= 3) [0, 2, 4, 6, 8, 10, 12, 14].forEach((s, i) => { if (!breath(s)) ev(s, 'arp', { midi: ch.tones[[0, 2, 1, 3][i % 4]] + 12, len: 0.25, vel: 0.5 }); });
+    if (drop && zone >= 3) (st.arp || E8).forEach((x, k) => { if (!breath(x)) ev(x, 'arp', { midi: ch.tones[[0, 2, 1, 3][k % 4]] + 12, len: 0.25, vel: 0.5 }); });
 
     // Rises and falls
     if (build && left === 1) ev(0, 'riser', { len: 7, vel: 0.8 });
@@ -252,16 +354,28 @@
     const trackId = String(o.trackId || ''), stage = mix ? 0 : Math.floor(o.stage) || 0;
     const tag = 'toybox-arcade|c' + V + '|' + trackId + '|' + (mix ? 'mix|' + (o.date || '') : stage);
     const seed = ARC.hash32(tag), rnd = ARC.rng(seed);
-    const bpm = CLUB_BPM[o.bpmSlot] || 120, style = STYLE_OF[o.bpmSlot] || 'progressive';
+    const bpm = CLUB_BPM[o.bpmSlot] || 120;
     const introBars = mix ? 2 : 4;
     const { gates, endBeat } = gatesOf(words, diff, introBars);
     const endBar = endBeat / 4, bars = endBar + 1;
 
-    // The key belongs to the pack (neighbouring packs differ), the chord loops and the tune to the stage
-    const ki = ARC.hash32('key|' + trackId) % ROOTS.length;
-    const key = { root: ROOTS[ki], name: NAMES[ki] + ' min', scale: SCALE.slice() };
+    // The sound of the stage, drawn apart from its tune (so a change here never moves a note of a chart): the
+    // groove by the stage's place in its pack, then the mode, the key and the voices of the bass and the chords
+    const snd = ARC.rng(ARC.hash32(tag + '|sound'));
+    const order = grooveOrder(trackId), turn = mix ? ARC.hash32('mix|' + trackId + '|' + (o.date || '')) : Math.max(0, stage - 1);
+    const groove = GROOVES[o.groove] ? o.groove : order[turn % order.length], G = GROOVES[groove];
+    const pool = G.modes.map(m => [m, MODES[m].w]);
+    let roll = snd() * pool.reduce((t, x) => t + x[1], 0), mode = pool[0][0];
+    for (const [m, w] of pool) { mode = m; if ((roll -= w) <= 0) break; }
+    if (MODES[o.mode]) mode = o.mode;
+    // The key moves a fourth from one stage of a pack to the next, so seven stages in a row are in seven keys
+    const ki = (ARC.hash32('key|' + trackId) + turn * 3) % ROOTS.length;
+    const key = { root: ROOTS[ki], name: NAMES[ki] + ' ' + MODES[mode].name, mode };
+    const one = a => a[Math.floor(snd() * a.length)];
+    const kit = { kick: G.kit.kick, clap: G.kit.clap, hat: G.kit.hat, bass: one(G.kit.bass), stab: one(G.kit.stab), arp: G.kit.arp || 'saw' };
+    const LOOPS = MODES[mode].loops;
     const la = Math.floor(rnd() * LOOPS.length), lb = (la + 1 + Math.floor(rnd() * (LOOPS.length - 1))) % LOOPS.length;
-    const loops = [LOOPS[la].map(n => chordOf(key, n)), LOOPS[lb].map(n => chordOf(key, n))];
+    const loops = [LOOPS[la].map(n => chordOf(key, mode, n, G.sev)), LOOPS[lb].map(n => chordOf(key, mode, n, G.sev))];
     const chords = loops[0].concat(loops[1]);
 
     const form = [{ kind: 'intro', bar: 0, bars: introBars }];
@@ -271,7 +385,7 @@
     form[form.length - 1].bars += 1;
 
     const song = {
-      v: V, seed, trackId, stage, diff, mix, bpm, key, style,
+      v: V, seed, trackId, stage, diff, mix, bpm, key, groove, mode, kit, style: groove,
       introBars, bars, beats: bars * 4, slotPattern: SLOTS[diff].slice(),
       gates, endBeat, form, chords, hook: null, loop: null, homeBar: 0
     };
@@ -284,7 +398,7 @@
     song.chordIndex = bar => { const s = song.sectionAt(bar); return (s.kind === 'drop' ? 4 : 0) + ((bar - s.bar) % 4 + 4) % 4; };
     song.chordAt = bar => chords[song.chordIndex(bar)];
     // A bar whose chord is the tonic's, for the END chord
-    song.homeBar = (() => { for (let b = 0; b < bars; b++) if (song.chordAt(b).name === 'i') return b; return 0; })();
+    song.homeBar = (() => { for (let b = 0; b < bars; b++) if (song.chordAt(b).tonic) return b; return 0; })();
 
     const firstBeat = {};
     form.forEach(s => { if (s.kind === 'drop') firstBeat[s.bar * 4] = true; });
@@ -312,7 +426,7 @@
 
   // A plain beat for the coach's steps: no tune of its own, gates and notes as the coach gives them
   function plain({ bars, gateBeats, diff }) {
-    const song = build({ trackId: 'coach', stage: 0, words: 0, diff: diff || 'EASY', bpmSlot: 110 });
+    const song = build({ trackId: 'coach', stage: 0, words: 0, diff: diff || 'EASY', bpmSlot: 110, groove: 'house', mode: 'minor' });
     const gates = (gateBeats || []).map((beat, i) => ({ k: i + 1, beat, slot: i ? beat - gateBeats[i - 1] : beat, drop: false }));
     const endBeat = bars * 4, form = [{ kind: 'verse', bar: 0, bars: bars + 1 }];
     Object.assign(song, { gates, endBeat, bars: bars + 1, beats: (bars + 1) * 4, form, hook: [], introBars: 0, coach: true,
@@ -326,5 +440,7 @@
     return song;
   }
 
-  ARC.song = { V, CLUB_BPM, STYLE_OF, SLOTS, build, plain, formOf, gatesOf, mixWords };
+  // The groove of a stage of a pack, as build() draws it (the lobby names it before any song is built)
+  const grooveOf = (trackId, stage) => { const o = grooveOrder(String(trackId || '')); return o[Math.max(0, (Math.floor(stage) || 1) - 1) % o.length]; };
+  ARC.song = { V, CLUB_BPM, SLOTS, GROOVES, GROOVE_NAMES, MODES, build, plain, formOf, gatesOf, mixWords, grooveOrder, grooveOf };
 })();

@@ -1198,8 +1198,8 @@ Between gates the player plays notes of the track's own lead line.
 | Beats from one word to the next | 8 | 8 | 6, 6, 4 (three words in four bars) | 4 |
 | Time per word at 118 BPM | 4.07 s | 4.07 s | 3.05 / 3.05 / 2.03 s | 2.03 s |
 | Meaning and answers on screen (beats; after a wrong answer) | 7.5 (6) | 7.5 (7) | 5.5, 5.5, 3.5 (5, 5, 3) | 3.5 (3) |
-| Notes | WIDE (a bar two lanes wide: left or right thumb) | TAP, HOLD | + DOUBLE, FADE | + sixteenth pairs, HOLD pairs |
-| Presses per second, answers included (median over all stages) | 0.58 | 1.38 | 1.77 | 2.32 |
+| Notes | WIDE (a bar two lanes wide: left or right thumb) | TAP, HOLD, FLICK | + DOUBLE, FADE | + sixteenth pairs, HOLD pairs |
+| Presses per second, answers included (median over all stages; until 2026-11-25: 0.58 / 1.38 / 1.77 / 2.32) | 0.58 | 1.74 | 2.33 | 2.71 |
 | Words in the 1-minute mix | 15 | 15 | 22 | 30 |
 | Note travel at speed x1 (beats) | 8 | 6 | 5 | 4 |
 | Timing windows ± ms, PERFECT / GREAT / GOOD (the demo's, kept) | 110 / 180 / 260 | 90 / 150 / 230 | 75 / 125 / 200 | 60 / 105 / 170 |
@@ -1260,7 +1260,48 @@ Way back: `seedMode: 'run'` in `ARC.chart.build` gives a new chart every run. (2
 nothing with the lobby's loop" (2026-11-16) was said of a round that still had the lobby loop under it; there is
 no lobby loop any more, the lobby previews the round's own track. Way back: `ARC.deck.LOBBY_PREVIEW = false`.
 (3) The flick note is cut (a swipe up at the bottom of an iPhone is the system's gesture, and it was the one note
-asking for a second kind of movement). Way back: none in the code; it would be built again.
+asking for a second kind of movement). Way back: none in the code; it would be built again. (It was built again
+on 2026-11-25, at the owner's word: see "Tracks that differ, the flick back, harder above EASY" below.)
+
+**Tracks that differ, the flick back, harder above EASY (2026-11-25, UTC; live).** Owner, after playing the
+rebuild: the speed and the whole are liked, but the songs are all the same, the note that is slid upward is gone,
+the game is much easier than before and has no variety. Measured before anything was changed: 314 stages shared 4
+drum patterns, 6 bass lines, 5 chord rhythms, one set of sounds and 4 hook rhythms; in all 41 packs every stage
+had the same groove, key and tempo; six stages of HSK 1 rendered to sound differed by 5 % in brightness; 94 to 98 %
+of the notes above EASY were plain taps.
+- *Each stage is its own track* (`song.js`, V 2). Thirteen grooves (`GROOVES`: house, disco, progressive, future
+  house, electro, trance, breaks, garage, dembow, half-time, synthwave, Latin house, funk), each with its own kick,
+  backbeat, hats, percussion, bass line and chord rhythm; a pack plays them in its own order, one a stage, so two
+  stages next to each other never share one. Six modes (`MODES`: minor, major, Dorian, harmonic minor, Mixolydian,
+  Phrygian) with their own chord loops; the key moves a fourth from stage to stage; seventh chords in disco, funk,
+  garage and future house. A kit a stage (`synth.js`): three kicks, three claps, two hats, six basses, six chord
+  sounds, two arpeggios, and four new percussion voices (rim shot, shaker, conga, cowbell). The tune is generated,
+  not picked from four templates: its rhythm from six accent shapes, its melody from six contours. The tempo stays
+  the pack's (the owner likes the speed). The lobby names the cued stage's groove beside its length.
+  Measured after: 12 drum patterns, 13 bass lines, 11 chord rhythms, 47 kits, 277 hook rhythms, 137 chord
+  progressions, 41 keys; thirteen stages of one pack rendered to sound: the drop at -19.6 to -17.3 dBFS RMS (the
+  target is -18; grooves with two kicks a bar and the deep kick are trimmed in `GROOVES[..].mix`), peaks at most
+  0.57, brightness from 651 to 2578 crossings a second (before: 2064 to 2277). Every stage's tune changed once with
+  this; records stay (a best score from the old chart is not compared apart).
+- *The FLICK is back* (`chart.js` V 2, `game.js`, `field.js`): a tap with two gold arrows over it; the lane is
+  pressed and the thumb slides up 30 px (the demo's distance; no standard exists) before the note's window closes,
+  graded on the press; only tapped, it is a MISS. On a keyboard: the lane key, then Shift (or Shift up to 100 ms
+  before). A pad pressed without a pointer (a screen reader, a switch) counts as the flick. Its share is the
+  demo's: 14 % of single taps on NORMAL and HARD, 18 % on EXTREME, none on EASY. Its room: its lane free a beat
+  either side, no other note of its thumb a sixteenth away, never one of two notes at once, two flicks a beat apart
+  or more. The reason it was cut (a swipe up from the bottom edge of an iPhone is the Home gesture) stands as a
+  risk: the pads sit above the safe area, and the slide is short; not tried on a phone.
+- *Harder above EASY* (`DENSITY` and `LONG` in chart.js; a busier tune for a harder difficulty, `MOTIF` in
+  song.js): presses per second 1.38 to 1.74 on NORMAL, 1.77 to 2.33 on HARD, 2.32 to 2.71 on EXTREME (about as
+  much as the room around a word every four beats holds). EASY is unchanged at 0.58: it is where the words are
+  marked. More kinds of notes: on NORMAL 13 % flicks and 5 % holds, on HARD 9 % flicks, 2 % holds, 1.3 % fades and
+  doubles in verses too, on EXTREME 11 % flicks with more doubles and sixteenth pairs. No standard exists for these
+  numbers; they are about a third more than what the owner found too easy.
+- Tools: `check_charts.js` knows the flick's rules and the new targets (1,700 charts, no violation);
+  `tools/bot.js` (new) plays each difficulty's 1-minute mix on the real page through the game's test hooks (every
+  run 1,000,000 with no miss; flicks only tapped are misses and the only ones; one flick by a real pointer: not
+  hit at 20 px, hit at 44 px). Not tested: a real phone, the Home gesture, and how any of it sounds (nobody has
+  listened; `tools/listen.html` renders a stage to a WAV).
 
 **Files** (all loaded by `arcade/index.html` with ONE `?v=`: bump every one together): `core.js` (the global
 `ARC`: language, texts, settings, one screen at a time), `packs.js` (packs, stages, cards, learn ids: the demo's

@@ -8,7 +8,8 @@
 (() => {
   'use strict';
   const ARC = window.ARC;
-  const V = 1;
+  // (2: denser above EASY, the FLICK note back, more long and two-thumb notes, 2026-11-25)
+  const V = 2;
 
   // Beats a note is on the road at note speed x1 (EASY at 118 BPM: 4.1 s, the pace the owner played and asked
   // to be no faster), and the timing windows either side of the beat in ms: PERFECT, GREAT, GOOD (the demo's)
@@ -25,25 +26,46 @@
   // (only as pairs that alternate thumbs)
   const GRID = { EASY: 4, NORMAL: 2, HARD: 2, EXTREME: 1 };
   // THE table to thin or thicken a difficulty: notes per four beats of free room, by section. Tuned with
-  // tools/check_charts.js against presses per second, answers included (medians over every stage): EASY about 0.6
-  // (no busier than the demo the owner played), NORMAL about 1.4, HARD about 1.8, EXTREME about 2.3
+  // tools/check_charts.js against presses per second, answers included (medians over every stage). EASY stays at
+  // about 0.6: it is where the words are judged, and no busier than the demo the owner played. Above it the game
+  // was too easy (owner, 2026-11-25): NORMAL about 1.8 (was 1.4), HARD about 2.4 (1.8), EXTREME about 3.0 (2.3),
+  // which is as much as the room around a word every four beats holds. No standard exists for these numbers; they
+  // are a third more than what the owner called too easy, and this table is where to change them
   const DENSITY = {
     EASY:    { intro: 1,   verse: 1.2, build: 1.4, drop: 1.6, break: 0.9 },
-    NORMAL:  { intro: 2,   verse: 2.6, build: 3,   drop: 3.4, break: 1.6 },
-    HARD:    { intro: 3,   verse: 3.1, build: 3.6, drop: 4.2, break: 2 },
-    EXTREME: { intro: 4,   verse: 8,   build: 9,   drop: 10,  break: 4 }
+    NORMAL:  { intro: 2.8, verse: 4,   build: 4.4, drop: 5.2, break: 2.4 },
+    HARD:    { intro: 4,   verse: 5.6, build: 6,   drop: 7.2, break: 3.2 },
+    EXTREME: { intro: 6,   verse: 12,  build: 12,  drop: 14,  break: 6 }
   };
-  // Long notes and two-thumb notes, as chances per slot (per accent for DOUBLE). A long note empties its slot
-  // (nothing else may fall near it), so a word every bar (EXTREME) leaves room for few
+  // Long notes and two-thumb notes, as chances per slot (per accent for DOUBLE, per single tap for FLICK). A long
+  // note empties its slot (nothing else may fall near it), so a word every bar (EXTREME) leaves room for few.
+  // FLICK (a tap with an arrow: press the lane and slide the thumb up): the shares the demo had, 14 % of single
+  // taps on NORMAL and HARD and 18 % on EXTREME, none on EASY
   const LONG = {
-    EASY:    { hold: 0,    fade: 0,    pair: 0,   double: 0 },
-    NORMAL:  { hold: 0.3,  fade: 0,    pair: 0,   double: 0 },
-    HARD:    { hold: 0.22, fade: 0.12, pair: 0,   double: 0.18 },
-    EXTREME: { hold: 0.1,  fade: 0.08, pair: 0.3, double: 0.4 }
+    EASY:    { hold: 0,    fade: 0,    pair: 0,    double: 0,    flick: 0 },
+    NORMAL:  { hold: 0.42, fade: 0,    pair: 0,    double: 0,    flick: 0.14 },
+    HARD:    { hold: 0.3,  fade: 0.25, pair: 0,    double: 0.45, flick: 0.14 },
+    EXTREME: { hold: 0.14, fade: 0.16, pair: 0.35, double: 0.65, flick: 0.18 }
   };
+  // A flick takes the thumb up and back: its lane is free a beat either side (the demo's rule), its thumb has no
+  // other note a sixteenth away, it is never one of two notes at once, and two flicks are a beat apart or more
+  const FLICK_LANE = 1, FLICK_DECK = 0.25, FLICK_GAP = 1;
   const deckOf = lane => (lane < 2 ? 0 : 1);
   const near = (a, b) => Math.abs(a - b) < 1e-6;
   const judgementsOf = n => (n.type === 'hold' || n.type === 'fade' ? 2 : 1);
+  // Whether a note has the room a FLICK needs among the others (lane, thumb, nothing at the same time)
+  function flickOk(n, notes) {
+    for (const m of notes) {
+      if (m === n || m.out || m.type === 'end') continue;
+      const d = Math.abs(m.beat - n.beat), endsAt = m.beat + (m.len || 0);
+      if (d < 1e-6) return false;
+      if (m.lane === n.lane && d < FLICK_LANE - 1e-6) return false;
+      if (m.deck === n.deck && d < FLICK_DECK + 1e-6) return false;
+      // (a long note still held when the flick comes, in any lane: the air rule keeps these apart already)
+      if (m.len > 0 && m.beat < n.beat && endsAt > n.beat - 1e-6) return false;
+    }
+    return true;
+  }
 
   function build(song, opts) {
     const o = opts || {}, diff = song.diff;
@@ -71,8 +93,10 @@
         if (s16 % grid !== 0) return;
         cand.push({ h, idx, s16, r: rnd() });
       });
-      // The strongest beats first; the rest by lot, so two stages of a pack never thin the same way
-      cand.sort((a, b) => a.h.rank - b.h.rank || a.r - b.r);
+      // The tune's long notes first (they are the HOLDs), then the strongest beats; the rest by lot, so two stages
+      // of a pack never thin the same way
+      const first = c => (c.h.len >= 1 && c.s16 % 4 === 0 ? 0 : c.h.rank);
+      cand.sort((a, b) => first(a) - first(b) || a.r - b.r);
       let n = Math.floor(want) + (rnd() < want - Math.floor(want) ? 1 : 0);
       n = Math.min(n, cand.length);
       const take = cand.slice(0, n);
@@ -101,7 +125,8 @@
       bySlot.forEach((list, sl) => {
         const roll = rnd(), kind = roll < long.fade ? 'fade' : roll < long.fade + long.hold ? 'hold' : '';
         if (!kind) return;
-        const longs = list.filter(n => n.hlen >= 1 && near(n.beat, Math.round(n.beat)));
+        // (a HOLD where the tune itself holds a note; a FADE from any note on a beat: its pitch glides on)
+        const longs = list.filter(n => (kind === 'fade' || n.hlen >= 1) && near(n.beat, Math.round(n.beat)));
         if (!longs.length) return;
         const n = longs[Math.floor(rnd() * longs.length)];
         const lastBeat = sl.to - LAST[diff];
@@ -116,7 +141,7 @@
           while (path.length > 1 && n.beat + path.length > lastBeat + 1e-6) path.pop();
           if (path.length > 1) { n.type = 'fade'; n.lane = from; n.deck = deckOf(from); n.path = path; n.len = path.length; }
         }
-        if (n.type === 'tap') {
+        if (n.type === 'tap' && n.hlen >= 1) {
           const len = diff !== 'NORMAL' && n.hlen >= 2 && rnd() < 0.4 ? 2 : 1;
           if (n.beat + len <= lastBeat + 1e-6) { n.type = 'hold'; n.len = len; }
           else if (n.beat + 1 <= lastBeat + 1e-6) { n.type = 'hold'; n.len = 1; }
@@ -128,8 +153,8 @@
     if (long.double) {
       const extra = [];
       notes.forEach(n => {
-        // (HARD: only in a DROP; EXTREME: in a VERSE too, at half the rate)
-        const rate = n.sec === 'drop' ? long.double : diff === 'EXTREME' && n.sec === 'verse' ? long.double / 2 : 0;
+        // (in a DROP, and in a VERSE at half the rate)
+        const rate = n.sec === 'drop' ? long.double : n.sec === 'verse' ? long.double / 2 : 0;
         if (n.type !== 'tap' || !near(n.beat, Math.round(n.beat)) || rnd() >= rate) return;
         const lane = 3 - n.lane;
         extra.push({ id: 0, beat: n.beat, type: 'tap', lane, deck: deckOf(lane), len: 0, path: null, pair: -2, midi: song.chordAt(Math.floor(n.beat / 4)).tones[lane],
@@ -188,6 +213,19 @@
       }
     }
     live = notes.filter(n => !n.out);
+    // FLICK: the share of the single taps, taken by lot from those where the thumb has the room (flickOk states
+    // the rule; check() states it again)
+    if (long.flick) {
+      const single = live.filter(n => n.type === 'tap' && !(n.twin && !n.twin.out));
+      const pool = single.filter(n => flickOk(n, live)).map(n => ({ n, r: rnd() })).sort((x, y) => x.r - y.r);
+      const made = [];
+      let want = Math.round(single.length * long.flick);
+      for (const { n } of pool) {
+        if (want <= 0) break;
+        if (made.some(b => Math.abs(b - n.beat) < FLICK_GAP - 1e-6)) continue;
+        n.type = 'flick'; made.push(n.beat); want--;
+      }
+    }
     live.push({ id: 0, beat: endBeat, type: 'end', lane: 0, deck: 0, len: 0, path: null, pair: -1, midi: song.chordAt(song.homeBar).tones[0], tone: 0, hook: -1 });
     live.forEach((n, i) => { n.id = i; });
     live.forEach(n => { if (n.twin && !n.twin.out) n.pair = n.twin.id; else n.pair = -1; });
@@ -220,7 +258,7 @@
       const s16 = n.beat * 4;
       if (!near(s16, Math.round(s16)) || Math.round(s16) % GRID[diff] !== 0) say(7, n, 'off the grid');
       // types allowed
-      const ok = { EASY: ['wide'], NORMAL: ['tap', 'hold'], HARD: ['tap', 'hold', 'fade'], EXTREME: ['tap', 'hold', 'fade'] }[diff];
+      const ok = { EASY: ['wide'], NORMAL: ['tap', 'hold', 'flick'], HARD: ['tap', 'hold', 'fade', 'flick'], EXTREME: ['tap', 'hold', 'fade', 'flick'] }[diff];
       if (!ok.includes(n.type)) say(3, n, 'type not played on ' + diff);
       if (n.lane < 0 || n.lane > 3 || n.deck !== (n.lane < 2 ? 0 : 1)) say(0, n, 'lane and deck');
       // 4. distances from gates
@@ -239,6 +277,13 @@
         }
       }
       if (n.type === 'hold' && !(n.len >= 1)) say(3, n, 'a hold is a beat or longer');
+      // 8. flicks
+      if (n.type === 'flick') {
+        if (n.pair !== -1 || n.len) say(8, n, 'a flick is a single short note');
+        if (!flickOk(n, body)) say(8, n, 'a flick needs its lane free a beat either side and its thumb a sixteenth');
+        const other = body.find(m => m !== n && m.type === 'flick' && Math.abs(m.beat - n.beat) < FLICK_GAP - 1e-6);
+        if (other) say(8, n, 'two flicks within a beat');
+      }
     });
     // 1, 2, 3, 5: against every other note
     for (let i = 0; i < body.length; i++) {
@@ -305,5 +350,5 @@
     return { song, chart, script };
   }
 
-  ARC.chart = { V, TRAVEL, WINDOWS, FIRST, LAST, ANSWER_ZONE, GRID, DENSITY, LONG, build, check, coach };
+  ARC.chart = { V, TRAVEL, WINDOWS, FIRST, LAST, ANSWER_ZONE, GRID, DENSITY, LONG, build, check, coach, flickOk };
 })();

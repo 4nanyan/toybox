@@ -55,10 +55,13 @@ This repository is public. Never put personal or sensitive information in it:
   that lands on the beat, the player the DJ. It is a set of files under arcade/ (core, packs, save, song, chart,
   audio, synth, deck, field, game, lobby, result, main, four stylesheets, i18n.js), each adding one entry to the
   global `ARC`; arcade/index.html loads them all with ONE `?v=`: bump every one together. Saved keys and formats,
-  hashes (`#<courseId>`, `#<trackId>`, `#<trackId>/<n>`) and track ids never change. Run
+  hashes (`#<courseId>`, `#<trackId>`, `#<trackId>/<n>`) and track ids never change. Every stage is its own track: its groove, mode, key and sounds come from its place in its pack (`GROOVES`,
+  `MODES` in song.js; kits in synth.js), so two stages next to each other never sound alike; the tempo stays the
+  pack's. Run
   `node arcade/tools/check_charts.js` when song.js or chart.js changes (every chart must keep the two-thumb rules:
   never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
-  read around every word); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
+  read around every word, a flick's lane free a beat either side) and `node arcade/tools/bot.js` after a change to
+  the game, the charts or the input (a bot plays every difficulty on the real page; a perfect run is 1,000,000); tools/listen.html renders a stage's track to a WAV for listening. No audio files: all
   sound is synthesised. During a round a frame writes nothing to the DOM (everything that moves is canvas).
 - ACCA exam prep (`acca/`, owner 2026-11-19; a course in the list since 2026-11-20): the one course that is not a
   language. It prepares for the ACCA exams, one paper at a time: Business and Technology (BT, complete) and

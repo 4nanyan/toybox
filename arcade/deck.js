@@ -127,8 +127,9 @@
           sample('kick', t, gD, { gain: dv });
           graph.pump(env.at(t), e.sec.kind === 'drop' ? M.pump.drop : M.pump.verse);
           return;
-        case 'clap': case 'snare': case 'hat': case 'ohat': case 'ride':
+        case 'clap': case 'snare': case 'hat': case 'ohat': case 'ride': case 'rimshot': case 'shaker': case 'cow':
           sample(e.part, t, gD, { gain: dv }); return;
+        case 'conga': sample('conga:' + (e.midi ? 1 : 0), t, gD, { gain: dv }); return;
         case 'crash': case 'impact':
           if (loop || earned.has(e.beat)) return;
           sample(e.part, t, gD, { gain: v }); return;
@@ -278,6 +279,8 @@
         graph.gate(true, env.at(t));
         // The touch: a very short, very soft sine at tap time. Off where it would be heard late
         if (env.latency() <= M.touch.maxLatency && allow('touch')) sample('tick', t, gF, {});
+        // A flick: the record pushed forward under the thumb (the fade's scratch, longer and higher)
+        if (note && note.type === 'flick' && allow('touch')) sample('scratch', t, gF, { gain: 1.6, rate: 1.3 });
       },
       miss(note, t) {
         if (!sound()) return;
