@@ -1377,6 +1377,39 @@ notes, stop, word".
   a real phone, a real player (whether one meaning can be read in four beats on NORMAL is argued above, not
   played), and how it sounds.
 
+**Every track opens its own way; builds, breaks and verses too (2026-11-25, UTC; live).** Owner, after the above:
+the music differs from track to track, but at the start and in certain parts the rhythm is the same, and at the
+start it is the same in all of them. Measured over all 314 stages (which sound falls on which sixteenth of a bar,
+pitches left out; `sections.js` in the session's scratch folder): the intro had 5 different rhythms and 56 % of the
+stages shared one (a kick on every beat and a hat between); every BUILD was the same snare roll (1 rhythm); the
+bass of every VERSE fell on beats 1 and 3 (1 rhythm); every track announced its tune with the same two notes, so on
+EASY the presses before the first word had 3 patterns and 56 % of the stages shared one. Only the DROP was the
+groove's own (52 rhythms). Cause: `backing` in song.js gave a groove's patterns to the drop and fixed ones to
+everything else.
+- *Seven ways to open* (`STYLES.intro`): the groove's kick and hats (what there was); hats and percussion alone
+  with the kick from half way and a snare fill into the first word; held chords, then the arpeggio, the kick only
+  in the last bar; the groove's bass line by itself; the groove's chord rhythm over hats; a kick on the bar line
+  with the backbeat; the arpeggio alone.
+- *Five builds* (`STYLES.build`): the snare roll; the kick itself rolling (beats, eighths, sixteenths); claps
+  closing in; no kick at all, hats growing over the root in eighths; half time. The beat before the drop is silent
+  in all five (check_charts.js states it).
+- *Five breaks* (`STYLES.break`): a held chord; the arpeggio; a half-time beat; the groove's chord rhythm; hats and
+  a bass step.
+- A stage takes the next of each list in its pack's own order (`styleTurn`), so two stages next to each other
+  never open alike, and the second build or break of a track takes the one after its first.
+- *The verse has its groove's bass*: every other note of the groove's own bass line (`vbass` where that would not
+  make a line: trance).
+- *The intro announces the stage's own tune*: the opening of a phrase in the stage's own shapes over the last bars
+  before the first word (two in a stage, one in a mix), drawn by its own lot, so the rest of the tune and every
+  chart after the first word are as they were.
+- Measured after: intro 57 rhythms (the commonest in 9 % of the stages), build 8 (21 %; the builds of one track
+  differ besides), break 60, verse bass 10 (17 %), the tune in the intro 314 of 314, the presses before the first
+  word on EASY 61 patterns (8 %).
+- Tested: `check_charts.js` (1,980 charts, no violation, the silent beat before every drop); `bot.js` on a Chinese
+  and a Korean pack (every check passed); ten stages rendered to sound: peaks at most 0.51, intros -31 to -24 dBFS,
+  builds -27 to -22, breaks -29 to -23, drops -19.6 to -18.0 as before. Not tested: how any of it sounds (nobody has
+  listened; `tools/listen.html` renders a stage to a WAV), a real phone.
+
 **Files** (all loaded by `arcade/index.html` with ONE `?v=`: bump every one together): `core.js` (the global
 `ARC`: language, texts, settings, one screen at a time), `packs.js` (packs, stages, cards, learn ids: the demo's
 content plumbing, carried over and checked equal against a dump of the demo for all 15,018 rows in six languages),

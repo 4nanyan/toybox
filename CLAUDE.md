@@ -62,6 +62,9 @@ This repository is public. Never put personal or sensitive information in it:
   place asked takes a new word (the hand: `handDeck` in packs.js), above EASY the notes run into a word (the last
   half a beat before it) and each section has its own rhythm of words (`RHYTHMS` in song.js), and a stage has its
   own form, build figure and character (`FORMS`, `BUILDS`; `CHARACTERS` in chart.js); EASY keeps 8 beats a word.
+  No part of a track is the same in every track (owner, 2026-11-25): the intro, every build and every break are
+  played in a way their stage draws (`STYLES` in song.js), a verse has its groove's bass, the intro announces the
+  stage's own tune; a new kind of section gets a list of ways too, never one fixed pattern.
   `node arcade/tools/check_charts.js` when song.js or chart.js changes (every chart must keep the two-thumb rules:
   never more than two presses at once, nothing else while a long note is held, a beat of air around it, room to
   read after every word, a flick's lane free a beat either side and a beat before a word) and `node arcade/tools/bot.js` after a change to

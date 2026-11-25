@@ -279,9 +279,12 @@
     };
     for (const sec of song.form) {
       if (sec.kind === 'intro') {
-        // The last intro bar announces the tune: two notes into the first gate (a breath before it is cut below)
-        const b = (sec.bar + sec.bars - 1) * 4;
-        add(b, 4, 1); add(b + 1, 4, 2);
+        // The intro announces the stage's own tune: the opening of a phrase in the stage's shapes, over the last
+        // bars before the first word (two in a stage; one in a mix, whose intro is two bars and whose notes need
+        // their way down the road first). Until 2026-11-25 every track opened on the same two notes, and on EASY
+        // every stage began with the same presses. Drawn by its own lot, so the rest of the tune is as it was
+        const bars = Math.min(2, Math.max(1, sec.bars - 2)), b = (sec.bar + sec.bars - bars) * 4;
+        motifOf('verse', ARC.rng(ARC.hash32('intro|' + song.seed)), BUSY[song.diff], voc).forEach(n => { if (n.s < bars * 16) add(b + n.s / 4, Math.min(n.l, bars * 16 - n.s), n.t); });
         continue;
       }
       if (sec.kind === 'build') {
@@ -327,6 +330,7 @@
   //   arp                  the arpeggio of a hot drop (zone 3): its steps
   //   kit                  the sounds (synth.js): one kick, clap and hat; the bass and the chords are drawn per stage
   //   sev                  seventh chords;  modes: the modes its stages draw from
+  //   vbass: the bass of a VERSE where every other note of `bass` would not make a line (default: every other note)
   //   mix: { kick, bass }  a trim of their velocity, so every groove's drop comes out near the same loudness
   //                        (measured on offline renders: -18 dBFS RMS within 1.5 dB; a groove with two kicks a bar
   //                        is quieter than one with four, a deep kick under a busy bass louder)
@@ -343,7 +347,7 @@
       kit: { kick: 'punch', clap: 'snap', hat: 'tight', bass: ['square', 'sub'], stab: ['saw', 'bell'] }, modes: ['major', 'minor', 'mixo'] },
     electro:     { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [], bass: [[0, 0, 1.5], [2, 0, 1.5], [3, 12, 1], [6, 0, 1.5], [8, 0, 1.5], [10, 0, 1.5], [11, 12, 1], [14, 0, 1.5]], stab: OFF, stabLen: 0.4,
       kit: { kick: 'punch', clap: 'snap', hat: 'tight', bass: ['acid', 'square'], stab: ['clav', 'saw'] }, modes: ['minor', 'phrygian', 'dorian'] },
-    trance:      { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [1, 5, 9, 13], bass: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15].map(x => [x, 0, 1]), stab: [0, 6, 12], stabLen: 0.5, arp: E8.concat(S16).sort((a, b) => a - b),
+    trance:      { kick: FOUR, back: ['clap', [4, 12]], hat: OFF, fine: [1, 5, 9, 13], bass: [1, 2, 3, 5, 6, 7, 9, 10, 11, 13, 14, 15].map(x => [x, 0, 1]), vbass: OFF.map(x => [x, 0, 1.5]), stab: [0, 6, 12], stabLen: 0.5, arp: E8.concat(S16).sort((a, b) => a - b),
       kit: { kick: 'club', clap: 'clap', hat: 'tight', bass: ['saw', 'reese'], stab: ['saw', 'pluck'] }, modes: ['minor', 'harmonic', 'phrygian'] },
     breaks:      { kick: [0, 10], back: ['snare', [4, 12]], ghost: ['kick', [7]], hat: E8, fine: [3, 11], bass: [[0, 0, 3], [6, 0, 2], [10, 0, 4]], stab: [0, 7], stabLen: 0.5,
       kit: { kick: 'punch', clap: 'clap', hat: 'tight', bass: ['reese', 'square'], stab: ['saw', 'clav'] }, modes: ['minor', 'dorian', 'phrygian'], mix: { kick: 1, bass: 1.25 } },
@@ -372,6 +376,27 @@
     return a;
   }
 
+  // How a section is played, by kind. A stage takes the next of each list in its pack's own order, so two stages
+  // next to each other open differently, and the second BUILD or BREAK of a track takes the one after its first.
+  //   intro: beat   the groove's kick and hats (what every track opened on until 2026-11-25)
+  //          hats   hats and percussion alone, the kick from half way, a snare fill into the first word
+  //          pad    held chords, an arpeggio from half way, the kick only in the last bar
+  //          bass   the groove's bass line by itself, hats after a bar, the kick from half way
+  //          stabs  the groove's chord rhythm over hats, a kick on every bar line, the full kick in the last bar
+  //          claps  a kick on the bar line and the backbeat, hats from half way, four on the floor in the last bar
+  //          arp    the arpeggio alone, bass and a half-time kick from half way, hats in the last bar
+  //   build: snare (the roll), kick (the kick rolls), clap (claps close in), hat (no kick, hats grow), stomp (half time)
+  //   break: pad (a held chord), arp (the arpeggio), half (a half-time beat), stab (the chord rhythm), pulse (hats and a bass step)
+  const STYLES = {
+    intro: ['beat', 'hats', 'pad', 'bass', 'stabs', 'claps', 'arp'],
+    build: ['snare', 'kick', 'clap', 'hat', 'stomp'],
+    break: ['pad', 'arp', 'half', 'stab', 'pulse']
+  };
+  function styleTurn(kind, trackId, n) {
+    const r = ARC.rng(ARC.hash32('style|' + kind + '|' + trackId)), a = Array.from({ length: n }, (_, i) => i);
+    for (let i = a.length - 1; i > 0; i--) { const k = Math.floor(r() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; }
+    return a;
+  }
   function backing(song, bar, zone) {
     const out = [];
     if (bar < 0 || bar >= song.bars) return out;
@@ -394,29 +419,70 @@
     const gateAt = song.gateBeats, breath = step => gateAt.has(b0 + (step - step % 4) / 4 + 1);
     const tight = song.slotPattern.length === 1 && song.slotPattern[0] <= 4;
 
-    // Drums. A groove's own kick in a drop, a verse and the intro; a build is always four on the floor, thinning
-    if (drop || verse || intro) {
-      st.kick.forEach(x => { if (!(breath(x) && !tight)) ev(x, 'kick', { vel: (drop ? 1 : intro ? 0.7 : 0.85) * ((st.mix && st.mix.kick) || 1) }); });
+    const style = sec.style || '', half = inSec * 2 >= sec.bars, last = left === 0;
+    const kv = (st.mix && st.mix.kick) || 1, back = st.back[0];
+    const kicks = (steps, vel) => steps.forEach(x => { if (!(breath(x) && !tight)) ev(x, 'kick', { vel: vel * kv }); });
+    const hats = (steps, vel) => steps.forEach(x => ev(x, 'hat', { vel }));
+    // (a roll that grows: `n` hits of `part` on `steps`, from soft to loud through the bar)
+    const roll = (part, steps, from, to) => steps.forEach((x, k) => ev(x, part, { vel: from + (to - from) * (steps.length > 1 ? k / (steps.length - 1) : 1) }));
+    const upTo12 = step => { const a = []; for (let x = 0; x < 12; x += step) a.push(x); return a; };
+
+    // Drums. A groove's own kick in a drop and a verse. The intro, the build and the break are played in the way
+    // their section drew (STYLES): until 2026-11-25 every track opened on its kick and hats alone, every build was
+    // the same snare roll and every break the same held chord (owner: "the start is the same in all of them")
+    if (drop || verse) kicks(st.kick, drop ? 1 : 0.85);
+    else if (intro) {
+      if (style === 'beat' || (half && (style === 'hats' || style === 'bass')) || (last && (style === 'pad' || style === 'stabs'))) kicks(st.kick, 0.7);
+      else if (style === 'claps') kicks(last ? FOUR : [0], 0.7);
+      else if (style === 'stabs') kicks([0], 0.7);
+      else if (style === 'arp' && half) kicks([0, 8], 0.7);
+      if (style === 'claps') st.back[1].forEach(x => ev(x, back, { vel: 0.55 }));
+      if (style === 'hats' && last) roll('snare', [8, 10, 11], 0.4, 0.65);
+      if (style === 'hats' && st.perc) for (const part in st.perc) st.perc[part].forEach((x, k) => ev(x, part, { vel: 0.5, midi: k % 2 }));
     } else if (build) {
-      // The kick thins out and stops: every beat, then beats 1 and 3, then nothing in the last bar
-      if (left >= 2) FOUR.forEach(x => ev(x, 'kick', { vel: 0.85 }));
-      else if (left === 1) [0, 8].forEach(x => ev(x, 'kick', { vel: 0.8 }));
-    } else if (brk && inSec === 0) ev(0, 'kick', { vel: 0.7 });
+      if (style === 'kick') {
+        // The kick itself rolls: every beat, then eighths, then sixteenths; claps on the backbeat until the last bar
+        if (left >= 2) kicks(FOUR, 0.85); else if (left === 1) E8.forEach(x => ev(x, 'kick', { vel: 0.8 * kv })); else roll('kick', upTo12(1), 0.5 * kv, 0.9 * kv);
+        if (left >= 1) [4, 12].forEach(x => ev(x, 'clap', { vel: 0.6 }));
+      } else if (style === 'clap') {
+        // Claps close in: the backbeat, then every beat, then eighths; the kick leaves after the first bars
+        if (left >= 2) { kicks([0, 8], 0.85); [4, 12].forEach(x => ev(x, 'clap', { vel: 0.6 })); }
+        else if (left === 1) roll('clap', FOUR, 0.55, 0.7);
+        else roll('clap', upTo12(2), 0.6, 0.9);
+      } else if (style === 'hat') {
+        // No kick at all: the hats run from eighths to sixteenths and grow, a snare marks each bar
+        ev(0, 'snare', { vel: 0.6 });
+        if (left >= 2) roll('hat', E8, 0.4, 0.45); else if (left === 1) roll('hat', E8.concat(S16).sort((p, q) => p - q), 0.4, 0.65); else roll('hat', upTo12(1), 0.5, 0.85);
+      } else if (style === 'stomp') {
+        // Half time: kick on one, snare on three; then both twice as often; the last bar trades them in eighths
+        if (left >= 2) { kicks([0], 0.9); ev(8, 'snare', { vel: 0.7 }); }
+        else if (left === 1) { kicks([0, 8], 0.9); [4, 12].forEach(x => ev(x, 'snare', { vel: 0.7 })); }
+        else { [0, 4, 8].forEach(x => ev(x, 'kick', { vel: 0.9 * kv })); roll('snare', [2, 6, 10, 11], 0.6, 0.9); }
+      } else {
+        // 'snare': the kick thins out and stops (every beat, then beats 1 and 3, then nothing in the last bar) under
+        // a snare roll: eighths, then sixteenths that grow
+        if (left >= 2) FOUR.forEach(x => ev(x, 'kick', { vel: 0.85 }));
+        else if (left === 1) [0, 8].forEach(x => ev(x, 'kick', { vel: 0.8 }));
+        const from = left === 0 ? 0 : left === 1 ? 0 : 16;
+        for (let x = from; x < (left === 0 ? 12 : 16); x += left === 0 ? 1 : 2) {
+          ev(x, 'snare', { vel: 0.35 + 0.5 * ((sec.bars - 1 - left) * 16 + x) / (sec.bars * 16) });
+        }
+      }
+    } else if (brk) {
+      if (style === 'half') { ev(0, 'kick', { vel: 0.7 }); ev(8, back, { vel: 0.5 }); }
+      else if (style === 'pulse') hats(OFF, 0.5);
+      else if (style !== 'arp' && style !== 'stab' && inSec === 0) ev(0, 'kick', { vel: 0.7 });
+    }
     if (drop || (verse && zone >= 1)) st.back[1].forEach(x => ev(x, st.back[0], { vel: drop ? 0.9 : 0.6 }));
     if (drop && zone >= 2 && st.ghost) st.ghost[1].forEach(x => { if (!(st.ghost[0] === 'kick' && breath(x))) ev(x, st.ghost[0], { vel: 0.45 }); });
-    if (build) {
-      // Snare roll: eighths, then sixteenths that grow; the last beat is silent, so the drop has room to land
-      const from = left === 0 ? 0 : left === 1 ? 0 : 16;
-      for (let x = from; x < (left === 0 ? 12 : 16); x += left === 0 ? 1 : 2) {
-        ev(x, 'snare', { vel: 0.35 + 0.5 * ((sec.bars - 1 - left) * 16 + x) / (sec.bars * 16) });
-      }
-    }
-    if ((intro || verse || drop) && zone >= 1) {
+    // (the beat before a build's drop is silent in every way a build is played, so the drop has room to land)
+    const introHats = intro && (style === 'beat' || style === 'hats' || style === 'stabs' || (style === 'bass' && inSec >= 1) || (half && (style === 'pad' || style === 'claps')) || (last && style === 'arp'));
+    if ((introHats || verse || drop) && zone >= 1) {
       // (no step sounds two hats: the open ones and the soft ones give way to the closed ones' places)
       const open = drop && zone >= 2 ? (st.open || (zone >= 3 ? st.hat : [])) : [];
       st.hat.forEach(x => { if (!open.includes(x)) ev(x, 'hat', { vel: 0.7 }); });
       open.forEach(x => ev(x, 'ohat', { vel: 0.7 }));
-      if (drop && zone >= 2) st.fine.forEach(x => { if (!st.hat.includes(x) && !open.includes(x)) ev(x, 'hat', { vel: 0.4 }); });
+      if ((drop && zone >= 2) || (intro && style === 'hats')) st.fine.forEach(x => { if (!st.hat.includes(x) && !open.includes(x)) ev(x, 'hat', { vel: 0.4 }); });
       if (drop && zone >= 3) FOUR.forEach(x => { if (!st.hat.includes(x) && !open.includes(x) && !st.fine.includes(x)) ev(x, 'hat', { vel: 0.35 }); });
     }
     if (st.perc && ((drop && zone >= 1) || (verse && zone >= 2))) {
@@ -427,21 +493,31 @@
 
     // Bass: a COLD floor still has one (duller, see `vel`), so a player who misses often still hears a song
     const bv = (zone === 0 ? 0.55 : 1) * ((st.mix && st.mix.bass) || 1);
-    if (drop) {
-      st.bass.forEach(([x, up, len]) => ev(x, 'bass', { midi: ch.root + up, len: len / 4, vel: bv * (x % 4 === 0 ? 1 : 0.85) }));
-    } else if (verse) {
-      [0, 8].forEach(x => ev(x, 'bass', { midi: ch.root, len: 1.75, vel: bv * 0.9 }));
-    } else if (brk) {
-      ev(0, 'bass', { midi: ch.root, len: 3.5, vel: bv * 0.6 });
-    } else if (intro && left === 0) {
-      [8, 12].forEach(x => ev(x, 'bass', { midi: ch.root, len: 0.75, vel: bv * 0.8 }));
+    const line = (notes, vel) => notes.forEach(([x, up, len]) => ev(x, 'bass', { midi: ch.root + up, len: len / 4, vel: bv * vel * (x % 4 === 0 ? 1 : 0.85) }));
+    if (drop) line(st.bass, 1);
+    // (a verse plays the groove's own bass line thinned to every other note, so a verse has its groove's step and
+    // not the one "one and three" every verse had)
+    else if (verse) line(st.vbass || st.bass.filter((_, k) => k % 2 === 0), 0.9);
+    else if (brk) {
+      if (style === 'pulse') [0, 10].forEach(x => ev(x, 'bass', { midi: ch.root, len: 0.5, vel: bv * 0.6 }));
+      else ev(0, 'bass', { midi: ch.root, len: 3.5, vel: bv * (style === 'arp' ? 0.45 : 0.6) });
+    } else if (build && style === 'hat') {
+      // (the build without a kick keeps a floor under its hats: the root in eighths, growing; silent in the last beat)
+      (left === 0 ? upTo12(2) : E8).forEach((x, k, a) => ev(x, 'bass', { midi: ch.root, len: 0.4, vel: bv * (0.4 + 0.4 * ((sec.bars - 1 - left) + k / a.length) / sec.bars) }));
+    } else if (intro) {
+      if (style === 'bass') line(st.bass, 0.75);
+      else if (style === 'arp' && half) ev(0, 'bass', { midi: ch.root, len: 3.5, vel: bv * 0.6 });
+      else if (style === 'beat' && last) [8, 12].forEach(x => ev(x, 'bass', { midi: ch.root, len: 0.75, vel: bv * 0.8 }));
     }
 
     // Chords
     const ci = song.chordIndex(bar);
-    if (drop && zone >= 2) st.stab.forEach(x => { if (!breath(x)) ev(x, 'stab', { midi: ch.tones[0], chord: ci, len: st.stabLen, vel: x === 0 ? 1 : 0.8 }); });
-    if ((verse && zone >= 2) || brk || build) ev(0, 'pad', { midi: ch.tones[0], chord: ci, len: build && left === 0 ? 3 : 4, vel: build ? 0.5 + 0.4 * (inSec / sec.bars) : 0.7 });
-    if (drop && zone >= 3) (st.arp || E8).forEach((x, k) => { if (!breath(x)) ev(x, 'arp', { midi: ch.tones[[0, 2, 1, 3][k % 4]] + 12, len: 0.25, vel: 0.5 }); });
+    const arps = vel => (st.arp || E8).forEach((x, k) => { if (!breath(x)) ev(x, 'arp', { midi: ch.tones[[0, 2, 1, 3][k % 4]] + 12, len: 0.25, vel }); });
+    if ((drop && zone >= 2) || (intro && style === 'stabs') || (brk && style === 'stab')) st.stab.forEach(x => { if (!breath(x)) ev(x, 'stab', { midi: ch.tones[0], chord: ci, len: st.stabLen, vel: (x === 0 ? 1 : 0.8) * (drop ? 1 : 0.6) }); });
+    if ((verse && zone >= 2) || (brk && style !== 'stab') || build) ev(0, 'pad', { midi: ch.tones[0], chord: ci, len: build && left === 0 ? 3 : 4, vel: build ? 0.5 + 0.4 * (inSec / sec.bars) : 0.7 });
+    if (intro && style === 'pad') ev(0, 'pad', { midi: ch.tones[0], chord: ci, len: 4, vel: 0.6 + 0.2 * (inSec / sec.bars) });
+    if (drop && zone >= 3) arps(0.5);
+    else if ((intro && (style === 'arp' || (style === 'pad' && half))) || (brk && style === 'arp')) arps(brk ? 0.55 : 0.42);
 
     // Rises and falls
     if (build && left === 1) ev(0, 'riser', { len: 7, vel: 0.8 });
@@ -482,6 +558,15 @@
     const loops = [LOOPS[la].map(n => chordOf(key, mode, n, G.sev)), LOOPS[lb].map(n => chordOf(key, mode, n, G.sev))];
     const chords = loops[0].concat(loops[1]);
 
+    // How each section is played (backing, below): the intro, every BUILD and every BREAK take a way of their own,
+    // by the stage's place in its pack, and the builds and breaks of one track differ from each other
+    const nth = {};
+    form.forEach(sec => {
+      const list = STYLES[sec.kind];
+      if (!list) return;
+      const k = nth[sec.kind] = (nth[sec.kind] || 0) + 1;
+      sec.style = list[(styleTurn(sec.kind, trackId, list.length)[turn % list.length] + k - 1) % list.length];
+    });
     // The END bar belongs to the last section (a track that is all intro has no other)
     form[form.length - 1].bars += 1;
 
@@ -559,5 +644,5 @@
 
   // The groove of a stage of a pack, as build() draws it (the lobby names it before any song is built)
   const grooveOf = (trackId, stage) => { const o = grooveOrder(String(trackId || '')); return o[Math.max(0, (Math.floor(stage) || 1) - 1) % o.length]; };
-  ARC.song = { V, CLUB_BPM, SLOTS, RHYTHMS, FORMS, GROOVES, GROOVE_NAMES, MODES, build, plain, formOf, gatesOf, layout, endBeatOf, mixWords, grooveOrder, grooveOf, formOrder };
+  ARC.song = { V, CLUB_BPM, SLOTS, RHYTHMS, FORMS, STYLES, GROOVES, GROOVE_NAMES, MODES, build, plain, formOf, gatesOf, layout, endBeatOf, mixWords, grooveOrder, grooveOf, formOrder };
 })();
