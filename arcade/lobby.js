@@ -35,12 +35,13 @@
   const toMidnight = () => { const d = new Date(), m = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1); return m - d; };
   const stagesOf = (c, t) => (c && t && P.playable(t) && P.stages(c, t)) || [];
   // The pack's tempo: its stored slot read as a club tempo (ARC.song); one tempo for all four difficulties
-  const bpmOf = t => { const m = ARC.song && ARC.song.CLUB_BPM; return (m && m[t.bpm]) || 120; };
+  // (n: the stage; none, or a pack that is not played in stages: the first stage's)
+  const bpmOf = (t, n) => { try { return ARC.song.bpmOf(t.bpm, t.id, Math.max(0, (Math.floor(n) || 1) - 1)) || 120; } catch (e) { return 120; } };
   // How long a stage plays: from the first downbeat to the end of the END bar, at the pack's tempo
   function lengthOf(t, words, diff, stage) {
     try {
       const end = ARC.song.endBeatOf({ trackId: t.id, stage: t.kind === 'mine' ? 1 : stage, words, diff, phrased: P.handKind(t.kind) });
-      return Number.isFinite(end) ? (end + 4) * 60 / bpmOf(t) : 0;
+      return Number.isFinite(end) ? (end + 4) * 60 / bpmOf(t, t.kind === 'mine' ? 1 : stage) : 0;
     } catch (e) { return 0; }
   }
   // A grade comes out of storage, and a restored backup or a damaged record can put anything there: only a rank
@@ -403,7 +404,7 @@
     }).join('')}</div>`;
   }
   const packBtn = (c, t) => `<button type="button" class="lb-pack" id="lb-pack" aria-haspopup="dialog" aria-label="${esc(`${P.trackName(c, t)} · ${T.lbChoosePack}`)}"><span>${esc(P.trackName(c, t))}</span>${ICON.down}</button>`;
-  const bpmHtml = t => `<span class="lb-bpm"><b class="num">${bpmOf(t)}</b>BPM</span>`;
+  const bpmHtml = (t, n) => `<span class="lb-bpm"><b class="num">${bpmOf(t, n)}</b>BPM</span>`;
   // (each stage of a pack is its own track: its groove is named beside its length)
   const grooveName = (t, n) => { try { const G = ARC.song; return (G && G.GROOVE_NAMES[G.grooveOf(t.id, n)]) || ''; } catch (e) { return ''; } };
   const goHtml = on => `<div class="lb-go" data-part="go"><button type="button" class="btn btn-primary btn-big" id="lb-play"${on ? '' : ' disabled'}>${ICON.play}${esc(T.lbPlay)}</button><button type="button" class="btn lb-mix" id="lb-mix"${on ? '' : ' disabled'}>${esc(T.lbMix)}</button></div>`;
@@ -446,7 +447,7 @@
     const learnRow = words && part ? `<a class="lb-learn" data-part="learn" id="lb-learn" href="${esc(P.studyHref(t, part, back))}" data-back="${esc(back)}"><span class="lb-ln" aria-hidden="true">${words}</span><span>${esc(wl(words))}</span><span class="lb-arrow" aria-hidden="true">→</span></a>`
       : known ? (!plus && fromStudy === back ? `<p class="lb-learned" data-part="learn">${esc(T.lbLearned)}</p>` : '')
       : P.learnCount(t) > 0 ? '<div class="lb-learn" data-part="learn" aria-hidden="true"></div>' : '';
-    return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}${bpmHtml(t)}</div>
+    return `<div class="lb-dk-top" data-part="top">${packBtn(c, t)}${bpmHtml(t, n)}</div>
       <div class="lb-cue" data-part="cue">
         <span class="lb-no num" aria-hidden="true">${two(n)}</span>
         <h2 class="lb-title" id="lb-title">${nm.bare ? '' : `<span class="sr">${esc(T.lbStage(n))}: </span>`}<span${langAttr(nm.lang)}>${esc(nm.text)}</span></h2>
@@ -462,7 +463,7 @@
     if (!cur.c || !cur.t) { box.innerHTML = ''; box.removeAttribute('aria-labelledby'); return; }
     box.setAttribute('aria-labelledby', 'lb-title');
     // The logo's glow swells with the cued pack's tempo (a slow swell, never a flash)
-    $('lobby').style.setProperty('--beat', `${(60 / bpmOf(cur.t)).toFixed(3)}s`);
+    $('lobby').style.setProperty('--beat', `${(60 / bpmOf(cur.t, cur.n)).toFixed(3)}s`);
     box.dataset.kind = !P.playable(cur.t) ? 'soon' : cur.t.kind === 'mine' ? 'mine' : 'stage';
     keepFocus(box, () => patch(box, deckHtml()));
   }
