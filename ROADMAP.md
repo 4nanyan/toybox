@@ -104,7 +104,33 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses, steps and part sizes live in `shared/toybox.js`; part names in `shared/part-names.js` and the goals' can lines in `shared/part-goals.js` (generated; only the level pages load them); the web fonts in `shared/fonts/` with `shared/fonts.css` (see Fonts) |
 | `arcade/` | Arcade | A club rhythm game for every live track: each stage a composed track, each word a gate that lands on the beat; four difficulties, the 1-minute mix, tonight's set; level |
 
-## Interface upgrade (started 2026-11-25, UTC): one design system, the "Slate" look
+## Interface upgrade (started 2026-11-25, UTC): one design system, now the "Editorial" look
+
+**Editorial (live 2026-11-27).** Owner: the interface could look more premium, curated and expert. Two directions
+were laid over the real pages (Today, the FR paper's page, an FR question; light and dark; German at 320 px) as
+mock-ups beside the Slate pages: A "Editorial" (paper ground, serif headlines) and B "Precision" (white page, one sans
+family, ruled strips). The owner chose A, and asked that the content show where it comes from and how it was checked.
+- *Tokens* (shared/ui.css): a warm paper ground (#f6f3ed; dark #13120f), ink #1b1917, hairlines, corners 6/4/4/3,
+  shadows reduced to a hairline ring; course colours muted toward the ink (about half the colour; all still 4.5:1 or
+  more: contrast.js, 102 pairs); `--solid` and `--on-solid` for the ink button; `--ff-display`; `--label-size` and
+  `--label-track` for labels in spaced capitals. The browser bar and the app manifest take the new ground.
+- *The serif*: Newsreader (SIL OFL 1.1), latin subset, upright 400-600 (39 KB) and italic 400 (25 KB), built by
+  shared/tools/build_fonts.py like the other fonts and listed in LICENSE. Headlines in Chinese, Japanese and Korean
+  use the device's own serif (a serif for those scripts is several megabytes).
+- *Pages*: figures in ruled strips with serif numbers (Today, a paper's page, the mock); the continue card, the next
+  part and the question under a heavy rule; lists without boxes; course, level, part, lesson and Me titles in the
+  serif; the case and the question of an ACCA item in the serif; ink buttons everywhere outside the arcade.
+- *Sources*: a paper's page names the syllabus period and what the app asks (for FR: 1,449 questions, 34 multi-task
+  and 14 written-answer questions, each solved blind and fact-checked); the counts are `meta.counts` in each
+  outcomes.js, written by `node acca/tools/counts.js` and compared by check_paper.js, so the page still needs nothing
+  but outcomes.js. Each practice question says it is original and checked; a language level page sets its word-list
+  note as the same line ("Sources").
+- Tested: contrast.js, theme.js (browser bar colours), ui.js (684 page loads: every kind of page, six languages, four
+  widths, both themes: nothing off the side, no errors), ACCA smoke (BT, FR), deck (FR, 94 lessons), run (BT),
+  mock (FR), ovf (FR at 320 x 568), check_paper and test_score, the fonts' build check. Not tested: a real phone, and
+  how the devices' own serifs look in Chinese, Japanese and Korean headlines (they differ by device).
+
+**Slate (2026-11-25), as it was first built:**
 
 The pages so far were a prototype (owner, 2026-11-25). The whole interface but the arcade is being rebuilt as one
 design system, ACCA first in care, then the browsing pages. The owner chose the direction from two mock-ups of three

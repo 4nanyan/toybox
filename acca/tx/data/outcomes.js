@@ -21,6 +21,8 @@ window.ACCA_TX = {
     name: 'Taxation (UK)',
     // the exam window the content aims at (Finance Act 2025, tax year 2025/26)
     syllabus: '2026-06/2027-06',
+    // what the app asks of this paper, shown on its page (written by acca/tools/counts.js)
+    counts: { questions: 1572, mtq: 43, cr: 17 },
     verified: true,
     // the parts that have a content file (acca/tx/data/<part>.js); the pages load exactly these
     content: ['a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'e4', 'e5', 'e6', 'f1', 'f2', 'f3'],

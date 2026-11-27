@@ -15,6 +15,8 @@ window.ACCA_FR = {
     name: 'Financial Reporting',
     // the exam window the content aims at
     syllabus: '2026-09/2027-06',
+    // what the app asks of this paper, shown on its page (written by acca/tools/counts.js)
+    counts: { questions: 1449, mtq: 34, cr: 14 },
     verified: true,
     // the parts that have a content file (acca/fr/data/<part>.js); the pages load exactly these
     content: ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'b7', 'b8', 'b9', 'b10', 'b11', 'b12', 'c1', 'c2', 'c3', 'c4', 'd1', 'd2'],

@@ -339,6 +339,7 @@
           ${c.need ? dotsHtml(c.run, c.need) : c.of ? `<span class="aq-of">${c.n} / ${c.of}</span>` : ''}</div>
         ${c.pre ? '<p class="aq-pre">Have a go before the lesson. A try first helps the lesson stay, right or wrong, and it does not count.</p>' : ''}
         ${E.stemHtml(q)}
+        ${c.pre ? '' : `<p class="aq-prov">An original question on syllabus area ${esc(ref)}, solved blind and fact-checked.</p>`}
         <p class="aq-task">${esc(E.task(q))}${q.type === 'mr' ? ` <span class="aq-count" id="aq-count">0 of ${q.answer.length} chosen</span>` : ''}</p>
         <div id="ans"></div>
       </div>

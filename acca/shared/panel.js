@@ -50,7 +50,19 @@
     warm();
   }
 
-  const head = s => `<header class="ap-head" lang="en"><p class="ap-kicker">${LEVEL} · ${esc(s.P.meta.paper)}</p><h1>${esc(s.P.meta.name)}</h1></header>`;
+  const head = s => `<header class="ap-head" lang="en"><p class="ap-kicker">${LEVEL} · ${esc(s.P.meta.paper)}</p><h1>${esc(s.P.meta.name)}</h1></header>${prov(s.P.meta)}`;
+  // Where the content comes from and how it was checked (owner, 2026-11-27: let the page show its curation). The
+  // numbers are meta.counts (acca/tools/counts.js), so the line needs nothing but outcomes.js
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const monthOf = ym => { const m = /^(\d{4})-(\d{2})$/.exec(ym || ''); return m ? `${MONTHS[Number(m[2]) - 1]} ${m[1]}` : ''; };
+  function prov(meta) {
+    const c = meta.counts, span = String(meta.syllabus || '').split('/').map(monthOf).filter(Boolean);
+    if (!c || !c.questions) return '';
+    const n = x => x.toLocaleString('en');
+    const kinds = [`${n(c.questions)} questions`].concat(c.mtq ? [`${n(c.mtq)} multi-task questions`] : [], c.cr ? [`${n(c.cr)} written-answer questions`] : []);
+    const list = kinds.length > 1 ? `${kinds.slice(0, -1).join(', ')} and ${kinds[kinds.length - 1]}` : kinds[0];
+    return `<p class="ap-prov" lang="en"><b>Sources</b><span>Written for this app from ACCA’s ${esc(meta.paper)} syllabus${span.length === 2 ? `, ${span[0]} – ${span[1]}` : ''}. ${list}, each solved blind and fact-checked before use.</span></p>`;
+  }
 
   // Three figures: outcomes learnt, days to the exam (a tap opens the exam date), the last mock (a tap opens the mock)
   function stats(s) {

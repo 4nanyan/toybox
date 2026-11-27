@@ -99,7 +99,7 @@
     de.style.visibility = 'hidden';
     const s = document.createElement('script');
     s.id = 'hant-js';
-    s.src = '../shared/hant.js?v=2026-11-21.1';
+    s.src = '../shared/hant.js?v=2026-11-27.1';
     s.onload = s.onerror = show;
     setTimeout(show, 4000);
     document.head.appendChild(s);

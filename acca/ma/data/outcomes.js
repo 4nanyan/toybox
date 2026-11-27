@@ -13,6 +13,8 @@ window.ACCA_MA = {
     name: 'Management Accounting',
     // the exam window the content aims at
     syllabus: '2026-09/2027-08',
+    // what the app asks of this paper, shown on its page (written by acca/tools/counts.js)
+    counts: { questions: 1932, mtq: 35, cr: 0 },
     verified: true,
     // the parts that have a content file (acca/ma/data/<part>.js); the pages load exactly these
     content: ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'c1a', 'c1b', 'c1c', 'c2', 'c3', 'c4', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'f4'],

@@ -139,8 +139,13 @@ This repository is public. Never put personal or sensitive information in it:
 - Tab bar (shared/app.js, app.css): only on browsing pages (Today, Learn, Me, Review overview, course and level pages, arcade lobby); practice, lessons, the level test and arcade rounds stay full screen. A new study app calls `ToyboxApp.opened` on open and `ToyboxApp.answered` per answered card (daily goal, Continue). Today, Learn, Review and Me switch in place at once on a tab tap: no slide and no finger swipe (shared/toybox.js, shared/app.js); a new tab page must be drawable by toybox.js or opt out with `data-inplace="off"`.
 - Feel: learning pages are clean, calm and still addictive (every action has weight and a satisfying finish);
   the arcade is dopamine and addictive. Keep the two moods apart.
-- One look for every page but the arcade (owner, 2026-11-25: "Slate", chosen from two mock-ups): a cool neutral
-  ground, white surfaces with a hairline edge, navy ink, small corners. Colours, corners, shadows and fonts are named
+- One look for every page but the arcade (owner, 2026-11-27: "Editorial", chosen from two mock-ups laid over the real
+  pages; it follows "Slate" of 2026-11-25): a warm paper ground, ink, headlines and big figures in the serif
+  (`--ff-display`, Newsreader, self-hosted for Latin; Chinese, Japanese and Korean headlines take the device's serif),
+  labels in small spaced capitals (`--label-size`, `--label-track`), hairline rules rather than cards, muted course
+  colours, ink buttons (`--solid`, `--on-solid`). Every subject shows where its content comes from and how it was
+  checked: a line of sources under its name (an exam paper: `meta.counts`, written by `node acca/tools/counts.js`,
+  which check_paper.js compares; a word list: `basisNote`). Colours, corners, shadows and fonts are named
   once in shared/ui.css and nowhere else; a stylesheet or a script uses the names (`var(--surface)`, `var(--r-card)`),
   never a literal colour. A course's colour is used by role (`--c-fill` behind white text, `--c-bar` for shapes,
   `--c-ink` as text, `--c-soft` as a tint), never as plain `var(--c)`; green and red likewise (`--good`/`--bad` as

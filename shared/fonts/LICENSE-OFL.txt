@@ -1,6 +1,6 @@
-The font files in this folder are subsets (modified versions) of three open-source fonts, made by
+The font files in this folder are subsets (modified versions) of four open-source fonts, made by
 shared/tools/build_fonts.py from the builds Google Fonts serves, as packaged by Fontsource. Each keeps its
-copyright and licence in its name table. All three are under the SIL Open Font License, Version 1.1.
+copyright and licence in its name table. All four are under the SIL Open Font License, Version 1.1.
 
 inter-*.woff2: Inter, Version 4.001 (@fontsource-variable/inter 5.3.0)
 Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
@@ -10,6 +10,9 @@ Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee
 
 gowun-dodum-*.woff2: Gowun Dodum, Version 2.000 (@fontsource/gowun-dodum 5.3.0)
 Copyright 2021 The Gowun Dodum Project Authors (https://github.com/yangheeryu/Gowun-Dodum)
+
+newsreader-*.woff2: Newsreader, Version 1.003 (@fontsource-variable/newsreader 5.3.0)
+Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

@@ -22,6 +22,7 @@ for (const [name, t] of [['light', light], ['dark', dark]]) {
   for (const [f, b] of TEXT) check(`${name} ${f} on ${b}`, rgb(t[f]), rgb(t[b]), 4.5);
   check(`${name} white on --good-fill`, [255, 255, 255], rgb(t['--good-fill']), 4.5);
   check(`${name} white on --bad-fill`, [255, 255, 255], rgb(t['--bad-fill']), 4.5);
+  check(`${name} --on-solid on --solid`, rgb(t['--on-solid']), rgb(t['--solid']), 4.5);
 }
 const courses = [...fs.readFileSync(path.join(ROOT, 'shared', 'toybox.js'), 'utf8').matchAll(/^\s{6}color: '(#[0-9a-f]{6})',/gm)].map(m => m[1]).concat(light['--accent']);
 const fill = mixOf('--c-fill'), inkL = mixOf('--c-ink'), inkD = mixOf('--c-ink', 'dark');

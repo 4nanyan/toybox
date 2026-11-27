@@ -12,7 +12,7 @@ const ROOT = path.join(__dirname, '..', '..'), CHECK = process.argv.includes('--
 // device. Dark needs color-mix (the course colours' dark roles in shared/ui.css): a browser without it stays light.
 // The script also keeps the browser bar's colour (theme-color) with the theme, follows the device when its setting
 // changes, and leaves window.toyboxTheme for Me to apply a new choice at once.
-const THEME_COLOR = '#f3f5f8', THEME_COLOR_DARK = '#0b111d';   // --bg in shared/ui.css, light and dark
+const THEME_COLOR = '#f6f3ed', THEME_COLOR_DARK = '#13120f';   // --bg in shared/ui.css, light and dark
 const THEME_SCRIPT = "(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));"
   + "function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');"
   + `var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'${THEME_COLOR_DARK}':'${THEME_COLOR}')}`

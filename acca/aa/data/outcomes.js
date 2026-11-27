@@ -19,6 +19,8 @@ window.ACCA_AA = {
     // the variant taught: International (INT), the only one ACCA sets for AA
     // the exam window the content aims at
     syllabus: '2026-09/2027-06',
+    // what the app asks of this paper, shown on its page (written by acca/tools/counts.js)
+    counts: { questions: 1817, mtq: 47, cr: 21 },
     verified: true,
     // the parts that have a content file (acca/aa/data/<part>.js); the pages load exactly these
     content: ['a1', 'a2', 'a3', 'a4', 'b1', 'b2', 'b3', 'b4', 'b5', 'b6', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'd1', 'd2', 'd3', 'd4', 'd5', 'd6', 'd7', 'e1', 'e2', 'e3', 'e4', 'e5'],

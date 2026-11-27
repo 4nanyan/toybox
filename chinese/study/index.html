@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Chinese · Toybox</title>
   <meta name="description" content="Learn Chinese words, characters and grammar in small parts, following the HSK levels.">
-  <meta name="theme-color" content="#f3f5f8">
+  <meta name="theme-color" content="#f6f3ed">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Chinese · Toybox">
@@ -18,12 +18,12 @@
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="preload" href="../../shared/fonts/inter-latin.woff2?v=33fdd141" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-24.13">
+  <link rel="stylesheet" href="../../shared/fonts.css?v=2026-11-27.1">
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
-  <script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'#0b111d':'#f3f5f8')}a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();</script>
-  <link rel="stylesheet" href="../../shared/ui.css?v=2026-11-25.3">
+  <script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'#13120f':'#f6f3ed')}a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();</script>
+  <link rel="stylesheet" href="../../shared/ui.css?v=2026-11-27.1">
   <!-- /head:shared -->
-  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-25.4">
+  <link rel="stylesheet" href="../../shared/toybox.css?v=2026-11-27.1">
   <style>
     :root {
       --c: #0f8b6c;
@@ -257,7 +257,7 @@
     .feedback.bad { color: var(--bad); }
     .after { padding: 14px; border-radius: var(--r-ctl); background: var(--surface-2); font-size: 14px; display: grid; gap: 4px; }
     .after .zh { font-size: 18px; }
-    .next-btn { justify-self: center; padding: 12px 28px; border-radius: var(--r-ctl); background: var(--c-fill); color: #fff; font-weight: 700; }
+    .next-btn { justify-self: center; padding: 12px 28px; border-radius: var(--r-ctl); background: var(--solid); color: var(--on-solid); font-weight: 600; letter-spacing: 0.02em; }
     .hint { text-align: center; font-size: 12px; color: var(--text-3); }
     .hint kbd { font-family: inherit; padding: 1px 5px; border-radius: 5px; background: var(--surface-2); }
     @media (hover: none) { .hint { display: none; } }
@@ -278,7 +278,7 @@
     .icon-btn { width: 44px; height: 44px; }
     .tabs button { min-height: 44px; font-size: 15px; }
     .card .py, .q-py, .after-py, .speak, .sit-head, .how summary { color: var(--c-ink); }
-    .btn-solid, .next-btn { background: var(--c-fill); }
+    .btn-solid, .next-btn { background: var(--solid); color: var(--on-solid); }
     .how summary { min-height: 44px; display: flex; align-items: center; }
     .how-btn { font-weight: 600; font-size: 14px; color: var(--text); text-decoration: underline; text-underline-offset: 3px; min-height: 44px; }
   
@@ -343,7 +343,7 @@
   <script src="i18n.js?v=2026-11-24.15"></script>
   <script src="../data/word-notes.js?v=2026-11-12.50"></script>
   <script src="../../shared/review.js?v=2026-11-25.1"></script>
-  <script src="../../shared/app.js?v=2026-11-25.13"></script>
+  <script src="../../shared/app.js?v=2026-11-27.1"></script>
   <script>
   (() => {
     'use strict';

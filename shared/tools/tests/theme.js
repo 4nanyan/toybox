@@ -7,7 +7,7 @@ const path = require('path');
 const { open, ORIGIN } = require(path.join(__dirname, '..', '..', '..', 'acca', 'tools', 'tests', 'site.js'));
 let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) fails++; };
 (async () => {
-  const U = ORIGIN + '/toybox/', LIGHT = '#f3f5f8', DARK = '#0b111d';
+  const U = ORIGIN + '/toybox/', LIGHT = '#f6f3ed', DARK = '#13120f';
   const state = page => page.evaluate(() => ({ theme: document.documentElement.getAttribute('data-theme'), bar: document.querySelector('meta[name="theme-color"]').content, stored: localStorage.getItem('toybox-theme') }));
   for (const scheme of ['light', 'dark']) {
     const { browser, page, errors } = await open({ context: { viewport: { width: 390, height: 844 }, colorScheme: scheme }, storage: { 'toybox-lang': 'en' } });
@@ -20,7 +20,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
     ok(is(s, other) && s.stored === other && s.bar === (other === 'dark' ? DARK : LIGHT), `${other} chosen on a ${scheme} device: applied at once`);
     await page.waitForTimeout(300);
     const bg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
-    ok(bg === (other === 'dark' ? 'rgb(11, 17, 29)' : 'rgb(243, 245, 248)'), `the page's ground is the ${other} one (${bg})`);
+    ok(bg === (other === 'dark' ? 'rgb(19, 18, 15)' : 'rgb(246, 243, 237)'), `the page's ground is the ${other} one (${bg})`);
     for (const u of ['', 'learn/', 'acca/fr/', 'acca/fr/study/?set=a1', 'acca/fr/mock/', 'chinese/study/?set=zh-hsk1-words-1', 'sentences/?set=ja-n5-words-1', 'hangul/', 'placement/?c=chinese', 'privacy/', 'credits/']) {
       await page.goto(U + u); await page.waitForTimeout(200); s = await state(page); ok(is(s, other), `${u || 'home'} is ${other}`);
     }
