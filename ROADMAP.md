@@ -30,12 +30,13 @@ Where the platform stands against this aim (2026-11-25):
   rests on an official list (HSK); the other five are selections and say so on their pages.
 - The words-first and arcade rules below are the rules of the language courses; they are unchanged.
 
-**Next session, first (2026-11-25, UTC).** The entry below was committed to the working branch only, not to main:
-the owner then decided (1) the switched-off parts are to be deleted, not hidden, and (2) the Chinese course is to
-follow the HSK exam's own format (HSK 3 to 6 have a writing section; speaking is the separate HSKK). Decide whether
-to redo the trim as deletion before anything goes to main; check the HSK format against the official syllabus.
+**Still to do on the language courses (2026-11-27, UTC).** The entry below went live on 2026-11-27 as it is (the
+parts hidden), at the owner's word, together with the Editorial look. Two decisions of the owner are not done yet:
+(1) the switched-off parts are to be deleted, not hidden; (2) the Chinese course is to follow the HSK exam's own format
+(HSK 3 to 6 have a writing section; speaking is the separate HSKK). Check the HSK format against the official
+syllabus first.
 
-**The language courses trimmed to their exam (2026-11-25, UTC; on the working branch, not on main).** Owner: the exam papers are efficient because
+**The language courses trimmed to their exam (2026-11-25, UTC; live 2026-11-27).** Owner: the exam papers are efficient because
 they serve the exam and nothing else, while the language side had been built to be complete; trim it to exam
 preparation (tones need not be dug that deep, business and the like are not needed, a tutor is there for the rest).
 - Switched off, the way grammar and the others were on 2026-11-14 (`OFF_KINDS` in shared/app.js: hidden, nothing
