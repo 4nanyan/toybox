@@ -25,6 +25,7 @@
       learn: 'Learn a language',
       ready: (r, t) => `${r} of ${t} steps ready`,
       overall: p => `${p}% overall`,
+      sources: 'Sources',
       listOfficial: 'Words from the official HSK list (2025 syllabus).',
       listSelected: n => `A selection of ${n} core words for this level, not an official word list.`,
       readyShort: (r, t) => `${r}/${t} steps`,
@@ -88,6 +89,7 @@
       learn: 'Apprendre une langue',
       ready: (r, t) => `${r} étape${r > 1 ? 's' : ''} sur ${t} disponible${r > 1 ? 's' : ''}`,
       overall: p => `${p} % au total`,
+      sources: 'Sources',
       listOfficial: 'Mots de la liste officielle du HSK (programme 2025).',
       listSelected: n => `Une sélection de ${n} mots essentiels pour ce niveau, pas une liste officielle.`,
       readyShort: (r, t) => `${r}/${t} étapes`,
@@ -151,6 +153,7 @@
       learn: '学语言',
       ready: (r, t) => `${t} 个阶段中已开放 ${r} 个`,
       overall: p => `总进度 ${p}%`,
+      sources: '来源',
       listOfficial: '词汇来自 HSK 官方词表（2025 年大纲）。',
       listSelected: n => `本级精选 ${n} 个核心词，并非官方词表。`,
       readyShort: (r, t) => `${r}/${t} 个阶段`,
@@ -214,6 +217,7 @@
       learn: '言語を学ぶ',
       ready: (r, t) => `${t}ステップ中 ${r}つ公開中`,
       overall: p => `全体 ${p}%`,
+      sources: '出典',
       listOfficial: 'HSK公式の語彙リスト（2025年版）の単語です。',
       listSelected: n => `このレベルの基本語を${n}語選んだものです。公式の語彙リストではありません。`,
       readyShort: (r, t) => `${r}/${t}ステップ`,
@@ -277,6 +281,7 @@
       learn: '언어 배우기',
       ready: (r, t) => `${t}단계 중 ${r}단계 공개`,
       overall: p => `전체 ${p}%`,
+      sources: '출처',
       listOfficial: 'HSK 공식 단어 목록(2025년 요강)의 단어예요.',
       listSelected: n => `이 레벨의 핵심 단어 ${n}개를 골라 담았어요. 공식 단어 목록은 아니에요.`,
       readyShort: (r, t) => `${r}/${t}단계`,
@@ -340,6 +345,7 @@
       learn: 'Eine Sprache lernen',
       ready: (r, t) => `${r} von ${t} Etappen verfügbar`,
       overall: p => `${p} % insgesamt`,
+      sources: 'Quellen',
       listOfficial: 'Wörter aus der offiziellen HSK-Liste (Lehrplan 2025).',
       listSelected: n => `Eine Auswahl von ${n} Kernwörtern für diese Stufe, keine offizielle Wortliste.`,
       readyShort: (r, t) => `${r}/${t} Etappen`,
@@ -1075,7 +1081,7 @@
     de.style.visibility = 'hidden';
     const s = document.createElement('script');
     s.id = 'hant-js';
-    s.src = `${document.body.dataset.root || ''}shared/hant.js?v=2026-11-21.1`;
+    s.src = `${document.body.dataset.root || ''}shared/hant.js?v=2026-11-27.1`;
     s.onload = s.onerror = show;
     setTimeout(show, 4000);
     document.head.appendChild(s);
@@ -1102,7 +1108,8 @@
     const words = (step.parts || []).filter(p => p.kind === 'words');
     if (!words.length) return '';
     const n = words.reduce((a, p) => a + p.total, 0), T = TEXT[lang];
-    return `<p class="banner-note">${course.id === 'chinese' && /^hsk\d/.test(step.id) ? T.listOfficial : T.listSelected(n)}</p>`;
+    // (set as the line of sources, the same as on an exam paper's page: what the words are and where they come from)
+    return `<p class="banner-note prov"><b>${T.sources}</b><span>${course.id === 'chinese' && /^hsk\d/.test(step.id) ? T.listOfficial : T.listSelected(n)}</span></p>`;
   }
   // What a step still plans to add: only kinds that are on
   COURSES.forEach(c => c.steps.forEach(st => { if (st.soon) st.soon = st.soon.filter(k => !OFF_KINDS.includes(k)); }));

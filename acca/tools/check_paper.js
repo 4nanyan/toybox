@@ -375,6 +375,11 @@ filled.forEach(({ o }) => {
 const keyShare = stats.mcCount ? stats.longestKey / stats.mcCount : 0;
 if (stats.mcCount >= 20 && keyShare > 0.4) warn('mc', `the key is the longest option in ${(100 * keyShare).toFixed(0)}% of questions`);
 
+// The numbers the paper's page shows (meta.counts, written by acca/tools/counts.js)
+{
+  const c = require('./counts.js').count(PAPER).n, saved = BT.meta.counts;
+  if (!saved || saved.questions !== c.questions || saved.mtq !== c.mtq || saved.cr !== c.cr) err('outcomes.js', `meta.counts is out of date: run node acca/tools/counts.js (now ${JSON.stringify(c)})`);
+}
 console.log(`outcomes ${outcomes.size}, with content ${filled.length}; parts with files: ${partFiles.join(' ') || 'none'}`);
 if (stats.lw1) warn('LW', `${stats.lw1} one-mark questions are True/False or TWO of 3: the specimen sets one answer of 3`);
 console.log(`questions ${stats.questions} (live ${stats.live}); mtq ${stats.mtq} (live ${stats.mtqLive}); types ${JSON.stringify(stats.byType)}`);

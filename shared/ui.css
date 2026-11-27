@@ -3,69 +3,79 @@
    a page's own stylesheet uses the names and never repeats the values. The dark theme is the same names under
    :root[data-theme="dark"], set before the first paint by the theme script.
 
-   The look ("Slate", owner's choice 2026-11-25): a cool neutral ground, white surfaces with a hairline edge, navy
-   ink, small corners, numbers in tabular figures. Contrast follows WCAG 2.2 AA (text 4.5:1, large text and
+   The look ("Editorial", owner's choice 2026-11-27, from two mock-ups laid over the real pages; it follows "Slate"
+   of 2026-11-25): a warm paper ground, ink, serif headlines and figures (--ff-display), letter-spaced small
+   capitals for labels, hairline rules rather than cards, muted course colours, ink buttons. Contrast follows WCAG 2.2 AA (text 4.5:1, large text and
    controls 3:1): shared/tools/tests/contrast.js checks every pair below in both themes. */
 :root {
   color-scheme: only light;
   /* Ground and surfaces */
-  --bg: #f3f5f8;
-  --bg-rgb: 243, 245, 248;
-  --surface: #ffffff;
-  --surface-rgb: 255, 255, 255;
-  --surface-2: #e9edf3;
-  --stone: #eef1f5;
+  --bg: #f6f3ed;
+  --bg-rgb: 246, 243, 237;
+  --surface: #fcfbf8;
+  --surface-rgb: 252, 251, 248;
+  --surface-2: #eeeae2;
+  --stone: #f0ece4;
   /* The empty part of a meter, a ring or a row of cells (a little stronger than --surface-2, so it shows on a surface) */
-  --track: #dbe1ea;
+  --track: #e2dcd1;
   /* Ink: body, secondary, faint (all at least 4.5:1 on --surface) */
-  --text: #0f1b2d;
-  --text-2: #536072;
-  --text-3: #677182;
+  --text: #1b1917;
+  --text-2: #5b554c;
+  --text-3: #6b645a;
   /* Hairlines */
-  --line: #e0e5ec;
-  --line-strong: #cbd3de;
+  --line: #e2ddd3;
+  --line-strong: #cbc3b5;
   /* Meaning */
-  --good: #17784e;
-  --good-rgb: 23, 120, 78;
-  --bad: #c2352b;
-  --bad-rgb: 194, 53, 43;
+  --good: #2f6b47;
+  --good-rgb: 47, 107, 71;
+  --bad: #a3392f;
+  --bad-rgb: 163, 57, 47;
   --warn: #94580b;
   --warn-rgb: 148, 88, 11;
   --good-soft: rgba(var(--good-rgb), 0.1);
   --bad-soft: rgba(var(--bad-rgb), 0.08);
   /* Behind white text or a white tick (the same in both themes: white stays readable on them) */
-  --good-fill: #17784e;
-  --bad-fill: #c2352b;
+  --good-fill: #2f6b47;
+  --bad-fill: #a3392f;
   /* The site's own accent, used where no course gives its colour (the tab bar, the daily goal, links) */
-  --accent: #2f5d9b;
-  --accent-rgb: 47, 93, 155;
-  --accent-ink: #2f5d9b;
+  --accent: #1e3554;
+  --accent-rgb: 30, 53, 84;
+  --accent-ink: #1e3554;
+  /* The solid button: ink, whatever the course (a course's colour marks its labels, meters and badges) */
+  --solid: #1b1917;
+  --on-solid: #f6f3ed;
   --c: var(--accent);
   --c-rgb: var(--accent-rgb);
   /* Corners: a card, a control (button, option, field), a small thing (tile, table, note), a chip, the top of a
      sheet, a pill */
-  --r-card: 14px;
-  --r-ctl: 10px;
-  --r-sm: 8px;
-  --r-chip: 6px;
-  --r-sheet: 16px;
+  --r-card: 6px;
+  --r-ctl: 4px;
+  --r-sm: 4px;
+  --r-chip: 3px;
+  --r-sheet: 12px;
   --r-pill: 999px;
   /* Edges and elevation: a card is a surface with a hairline ring; only what floats (sheets, menus) casts a shadow */
   /* --shade-rgb: the colour of shadows and scrims */
-  --shade-rgb: 15, 27, 45;
-  --edge: rgba(15, 27, 45, 0.1);
+  --shade-rgb: 27, 25, 23;
+  --edge: rgba(27, 25, 23, 0.1);
   --hi: rgba(255, 255, 255, 0);
-  --bevel: rgba(15, 27, 45, 0.06);
-  --shadow-1: 0 0 0 1px var(--line), 0 1px 2px rgba(15, 27, 45, 0.05);
-  --shadow-2: 0 0 0 1px var(--line), 0 12px 32px -12px rgba(15, 27, 45, 0.28);
+  --bevel: rgba(27, 25, 23, 0.06);
+  --shadow-1: 0 0 0 1px var(--line);
+  --shadow-2: 0 0 0 1px var(--line), 0 12px 32px -12px rgba(27, 25, 23, 0.28);
   --shadow-press: 0 0 0 1px var(--line-strong);
-  --shadow-up: 0 -10px 30px -16px rgba(15, 27, 45, 0.35);
-  --scrim: rgba(15, 27, 45, 0.45);
+  --shadow-up: 0 -10px 30px -16px rgba(27, 25, 23, 0.32);
+  --scrim: rgba(27, 25, 23, 0.45);
   /* A short message over the page (shared/review.js): the page's colours turned round */
-  --toast-bg: rgba(15, 27, 45, 0.94);
+  --toast-bg: rgba(27, 25, 23, 0.94);
   --toast-ink: #fff;
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'PingFang SC', 'PingFang TC', 'Microsoft YaHei', 'Microsoft JhengHei', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK SC', sans-serif;
+  /* Headlines and big figures: the serif (self-hosted, latin only: shared/fonts.css); Chinese, Japanese and Korean
+     headlines take the device's own serif */
+  --ff-display: 'Newsreader', 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'Yu Mincho', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif CJK SC', 'Noto Serif CJK JP', 'Noto Serif CJK KR', 'Source Han Serif', Georgia, serif;
+  /* A small label in spaced capitals (a kicker over a title, the name of a section) */
+  --label-size: 11px;
+  --label-track: 0.16em;
   --ff-serif: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'Yu Mincho', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif CJK SC', 'Noto Serif CJK JP', 'Noto Serif CJK KR', 'Source Han Serif', Georgia, 'Times New Roman', serif;
 }
 /* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
@@ -73,37 +83,39 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0b111d;
-  --bg-rgb: 11, 17, 29;
-  --surface: #131b2b;
-  --surface-rgb: 19, 27, 43;
-  --surface-2: #1c273b;
-  --stone: #172133;
-  --track: #2b3954;
-  --text: #e9eef6;
-  --text-2: #9ba8bb;
-  --text-3: #7f8ca6;
-  --line: #222f46;
-  --line-strong: #31425f;
-  --good: #58c592;
-  --good-rgb: 88, 197, 146;
-  --bad: #f2897f;
-  --bad-rgb: 242, 137, 127;
-  --accent-ink: #7291bb;
+  --bg: #13120f;
+  --bg-rgb: 19, 18, 15;
+  --surface: #1a1915;
+  --surface-rgb: 26, 25, 21;
+  --surface-2: #24221d;
+  --stone: #1f1d19;
+  --track: #36322b;
+  --text: #ede8df;
+  --text-2: #a59d90;
+  --text-3: #918a7d;
+  --line: #2a2823;
+  --line-strong: #3c3830;
+  --good: #7fbf95;
+  --good-rgb: 127, 191, 149;
+  --bad: #e49a8f;
+  --bad-rgb: 228, 154, 143;
+  --accent-ink: #a9bad3;
+  --solid: #ede8df;
+  --on-solid: #13120f;
   --warn: #e2ad59;
   --warn-rgb: 226, 173, 89;
   --good-soft: rgba(var(--good-rgb), 0.14);
   --bad-soft: rgba(var(--bad-rgb), 0.13);
   --shade-rgb: 0, 0, 0;
-  --edge: rgba(255, 255, 255, 0.1);
+  --edge: rgba(237, 232, 223, 0.1);
   --bevel: rgba(0, 0, 0, 0.3);
   --shadow-1: 0 0 0 1px var(--line);
   --shadow-2: 0 0 0 1px var(--line-strong), 0 16px 36px -12px rgba(0, 0, 0, 0.7);
   --shadow-press: 0 0 0 1px var(--line-strong);
   --shadow-up: 0 -10px 30px -12px rgba(0, 0, 0, 0.7);
   --scrim: rgba(0, 0, 0, 0.6);
-  --toast-bg: rgba(233, 238, 246, 0.96);
-  --toast-ink: #0b111d;
+  --toast-bg: rgba(237, 232, 223, 0.96);
+  --toast-ink: #13120f;
 }
 
 /* A course's colour, by what it is used for. Each course sets --c (hex) and --c-rgb (r, g, b) on an element; the
@@ -112,8 +124,8 @@
      --c-bar    a shape with no text on it: a meter, a ring, a dot, a cell
      --c-ink    the colour as text, an icon or an edge on a surface
      --c-soft   a tint behind text      --c-line   a tinted edge
-   The mixes are the weakest that keep every course's colour at 4.5:1 (measured over the seven colours: white on
-   the fill needs 96% colour, text on the light ground 90%, text on the dark surfaces 68%). In the dark theme the
+   The mixes are muted toward the page's warm ink (Editorial, 2026-11-27): about half the course's colour, so the
+   colours tell the courses apart without shouting; every one stays at 4.5:1 or more (contrast.js). In the dark theme the
    fill stays as it is (white still reads on it) and shapes take the lighter ink, to stand out from the dark ground.
    Browsers without color-mix take the plain colour and stay light. */
 :root, [style*="--c"] {
@@ -127,17 +139,17 @@
 }
 @supports (color: color-mix(in srgb, red 50%, blue)) {
   :root, [style*="--c"] {
-    --c-fill: color-mix(in srgb, var(--c) 96%, #000);
+    --c-fill: color-mix(in srgb, var(--c) 52%, #2a2622);
     --c-bar: var(--c-fill);
-    --c-ink: color-mix(in srgb, var(--c) 90%, #000);
-    --c-deep: color-mix(in srgb, var(--c) 78%, #000);
-    --c-soft: color-mix(in srgb, var(--c) 10%, transparent);
+    --c-ink: color-mix(in srgb, var(--c) 58%, #2a2622);
+    --c-deep: color-mix(in srgb, var(--c) 45%, #2a2622);
+    --c-soft: color-mix(in srgb, var(--c) 8%, transparent);
     --c-line: color-mix(in srgb, var(--c) 40%, transparent);
   }
   :root[data-theme="dark"], :root[data-theme="dark"] [style*="--c"] {
-    --c-ink: color-mix(in srgb, var(--c) 68%, #fff);
+    --c-ink: color-mix(in srgb, var(--c) 50%, #ede8df);
     --c-bar: var(--c-ink);
-    --c-soft: color-mix(in srgb, var(--c) 20%, transparent);
+    --c-soft: color-mix(in srgb, var(--c) 14%, transparent);
     --c-line: color-mix(in srgb, var(--c) 55%, transparent);
   }
 }

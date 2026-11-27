@@ -16,6 +16,8 @@ window.ACCA_LW = {
     // the variant taught: Global (LW-GLO)
     // the exam window the content aims at
     syllabus: '2026-09/2027-06',
+    // what the app asks of this paper, shown on its page (written by acca/tools/counts.js)
+    counts: { questions: 1705, mtq: 36, cr: 0 },
     verified: true,
     // the parts that have a content file (acca/lw/data/<part>.js); the pages load exactly these
     content: ['a1', 'a2', 'a3', 'b1', 'b2', 'c1', 'd1', 'd2', 'd3', 'd4', 'e1', 'e2', 'e3', 'f1', 'f2', 'f3', 'g1', 'h1'],

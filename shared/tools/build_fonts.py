@@ -8,6 +8,8 @@ Families (all SIL Open Font License 1.1, the builds Google Fonts serves, as pack
     Inter v20 (Version 4.001)        @fontsource-variable/inter 5.3.0   interface text
     Klee One v14 (Version 1.100)     @fontsource/klee-one 5.3.1         Japanese course glyph, Hiragana Studio
     Gowun Dodum v12 (Version 2.000)  @fontsource/gowun-dodum 5.3.0      Korean course glyph, Hangul Studio
+    Newsreader v26 (Version 1.003)   @fontsource-variable/newsreader 5.3.0  headlines and figures (the serif of the
+                                                                         "Editorial" look, owner's choice 2026-11-27)
 
 Usage (from the repo root; needs fonttools and brotli: pip install fonttools brotli):
     in a scratch folder outside the repo, one folder per package:
@@ -15,6 +17,7 @@ Usage (from the repo root; needs fonttools and brotli: pip install fonttools bro
         (cd inter && npm pack @fontsource-variable/inter@5.3.0 && tar xzf *.tgz)
         (cd klee-one && npm pack @fontsource/klee-one@5.3.1 && tar xzf *.tgz)
         (cd gowun-dodum && npm pack @fontsource/gowun-dodum@5.3.0 && tar xzf *.tgz)
+        (cd newsreader && npm pack @fontsource-variable/newsreader@5.3.0 && tar xzf *.tgz)
     python3 shared/tools/build_fonts.py <scratch>            writes the fonts and shared/fonts.css
     python3 shared/tools/build_fonts.py <scratch> --check    writes nothing; fails if a rebuild would change a file
 The source files are checked against the SHA-256 sums below, so a different package version is refused.
@@ -35,6 +38,9 @@ What is kept:
   The Hiragana and Hangul Studio use the same files as 'Inter Studio', weights 400-700: those two pages were made
   with four weights, so their 800 text shows as 700 (to give them 800 like the other pages, name 'Inter' in their
   --ff-ui and drop STUDIO_FAMILY here).
+- Newsreader: the latin subset only, kept whole, upright with its weight axis narrowed to 400-600 (the weights the
+  pages use) and italic at 400 alone. Headlines in Chinese, Japanese and Korean take the device's own serif (the
+  --ff-display list in shared/ui.css): a serif for those scripts is several megabytes.
 - Klee One SemiBold (600, the only weight the pages use) and Gowun Dodum Regular (400): a tiny file with the
   course glyph and the space (the space makes it the family's first available font, which sets the line metrics),
   and one with what the studio shows: the kana or hangul found in the studio's own two files, plus the whole
@@ -59,7 +65,12 @@ SOURCES = {
     'inter-vietnamese': ('inter/package/files/inter-vietnamese-wght-normal.woff2', '5c66f9e07e90c6d4ac4922cc68d60de26c17b1858e677fb5e603fce3952b3ff2'),
     'klee-one': ('klee-one/package/files/klee-one-japanese-600-normal.woff2', '1d3656c40e56de0bc6c5878bbafb50e9da3af4b3900f5a21dc52ce93b2b9b71d'),
     'gowun-dodum': ('gowun-dodum/package/files/gowun-dodum-korean-400-normal.woff2', '349c098a6181952dab564bf891b8efcacfbf855adc28d40b4aa2e5937c101c56'),
+    'newsreader': ('newsreader/package/files/newsreader-latin-wght-normal.woff2', '62981321d9a3cc7a61a73792729043703fd6112da86e8ec848bb57f088578757'),
+    'newsreader-italic': ('newsreader/package/files/newsreader-latin-wght-italic.woff2', '48bc8861b9b2ca9300747cad4fd6a3b4ac3028d364df00bd1b72097baa75e509'),
 }
+# Newsreader: the weights kept (upright: a range; italic: one weight) and the unicode-range of Google Fonts' latin subset
+NEWS_WEIGHTS, NEWS_ITALIC = (400, 600), 400
+NEWS_RANGE = 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD'
 
 # Inter: the unicode-range Google Fonts declares for each subset (css2, Inter v20), lowest priority first:
 # when two ranges share a character, the later @font-face rule wins, so the order is part of the look.
@@ -215,7 +226,7 @@ def build(scratch):
         notes.append(f'inter-{name}: {len(keep & rng)} characters in its range, {len(data)} bytes')
     # The two studios asked Google Fonts for Inter 400-700 only, so their heavier text (800 in CSS) has always shown
     # as 700. 'Inter Studio' keeps that: the same files under a second name whose weights stop at 700.
-    faces += [(STUDIO_FAMILY, f'{INTER_WEIGHTS[0]} {STUDIO_MAX_WEIGHT}', name, ranges) for _, _, name, ranges in list(faces)]
+    faces += [(STUDIO_FAMILY, f'{INTER_WEIGHTS[0]} {STUDIO_MAX_WEIGHT}', name, ranges) for _, _, name, ranges, *_ in list(faces)]
     stray = sorted(used & parse_ranges(INTER_UNUSED))
     if stray:
         notes.append('WARNING: text uses characters of an Inter subset that is not built (add it to INTER_SUBSETS and '
@@ -245,14 +256,22 @@ def build(scratch):
     studio('Gowun Dodum', 'gowun-dodum', 400, GLYPH_KO, 'hangul', [(0x1100, 0x11FF), (0x3130, 0x318F), (0xAC00, 0xD7AF)],
            set(range(0x3131, 0x3164)), ('gowun-dodum-400-hangul', 'gowun-dodum-400-glyph'))
 
+    # ----- Newsreader: upright 400-600 and italic 400, the latin subset whole -----
+    for key, name, weights, style in (('newsreader', 'newsreader-latin', NEWS_WEIGHTS, 'normal'), ('newsreader-italic', 'newsreader-latin-italic', (NEWS_ITALIC, NEWS_ITALIC), 'italic')):
+        font = load(scratch, key)
+        data = woff2(font, weights if weights[0] != weights[1] else weights[0])
+        files[f'{name}.woff2'] = data
+        faces.append(('Newsreader', f'{weights[0]} {weights[1]}' if weights[0] != weights[1] else str(weights[0]), f'{name}.woff2', NEWS_RANGE, style))
+        notes.append(f'{name}: {len(data)} bytes')
+
     # ----- shared/fonts.css -----
     css = ['/* Web fonts, served by the site itself (no other site is asked for a font).',
            '   Written by shared/tools/build_fonts.py; do not edit by hand. Licences: shared/fonts/LICENSE-OFL.txt.',
            '   Each file is fetched only when a page shows a character in its unicode-range. The ?v= of a file is the',
            '   start of its SHA-256, so it changes exactly when the file does. */']
-    for family, weight, name, ranges in faces:
+    for family, weight, name, ranges, *style in faces:
         v = hashlib.sha256(files[name]).hexdigest()[:8]
-        css.append(f"@font-face {{ font-family: '{family}'; font-style: normal; font-weight: {weight}; font-display: swap; "
+        css.append(f"@font-face {{ font-family: '{family}'; font-style: {style[0] if style else 'normal'}; font-weight: {weight}; font-display: swap; "
                    f"src: url(fonts/{name}?v={v}) format('woff2'); unicode-range: {ranges}; }}")
     return files, '\n'.join(css) + '\n', notes
 

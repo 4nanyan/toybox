@@ -112,11 +112,11 @@ main {
 
 .section-title {
   margin: 30px 2px 12px;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: var(--label-size);
+  font-weight: 600;
+  letter-spacing: var(--label-track);
   text-transform: uppercase;
-  color: var(--text-3);
+  color: var(--text-2);
 }
 
 .meter {
@@ -265,8 +265,9 @@ main {
 }
 
 .course-card-title {
-  font-size: 17px;
-  font-weight: 700;
+  font-family: var(--ff-display);
+  font-size: 21px;
+  font-weight: 500;
   letter-spacing: -0.01em;
 }
 
@@ -433,15 +434,18 @@ footer.more {
 
 .banner h1 {
   margin: 0;
-  font-size: clamp(24px, 6vw, 32px);
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-family: var(--ff-display);
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
   line-height: 1.05;
 }
 
 .banner p {
   margin: 6px 0 0;
-  font-size: 15px;
+  font-family: var(--ff-display);
+  font-style: italic;
+  font-size: 17px;
   color: var(--text-2);
 }
 
@@ -541,8 +545,10 @@ a.step-row:hover .chevron { color: var(--text); }
 }
 
 .step-name {
-  font-size: 16px;
-  font-weight: 700;
+  font-family: var(--ff-display);
+  font-size: 19px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
 }
 
 .step.soon .step-name { font-size: 15px; font-weight: 600; color: var(--text-2); }
@@ -900,12 +906,12 @@ html { touch-action: manipulation; }
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   .apptop { background: rgba(var(--bg-rgb), 0.8); -webkit-backdrop-filter: saturate(1.6) blur(14px); backdrop-filter: saturate(1.6) blur(14px); }
 }
-.apptop h1 { margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; min-width: 0; overflow-wrap: anywhere; }
+.apptop h1 { margin: 0; font-family: var(--ff-display); font-size: 32px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.15; min-width: 0; overflow-wrap: anywhere; }
 .apptop .apptop-mark { line-height: 0; }
 .apptop .wordmark { display: block; height: 28px; width: auto; color: var(--text); }
 .apptop .top-tools { flex: none; display: inline-flex; align-items: center; gap: 8px; }
-.streak-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px 0 10px; border-radius: var(--r-ctl); background: var(--surface); box-shadow: var(--shadow-1);
-  font-weight: 800; font-size: 16px; font-variant-numeric: tabular-nums; color: var(--text); transition: transform 0.15s var(--ease); }
+.streak-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px 0 10px; border-radius: var(--r-pill); background: none; box-shadow: inset 0 0 0 1px var(--line-strong);
+  font-weight: 700; font-size: 16px; font-variant-numeric: tabular-nums; color: var(--text); transition: transform 0.15s var(--ease); }
 .streak-chip:active { transform: scale(0.95); }
 .streak-chip .flame { width: 22px; height: 22px; }
 .streak-chip.zero .flame { filter: grayscale(1); opacity: 0.45; }
@@ -926,16 +932,18 @@ main.today > * { min-width: 0; }
 .install-hint-x { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: var(--text-2); font: inherit; font-size: 22px; line-height: 1; cursor: pointer; }
 
 /* The day in three figures: cards against the goal, the streak, the week as seven marks */
-.t-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.t-stat { display: grid; align-content: start; gap: 2px; min-height: 78px; padding: 11px 12px 10px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); color: var(--text); }
-a.t-stat:active { box-shadow: var(--shadow-press); }
-.t-stat b { display: flex; align-items: center; gap: 4px; font-size: 24px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.t-stat b small { font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--text-2); align-self: flex-end; padding-bottom: 2px; }
+/* (Editorial: one strip ruled above and below, the figures in the serif, the names in small capitals) */
+.t-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+.t-stat { display: grid; align-content: start; gap: 2px; min-height: 78px; padding: 14px 10px 12px; color: var(--text); }
+.t-stat + .t-stat { border-left: 1px solid var(--line); }
+a.t-stat:active { background: var(--surface-2); }
+.t-stat b { display: flex; align-items: center; gap: 4px; font-family: var(--ff-display); font-size: 34px; line-height: 1.05; font-weight: 400; letter-spacing: -0.02em; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.t-stat b small { font-family: var(--ff-ui); font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--text-2); align-self: flex-end; padding-bottom: 4px; }
 .t-stat b .flame { width: 20px; height: 20px; margin-left: -2px; }
 .t-stat.zero .flame { filter: grayscale(1); opacity: 0.45; }
-.t-stat > span:not(.week) { font-size: 12px; line-height: 1.3; font-weight: 600; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
-.t-meter { display: block; height: 4px; border-radius: 2px; background: var(--track); overflow: hidden; }
-.t-meter i { display: block; height: 100%; border-radius: 2px; background: var(--accent); }
+.t-stat > span:not(.week) { font-size: var(--label-size); line-height: 1.3; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); word-break: keep-all; overflow-wrap: anywhere; }
+.t-meter { display: block; height: 2px; background: var(--track); overflow: hidden; }
+.t-meter i { display: block; height: 100%; background: var(--accent); }
 .t-stat .t-meter { margin-top: 6px; }
 .t-stat.met .t-meter i { background: var(--good); }
 /* (the week: a mark a day, Monday first; gold for a day whose goal was met, pale blue for a day a freeze covered) */
@@ -959,34 +967,37 @@ a.t-stat:active { box-shadow: var(--shadow-press); }
 .goal-opt:active, .seg-pick button:active { transform: scale(0.95); }
 
 /* Continue: the part opened last, with one button in its course's colour; Start before anything is begun */
-.cont-card { display: grid; gap: 4px; padding: 16px; border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); color: var(--text); }
-.cont-card:active { box-shadow: var(--shadow-press); }
-.cont-kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-ink); }
-.cont-title { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; overflow-wrap: anywhere; text-wrap: balance; }
-.cont-sub { font-size: 14px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
+/* (Editorial: a sheet under a heavy rule, the title in the serif, the place in it in italics) */
+.cont-card { display: grid; gap: 8px; padding: 20px 18px 18px; border-top: 2px solid var(--text); background: var(--surface); color: var(--text); }
+.cont-card:active { background: var(--surface-2); }
+.cont-kicker { font-size: var(--label-size); font-weight: 600; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--text-2); }
+.cont-title { font-family: var(--ff-display); font-size: 27px; font-weight: 500; letter-spacing: -0.012em; line-height: 1.12; overflow-wrap: anywhere; text-wrap: balance; }
+.cont-sub { font-family: var(--ff-display); font-style: italic; font-size: 16px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
 .cont-sub .num, .cont-row .num { font-variant-numeric: tabular-nums; }
 .cont-row { display: flex; align-items: center; gap: 12px; margin-top: 6px; font-size: 13px; font-weight: 600; color: var(--text-2); }
-.cont-bar { flex: 1; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
-.cont-bar i { display: block; height: 100%; border-radius: 3px; background: var(--c-bar); }
-.cont-btn { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 10px; border-radius: var(--r-ctl); background: var(--c-fill); color: var(--on-c); font-size: 16px; font-weight: 700; }
+.cont-bar { flex: 1; height: 2px; background: var(--track); overflow: hidden; }
+.cont-bar i { display: block; height: 100%; background: var(--c-bar); }
+.cont-btn { display: flex; align-items: center; justify-content: center; min-height: 50px; margin-top: 10px; border-radius: var(--r-ctl); background: var(--solid); color: var(--on-solid); font-size: 16px; font-weight: 600; letter-spacing: 0.04em; }
 
 /* Lists on Today: the review, then each course; one row a line, a hairline between */
-.t-list { border-radius: var(--r-card); background: var(--surface); box-shadow: var(--shadow-1); overflow: hidden; }
-.t-line { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 12px; min-height: 60px; padding: 9px 12px 9px 14px; color: var(--text); }
+/* (Editorial: no box; a rule above the list, a hairline between rows and under the last) */
+.t-list { border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line); }
+.t-line { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 12px; min-height: 60px; padding: 9px 2px; color: var(--text); }
 .t-line + .t-line { border-top: 1px solid var(--line); }
 .t-line:active { background: var(--surface-2); }
 .t-line .chevron { width: 16px; height: 16px; color: var(--text-3); }
-.t-ic, .t-line .tile { width: 34px; height: 34px; border-radius: var(--r-sm); display: grid; place-items: center; }
-.t-ic { background: rgba(var(--accent-rgb), 0.1); color: var(--accent-ink); }
+.t-ic, .t-line .tile { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; }
+.t-ic { box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--text); }
+.t-line .tile { background: none; box-shadow: inset 0 0 0 1px var(--line-strong); }
 .t-ic svg { width: 20px; height: 20px; }
 .t-line .tile { font-size: 19px; }
 .t-text { display: grid; gap: 1px; min-width: 0; }
-.t-text b { font-size: 15px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.t-text b { font-family: var(--ff-display); font-size: 18px; font-weight: 500; letter-spacing: -0.005em; line-height: 1.25; overflow-wrap: anywhere; }
 .t-text small { font-size: 13px; line-height: 1.35; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
 .t-n { font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--bad); }
 .t-n.zero { color: var(--text-3); }
 .t-pc { display: grid; gap: 5px; justify-items: end; width: 64px; }
-.t-pc b { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.t-pc b { font-size: 13px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--text-2); }
 .t-pc .t-meter { width: 100%; }
 .t-pc .t-meter i { background: var(--c-bar); }
 /* The arcade: its own dark, in one strip */
@@ -996,8 +1007,9 @@ a.t-stat:active { box-shadow: var(--shadow-press); }
 .t-arc-ic svg { width: 15px; height: 15px; fill: #fff; }
 .t-arc .t-text small { color: #c9c0ee; }
 .t-arc-go { font-size: 14px; font-weight: 700; color: #ff9acb; white-space: nowrap; }
-@media (max-width: 340px) { .t-pc { width: 48px; } .t-line { gap: 10px; padding-left: 12px; } .t-stat { padding: 10px 9px 9px; } .t-stat b { font-size: 21px; } }
-.today-h2 { margin: 8px 2px -4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-3); }
+@media (max-width: 340px) { .t-pc { width: 48px; } .t-line { gap: 10px; } .t-stat { padding: 12px 7px 10px; } .t-stat b { font-size: 28px; } }
+.today-h2 { display: flex; align-items: center; gap: 12px; margin: 14px 2px -4px; font-size: var(--label-size); font-weight: 600; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--text-2); }
+.today-h2::after { content: ''; flex: 1; border-top: 1px solid var(--line-strong); }
 
 /* Learn: the course cards, then the level test */
 main.learn .course-card .chevron { flex: none; width: 16px; height: 16px; color: var(--text-3); }
@@ -1020,7 +1032,7 @@ main.learn .edit-note { margin-top: 4px; }
 .me-streak { display: flex; align-items: center; gap: 12px; }
 .me-streak .flame { flex: none; width: 44px; height: 44px; }
 .me-streak b, .me-freeze b { display: block; }
-.me-streak b { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.me-streak b { font-family: var(--ff-display); font-size: 30px; font-weight: 500; letter-spacing: -0.02em; font-variant-numeric: lining-nums tabular-nums; }
 .me-streak small, .me-freeze small { display: block; font-size: 13px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
 .me-freeze { display: flex; align-items: flex-start; gap: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .me-freeze b { font-size: 15px; font-weight: 700; }
@@ -1031,7 +1043,7 @@ main.learn .edit-note { margin-top: 4px; }
 .me-totals span { display: grid; gap: 1px; padding: 10px 12px; border-radius: var(--r-ctl); background: var(--surface-2); min-width: 0; }
 .me-totals b { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .me-totals small { font-size: 12px; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
-.me-sec h2 { margin: 24px 2px 10px; font-size: 16px; font-weight: 800; letter-spacing: -0.01em; }
+.me-sec h2 { margin: 26px 2px 10px; font-size: var(--label-size); font-weight: 600; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--text-2); }
 .me-sec .backup { margin-top: 24px; }
 .seg-pick { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .seg-pick button { background: var(--surface); box-shadow: var(--shadow-1); }
@@ -1080,3 +1092,8 @@ main.review-hub .review-card { margin-top: 4px; }
 .banner-glyph .glyph-svg { transform: translateY(16%) scale(0.84); }
 /* Where a level's words come from: one quiet line under its description */
 .banner-note { margin: 6px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--text-2); }
+/* The line of sources (a level page; an exam paper's page has the same in acca/shared/panel.css): between hairlines,
+   a label in small capitals, the words in the serif's italic */
+.banner-note.prov { display: flex; gap: 10px; align-items: baseline; margin-top: 10px; padding: 9px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  font-family: var(--ff-display); font-style: italic; font-size: 14px; }
+.banner-note.prov b { font-style: normal; font-family: var(--ff-ui); font-size: 10.5px; font-weight: 600; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--text); white-space: nowrap; }

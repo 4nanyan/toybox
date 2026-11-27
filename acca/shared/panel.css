@@ -7,25 +7,29 @@ main.ap { padding-top: 6px; }
 .ap .num { font-variant-numeric: tabular-nums; }
 .ap-card { background: var(--surface); border-radius: var(--r-card); box-shadow: var(--shadow-1); }
 .ap-chev { flex: none; width: 16px; height: 16px; color: var(--text-3); stroke-width: 2.4; transition: transform 0.2s var(--ease); }
-.ap-meter { display: block; height: 4px; border-radius: 2px; background: var(--track); overflow: hidden; }
-.ap-meter i { display: block; height: 100%; border-radius: 2px; background: var(--c-bar); }
+.ap-meter { display: block; height: 2px; background: var(--track); overflow: hidden; }
+.ap-meter i { display: block; height: 100%; background: var(--c-bar); }
 
 /* The paper's name */
-.ap-head { display: grid; gap: 2px; padding: 0 2px; }
-.ap-kicker { margin: 0; font-size: 13px; font-weight: 700; color: var(--c-ink); }
-.ap-head h1 { margin: 0; font-size: 24px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.ap-head { display: grid; gap: 6px; padding: 6px 2px 0; }
+.ap-kicker { margin: 0; font-size: var(--label-size); font-weight: 600; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--text-2); }
+.ap-head h1 { margin: 0; font-family: var(--ff-display); font-size: 36px; line-height: 1.05; font-weight: 500; letter-spacing: -0.015em; text-wrap: balance; }
+/* Where the content comes from and how it was checked: a line under the name, between two hairlines */
+.ap-prov { display: flex; gap: 10px; align-items: baseline; margin: 0 2px; padding: 10px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  font-family: var(--ff-display); font-style: italic; font-size: 14px; line-height: 1.45; color: var(--text-2); }
+.ap-prov b { font-style: normal; font-family: var(--ff-ui); font-size: 10.5px; font-weight: 600; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--text); white-space: nowrap; }
 
 /* Three figures */
-.ap-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-.ap-stat { display: grid; align-content: start; gap: 2px; min-height: 76px; padding: 11px 12px 10px; text-align: left; font: inherit; color: inherit; border: 0; cursor: default;
-  background: var(--surface); border-radius: var(--r-card); box-shadow: var(--shadow-1); }
-a.ap-stat, button.ap-stat { cursor: pointer; transition: box-shadow 0.15s var(--ease); }
-a.ap-stat:active, button.ap-stat:active { box-shadow: var(--shadow-press); }
-.ap-stat b { font-size: 24px; line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
-.ap-stat b small { font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--text-2); }
+.ap-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+.ap-stat { display: grid; align-content: start; gap: 2px; min-height: 76px; padding: 14px 10px 12px; text-align: left; font: inherit; color: inherit; border: 0; cursor: default; background: none; }
+.ap-stat + .ap-stat { border-left: 1px solid var(--line); }
+a.ap-stat, button.ap-stat { cursor: pointer; transition: background 0.15s var(--ease); }
+a.ap-stat:active, button.ap-stat:active { background: var(--surface-2); }
+.ap-stat b { font-family: var(--ff-display); font-size: 32px; line-height: 1.05; font-weight: 400; letter-spacing: -0.02em; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.ap-stat b small { font-family: var(--ff-ui); font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--text-2); }
 .ap-stat b.ok { color: var(--good); }
 .ap-stat b.low { color: var(--bad); }
-.ap-stat span { font-size: 12px; font-weight: 600; color: var(--text-2); overflow-wrap: anywhere; }
+.ap-stat span { font-size: var(--label-size); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); overflow-wrap: anywhere; }
 .ap-stat .ap-meter { margin-top: 6px; }
 
 /* The syllabus as a strip of cells */
@@ -43,14 +47,14 @@ a.ap-stat:active, button.ap-stat:active { box-shadow: var(--shadow-press); }
 .ap-legend i { display: inline-block; width: 10px; height: 10px; margin-right: 5px; border-radius: 2px; vertical-align: -1px; }
 
 /* The next thing to do */
-.ap-next { padding: 16px; display: grid; gap: 10px; }
-.ap-next-kicker { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-ink); }
-.ap-next h2 { margin: 0; font-size: 20px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.ap-next { padding: 20px 18px 18px; display: grid; gap: 10px; border-radius: 0; box-shadow: none; border-top: 2px solid var(--text); }
+.ap-next-kicker { margin: 0; font-size: var(--label-size); font-weight: 600; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--text-2); }
+.ap-next h2 { margin: 0; font-family: var(--ff-display); font-size: 26px; line-height: 1.12; font-weight: 500; letter-spacing: -0.012em; text-wrap: balance; }
 .ap-next-sub { margin: 0; font-size: 14px; color: var(--text-2); }
 .ap-next-bar { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; color: var(--text-2); }
-.ap-next-bar .ap-meter { flex: 1; height: 6px; border-radius: 3px; }
-.ap-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border: 0; border-radius: var(--r-ctl); background: var(--c-fill); color: var(--on-c);
-  font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; transition: transform 0.12s var(--ease), filter 0.12s var(--ease); }
+.ap-next-bar .ap-meter { flex: 1; height: 2px; }
+.ap-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 20px; border: 0; border-radius: var(--r-ctl); background: var(--solid); color: var(--on-solid);
+  font: inherit; font-size: 16px; font-weight: 600; letter-spacing: 0.04em; cursor: pointer; transition: transform 0.12s var(--ease), filter 0.12s var(--ease); }
 .ap-btn:active { transform: scale(0.985); filter: brightness(0.94); }
 .ap-next .ap-btn { width: 100%; margin-top: 2px; }
 .ap-link { justify-self: start; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--c-ink); cursor: pointer; text-decoration: underline; text-decoration-color: var(--c-line); text-underline-offset: 3px; }
@@ -59,9 +63,9 @@ a.ap-stat:active, button.ap-stat:active { box-shadow: var(--shadow-press); }
 .ap-quick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .ap-q { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; align-content: center; min-height: 56px; padding: 10px 12px; background: var(--surface); border-radius: var(--r-card); box-shadow: var(--shadow-1); transition: box-shadow 0.15s var(--ease); }
 .ap-q:active { box-shadow: var(--shadow-press); }
-.ap-q i { grid-row: 1 / 3; align-self: center; width: 32px; height: 32px; display: grid; place-items: center; border-radius: var(--r-sm); background: var(--c-soft); color: var(--c-ink); }
+.ap-q i { grid-row: 1 / 3; align-self: center; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--text); }
 .ap-q svg { width: 18px; height: 18px; }
-.ap-q b { font-size: 14px; line-height: 1.25; font-weight: 600; }
+.ap-q b { font-family: var(--ff-display); font-size: 16px; line-height: 1.2; font-weight: 500; }
 .ap-q em { font-style: normal; font-size: 12px; line-height: 1.3; color: var(--text-2); }
 .ap-q.hot em { color: var(--bad); font-weight: 700; }
 
@@ -103,11 +107,11 @@ div.ap-plan { padding: 12px 14px; display: grid; gap: 4px; }
 .ap-area summary { list-style: none; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 12px; min-height: 60px; padding: 10px 12px 10px 14px; cursor: pointer; }
 .ap-area summary::-webkit-details-marker { display: none; }
 .ap-area[open] summary .ap-chev { transform: rotate(90deg); }
-.ap-letter { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 7px; background: var(--c-fill); color: var(--on-c); font-size: 13px; font-weight: 800; }
+.ap-letter { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--c-fill); color: var(--on-c); font-family: var(--ff-display); font-size: 15px; font-weight: 500; }
 .ap-area.all .ap-letter { background: var(--good-fill); }
 .ap-area.soon .ap-letter { background: var(--surface-2); color: var(--text-2); }
 .ap-area-text { display: grid; gap: 5px; min-width: 0; }
-.ap-area-text b { font-size: 15px; line-height: 1.3; font-weight: 600; }
+.ap-area-text b { font-family: var(--ff-display); font-size: 18px; line-height: 1.25; font-weight: 500; letter-spacing: -0.005em; }
 .ap-area-text em { font-style: normal; font-size: 13px; color: var(--text-2); }
 .ap-area-text .ap-meter { max-width: 160px; }
 .ap-area.all .ap-meter i { background: var(--good); }
@@ -144,24 +148,24 @@ a.ap-row:active { background: var(--surface-2); }
 .ap-mocks p b { display: block; margin-bottom: 2px; font-size: 15px; color: var(--text); }
 .ap-bars { position: relative; display: flex; align-items: flex-end; gap: 5px; height: 56px; padding: 0 2px; }
 .ap-bars::before { content: ''; position: absolute; left: -4px; right: -4px; bottom: calc(var(--pass, 50) * 1%); border-top: 1.5px dashed var(--line-strong); }
-.ap-bars i { position: relative; width: 12px; border-radius: 3px 3px 1px 1px; background: var(--c-line); }
+.ap-bars i { position: relative; width: 12px; background: var(--c-line); }
 .ap-bars i.pass { background: var(--c-bar); }
 .ap-bars i.mini { width: 8px; }
 .ap-calib { margin: 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 14px; line-height: 1.5; color: var(--text-2); }
 .ap-calib b { color: var(--text); }
-.ap-calib b.num { font-size: 17px; font-weight: 800; margin-right: 2px; }
+.ap-calib b.num { font-family: var(--ff-display); font-size: 22px; font-weight: 500; margin-right: 2px; }
 .ap-note { margin: 0 2px; font-size: 12.5px; line-height: 1.5; color: var(--text-3); }
 
 @media (min-width: 1024px) {
   .ap .split-main { margin-top: 0; }
   /* (the side column is longer than a screen: it scrolls with the page instead of staying put) */
   .ap .split-side { position: static; }
-  .ap-head h1 { font-size: 28px; }
+  .ap-head h1 { font-size: 40px; }
 }
 @media (max-width: 340px) {
   .ap-quick { grid-template-columns: minmax(0, 1fr); }
-  .ap-stat { padding: 10px 9px 9px; }
-  .ap-stat b { font-size: 21px; }
+  .ap-stat { padding: 12px 7px 10px; }
+  .ap-stat b { font-size: 26px; }
   .ap-stat b small { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .ap-chev, .ap-btn, .ap-q, .ap-stat { transition: none; } }

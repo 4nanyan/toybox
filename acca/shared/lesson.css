@@ -39,7 +39,7 @@
 .ic.sm { width: 16px; height: 16px; }
 .ic.lg { width: 44px; height: 44px; }
 .lc-kicker { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--c-ink); }
-.lc-title { margin: 0; font-size: 19px; line-height: 1.3; }
+.lc-title { margin: 0; font-family: var(--ff-display); font-size: 23px; font-weight: 500; line-height: 1.2; }
 .lc-hint { margin: 0; font-size: 13px; color: var(--text-2); }
 
 /* The big idea: the outcome in a few words, then in one sentence; a soft field of the course colour behind it */
@@ -48,8 +48,8 @@
 .lc-badge { width: 88px; height: 88px; border-radius: var(--r-card); display: grid; place-items: center; color: var(--c-ink);
   background: var(--surface); box-shadow: inset 0 0 0 1px rgba(var(--c-rgb), 0.16), 0 14px 26px -14px rgba(var(--c-rgb), 0.55); }
 .lc-ref { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.04em; color: var(--c-ink); background: rgba(var(--c-rgb), 0.1); padding: 5px 12px; border-radius: var(--r-chip); }
-.lc-idea .lc-head { margin: 2px 0 0; font-size: 30px; line-height: 1.12; font-weight: 800; letter-spacing: -0.025em; text-wrap: balance; }
-.lc-idea .lc-head::after { content: ''; display: block; width: 36px; height: 4px; border-radius: 2px; background: var(--c-bar); margin: 14px auto 0; }
+.lc-idea .lc-head { margin: 2px 0 0; font-family: var(--ff-display); font-size: 34px; line-height: 1.08; font-weight: 500; letter-spacing: -0.015em; text-wrap: balance; }
+.lc-idea .lc-head::after { content: ''; display: block; width: 40px; height: 2px; background: var(--text); margin: 16px auto 0; }
 .lc-tldr { margin: 0; font-size: 17px; line-height: 1.55; font-weight: 500; max-width: 30em; text-wrap: pretty; }
 .lc-tldr b { color: var(--c-ink); }
 .lc-goal { margin: 8px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.5; color: var(--text-2); max-width: 30em; }
@@ -58,7 +58,7 @@
   .lc-idea { gap: 10px; padding: 4px 0; }
   .lc-badge { width: 60px; height: 60px; border-radius: var(--r-card); }
   .lc-badge .ic.lg { width: 32px; height: 32px; }
-  .lc-idea .lc-head { font-size: 24px; }
+  .lc-idea .lc-head { font-size: 28px; }
   .lc-idea .lc-head::after { margin-top: 10px; }
   .lc-tldr { font-size: 16px; line-height: 1.45; }
   .lc-goal { display: none; } /* (the outcome's own words are also on the part page) */
@@ -66,9 +66,9 @@
 
 /* Key points */
 .lc-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-.lc-points li { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; padding: 16px; border-radius: var(--r-card); background: rgba(var(--c-rgb), 0.06); }
-.lc-num { width: 36px; height: 36px; border-radius: var(--r-ctl); display: grid; place-items: center; background: var(--c-fill); color: #fff; font-weight: 800; font-size: 16px; }
-.lc-points h3 { margin: 4px 0 6px; font-size: 17px; line-height: 1.3; }
+.lc-points li { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; padding: 16px 4px; border-top: 1px solid var(--line); }
+.lc-num { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; box-shadow: inset 0 0 0 1px var(--line-strong); color: var(--text); font-family: var(--ff-display); font-weight: 500; font-size: 19px; }
+.lc-points h3 { margin: 4px 0 6px; font-family: var(--ff-display); font-size: 20px; font-weight: 500; line-height: 1.25; }
 .lc-points p { margin: 0; font-size: 16px; line-height: 1.55; }
 .lc-points b, .vx b { color: var(--c-ink); }
 
