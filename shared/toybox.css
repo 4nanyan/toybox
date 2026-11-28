@@ -165,7 +165,7 @@ main {
   line-height: 1;
 }
 
-/* Home headline: the tagline, set large (the wordmark sits in the top bar) */
+/* Home headline: the tagline, set large */
 .hero .hero-title { font-size: clamp(28px, 7.2vw, 42px); font-weight: 800; letter-spacing: -0.035em; line-height: 1.15; word-break: keep-all; max-width: 16em; }
 .hero .hero-title .brand-line { display: block; width: min(100%, 560px); height: auto; color: var(--text); overflow: visible; }
 .tagline {
@@ -907,16 +907,13 @@ html { touch-action: manipulation; }
   .apptop { background: rgba(var(--bg-rgb), 0.8); -webkit-backdrop-filter: saturate(1.6) blur(14px); backdrop-filter: saturate(1.6) blur(14px); }
 }
 .apptop h1 { margin: 0; font-family: var(--ff-display); font-size: 32px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.15; min-width: 0; overflow-wrap: anywhere; }
-.apptop .apptop-mark { line-height: 0; }
-.apptop .wordmark { display: block; height: 28px; width: auto; color: var(--text); }
 .apptop .top-tools { flex: none; display: inline-flex; align-items: center; gap: 8px; }
-.streak-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px 0 10px; border-radius: var(--r-pill); background: none; box-shadow: inset 0 0 0 1px var(--line-strong);
-  font-weight: 700; font-size: 16px; font-variant-numeric: tabular-nums; color: var(--text); transition: transform 0.15s var(--ease); }
-.streak-chip:active { transform: scale(0.95); }
-.streak-chip .flame { width: 22px; height: 22px; }
-.streak-chip.zero .flame { filter: grayscale(1); opacity: 0.45; }
 main.today, main.learn, main.me, main.review-hub { padding-top: 8px; }
 main.today { display: grid; gap: 14px; }
+/* (Today has no header: the page starts under the status bar, which a Home Screen app draws over the page) */
+main.today { padding-top: calc(env(safe-area-inset-top) + 16px); }
+/* Text for screen readers only (the standard visually hidden pattern) */
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
 main.today > * { min-width: 0; }
 
 /* First visit only: the brand line, smaller than the old headline */
@@ -1068,8 +1065,8 @@ main.review-hub .review-card { margin-top: 4px; }
 .hub-course .section-title { margin: 24px 2px 8px; font-size: 16px; }
 .hub-course .review-dist { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
-  .streak-chip, .goal-opt, .seg-pick button, .lang-pick button { transition: none; }
-  .streak-chip:active, .goal-opt:active, .seg-pick button:active, .lang-pick button:active { transform: none; }
+  .goal-opt, .seg-pick button, .lang-pick button { transition: none; }
+  .goal-opt:active, .seg-pick button:active, .lang-pick button:active { transform: none; }
 }
 /* Laptops: Today, Me and Review stay one calm column; Learn spreads its cards like the old home page */
 @media (min-width: 1024px) {

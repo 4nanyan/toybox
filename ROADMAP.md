@@ -131,6 +131,11 @@ family, ruled strips). The owner chose A, and asked that the content show where 
   mock (FR), ovf (FR at 320 x 568), check_paper and test_score, the fonts' build check. Not tested: a real phone, and
   how the devices' own serifs look in Chinese, Japanese and Korean headlines (they differ by device).
 
+- *No wordmark, no streak chip (2026-11-28).* Owner, with a picture of Today: take the toybox wordmark and the flame
+  off the top. Today has no visible header (its heading is kept for screen readers and the focus of a tab switch,
+  and the page starts under the status bar); the streak chip is gone from every page's header. The streak itself is
+  still on Today's figures and on Me. Tested: ui.js (684 page loads), theme.js, ACCA smoke (BT).
+
 **Slate (2026-11-25), as it was first built:**
 
 The pages so far were a prototype (owner, 2026-11-25). The whole interface but the arcade is being rebuilt as one
