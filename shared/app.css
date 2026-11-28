@@ -3,10 +3,10 @@
    neither has a transition (shared/app.js skips the cross-document view transition the pages' <head> still opts in to). */
 
 .tabbar {
-  /* A floating capsule (owner, 2026-11-28: the capsule of 2026-11-14 looked better than the docked bar that replaced
-     it on 2026-11-25): it clears the screen's edges and the home indicator, the page shows through its frosted glass,
-     and one highlight glides under the tabs to the one that is open. The same capsule on every page, in the page's
-     colours (shared/ui.css) and in its own dark in the arcade (.dark, which does not load ui.css) */
+  /* A floating capsule on the learning pages (owner, 2026-11-28: the capsule of 2026-11-14 looked better there than
+     the docked bar of 2026-11-25): it clears the screen's edges and the home indicator, the page shows through its
+     frosted glass, and one highlight glides under the tabs to the one that is open, in the page's colours
+     (shared/ui.css). The arcade keeps the docked bar in its own dark (.dark, below; it does not load ui.css) */
   position: fixed; z-index: 50; bottom: calc(8px + env(safe-area-inset-bottom));
   left: max(12px, env(safe-area-inset-left)); right: max(12px, env(safe-area-inset-right));
   max-width: 520px; margin: 0 auto;
@@ -50,12 +50,15 @@
   display: grid; place-items: center; background: var(--bad-fill, #a3392f); color: #fff; font-size: 11px; font-weight: 800; line-height: 1;
   font-variant-numeric: tabular-nums; white-space: nowrap; overflow-wrap: normal; box-shadow: 0 0 0 2px var(--surface, #fcfbf8);
 }
-/* The arcade: the same capsule in its dark, with the neon of the lobby */
-.tabbar.dark { background: rgba(22, 20, 34, 0.96); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 10px 30px -8px rgba(0, 0, 0, 0.7); }
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar.dark { background: rgba(22, 20, 34, 0.74); } }
-.tabbar.dark .tab { color: #8e88ad; }
+/* The arcade: docked to the bottom edge in its own dark, the open tab in white (owner, 2026-11-28: the docked bar
+   suits the arcade, the capsule the learning pages) */
+.tabbar.dark { left: 0; right: 0; bottom: 0; max-width: none; margin: 0; border-radius: 0;
+  padding: 3px max(8px, env(safe-area-inset-left), calc((100% - 520px) / 2)) calc(3px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-right), calc((100% - 520px) / 2));
+  background: rgba(14, 13, 22, 0.97); box-shadow: 0 -1px 0 rgba(255, 255, 255, 0.1); }
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) { .tabbar.dark { background: rgba(14, 13, 22, 0.8); } }
+.tabbar.dark .tab { min-height: 50px; border-radius: 10px; color: #8e88ad; }
 .tabbar.dark .tab.on, .tabbar.dark .tab.press { color: #fff; }
-.tabbar.dark .tab-pill { background: #2f2850; box-shadow: 0 0 16px rgba(124, 92, 255, 0.4); }
+.tabbar.dark .tab-pill { display: none; }
 .tabbar.dark .tab-badge { background: #d61f69; box-shadow: 0 0 0 2px #0e0d16; }
 .tabbar[hidden] { display: none; }
 .tabbar.dark .tab:focus-visible { outline-color: #2ee6d6; }
