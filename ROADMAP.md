@@ -141,8 +141,9 @@ family, ruled strips). The owner chose A, and asked that the content show where 
 
 - *The tab bar floats again (2026-11-28).* Owner, with a picture of the old bar: the floating capsule looked better
   than the docked bar. It is back on the learning pages (shared/app.css), in the Editorial colours, with the highlight
-  that glides to the open tab. The arcade keeps the docked bar in its dark (the owner, with a picture of the lobby:
-  the docked bar is much prettier there). Tested: ui.js (684 page loads).
+  that glides to the open tab. In the arcade it floats too, in the docked bar's design (the owner, with a picture of
+  the lobby, liked its dark and its white open tab): the same capsule, its own dark, a hairline of white round it,
+  the open tab in white, no highlight. Tested: ui.js (684 page loads).
 
 **Slate (2026-11-25), as it was first built:**
 
