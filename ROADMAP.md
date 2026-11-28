@@ -136,6 +136,9 @@ family, ruled strips). The owner chose A, and asked that the content show where 
   and the page starts under the status bar); the streak chip is gone from every page's header. The streak itself is
   still on Today's figures and on Me. Tested: ui.js (684 page loads), theme.js, ACCA smoke (BT).
 
+- *No arcade card on Today (2026-11-28).* Owner: the arcade does not belong in Today's feed; it is played from its
+  own tab. The card, its code and its four texts are gone.
+
 **Slate (2026-11-25), as it was first built:**
 
 The pages so far were a prototype (owner, 2026-11-25). The whole interface but the arcade is being rebuilt as one

@@ -1776,40 +1776,6 @@
       <span class="t-n num${n ? '' : ' zero'}">${n}</span>${ICON_CHEVRON}
     </a>`;
   }
-  // The best arcade rank so far (any pack, difficulty or mode), with the pack it was won in
-  const RANKS = ['F', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
-  function arcadeBest() {
-    let best = null;
-    ARCADE_RECS.forEach(key => {
-      let all = null; try { all = JSON.parse(localStorage.getItem(key)); } catch (e) {}
-      if (!all || typeof all !== 'object') return;
-      Object.entries(all).forEach(([k, r]) => {
-        if (!r || !RANKS.includes(r.rank)) return;
-        if (!best || RANKS.indexOf(r.rank) > RANKS.indexOf(best.rank) || (r.rank === best.rank && (r.score || 0) > best.score)) best = { rank: r.rank, score: r.score || 0, track: k.split('|')[0] };
-      });
-    });
-    return best;
-  }
-  // An arcade pack's name from its id (hsk2, en-a1-words, jlpt-n4, mine-korean…)
-  function packName(id) {
-    const T = TEXT[lang];
-    const mine = /^mine-(\w+)$/.exec(id);
-    if (mine) { const c = COURSES.find(x => x.id === mine[1]); return c ? `${pick(c.name)} · ${T.reviewBoxes}` : ''; }
-    const sid = { hiragana: 'kana', katakana: 'kana', spoken: 'zh-spoken' }[id] || id.replace(/-words$/, '');
-    for (const c of COURSES) {
-      const s = c.steps.find(x => x.id === sid);
-      if (s) return /^(english|french|spanish)$/.test(c.id) ? `${pick(c.name)} ${pick(s.name)}` : pick(s.name);
-    }
-    return '';
-  }
-  function arcadeTile() {
-    const L = A(), b = arcadeBest(), name = b ? packName(b.track) : '';
-    return `<a class="t-arc" href="${root}arcade/">
-      <span class="t-arc-ic${b ? ' rank' : ''}" aria-hidden="true">${b ? b.rank : '<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>'}</span>
-      <span class="t-text"><b>${L.tabs.arcade}</b><small>${b ? `${L.arcadeBest}${name ? ` · ${name}` : ''}` : L.arcadeNew}</small></span>
-      <span class="t-arc-go">${L.arcadePlay}</span>
-    </a>`;
-  }
   // A course's level now and how far through that level the learner is
   function courseNow(c) {
     const s = levelNow(c);
@@ -1828,6 +1794,8 @@
         </a>`;
       }).join('')}</div>`;
   }
+  // Today: what to go on with, the day's figures, the review, the courses. The arcade is not on it (owner,
+  // 2026-11-28): it has its own tab
   function renderToday() {
     document.title = 'Toybox';
     const fresh = !started();
@@ -1839,7 +1807,6 @@
         ${continueCard()}
         ${goalCard()}
         <div class="t-list">${reviewTile()}</div>
-        ${arcadeTile()}
         ${miniCourses()}
       </main>`;
   }

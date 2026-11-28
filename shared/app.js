@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-28.1';
+  const BUILD = '2026-11-28.2';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -39,7 +39,6 @@
       week: 'This week', dayMet: 'goal met', dayFrozen: 'streak freeze used', dayToday: 'today',
       cont: 'Continue', startKicker: 'Start', startTitle: 'Find your level', startSub: 'Take the 3-minute level test, or begin at step 1.',
       reviewDue: 'cards to review today', reviewGo: 'Start review', reviewClear: 'All reviewed today', reviewRest: 'Nothing due today', reviewSoon: 'What you master comes back here from tomorrow',
-      arcadeBest: 'Best rank', arcadeAgain: 'One more round', arcadeNew: 'Your words, to the beat', arcadePlay: 'Play',
       myCourses: 'My courses', notStarted: 'Not started',
       install: 'Keep your progress: add Toybox to your Home Screen. Tap Share, then “Add to Home Screen”.', close: 'Close',
       learnTitle: 'Learn', now: s => `Now: ${s}`, levelTest: 'Level test', levelTestSub: 'Find where to start in about 3 minutes', levelTestPick: 'Choose a language',
@@ -65,7 +64,6 @@
       week: 'Diese Woche', dayMet: 'Ziel erreicht', dayFrozen: 'Serienschutz genutzt', dayToday: 'heute',
       cont: 'Weiter', startKicker: 'Start', startTitle: 'Finde dein Niveau', startSub: 'Mach den 3-Minuten-Einstufungstest oder beginne bei Etappe 1.',
       reviewDue: 'Karten heute zu wiederholen', reviewGo: 'Wiederholung starten', reviewClear: 'Heute alles wiederholt', reviewRest: 'Heute ist nichts fällig', reviewSoon: 'Was du lernst, kommt ab morgen hierher zurück',
-      arcadeBest: 'Bester Rang', arcadeAgain: 'Noch eine Runde', arcadeNew: 'Deine Wörter im Takt', arcadePlay: 'Spielen',
       myCourses: 'Meine Kurse', notStarted: 'Noch nicht begonnen',
       install: 'Damit dein Fortschritt bleibt: Füge Toybox zum Home-Bildschirm hinzu. Tippe auf Teilen, dann auf „Zum Home-Bildschirm“.', close: 'Schließen',
       learnTitle: 'Lernen', now: s => `Jetzt: ${s}`, levelTest: 'Einstufungstest', levelTestSub: 'In etwa 3 Minuten herausfinden, wo du anfängst', levelTestPick: 'Wähle eine Sprache',
@@ -91,7 +89,6 @@
       week: '本周', dayMet: '已达成', dayFrozen: '用了一张补签卡', dayToday: '今天',
       cont: '继续', startKicker: '开始', startTitle: '找到你的水平', startSub: '做 3 分钟的水平测试，或从第 1 步开始。',
       reviewDue: '今天要复习的卡片', reviewGo: '开始复习', reviewClear: '今天已复习完', reviewRest: '今天没有要复习的', reviewSoon: '掌握的内容从明天起会回到这里',
-      arcadeBest: '最佳评级', arcadeAgain: '再来一局', arcadeNew: '跟着节拍玩单词', arcadePlay: '开始玩',
       myCourses: '我的课程', notStarted: '还没开始',
       install: '想保住进度，就把 Toybox 添加到主屏幕：点“分享”，再点“添加到主屏幕”。', close: '关闭',
       learnTitle: '学习', now: s => `当前：${s}`, levelTest: '水平测试', levelTestSub: '大约 3 分钟，找到适合你的起点', levelTestPick: '选择语言',
@@ -117,7 +114,6 @@
       week: '今週', dayMet: '達成', dayFrozen: '連続記録の保護を使用', dayToday: '今日',
       cont: '続ける', startKicker: 'スタート', startTitle: '自分のレベルを知る', startSub: '3分のレベルテストか、ステップ1から始めましょう。',
       reviewDue: '今日復習するカード', reviewGo: '復習を始める', reviewClear: '今日の復習は完了', reviewRest: '今日の復習はありません', reviewSoon: '覚えたものは明日からここに戻ってきます',
-      arcadeBest: '最高ランク', arcadeAgain: 'もう1回', arcadeNew: '単語をリズムに乗せて', arcadePlay: 'プレイ',
       myCourses: 'マイコース', notStarted: 'まだ始めていません',
       install: '進み具合を残すには、Toyboxをホーム画面に追加しましょう。共有をタップして「ホーム画面に追加」を選びます。', close: '閉じる',
       learnTitle: '学ぶ', now: s => `いま：${s}`, levelTest: 'レベルテスト', levelTestSub: '約3分で、どこから始めるかがわかります', levelTestPick: '言語を選ぶ',
@@ -143,7 +139,6 @@
       week: '이번 주', dayMet: '달성', dayFrozen: '연속 기록 보호권 사용', dayToday: '오늘',
       cont: '이어하기', startKicker: '시작', startTitle: '내 레벨 찾기', startSub: '3분 레벨 테스트를 하거나 1단계부터 시작하세요.',
       reviewDue: '오늘 복습할 카드', reviewGo: '복습 시작', reviewClear: '오늘 복습 완료', reviewRest: '오늘은 복습할 게 없어요', reviewSoon: '외운 것은 내일부터 여기로 돌아와요',
-      arcadeBest: '최고 기록', arcadeAgain: '한 판 더', arcadeNew: '단어를 리듬에 맞춰', arcadePlay: '플레이',
       myCourses: '내 과정', notStarted: '아직 시작 전',
       install: '진행 기록을 지키려면 Toybox를 홈 화면에 추가하세요. 공유를 누른 뒤 ‘홈 화면에 추가’를 고르면 돼요.', close: '닫기',
       learnTitle: '배우기', now: s => `지금 ${s}`, levelTest: '레벨 테스트', levelTestSub: '3분이면 어디서 시작할지 알 수 있어요', levelTestPick: '언어 고르기',
