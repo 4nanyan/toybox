@@ -139,6 +139,10 @@ family, ruled strips). The owner chose A, and asked that the content show where 
 - *No arcade card on Today (2026-11-28).* Owner: the arcade does not belong in Today's feed; it is played from its
   own tab. The card, its code and its four texts are gone.
 
+- *The tab bar floats again (2026-11-28).* Owner, with a picture of the old bar: the floating capsule looked better
+  than the docked bar. It is back on every page (shared/app.css), in the Editorial colours, with the highlight that
+  glides to the open tab; the arcade has the same capsule in its dark. Tested: ui.js (684 page loads).
+
 **Slate (2026-11-25), as it was first built:**
 
 The pages so far were a prototype (owner, 2026-11-25). The whole interface but the arcade is being rebuilt as one

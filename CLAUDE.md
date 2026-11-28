@@ -156,7 +156,7 @@ This repository is public. Never put personal or sensitive information in it:
   `dark`). `node shared/tools/tests/contrast.js` must pass after any change of colour (WCAG 2.2 AA),
   `node shared/tools/tests/theme.js` after a change to the theme script or Me, and `node shared/tools/tests/ui.js`
   after a change of layout (every kind of page, every UI language, both themes: nothing off the side). The arcade keeps its own
-  look; the tab bar is one docked bar on every page (owner, 2026-11-25), dark in the arcade. The shell files the
+  look; the tab bar is one floating capsule with a gliding highlight on every page (owner, 2026-11-28; docked from 2026-11-25 to 2026-11-28), dark in the arcade. The shell files the
   arcade shares (shared/app.css, app.js, review.js) give their colours as `var(--name, fallback)` because the arcade
   does not load ui.css. Plan and state: ROADMAP.md
   "Interface upgrade".
