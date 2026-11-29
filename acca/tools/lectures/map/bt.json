@@ -175,10 +175,8 @@
    "ch": 1
   },
   "a7a": {
-   "v": [
-    "t93XYEZHQcw"
-   ],
-   "ch": 2
+   "v": [],
+   "ch": 9
   },
   "a7c": {
    "v": [],
@@ -685,5 +683,12 @@
   }
  },
  "unused": [],
- "notes": "OpenTuition's BT notes have one video per chapter, so each chapter's video goes to the outcomes that chapter covers; chapter 21 (sustainability) has no video. The short chapter 9 video (under 10 minutes) is given only to spreadsheets, databases and packages, not to the newer cloud, AI, big data and blockchain outcomes, which rely on ch 9's page."
+ "notes": "OpenTuition's BT notes have one video per chapter, so each chapter's video goes to the outcomes that chapter covers; chapter 21 (sustainability) has no video. The short chapter 9 video (under 10 minutes) is given only to spreadsheets, databases and packages, not to the newer cloud, AI, big data and blockchain outcomes, which rely on ch 9's page.",
+ "rev": [
+  "match",
+  "check"
+ ],
+ "checked": [
+  "a7a: removed the ch 2 PESTEL video (it teaches the environment frame, not how IT and information systems change business processes); ch 2 -> 9 (Business use of computers and IT)."
+ ]
 }

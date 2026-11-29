@@ -64,7 +64,9 @@
    "ch": 4
   },
   "a3e": {
-   "v": [],
+   "v": [
+    "bqngiaLp0sg"
+   ],
    "ch": 4
   },
   "a4a": {
@@ -457,7 +459,7 @@
   },
   "d5c": {
    "v": [],
-   "ch": 26
+   "ch": 4
   },
   "d5d": {
    "v": [],
@@ -590,7 +592,9 @@
    "ch": 7
   },
   "f2g": {
-   "v": [],
+   "v": [
+    "FKB62h_EnDI"
+   ],
    "ch": 29
   },
   "f2h": {
@@ -641,5 +645,14 @@
  "unused": [
   "Jrvya5S0y_g"
  ],
- "notes": "OpenTuition MA has one lecture per chapter, with extra videos under some sections; a section video is matched to the topics from its heading to the next video. Chapters 15 and 27 have no video, and outcomes with no clear lecture (ledger entries, master budget, variance interpretation, cost reduction) rely on ch."
+ "notes": "OpenTuition MA has one lecture per chapter, with extra videos under some sections; a section video is matched to the topics from its heading to the next video. Chapters 15 and 27 have no video, and outcomes with no clear lecture (ledger entries, master budget, variance interpretation, cost reduction) rely on ch.",
+ "rev": [
+  "match",
+  "check"
+ ],
+ "checked": [
+  "a3e: added bqngiaLp0sg (ch 4 \"Cost behaviour\" video, whose run covers section 3 \"Responsibility centres\").",
+  "f2g: added FKB62h_EnDI (ch 29 video: Fitzgerald and Moon, whose dimensions include resource utilisation).",
+  "d5c: ch 26 -> 4 (ch 4 section 3 \"Responsibility centres\" covers responsibility accounting; ch 26 has no such section)."
+ ]
 }

@@ -15,7 +15,9 @@
    "ch": 1
   },
   "a1d": {
-   "v": [],
+   "v": [
+    "TpSMpjwx4N8"
+   ],
    "ch": 1
   },
   "a1e": {
@@ -362,7 +364,8 @@
   },
   "e3b": {
    "v": [
-    "EFJCbnTJSF4"
+    "EFJCbnTJSF4",
+    "W_I4rb-uet8"
    ],
    "ch": 16
   },
@@ -557,7 +560,6 @@
   }
  },
  "unused": [
-  "TpSMpjwx4N8",
   "UUiI-0_OcPM",
   "7ACQSmMmZzw",
   "Ud6m25zBTL8",
@@ -574,5 +576,14 @@
   "9WxKQq1TVhA",
   "qMyXcWMnjLQ"
  ],
- "notes": "OpenTuition's lectures follow the English LW syllabus, so the app's international areas A2-A3, B (CISG, Incoterms) and C (transport and payment) have no matching video and rely on ch only. A video is taken to cover the sections that follow it on the page up to the next video."
+ "notes": "OpenTuition's lectures follow the English LW syllabus, so the app's international areas A2-A3, B (CISG, Incoterms) and C (transport and payment) have no matching video and rely on ch only. A video is taken to cover the sections that follow it on the page up to the next video.",
+ "rev": [
+  "match",
+  "check"
+ ],
+ "checked": [
+  "a1d: added TpSMpjwx4N8 (ch1: its run covers sections 4-5, equity and ratio decidendi, i.e. binding precedent, which is how a common law system works whatever the country).",
+  "e3b: added W_I4rb-uet8 (ch16, section 6: treasury shares are shares the company has bought back, the second half of the outcome).",
+  "Checked the rest against the global syllabus: English-only content (courts, statute, English contract and tort, employment) stays unused, and CISG, Incoterms, arbitration and payment outcomes keep no video because the English rules differ."
+ ]
 }
