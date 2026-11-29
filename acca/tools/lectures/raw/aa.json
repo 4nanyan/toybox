@@ -1,0 +1,1260 @@
+{
+ "paper": "aa",
+ "fetched": "2026-11-29",
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "aa-1-what-is-assurance",
+   "title": "What is Assurance?",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-audit-and-assurance",
+     "title": "1 Audit and assurance",
+     "level": 2,
+     "videos": [
+      [
+       "aYbjfeOqgHA",
+       933
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-elements-of-an-assurance-engagement",
+     "title": "2 Elements of an assurance engagement",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "aa-2-corporate-governance",
+   "title": "Corporate Governance",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-why-corporate-governance-is-needed",
+     "title": "1 Why corporate governance is needed",
+     "level": 2,
+     "videos": [
+      [
+       "t8VG1witED0",
+       1612
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-principles-of-corporate-governance",
+     "title": "2 Principles of corporate governance",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-uk-corporate-governance-code",
+     "title": "3 The UK Corporate Governance Code",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-audit-committee",
+     "title": "4 The audit committee",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "aa-3-auditors-rights-appointment-removal-resignation-and-regulation",
+   "title": "Auditors’ Rights, Appointment, Removal, Resignation and Regulation",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-auditors-rights-and-duties",
+     "title": "1 Auditors’ rights and duties",
+     "level": 2,
+     "videos": [
+      [
+       "kabBj63t8PY",
+       760
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-appointment-of-auditors",
+     "title": "2 Appointment of auditors",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-resignation-of-auditors",
+     "title": "3 Resignation of auditors",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-removal-of-auditors",
+     "title": "4 Removal of auditors",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-regulation",
+     "title": "5 Regulation",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "aa-4-professional-ethics",
+   "title": "Professional Ethics",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "G5PODQZpp-4",
+       2093
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-fundamental-principles",
+     "title": "2 Fundamental principles",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-threats-to-the-fundamental-principles",
+     "title": "3 Threats to the fundamental principles",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-safeguards",
+     "title": "4 Safeguards",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-breaches-of-accas-code",
+     "title": "5 Breaches of ACCA’s Code",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "aa-5-the-auditors-report",
+   "title": "The Auditor’s Report",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "zCq_q7ap9cU",
+       1571
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-financial-statements",
+     "title": "2 Financial statements",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-content-of-an-auditors-report",
+     "title": "3 Content of an auditor’s report",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-isa-701-communicating-key-audit-matters-in-the-independent-auditors-report",
+     "title": "4 ISA 701 Communicating Key Audit Matters in the Independent Auditor's Report",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-illustrative-example",
+     "title": "5 Illustrative example",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-what-is-meant-by-true-and-fair",
+     "title": "6 What is meant by ‘true and fair’?",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-materiality",
+     "title": "7 Materiality",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-guidance-on-materiality",
+     "title": "8 Guidance on materiality",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-other-reporting-responsibilities",
+     "title": "9 Other reporting responsibilities",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "aa-6-audit-opinions-unmodifiedmodified",
+   "title": "Audit Opinions: Unmodified/Modified",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-unmodified-opinion",
+     "title": "1 Unmodified opinion",
+     "level": 2,
+     "videos": [
+      [
+       "7C-0sfcEVo4",
+       1061
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-emphasis-of-matter-and-other-matters",
+     "title": "2 Emphasis of matter and other matters",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-going-concern",
+     "title": "3 Going concern",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-effect-of-going-concern-problems-on-the-auditors-report",
+     "title": "4 Effect of going concern problems on the auditor’s report",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-modified-audit-opinions",
+     "title": "5 Modified audit opinions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-example-of-insufficient-appropriate-audit-evidence",
+     "title": "6 Example of insufficient appropriate audit evidence",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-example-of-disclaimer-of-opinion",
+     "title": "7 Example of disclaimer of opinion",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-material-misstatement-except-for",
+     "title": "8 Material misstatement /‘except for’",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-material-misstatementadverse-opinion",
+     "title": "9 Material misstatement/‘adverse opinion’",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "aa-7-the-stages-of-an-audit-appointment",
+   "title": "The Stages of an Audit – Appointment",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-overview",
+     "title": "1 Overview",
+     "level": 2,
+     "videos": [
+      [
+       "WfpLfjd6Z2E",
+       1201
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-appointment-process-before-you-say-yes",
+     "title": "2 The appointment process: before you say ‘Yes’…",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-communication-with-existing-auditors",
+     "title": "3 Communication with existing auditors",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-preconditions-for-an-audit",
+     "title": "4 Preconditions for an audit",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-engagement-letter",
+     "title": "5 The engagement letter",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-typical-contents-of-an-engagement-letter",
+     "title": "6 Typical contents of an engagement letter",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "aa-8-the-stages-of-an-audit-after-appointment",
+   "title": "The Stages of an Audit – After Appointment",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-overview",
+     "title": "1 Overview",
+     "level": 2,
+     "videos": [
+      [
+       "lHfSoYHY_tM",
+       1422
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-audit-planning",
+     "title": "2 Audit planning",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-understanding-the-entity",
+     "title": "3 Understanding the entity",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-audit-timing",
+     "title": "4 Audit timing",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "aa-9-audit-risk",
+   "title": "Audit Risk",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "w_IgV2XzAgQ",
+       1515
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-audit-risk",
+     "title": "2 Audit risk",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-audit-risk-model",
+     "title": "3 The audit risk model",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-examples-of-the-types-of-risk",
+     "title": "4 Examples of the types of risk",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-where-romm-can-be-found",
+     "title": "5 Where ROMM can be found",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "aa-10-audit-evidence",
+   "title": "Audit Evidence",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-gathering-audit-evidence",
+     "title": "1 Gathering audit evidence",
+     "level": 2,
+     "videos": [
+      [
+       "GqO29F6_ktw",
+       2665
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-sufficient-appropriate-audit-evidence",
+     "title": "2 Sufficient, appropriate audit evidence",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-analytical-procedures",
+     "title": "3 Analytical procedures",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-assertions",
+     "title": "4 The assertions",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "aa-11-audit-sampling",
+   "title": "Audit Sampling",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "mBUigrL36hQ",
+       1344
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-audit-sampling",
+     "title": "2 Audit sampling",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-selection-methods",
+     "title": "3 Selection methods",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-monetary-unit-sampling",
+     "title": "4 Monetary unit sampling",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-evaluate-sample-results",
+     "title": "5 Evaluate sample results",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "aa-12-internal-control",
+   "title": "Internal Control",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-recording-the-clients-accounting-system",
+     "title": "1 Recording the client’s accounting system",
+     "level": 2,
+     "videos": [
+      [
+       "bHIpuE-15xk",
+       2172
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-components-of-internal-control",
+     "title": "2 Components of internal control",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-control-activities",
+     "title": "3 Control activities",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-inherent-limitations-of-internal-control",
+     "title": "4 Inherent limitations of internal control",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-a-reminder-of-the-audit-approach",
+     "title": "5 A reminder of the audit approach",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-tests-of-controls",
+     "title": "6 Tests of controls",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-reporting-on-internal-control",
+     "title": "7 Reporting on internal control",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "aa-13-accounting-systems",
+   "title": "Accounting Systems",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-purchases-system",
+     "title": "1 The purchases system",
+     "level": 2,
+     "videos": [
+      [
+       "IkQVec91POI",
+       2486
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-sales-system",
+     "title": "2 The sales system",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-payroll-system",
+     "title": "3 The payroll system",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-inventory-system",
+     "title": "4 The inventory system",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-cash-system",
+     "title": "5 The cash system",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-non-current-assets",
+     "title": "6 Non-current assets",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "aa-14-computer-system-controls",
+   "title": "Computer System Controls",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-types-of-control-activities",
+     "title": "1 Types of control activities",
+     "level": 2,
+     "videos": [
+      [
+       "UC4R8oVk9Yw",
+       1815
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-input-controls",
+     "title": "2 Input controls",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-controls-over-standing-data",
+     "title": "3 Controls over standing data",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-processing-controls",
+     "title": "4 Processing controls",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-output-controls",
+     "title": "5 Output controls",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "aa-15-automated-tools-and-techniques",
+   "title": "Automated Tools and Techniques",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-use-in-an-audit",
+     "title": "1 Use in an audit",
+     "level": 2,
+     "videos": [
+      [
+       "WBCmx9SFV-g",
+       641
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-data-analytics",
+     "title": "2 Data analytics",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-benefits-and-challenges-of-atts",
+     "title": "3 Benefits and Challenges of ATTs",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "aa-16-the-final-audit-the-assertions-revisited",
+   "title": "The Final Audit – the Assertions Revisited",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "0UqQA-O6Q4o",
+       685
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-assertions-about-classes-of-transactions-and-events-and-related-disclosures",
+     "title": "2 Assertions about classes of transactions and events and related disclosures",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-assertions-about-account-balances-and-related-disclosures",
+     "title": "3 Assertions about account balances and related disclosures",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "aa-17-trade-receivables",
+   "title": "Trade Receivables",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-relevant-assertions",
+     "title": "1 The relevant assertions",
+     "level": 2,
+     "videos": [
+      [
+       "O_NzkS42JiM",
+       1197
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-external-confirmation",
+     "title": "2 External confirmation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-other-work-on-receivables",
+     "title": "3 Other work on receivables",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "slug": "aa-18-trade-payables",
+   "title": "Trade Payables",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "fLx6HGDF71o",
+       392
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "slug": "aa-19-accruals-and-prepayments",
+   "title": "Accruals and Prepayments",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "i5bhRcW5ous",
+       340
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "slug": "aa-20-inventory",
+   "title": "Inventory",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "Zr8rwNFGaBY",
+       1454
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-year-end-physical-inventory-counts-stocktake",
+     "title": "2 Year-end physical inventory counts ('stocktake')",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-inventory-valuation",
+     "title": "3 Inventory valuation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-cut-off-purchases",
+     "title": "4 Cut-off: purchases",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-cut-off-sales",
+     "title": "5 Cut-off: sales",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "slug": "aa-21-bank-and-cash",
+   "title": "Bank and Cash",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-bank-balance",
+     "title": "1 Bank balance",
+     "level": 2,
+     "videos": [
+      [
+       "epsiqvPE7Bs",
+       218
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-cash-in-hand",
+     "title": "2 Cash in hand",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "slug": "aa-22-non-current-assets",
+   "title": "Non-Current Assets",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-relevant-assertions",
+     "title": "1 Relevant assertions",
+     "level": 2,
+     "videos": [
+      [
+       "WBiW8He8630",
+       486
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-audit-procedures",
+     "title": "2 Audit procedures",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-revaluations",
+     "title": "3 Revaluations",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "slug": "aa-23-using-the-work-of-others",
+   "title": "Using the Work of Others",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction-to-internal-audit",
+     "title": "1 Introduction to internal audit",
+     "level": 2,
+     "videos": [
+      [
+       "6O1GhfoFp0s",
+       735
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-internal-audit-functions",
+     "title": "2 Internal audit functions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-using-the-work-of-internal-audit",
+     "title": "3 Using the work of internal audit",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-using-the-work-of-experts",
+     "title": "4 Using the work of experts",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "slug": "aa-24-audit-documentation-and-quality-management",
+   "title": "Audit Documentation and Quality Management",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-purpose-of-audit-documentation",
+     "title": "1 The purpose of audit documentation",
+     "level": 2,
+     "videos": [
+      [
+       "RoILhatFLlg",
+       1465
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-types-of-audit-file",
+     "title": "2 The types of audit file",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-structure-of-the-current-audit-file",
+     "title": "3 Structure of the current audit file",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-typical-contents-of-working-papers",
+     "title": "4 Typical contents of working papers",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-quality-management",
+     "title": "5 Quality Management",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "slug": "aa-25-fraud-laws-and-regulations",
+   "title": "Fraud, Laws and Regulations",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-definitions",
+     "title": "1 Definitions",
+     "level": 2,
+     "videos": [
+      [
+       "EwEIvAn4UNs",
+       304
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-fraud-in-an-audit-of-financial-statements",
+     "title": "2 Fraud in an Audit of Financial Statements",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-laws-and-regulations",
+     "title": "3 Laws and Regulations",
+     "level": 2,
+     "videos": [
+      [
+       "tZAZ114OXPk",
+       616
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "slug": "aa-26-subsequent-events",
+   "title": "Subsequent Events",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-events-after-the-reporting-period",
+     "title": "1 Events after the reporting period",
+     "level": 2,
+     "videos": [
+      [
+       "NspZZCCBcyc",
+       478
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-active-and-passive-duty",
+     "title": "2 'Active' and 'passive' duty",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "slug": "aa-27-contingent-assets-and-liabilities",
+   "title": "Contingent Assets and Liabilities",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-contingent-liability",
+     "title": "1 Contingent liability",
+     "level": 2,
+     "videos": [
+      [
+       "-EX5Ma942e0",
+       506
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-contingent-asset",
+     "title": "2 Contingent asset",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "slug": "aa-28-written-representations",
+   "title": "Written Representations",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "sWAwXYkm7Jo",
+       479
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-examples",
+     "title": "2 Examples",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-potential-problems",
+     "title": "3 Potential problems",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "slug": "aa-29-the-auditors-report-revisited",
+   "title": "The Auditor’s Report - Revisited",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-purpose-of-the-audit",
+     "title": "1 The purpose of the audit",
+     "level": 2,
+     "videos": [
+      [
+       "7olr65umcKA",
+       573
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-outcome-of-the-audit-process",
+     "title": "2 Outcome of the audit process",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "slug": "aa-30-employability-and-technology-skills",
+   "title": "Employability and Technology Skills",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-navigating-the-exam-and-the-tools-available",
+     "title": "2 Navigating the exam and the tools available",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-acca-resources",
+     "title": "3 ACCA Resources",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  }
+ ]
+}

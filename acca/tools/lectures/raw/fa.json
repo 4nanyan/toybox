@@ -1,0 +1,1477 @@
+{
+ "paper": "fa",
+ "fetched": "2026-11-29",
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "fa-1-introduction-to-accounting",
+   "title": "Introduction to Accounting",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "SlZIouYE7jg",
+       1110
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-definition-of-accounting",
+     "title": "2 Definition of accounting",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-types-of-business-entity",
+     "title": "3 Types of business entity",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-users-of-accounting-information",
+     "title": "4 Users of accounting information",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-comparison-of-financial-accounting-with-management-accounting",
+     "title": "5 Comparison of Financial accounting with Management accounting",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "fa-2-the-statement-of-financial-position-and-statement-of-profit-or-loss",
+   "title": "The Statement of Financial Position and Statement of Profit or Loss",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "ASmShFOzXqc",
+       2442
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-dual-or-double-effect-of-transactions",
+     "title": "2 The dual (or double) effect of transactions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-statement-of-financial-position",
+     "title": "3 The Statement of Financial Position",
+     "level": 2,
+     "videos": [
+      [
+       "dkZ0CBmV_7I",
+       1097
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-statement-of-profit-or-loss",
+     "title": "4 The Statement of Profit or Loss",
+     "level": 2,
+     "videos": [
+      [
+       "FIIPNfcvTko",
+       547
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-difference-between-capital-and-revenue-items",
+     "title": "5 The difference between Capital and Revenue items",
+     "level": 2,
+     "videos": [
+      [
+       "t2kzr8XiJWc",
+       1048
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-accounting-equation",
+     "title": "6 The Accounting Equation",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "fa-3-double-entry-bookkeeping",
+   "title": "Double Entry Bookkeeping",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "9fsxkaVdC80",
+       1731
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-nominal-ledger",
+     "title": "2 The nominal ledger",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-general-rules-of-double-entry",
+     "title": "3 The general rules of double entry",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-worked-example",
+     "title": "4 Worked example",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-balancing-the-accounts",
+     "title": "5 Balancing the accounts",
+     "level": 2,
+     "videos": [
+      [
+       "ksb0wF_1Juc",
+       1460
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-trial-balance",
+     "title": "6 The trial balance",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-closing-off-the-accounts",
+     "title": "7 Closing off the accounts",
+     "level": 2,
+     "videos": [
+      [
+       "lAL672P_tLM",
+       1243
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-preparation-of-the-financial-statements",
+     "title": "8 Preparation of the Financial Statements",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-tidying-up-the-owner",
+     "title": "9 ‘Tidying up’ the owner.",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "fa-4-accruals-and-prepayments",
+   "title": "Accruals and Prepayments",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-prepayments",
+     "title": "2 Prepayments",
+     "level": 2,
+     "videos": [
+      [
+       "yEqNYJxOaS8",
+       1071
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-accruals",
+     "title": "3 Accruals",
+     "level": 2,
+     "videos": [
+      [
+       "SW2CF54Kccg",
+       936
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-subsequent-accounting-periods",
+     "title": "4 Subsequent accounting periods",
+     "level": 2,
+     "videos": [
+      [
+       "s3ZjqRBfoRA",
+       1052
+      ],
+      [
+       "YxnDSP_G5qQ",
+       996
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-summary-of-entries",
+     "title": "5 Summary of entries",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "fa-5-ias-37-provisions-contingent-liabilities-and-contingent-assets",
+   "title": "IAS 37 – Provisions, Contingent Liabilities and Contingent Assets",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "qnWz_ewBE5s",
+       709
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-definitions",
+     "title": "1 . Definitions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-requirements-of-ias-37",
+     "title": "2 . The requirements of IAS 37:",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "fa-6-depreciation",
+   "title": "Depreciation",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "paNJBI8kho8",
+       1388
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-non-current-assets",
+     "title": "2 Non-current assets",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-depreciation",
+     "title": "3 Depreciation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-methods-of-calculating-depreciation",
+     "title": "4 Methods of calculating depreciation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-straight-line-method",
+     "title": "Straight line method",
+     "level": 4,
+     "videos": [
+      [
+       "_vUUiR_hFuQ",
+       1238
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-reducing-or-diminishing-balance-method",
+     "title": "Reducing (or Diminishing) balance method",
+     "level": 4,
+     "videos": [
+      [
+       "WzaJmcsiLp0",
+       898
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-accounting-for-depreciation",
+     "title": "5 Accounting for depreciation",
+     "level": 2,
+     "videos": [
+      [
+       "n9U6PqAYgLQ",
+       916
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-sale-of-non-current-assets",
+     "title": "6 Sale of non-current assets",
+     "level": 2,
+     "videos": [
+      [
+       "MSqm8Q32TXE",
+       1352
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-revaluation-of-non-current-assets",
+     "title": "7 Revaluation of non-current assets",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-non-current-assets-register",
+     "title": "8 The non-current assets register",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "fa-7-the-provisions-of-ias-16-property-plant-and-equipment",
+   "title": "The provisions of IAS 16 Property, Plant and Equipment",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "AbEW7aKx9rw",
+       274
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-main-points-of-ias-16-are-as-follows",
+     "title": "1 The main points of IAS 16 are as follows:",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-disclosure-requirements",
+     "title": "2 Disclosure requirements",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "fa-8-irrecoverable-debts-and-allowances",
+   "title": "Irrecoverable Debts and Allowances",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-definitions",
+     "title": "2 Definitions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-treatment-in-the-financial-statements",
+     "title": "3 Treatment in the financial statements",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-general-allowance-for-receivables",
+     "title": "General allowance for receivables:",
+     "level": 4,
+     "videos": [
+      [
+       "3vJcpg5kPF0",
+       1265
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-accounting-entries",
+     "title": "4 The accounting entries",
+     "level": 2,
+     "videos": [
+      [
+       "i7_yObm1tb0",
+       785
+      ],
+      [
+       "WcxKaMmitp8",
+       2011
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "fa-9-inventory-and-ias-2",
+   "title": "Inventory and IAS 2",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-accounting-entries",
+     "title": "2 The accounting entries",
+     "level": 2,
+     "videos": [
+      [
+       "xs_9oyGbZo4",
+       1429
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-valuation-of-inventory",
+     "title": "3 The valuation of inventory",
+     "level": 2,
+     "videos": [
+      [
+       "Z8mwmiNlNpU",
+       710
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-determination-of-cost",
+     "title": "4 The determination of cost",
+     "level": 2,
+     "videos": [
+      [
+       "-x7tUFvc6no",
+       1507
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-provisions-of-ias-2-inventories",
+     "title": "5 The provisions of IAS 2: Inventories",
+     "level": 2,
+     "videos": [
+      [
+       "s831fwTKpUk",
+       383
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-continuous-inventory-recording",
+     "title": "6 Continuous inventory recording",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "fa-10-the-use-of-computers-in-accounting",
+   "title": "The use of computers in accounting",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "1o0YZFlRUgA",
+       1092
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-benefits-of-using-computerising-accounting-software",
+     "title": "2 Benefits of using computerising accounting software",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-desktop-vs-cloud-accounting-software",
+     "title": "3 Desktop vs Cloud accounting software",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-data-entry",
+     "title": "4 Data entry",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-transaction-processing-system-or-software",
+     "title": "5 Transaction Processing System (or Software)",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "fa-11-journal-entries",
+   "title": "Journal Entries",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "i_HeZHOuXvc",
+       305
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-format-of-journal-entries",
+     "title": "2 The format of journal entries",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "fa-12-sales-tax",
+   "title": "Sales Tax",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "H0eCttbAArY",
+       1384
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-principles-of-sales-tax",
+     "title": "2 The principles of sales tax",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-calculation-of-sales-tax",
+     "title": "3 The calculation of sales tax",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-accounting-entries",
+     "title": "4 The accounting entries",
+     "level": 2,
+     "videos": [
+      [
+       "0Jlth4cqf4g",
+       754
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "fa-13-accounting-for-limited-companies",
+   "title": "Accounting for Limited Companies",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-key-features-of-a-limited-company",
+     "title": "2 The key features of a limited company",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-layout-of-financial-statements",
+     "title": "3 The layout of Financial Statements",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-statement-of-profit-or-loss",
+     "title": "4 The Statement of Profit or Loss",
+     "level": 2,
+     "videos": [
+      [
+       "wOBcz7bYBM8",
+       815
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-statement-of-financial-position",
+     "title": "5 The Statement of Financial Position",
+     "level": 2,
+     "videos": [
+      [
+       "sPKEGl7Gfr8",
+       985
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-capital-on-the-statement-of-financial-position",
+     "title": "6 Capital on the Statement of Financial Position",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-dividends",
+     "title": "7 Dividends",
+     "level": 2,
+     "videos": [
+      [
+       "WHR0h73u83I",
+       1696
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-reserves",
+     "title": "8 Reserves",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-issue-of-shares",
+     "title": "9 The issue of shares",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-rights-issues-and-bonus-issues-of-shares",
+     "title": "10 Rights issues and Bonus issues of shares",
+     "level": 2,
+     "videos": [
+      [
+       "n4H85izo2o8",
+       1297
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-revaluation-reserve",
+     "title": "11 The Revaluation Reserve",
+     "level": 2,
+     "videos": [
+      [
+       "DDbvJ3ZdjQI",
+       1133
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-preference-shares",
+     "title": "12 Preference Shares",
+     "level": 2,
+     "videos": [
+      [
+       "5uD-3Epc7Vg",
+       653
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-statement-of-comprehensive-income",
+     "title": "13 The Statement of Comprehensive Income",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-statement-of-changes-in-equity",
+     "title": "14 The Statement of Changes in Equity",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "fa-14-statements-of-cash-flows",
+   "title": "Statements of Cash Flows",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "ClJqO1hhCtA",
+       600
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-description",
+     "title": "2 Description",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-indirect-method",
+     "title": "3 The indirect method",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-statement-of-cash-flows-proforma",
+     "title": "Statement of Cash Flows - PROFORMA",
+     "level": 4,
+     "videos": [
+      [
+       "ZmXfBE6xAaU",
+       1938
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-direct-method",
+     "title": "4 The direct method",
+     "level": 2,
+     "videos": [
+      [
+       "VmlYLd1QKkQ",
+       1231
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "fa-15-bank-reconciliations",
+   "title": "Bank Reconciliations",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "WxrA3vtAMOw",
+       1483
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-terminology",
+     "title": "2 Terminology",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-reasons-why-the-balance-on-the-bank-statement-may-differ-from-the-balance-in-the-cash-account",
+     "title": "3 Reasons why the balance on the bank statement may differ from the balance in the cash account",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-preparation-of-a-bank-reconciliation-statement",
+     "title": "4 The preparation of a bank reconciliation statement",
+     "level": 2,
+     "videos": [
+      [
+       "DCtYgIAWpuA",
+       723
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "fa-16-supplier-statement-reconciliation",
+   "title": "Supplier Statement Reconciliation",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "m7s2XphVuVs",
+       1671
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-reasons-for-differences",
+     "title": "2 Reasons for differences",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-returns-discounts-and-contra-entries",
+     "title": "3 Returns, discounts, and contra entries",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "fa-17-adjustments-to-profit-and-suspense-accounts",
+   "title": "Adjustments to Profit and Suspense Accounts",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-adjustments-to-profit",
+     "title": "2 Adjustments to profit",
+     "level": 2,
+     "videos": [
+      [
+       "BON55wwwyYs",
+       887
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-suspense-accounts",
+     "title": "3 Suspense Accounts",
+     "level": 2,
+     "videos": [
+      [
+       "EheCM7WY3ow",
+       1338
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "slug": "fa-18-mark-up-and-margins",
+   "title": "Mark-up and Margins",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "HC1medJkvcQ",
+       1100
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-mark-up",
+     "title": "2 Mark-up",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-gross-profit-margin",
+     "title": "3 Gross profit margin",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-more-complicated-questions",
+     "title": "4 More complicated questions",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "slug": "fa-19-accounting-conventions-and-policies",
+   "title": "Accounting Conventions and Policies",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "5-zfjI0XOqc",
+       1379
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-fundamental-accounting-concepts",
+     "title": "2 The fundamental accounting concepts.",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-other-accounting-concepts-and-qualitative-characteristics",
+     "title": "3 Other accounting concepts and qualitative characteristics",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-alternative-valuation-bases",
+     "title": "4 Alternative Valuation Bases",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-ifrs-15-revenue-from-contracts-with-customers",
+     "title": "5 IFRS 15 Revenue from contracts with customers",
+     "level": 2,
+     "videos": [
+      [
+       "W8D1zPsvDSk",
+       955
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-ifrs-15-prompt-payment-discount",
+     "title": "6 IFRS 15 Prompt payment discount",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "slug": "fa-20-ias-10-events-after-the-reporting-period",
+   "title": "IAS 10 – Events after the Reporting Period",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "RHofVmTIOBY",
+       940
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-ias-10-events-after-the-reporting-period",
+     "title": "2 IAS 10: Events after the reporting period",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "slug": "fa-21-ias-38-intangible-assets-goodwill-research-and-development",
+   "title": "IAS 38 – Intangible Assets: Goodwill, Research and Development",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "xmaOu1BCJV0",
+       934
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-goodwill",
+     "title": "2 Goodwill",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-research-and-development",
+     "title": "3 Research and Development",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "slug": "fa-22-group-accounts-the-consolidated-statement-of-financial-position-1",
+   "title": "Group Accounts – The Consolidated Statement of Financial Position (1)",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "YnUQfCUzyVw",
+       1225
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-definitions",
+     "title": "2 Definitions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-consolidated-statement-of-financial-position",
+     "title": "3 The Consolidated Statement of Financial Position",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-pre-acquisition-profits",
+     "title": "4 Pre-acquisition profits",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-goodwill-arising-on-consolidation",
+     "title": "5 Goodwill arising on consolidation",
+     "level": 2,
+     "videos": [
+      [
+       "fUsl6ypG2o0",
+       1313
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "slug": "fa-23-group-accounts-the-consolidated-statement-of-financial-position-2",
+   "title": "Group Accounts – The Consolidated Statement of Financial Position (2)",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "drA-ld729nE",
+       820
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-non-controlling-interest",
+     "title": "2 Non-controlling interest",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-goodwill-arising-on-consolidation",
+     "title": "3 Goodwill arising on consolidation",
+     "level": 2,
+     "videos": [
+      [
+       "ww4RRo24Imw",
+       1047
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-inter-entity-transactions",
+     "title": "4 Inter-entity transactions",
+     "level": 2,
+     "videos": [
+      [
+       "yLnkU-TDJVA",
+       1634
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "slug": "fa-24-group-accounts-the-consolidated-statement-of-profit-or-loss",
+   "title": "Group Accounts – The Consolidated Statement of Profit or Loss",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "4GJZ3gnXNxo",
+       933
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-principles",
+     "title": "2 The Principles",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-inter-entity-or-intra-group-trading",
+     "title": "3 Inter entity (or intra-group) trading",
+     "level": 2,
+     "videos": [
+      [
+       "Vi8lmUkSOFg",
+       1000
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "slug": "fa-25-group-accounts-further-points",
+   "title": "Group Accounts – Further Points",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "KkE5SrW09pQ",
+       702
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-definition-of-a-subsidiary",
+     "title": "2 The definition of a subsidiary",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-associate-companies",
+     "title": "3 Associate companies",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "slug": "fa-26-interpretation-of-financial-statements",
+   "title": "Interpretation of Financial Statements",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "BsTYF81g9bw",
+       1393
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-main-areas",
+     "title": "2 The main areas",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-worked-example",
+     "title": "3 Worked example",
+     "level": 2,
+     "videos": [
+      [
+       "llYvazUKJ2c",
+       1556
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-limitations-of-ratio-analysis",
+     "title": "4 Limitations of ratio analysis",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "slug": "fa-27-the-regulatory-framework",
+   "title": "The Regulatory Framework",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "xSHFj69GeXw",
+       351
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-purpose-of-international-financial-reporting-standards-previously-called-international-accounting-standards",
+     "title": "2 The purpose of International Financial Reporting Standards (previously called International Accounting Standards).",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-international-financial-reporting-standards-foundation",
+     "title": "3 The International Financial Reporting Standards Foundation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-international-accounting-standards-board-iasb",
+     "title": "4 The International Accounting Standards Board (IASB)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-ifrs-advisory-council-iac",
+     "title": "5 The IFRS Advisory Council (IAC)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-international-financial-reporting-interpretations-committee-ifric",
+     "title": "6 The International Financial Reporting Interpretations Committee (IFRIC)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-exposure-drafts",
+     "title": "7 Exposure Drafts",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-conceptual-framework",
+     "title": "8 The Conceptual Framework",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "slug": "fa-28-business-documentation",
+   "title": "Business Documentation",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "QVFjtV0G-V4",
+       94
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-business-documents",
+     "title": "2 Business Documents",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  }
+ ]
+}

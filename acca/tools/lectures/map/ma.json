@@ -1,0 +1,645 @@
+{
+ "o": {
+  "a1a": {
+   "v": [
+    "xReX9LOcZAY"
+   ],
+   "ch": 1
+  },
+  "a1b": {
+   "v": [
+    "xReX9LOcZAY"
+   ],
+   "ch": 1
+  },
+  "a1c": {
+   "v": [
+    "xReX9LOcZAY"
+   ],
+   "ch": 1
+  },
+  "a1d": {
+   "v": [],
+   "ch": 1
+  },
+  "a2a": {
+   "v": [
+    "sqsBj_t2_8Q"
+   ],
+   "ch": 21
+  },
+  "a2b": {
+   "v": [
+    "ChXkmG78gxo"
+   ],
+   "ch": 2
+  },
+  "a2c": {
+   "v": [],
+   "ch": 2
+  },
+  "a3a": {
+   "v": [
+    "5y1C05KGeaI"
+   ],
+   "ch": 4
+  },
+  "a3b": {
+   "v": [
+    "5y1C05KGeaI",
+    "bqngiaLp0sg"
+   ],
+   "ch": 4
+  },
+  "a3c": {
+   "v": [
+    "bqngiaLp0sg"
+   ],
+   "ch": 4
+  },
+  "a3d": {
+   "v": [
+    "5y1C05KGeaI"
+   ],
+   "ch": 4
+  },
+  "a3e": {
+   "v": [],
+   "ch": 4
+  },
+  "a4a": {
+   "v": [],
+   "ch": 3
+  },
+  "a4b": {
+   "v": [
+    "__UjWkEBSic"
+   ],
+   "ch": 3
+  },
+  "b1a": {
+   "v": [
+    "ChXkmG78gxo"
+   ],
+   "ch": 2
+  },
+  "b2a": {
+   "v": [
+    "ImIImCkc1NY",
+    "k0Z0RBo_fuM"
+   ],
+   "ch": 18
+  },
+  "b2b": {
+   "v": [
+    "ImIImCkc1NY"
+   ],
+   "ch": 18
+  },
+  "b2c": {
+   "v": [
+    "1W8dICltw0M"
+   ],
+   "ch": 18
+  },
+  "b2d": {
+   "v": [
+    "k0Z0RBo_fuM"
+   ],
+   "ch": 18
+  },
+  "b2e": {
+   "v": [
+    "sy_cGcHuH98"
+   ],
+   "ch": 20
+  },
+  "b2f": {
+   "v": [
+    "rl338y34Ecg"
+   ],
+   "ch": 19
+  },
+  "b2g": {
+   "v": [
+    "rl338y34Ecg"
+   ],
+   "ch": 19
+  },
+  "b2h": {
+   "v": [
+    "sy_cGcHuH98"
+   ],
+   "ch": 20
+  },
+  "b2i": {
+   "v": [],
+   "ch": 15
+  },
+  "b3a": {
+   "v": [
+    "sqsBj_t2_8Q"
+   ],
+   "ch": 21
+  },
+  "b3b": {
+   "v": [],
+   "ch": 21
+  },
+  "b3c": {
+   "v": [
+    "BxWI87-5d0s"
+   ],
+   "ch": 22
+  },
+  "b3d": {
+   "v": [
+    "FuhqnRRSk5E"
+   ],
+   "ch": 22
+  },
+  "b3e": {
+   "v": [],
+   "ch": 22
+  },
+  "b3f": {
+   "v": [
+    "leFuqw45c2Y"
+   ],
+   "ch": 23
+  },
+  "b4a": {
+   "v": [],
+   "ch": 3
+  },
+  "c1a1": {
+   "v": [
+    "14U3oMIrRqo"
+   ],
+   "ch": 5
+  },
+  "c1a2": {
+   "v": [],
+   "ch": 5
+  },
+  "c1a3": {
+   "v": [
+    "2BhDMbzi0TI",
+    "WeHgeNCEUUs"
+   ],
+   "ch": 6
+  },
+  "c1a4": {
+   "v": [
+    "2BhDMbzi0TI",
+    "_Z62QSKem3c"
+   ],
+   "ch": 6
+  },
+  "c1a5": {
+   "v": [
+    "PAmIrmfPl6w"
+   ],
+   "ch": 6
+  },
+  "c1a6": {
+   "v": [
+    "WeHgeNCEUUs"
+   ],
+   "ch": 6
+  },
+  "c1a7": {
+   "v": [
+    "14U3oMIrRqo"
+   ],
+   "ch": 5
+  },
+  "c1a8": {
+   "v": [],
+   "ch": 4
+  },
+  "c1b1": {
+   "v": [
+    "qYyC3i9-VDk"
+   ],
+   "ch": 7
+  },
+  "c1b2": {
+   "v": [],
+   "ch": 7
+  },
+  "c1b3": {
+   "v": [
+    "qYyC3i9-VDk"
+   ],
+   "ch": 7
+  },
+  "c1b4": {
+   "v": [],
+   "ch": 7
+  },
+  "c1b5": {
+   "v": [
+    "qYyC3i9-VDk"
+   ],
+   "ch": 7
+  },
+  "c1c1": {
+   "v": [
+    "xyVKfzwiC60"
+   ],
+   "ch": 8
+  },
+  "c1c2": {
+   "v": [
+    "kzxbFydNXwM"
+   ],
+   "ch": 8
+  },
+  "c1c3": {
+   "v": [
+    "QWRoKw2cIdA",
+    "kzxbFydNXwM"
+   ],
+   "ch": 8
+  },
+  "c1c4": {
+   "v": [
+    "xyVKfzwiC60"
+   ],
+   "ch": 8
+  },
+  "c1c5": {
+   "v": [],
+   "ch": 8
+  },
+  "c1c6": {
+   "v": [],
+   "ch": 8
+  },
+  "c2a": {
+   "v": [
+    "PeYiszuKO48"
+   ],
+   "ch": 10
+  },
+  "c2b": {
+   "v": [
+    "j1HvmZJf4Qg",
+    "PeYiszuKO48"
+   ],
+   "ch": 9
+  },
+  "c2c": {
+   "v": [
+    "PeYiszuKO48"
+   ],
+   "ch": 10
+  },
+  "c2d": {
+   "v": [
+    "PeYiszuKO48"
+   ],
+   "ch": 10
+  },
+  "c3a": {
+   "v": [
+    "b0grzYQbpZc"
+   ],
+   "ch": 14
+  },
+  "c3b": {
+   "v": [
+    "b0grzYQbpZc"
+   ],
+   "ch": 14
+  },
+  "c3c": {
+   "v": [
+    "o4YG491Kd2M"
+   ],
+   "ch": 11
+  },
+  "c3d": {
+   "v": [
+    "PfhfVJQFw2s",
+    "97HRMkLvZqM"
+   ],
+   "ch": 12
+  },
+  "c3e": {
+   "v": [
+    "SnO4X4f4Py4"
+   ],
+   "ch": 13
+  },
+  "c3f": {
+   "v": [],
+   "ch": 13
+  },
+  "c3g": {
+   "v": [
+    "b0grzYQbpZc"
+   ],
+   "ch": 14
+  },
+  "c3h": {
+   "v": [
+    "b0grzYQbpZc"
+   ],
+   "ch": 14
+  },
+  "c4a": {
+   "v": [],
+   "ch": 15
+  },
+  "d1a": {
+   "v": [
+    "pl3g3qJ1oBM"
+   ],
+   "ch": 16
+  },
+  "d1b": {
+   "v": [
+    "pz7KcrE569U",
+    "pl3g3qJ1oBM"
+   ],
+   "ch": 16
+  },
+  "d2a": {
+   "v": [
+    "pz7KcrE569U"
+   ],
+   "ch": 16
+  },
+  "d2b": {
+   "v": [
+    "ln-V_6zRb04"
+   ],
+   "ch": 16
+  },
+  "d2c": {
+   "v": [
+    "HljwPTn7e9Q"
+   ],
+   "ch": 16
+  },
+  "d2d": {
+   "v": [],
+   "ch": 16
+  },
+  "d2e": {
+   "v": [],
+   "ch": 16
+  },
+  "d2f": {
+   "v": [],
+   "ch": 16
+  },
+  "d3a": {
+   "v": [],
+   "ch": 26
+  },
+  "d3b": {
+   "v": [
+    "TZ1fJrirNko"
+   ],
+   "ch": 26
+  },
+  "d4a": {
+   "v": [],
+   "ch": 25
+  },
+  "d4b": {
+   "v": [
+    "i5IjulqQ8Oc"
+   ],
+   "ch": 24
+  },
+  "d4c": {
+   "v": [
+    "lL0slxEeCe4",
+    "i5IjulqQ8Oc"
+   ],
+   "ch": 24
+  },
+  "d4d": {
+   "v": [],
+   "ch": 25
+  },
+  "d4e": {
+   "v": [
+    "11K0jfOvKhY"
+   ],
+   "ch": 25
+  },
+  "d4f": {
+   "v": [
+    "11K0jfOvKhY"
+   ],
+   "ch": 25
+  },
+  "d4g": {
+   "v": [
+    "NWshCJxGs0w"
+   ],
+   "ch": 25
+  },
+  "d5a": {
+   "v": [
+    "TZ1fJrirNko"
+   ],
+   "ch": 26
+  },
+  "d5b": {
+   "v": [],
+   "ch": 26
+  },
+  "d5c": {
+   "v": [],
+   "ch": 26
+  },
+  "d5d": {
+   "v": [],
+   "ch": 26
+  },
+  "d6a": {
+   "v": [
+    "GeL-JhtT5EY"
+   ],
+   "ch": 17
+  },
+  "d6b": {
+   "v": [
+    "GeL-JhtT5EY"
+   ],
+   "ch": 17
+  },
+  "d6c": {
+   "v": [
+    "GeL-JhtT5EY"
+   ],
+   "ch": 17
+  },
+  "e1a": {
+   "v": [],
+   "ch": 26
+  },
+  "e1b": {
+   "v": [],
+   "ch": 26
+  },
+  "e2a": {
+   "v": [
+    "tF71W_r-OZ4"
+   ],
+   "ch": 26
+  },
+  "e2b": {
+   "v": [
+    "LgGE8dp7w44",
+    "7T5zzErm_1w"
+   ],
+   "ch": 26
+  },
+  "e2c": {
+   "v": [
+    "LgGE8dp7w44",
+    "7T5zzErm_1w"
+   ],
+   "ch": 26
+  },
+  "e2d": {
+   "v": [
+    "7T5zzErm_1w",
+    "LgGE8dp7w44"
+   ],
+   "ch": 26
+  },
+  "e2e": {
+   "v": [
+    "7T5zzErm_1w",
+    "LgGE8dp7w44"
+   ],
+   "ch": 26
+  },
+  "e2f": {
+   "v": [],
+   "ch": 26
+  },
+  "e2g": {
+   "v": [],
+   "ch": 26
+  },
+  "e2h": {
+   "v": [],
+   "ch": 26
+  },
+  "e3a": {
+   "v": [],
+   "ch": 26
+  },
+  "e3b": {
+   "v": [
+    "hM5aWHO1A5k"
+   ],
+   "ch": 26
+  },
+  "f1a": {
+   "v": [],
+   "ch": 27
+  },
+  "f1b": {
+   "v": [],
+   "ch": 27
+  },
+  "f2a": {
+   "v": [
+    "rQDic2dakrc",
+    "RTm9ym5x5HE"
+   ],
+   "ch": 28
+  },
+  "f2b": {
+   "v": [
+    "rQDic2dakrc",
+    "RTm9ym5x5HE"
+   ],
+   "ch": 28
+  },
+  "f2c": {
+   "v": [
+    "FKB62h_EnDI"
+   ],
+   "ch": 29
+  },
+  "f2d": {
+   "v": [],
+   "ch": 27
+  },
+  "f2e": {
+   "v": [
+    "FKB62h_EnDI"
+   ],
+   "ch": 29
+  },
+  "f2f": {
+   "v": [
+    "qYyC3i9-VDk"
+   ],
+   "ch": 7
+  },
+  "f2g": {
+   "v": [],
+   "ch": 29
+  },
+  "f2h": {
+   "v": [
+    "3Lv8Joy_jlo"
+   ],
+   "ch": 30
+  },
+  "f2i": {
+   "v": [
+    "FKB62h_EnDI"
+   ],
+   "ch": 29
+  },
+  "f3a": {
+   "v": [],
+   "ch": 15
+  },
+  "f3b": {
+   "v": [],
+   "ch": 15
+  },
+  "f4a": {
+   "v": [
+    "FKB62h_EnDI"
+   ],
+   "ch": 29
+  },
+  "f4b": {
+   "v": [
+    "FKB62h_EnDI"
+   ],
+   "ch": 29
+  },
+  "f4c": {
+   "v": [],
+   "ch": 30
+  },
+  "f4d": {
+   "v": [],
+   "ch": 29
+  },
+  "f4e": {
+   "v": [],
+   "ch": 28
+  }
+ },
+ "unused": [
+  "Jrvya5S0y_g"
+ ],
+ "notes": "OpenTuition MA has one lecture per chapter, with extra videos under some sections; a section video is matched to the topics from its heading to the next video. Chapters 15 and 27 have no video, and outcomes with no clear lecture (ledger entries, master budget, variance interpretation, cost reduction) rely on ch."
+}

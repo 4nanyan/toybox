@@ -1,0 +1,1243 @@
+{
+ "paper": "bt",
+ "fetched": "2026-11-29",
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "bt-1-the-nature-and-structure-of-organisations",
+   "title": "The nature and structure of organisations",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-organisations",
+     "title": "1 Organisations",
+     "level": 2,
+     "videos": [
+      [
+       "0Ga9bp744Mc",
+       1764
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-systems",
+     "title": "2 Systems",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-types-of-organisation",
+     "title": "3 Types of organisation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-organisation-structures",
+     "title": "4 Organisation structures",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-levels",
+     "title": "5 Levels",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-tallnarrow-wideflat",
+     "title": "6 Tall/narrow, wide/flat",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-centralisationdecentralisation",
+     "title": "7 Centralisation/decentralisation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-recent-trends",
+     "title": "8 Recent trends",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-formal-and-informal-organisations",
+     "title": "9 Formal and informal organisations",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "bt-2-an-organisations-environment",
+   "title": "An organisation’s environment",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-environmental-influences-pestel",
+     "title": "1 Environmental influences – PEST(EL)",
+     "level": 2,
+     "videos": [
+      [
+       "t93XYEZHQcw",
+       1306
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-competitive-forces",
+     "title": "2 Competitive forces",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-porters-value-chain",
+     "title": "3 Porter’s value chain",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-swot-analysis",
+     "title": "4 SWOT Analysis",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "bt-3-an-organisations-stakeholders",
+   "title": "An organisation’s stakeholders",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-stakeholders",
+     "title": "1 Stakeholders",
+     "level": 2,
+     "videos": [
+      [
+       "kxxboP4osmI",
+       855
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-mendelows-matrix",
+     "title": "2 Mendelow’s matrix",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "bt-4-organisational-culture",
+   "title": "Organisational culture",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-cultural-web",
+     "title": "1 Cultural web",
+     "level": 2,
+     "videos": [
+      [
+       "1kk1ngzd_OI",
+       1396
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-types-of-culture-handys-classification",
+     "title": "2 Types of culture – Handy’s classification",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-schein-three-levels-of-culture",
+     "title": "3 Schein - three levels of culture",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-national-cultures",
+     "title": "4 National cultures",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "bt-5-corporate-governance-and-ethical-considerations",
+   "title": "Corporate governance and ethical considerations",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-corporate-governance",
+     "title": "1 Corporate governance",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-governance-theories",
+     "title": "1.1 Governance theories",
+     "level": 3,
+     "videos": [
+      [
+       "MkJJN9Xam2g",
+       2071
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-principles-of-corporate-governance",
+     "title": "2 Principles of Corporate Governance",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-corporate-social-responsibility",
+     "title": "3 Corporate Social Responsibility",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-ethics-importance",
+     "title": "4 Ethics – importance",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-ethics-the-law-and-regulation",
+     "title": "5 Ethics, the law and regulation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-ethical-principles",
+     "title": "6 Ethical principles",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-relativist-or-absolute",
+     "title": "7 Relativist or absolute?",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-examples-of-ethical-problems-facing-managers",
+     "title": "8 Examples of ethical problems facing managers.",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-promotion-of-ethical-behaviour",
+     "title": "9 Promotion of ethical behaviour",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-public-interest",
+     "title": "10 The public interest",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-corporate-codes-of-ethics",
+     "title": "11 Corporate codes of ethics",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-ethical-conflict-and-its-resolution",
+     "title": "12 Ethical conflict and its resolution",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "bt-6-some-legal-obligations",
+   "title": "Some legal obligations",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-sources-of-law",
+     "title": "1 Sources of law",
+     "level": 2,
+     "videos": [
+      [
+       "hDzrstgAN5o",
+       797
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-data-protection-act",
+     "title": "2 Data Protection Act",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-risks-to-data",
+     "title": "3 Risks to data",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-accounting-records-and-legal-requirements",
+     "title": "4 Accounting records and legal requirements",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "bt-7-accountancy-accounts-and-auditors",
+   "title": "Accountancy, accounts and auditors",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-influence-of-the-accountancy-profession",
+     "title": "1 Influence of the accountancy profession",
+     "level": 2,
+     "videos": [
+      [
+       "qAegxInMcZ8",
+       1581
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-professional-ethical-codes",
+     "title": "2 Professional ethical codes",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-acca-code-of-ethics-and-conduct",
+     "title": "3 ACCA Code of Ethics and Conduct.",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-users-of-accounting-information",
+     "title": "4 Users of accounting information",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-management-accounts-and-financial-accounts",
+     "title": "5 Management accounts and financial accounts",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-external-audit",
+     "title": "6 External audit",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-regulatory-system",
+     "title": "7 The regulatory system",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-internal-audit",
+     "title": "8 Internal audit",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-internal-audit-compared-to-external-audit",
+     "title": "9 Internal audit compared to external audit",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-accounting-and-business-functions",
+     "title": "10 Accounting and business functions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-financial-systems",
+     "title": "11 Financial systems",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "bt-8-internal-control-fraud",
+   "title": "Internal control, fraud",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-internal-controls",
+     "title": "1 Internal controls",
+     "level": 2,
+     "videos": [
+      [
+       "5kxVY9KG8L0",
+       1684
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-controls-in-it-systems",
+     "title": "2 Controls in IT systems",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-implications-of-fraud",
+     "title": "3 Implications of fraud",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-detecting-and-preventing-fraud",
+     "title": "4 Detecting and preventing fraud",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-money-laundering-introduction",
+     "title": "5 Money laundering: introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-stages-of-money-laundering",
+     "title": "6 The stages of money laundering",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-legislation",
+     "title": "7 Legislation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-risk-factors-for-money-laundering",
+     "title": "8 Risk factors for money laundering",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-internal-checks",
+     "title": "9 Internal checks",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-weaknesses-errors-and-inefficiencies",
+     "title": "10 Weaknesses, errors and inefficiencies",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-types-of-fraud",
+     "title": "11 Types of fraud",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-preventing-and-reporting-money-laundering",
+     "title": "12 Preventing and reporting money laundering",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "bt-9-business-use-of-computers-and-it",
+   "title": "Business use of computers and IT",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-spreadsheets",
+     "title": "1 Spreadsheets",
+     "level": 2,
+     "videos": [
+      [
+       "PMYuZoW9x5w",
+       586
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-databases",
+     "title": "2 Databases",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-big-data",
+     "title": "3 Big data",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-artificial-intelligence",
+     "title": "4 Artificial intelligence",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-accounting-packages",
+     "title": "5 Accounting packages",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-cloud-computing",
+     "title": "6 Cloud computing",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-blockchain-technology-and-distributed-ledgers",
+     "title": "7 Blockchain technology and distributed ledgers",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-internal-and-external-information",
+     "title": "8 Internal and external information",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "bt-10-management",
+   "title": "Management",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-purpose-and-process-of-management",
+     "title": "1 The purpose and process of management",
+     "level": 2,
+     "videos": [
+      [
+       "ss7wQYFMZhY",
+       1250
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-trait-theory",
+     "title": "2 Trait theory",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-henri-fayol-classical-management",
+     "title": "3 Henri Fayol - Classical Management",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-taylor-scientific-management",
+     "title": "4 Taylor – scientific management",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-style-theories",
+     "title": "5 Style theories",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-drucker",
+     "title": "6 Drucker",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-mintzberg-managerial-functions",
+     "title": "7 Mintzberg – managerial functions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-power-authority-responsibility-delegation",
+     "title": "8 Power, authority, responsibility, delegation",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "bt-11-leadership",
+   "title": "Leadership",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-ashridge-management-college-model",
+     "title": "1 Ashridge Management College model",
+     "level": 2,
+     "videos": [
+      [
+       "YvdBjjqM_dw",
+       936
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-blake-and-moutons-managerial-grid",
+     "title": "2 Blake and Mouton’s managerial grid",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-contingency-theories",
+     "title": "3 Contingency theories",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-adair-action-centred-leadership",
+     "title": "4 Adair – action-centred leadership",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-bennis",
+     "title": "5 Bennis",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-fiedler",
+     "title": "6 Fiedler",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "bt-12-theories-of-motivation",
+   "title": "Theories of motivation",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-motivation",
+     "title": "1 Motivation",
+     "level": 2,
+     "videos": [
+      [
+       "adWh12VpeB8",
+       1395
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-maslows-hierarchy-of-needs",
+     "title": "2 Maslow’s Hierarchy of Needs",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-hierarchy-of-needs-limitations",
+     "title": "3 Hierarchy of needs - limitations",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-herzberg",
+     "title": "4 Herzberg",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-mcgregor-theory-x-and-theory-y",
+     "title": "5 McGregor – Theory X and Theory Y",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-intrinsic-and-extrinsic-rewards",
+     "title": "6 Intrinsic and extrinsic rewards",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-increasing-motivation",
+     "title": "7 Increasing motivation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-pay-as-a-motivator",
+     "title": "8 Pay as a motivator",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "bt-13-individuals-groups-and-teams",
+   "title": "Individuals, groups and teams",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-groups",
+     "title": "1 Groups",
+     "level": 2,
+     "videos": [
+      [
+       "shKfaJM-M7s",
+       758
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-team-roles",
+     "title": "2 Team Roles",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-tuckman-stages-of-team-development",
+     "title": "3 Tuckman – Stages of team development",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-teams-and-committees",
+     "title": "4 Teams and committees",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-effective-and-ineffective-teams",
+     "title": "5 Effective and ineffective teams",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-dorming-and-mourning",
+     "title": "6 Dorming and mourning",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "bt-14-how-people-learn",
+   "title": "How people learn",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-kolbs-four-stages",
+     "title": "1 Kolb’s four stages",
+     "level": 2,
+     "videos": [
+      [
+       "2btl8CFNu3A",
+       745
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-honey-and-mumford",
+     "title": "2 Honey and Mumford",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-kolb-experiential-learning",
+     "title": "3 Kolb – experiential learning",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-developing-and-training",
+     "title": "4 Developing and training",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "bt-15-how-an-individual-can-develop",
+   "title": "How an individual can develop",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-personal-development-plans",
+     "title": "1 Personal development plans",
+     "level": 2,
+     "videos": [
+      [
+       "t5zt3hblNU8",
+       1564
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-competencecompetency-frameworks",
+     "title": "2 Competence/competency frameworks",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-time-management",
+     "title": "3 Time management",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-coaching-mentoring-and-counselling",
+     "title": "4 Coaching, mentoring and counselling",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-conflict",
+     "title": "5 Conflict",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-continuing-development-and-personal-effectiveness",
+     "title": "6 Continuing development and personal effectiveness",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "bt-16-performance-and-appraisal-interviews",
+   "title": "Performance and appraisal interviews",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-performance-appraisal",
+     "title": "1 Performance appraisal",
+     "level": 2,
+     "videos": [
+      [
+       "dUSZP3G-A9o",
+       704
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-appraisal-systems",
+     "title": "2 Appraisal systems",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-appraisal-interviews",
+     "title": "3 Appraisal interviews",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "bt-17-the-nature-of-communication",
+   "title": "The nature of communication",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-tactical-level",
+     "title": "1 Tactical level",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-overcoming-communication-barriers",
+     "title": "1.1 Overcoming communication barriers",
+     "level": 3,
+     "videos": [
+      [
+       "mmpk0yCMjqU",
+       877
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-communication",
+     "title": "2 Communication",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-communication-direction-and-level",
+     "title": "3 Communication direction and level",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-barriers-to-communication",
+     "title": "4 Barriers to communication",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-leavitt",
+     "title": "5 Leavitt",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "slug": "bt-18-macroeconomics",
+   "title": "Macroeconomics",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction-to-macroeconomics",
+     "title": "1 Introduction to macroeconomics",
+     "level": 2,
+     "videos": [
+      [
+       "Rb1nN1iXWbg",
+       3383
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-government-influence-on-business",
+     "title": "2 Government influence on business",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-national-income",
+     "title": "3 National income",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-circular-flow-of-income",
+     "title": "4 The circular flow of income",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-aggregate-supply-and-demand",
+     "title": "5 Aggregate supply and demand",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-shifts-in-the-aggregate-demand-curve",
+     "title": "6 Shifts in the aggregate demand curve",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-inflation-causes",
+     "title": "7 Inflation - causes",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-unemployment",
+     "title": "8 Unemployment",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-monetary-and-fiscal-policy",
+     "title": "9 Monetary and fiscal policy",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-international-payments-disequilibrium",
+     "title": "10 International payments disequilibrium",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-economic-growth",
+     "title": "11 Economic growth",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-functions-of-taxation",
+     "title": "12 Functions of taxation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-types-of-taxation",
+     "title": "13 Types of taxation",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "slug": "bt-19-microeconomics",
+   "title": "Microeconomics",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": [
+      [
+       "qJWlIcl7OX4",
+       1756
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-demand-curve",
+     "title": "2 The demand curve",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-calculation-of-the-price-elasticity-of-demand",
+     "title": "3 Calculation of the price elasticity of demand",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-demand-and-supply-curves",
+     "title": "4 Demand and supply curves",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-shifting-the-demand-and-supply-curves",
+     "title": "5 Shifting the demand and supply curves",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-cost-curves",
+     "title": "6 Cost curves",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-types-of-competition",
+     "title": "7 Types of competition",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "slug": "bt-20-marketing",
+   "title": "Marketing",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-what-is-marketing",
+     "title": "1 What is marketing?",
+     "level": 2,
+     "videos": [
+      [
+       "gGnsrlkklQM",
+       1421
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-market-segmentation",
+     "title": "2 Market segmentation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-market-targeting-and-the-marketing-mix",
+     "title": "3 Market targeting and the marketing mix",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-link-of-marketing-and-strategy",
+     "title": "4 Link of marketing and strategy",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "slug": "bt-21-sustainability-and-corporate-responsibility",
+   "title": "Sustainability and corporate responsibility",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-physical-environment-and-business",
+     "title": "1 The physical environment and business",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-operating-sustainably",
+     "title": "2 Operating sustainably",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-economic-sustainability-and-stakeholders",
+     "title": "3 Economic sustainability and stakeholders",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-corporate-social-responsibility",
+     "title": "4 Corporate social responsibility",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-responsibilities-to-stakeholders",
+     "title": "5 Responsibilities to stakeholders",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-reporting-and-greenwashing",
+     "title": "6 Reporting and greenwashing",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  }
+ ]
+}

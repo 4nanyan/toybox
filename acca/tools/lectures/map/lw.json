@@ -1,0 +1,578 @@
+{
+ "o": {
+  "a1a": {
+   "v": [],
+   "ch": 1
+  },
+  "a1b": {
+   "v": [],
+   "ch": 1
+  },
+  "a1c": {
+   "v": [
+    "VbAgtsgAznM"
+   ],
+   "ch": 1
+  },
+  "a1d": {
+   "v": [],
+   "ch": 1
+  },
+  "a1e": {
+   "v": [],
+   "ch": 1
+  },
+  "a2a": {
+   "v": [],
+   "ch": 1
+  },
+  "a2b": {
+   "v": [],
+   "ch": 1
+  },
+  "a2c": {
+   "v": [],
+   "ch": 1
+  },
+  "a2d": {
+   "v": [],
+   "ch": 1
+  },
+  "a3a": {
+   "v": [],
+   "ch": 2
+  },
+  "a3b": {
+   "v": [],
+   "ch": 2
+  },
+  "a3c": {
+   "v": [],
+   "ch": 2
+  },
+  "a3d": {
+   "v": [],
+   "ch": 2
+  },
+  "a3e": {
+   "v": [],
+   "ch": 2
+  },
+  "a3f": {
+   "v": [],
+   "ch": 2
+  },
+  "b1a": {
+   "v": [],
+   "ch": 4
+  },
+  "b1b": {
+   "v": [],
+   "ch": 4
+  },
+  "b1c": {
+   "v": [],
+   "ch": 4
+  },
+  "b1d": {
+   "v": [],
+   "ch": 4
+  },
+  "b1e": {
+   "v": [],
+   "ch": 4
+  },
+  "b2a": {
+   "v": [],
+   "ch": 4
+  },
+  "b2b": {
+   "v": [],
+   "ch": 4
+  },
+  "b2c": {
+   "v": [],
+   "ch": 5
+  },
+  "b2d": {
+   "v": [],
+   "ch": 4
+  },
+  "b2e": {
+   "v": [],
+   "ch": 5
+  },
+  "b2f": {
+   "v": [],
+   "ch": 4
+  },
+  "b2g": {
+   "v": [],
+   "ch": 4
+  },
+  "b2h": {
+   "v": [],
+   "ch": 5
+  },
+  "b2i": {
+   "v": [],
+   "ch": 4
+  },
+  "c1a": {
+   "v": [],
+   "ch": 4
+  },
+  "c1b": {
+   "v": [],
+   "ch": 4
+  },
+  "c1c": {
+   "v": [],
+   "ch": 4
+  },
+  "c1d": {
+   "v": [],
+   "ch": 4
+  },
+  "c1e": {
+   "v": [],
+   "ch": 4
+  },
+  "c1f": {
+   "v": [],
+   "ch": 4
+  },
+  "c1g": {
+   "v": [],
+   "ch": 4
+  },
+  "d1a": {
+   "v": [
+    "hmufOJc8hck"
+   ],
+   "ch": 8
+  },
+  "d1b": {
+   "v": [
+    "hmufOJc8hck"
+   ],
+   "ch": 8
+  },
+  "d1c": {
+   "v": [
+    "hmufOJc8hck"
+   ],
+   "ch": 8
+  },
+  "d1d": {
+   "v": [
+    "hmufOJc8hck"
+   ],
+   "ch": 8
+  },
+  "d2a": {
+   "v": [
+    "KZhpiYUMu_k",
+    "qzUysMjoM5g"
+   ],
+   "ch": 9
+  },
+  "d2b": {
+   "v": [
+    "KZhpiYUMu_k"
+   ],
+   "ch": 9
+  },
+  "d2c": {
+   "v": [
+    "9BJDKvu1fSc"
+   ],
+   "ch": 9
+  },
+  "d2d": {
+   "v": [
+    "9BJDKvu1fSc",
+    "qzUysMjoM5g"
+   ],
+   "ch": 9
+  },
+  "d2e": {
+   "v": [
+    "qzUysMjoM5g"
+   ],
+   "ch": 9
+  },
+  "d3a": {
+   "v": [
+    "lAuDvD3Y-wY",
+    "jn7MuAPJGBU"
+   ],
+   "ch": 10
+  },
+  "d3b": {
+   "v": [
+    "lAuDvD3Y-wY",
+    "jn7MuAPJGBU"
+   ],
+   "ch": 10
+  },
+  "d3c": {
+   "v": [
+    "jn7MuAPJGBU",
+    "lAuDvD3Y-wY"
+   ],
+   "ch": 10
+  },
+  "d3d": {
+   "v": [
+    "lAuDvD3Y-wY"
+   ],
+   "ch": 10
+  },
+  "d3e": {
+   "v": [
+    "lAuDvD3Y-wY"
+   ],
+   "ch": 10
+  },
+  "d4a": {
+   "v": [
+    "DEwnYc2GRns"
+   ],
+   "ch": 10
+  },
+  "d4b": {
+   "v": [
+    "DEwnYc2GRns"
+   ],
+   "ch": 10
+  },
+  "d4c": {
+   "v": [
+    "DEwnYc2GRns"
+   ],
+   "ch": 10
+  },
+  "d4d": {
+   "v": [
+    "rx80RqnD9RI"
+   ],
+   "ch": 11
+  },
+  "d4e": {
+   "v": [
+    "YrTGKqu1PYU"
+   ],
+   "ch": 10
+  },
+  "d4f": {
+   "v": [
+    "YrTGKqu1PYU"
+   ],
+   "ch": 10
+  },
+  "d4g": {
+   "v": [
+    "YrTGKqu1PYU"
+   ],
+   "ch": 10
+  },
+  "d4h": {
+   "v": [
+    "CierThmtmOA"
+   ],
+   "ch": 10
+  },
+  "e1a": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "e1b": {
+   "v": [
+    "EFJCbnTJSF4",
+    "W_I4rb-uet8"
+   ],
+   "ch": 16
+  },
+  "e1c": {
+   "v": [],
+   "ch": 16
+  },
+  "e1d": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "e1e": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "e1f": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "e2a": {
+   "v": [
+    "dsOzgCoVKTo"
+   ],
+   "ch": 13
+  },
+  "e2b": {
+   "v": [
+    "dsOzgCoVKTo"
+   ],
+   "ch": 13
+  },
+  "e2c": {
+   "v": [
+    "dsOzgCoVKTo"
+   ],
+   "ch": 13
+  },
+  "e2d": {
+   "v": [
+    "dsOzgCoVKTo"
+   ],
+   "ch": 13
+  },
+  "e2e": {
+   "v": [
+    "dsOzgCoVKTo"
+   ],
+   "ch": 13
+  },
+  "e2f": {
+   "v": [
+    "dsOzgCoVKTo"
+   ],
+   "ch": 13
+  },
+  "e3a": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "e3b": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "e3c": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "e3d": {
+   "v": [
+    "EFJCbnTJSF4"
+   ],
+   "ch": 16
+  },
+  "f1a": {
+   "v": [
+    "HE-FkVSd9Zk"
+   ],
+   "ch": 11
+  },
+  "f1b": {
+   "v": [
+    "HE-FkVSd9Zk"
+   ],
+   "ch": 11
+  },
+  "f1c": {
+   "v": [
+    "HE-FkVSd9Zk",
+    "-NHqfUhFAek"
+   ],
+   "ch": 11
+  },
+  "f1d": {
+   "v": [
+    "HE-FkVSd9Zk"
+   ],
+   "ch": 11
+  },
+  "f1e": {
+   "v": [
+    "HE-FkVSd9Zk"
+   ],
+   "ch": 11
+  },
+  "f1f": {
+   "v": [
+    "HE-FkVSd9Zk"
+   ],
+   "ch": 11
+  },
+  "f1g": {
+   "v": [
+    "HE-FkVSd9Zk"
+   ],
+   "ch": 11
+  },
+  "f2a": {
+   "v": [
+    "rx80RqnD9RI"
+   ],
+   "ch": 11
+  },
+  "f2b": {
+   "v": [
+    "rx80RqnD9RI"
+   ],
+   "ch": 11
+  },
+  "f2c": {
+   "v": [
+    "rx80RqnD9RI",
+    "-NHqfUhFAek"
+   ],
+   "ch": 11
+  },
+  "f3a": {
+   "v": [
+    "gJt1kHs6yqg"
+   ],
+   "ch": 12
+  },
+  "f3b": {
+   "v": [
+    "gJt1kHs6yqg",
+    "-NHqfUhFAek"
+   ],
+   "ch": 12
+  },
+  "f3c": {
+   "v": [
+    "gJt1kHs6yqg",
+    "-NHqfUhFAek"
+   ],
+   "ch": 12
+  },
+  "f3d": {
+   "v": [
+    "-NHqfUhFAek"
+   ],
+   "ch": 12
+  },
+  "g1a": {
+   "v": [
+    "tYkb_hk7g00"
+   ],
+   "ch": 14
+  },
+  "g1b": {
+   "v": [
+    "tYkb_hk7g00"
+   ],
+   "ch": 14
+  },
+  "g1c": {
+   "v": [
+    "tYkb_hk7g00"
+   ],
+   "ch": 14
+  },
+  "g1d": {
+   "v": [
+    "Qn9EJfqpmCc"
+   ],
+   "ch": 14
+  },
+  "g1e": {
+   "v": [
+    "Qn9EJfqpmCc"
+   ],
+   "ch": 14
+  },
+  "g1f": {
+   "v": [
+    "Qn9EJfqpmCc"
+   ],
+   "ch": 14
+  },
+  "g1g": {
+   "v": [
+    "Qn9EJfqpmCc"
+   ],
+   "ch": 14
+  },
+  "h1a": {
+   "v": [
+    "e3tcW2spFHk"
+   ],
+   "ch": 15
+  },
+  "h1b": {
+   "v": [],
+   "ch": 15
+  },
+  "h1c": {
+   "v": [
+    "e3tcW2spFHk"
+   ],
+   "ch": 15
+  },
+  "h1d": {
+   "v": [
+    "e3tcW2spFHk"
+   ],
+   "ch": 15
+  },
+  "h1e": {
+   "v": [
+    "e3tcW2spFHk"
+   ],
+   "ch": 15
+  },
+  "h1f": {
+   "v": [
+    "ThZTYF671Os"
+   ],
+   "ch": 15
+  },
+  "h1g": {
+   "v": [
+    "ThZTYF671Os",
+    "e3tcW2spFHk"
+   ],
+   "ch": 15
+  },
+  "h1h": {
+   "v": [
+    "e3tcW2spFHk"
+   ],
+   "ch": 15
+  }
+ },
+ "unused": [
+  "TpSMpjwx4N8",
+  "UUiI-0_OcPM",
+  "7ACQSmMmZzw",
+  "Ud6m25zBTL8",
+  "rxVJ7DUvunI",
+  "-8lN0hmtyJo",
+  "0S6cCDcR2k4",
+  "0yaaQx9dYTA",
+  "br1jl4AtRUQ",
+  "6SS-oabZr4s",
+  "EYu5EFBqlbE",
+  "gW1gsCrKBLQ",
+  "f-tTSVXRp6A",
+  "L14jLiVdUqQ",
+  "9WxKQq1TVhA",
+  "qMyXcWMnjLQ"
+ ],
+ "notes": "OpenTuition's lectures follow the English LW syllabus, so the app's international areas A2-A3, B (CISG, Incoterms) and C (transport and payment) have no matching video and rely on ch only. A video is taken to cover the sections that follow it on the page up to the next video."
+}

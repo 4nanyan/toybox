@@ -342,6 +342,29 @@ listed.filter(x => !have.includes(x)).forEach(x => warn('outcomes.js', `meta.con
   } else if ((BT.meta.content || []).length) warn('glossary.js', 'missing (run node acca/tools/build_glossary.js)');
 }
 
+// The lectures (acca/<paper>/data/lectures.js, built by acca/tools/lectures/build.js): live outcomes only, YouTube
+// ids of 11 characters, real chapters, at most four videos an outcome, and the map behind it checked twice
+{
+  const lf = path.join(DATA, 'lectures.js');
+  if (fs.existsSync(lf)) {
+    const g = vm.createContext({ window: {} }); vm.runInContext(fs.readFileSync(lf, 'utf8'), g);
+    const LX = g.window[`ACCA_${U}_LECTURES`];
+    if (!LX || !LX.o || !Array.isArray(LX.chapters) || !/^https:\/\/opentuition\.com\//.test(LX.src || '')) err('lectures.js', 'src, chapters and o needed');
+    else {
+      const chs = new Set(LX.chapters.map(c => c[0]));
+      Object.entries(LX.o).forEach(([id, e]) => {
+        if (!outcomes.has(id)) err('lectures.js', `${id} is not a live outcome`);
+        if (!chs.has(e.ch)) err('lectures.js', `${id}: no chapter ${e.ch}`);
+        if (!Array.isArray(e.v) || e.v.length > 4) err('lectures.js', `${id}: 0 to 4 videos`);
+        else e.v.forEach(v => { if (!/^[A-Za-z0-9_-]{11}$/.test(v[0]) || !(v[1] > 0) || !chs.has(v[2]) || !isStr(v[4])) err('lectures.js', `${id}: video ${JSON.stringify(v).slice(0, 60)}`); });
+      });
+      const mf = path.join(ROOT, 'tools', 'lectures', 'map', `${PAPER}.json`);
+      const map = fs.existsSync(mf) ? JSON.parse(fs.readFileSync(mf, 'utf8')) : null;
+      if (!map || !(map.rev || []).includes('check')) warn('lectures.js', 'the map is not checked yet (acca/tools/lectures/match.md)');
+    }
+  }
+}
+
 // The key must not habitually be the longest option (a learner can guess by length): per part, at most 30% of the
 // questions with options (mc, and the mc tasks of multi-task questions) have the key as the one longest option
 partFiles.forEach(f => {

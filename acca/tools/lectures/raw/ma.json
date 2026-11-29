@@ -1,0 +1,1474 @@
+{
+ "paper": "ma",
+ "fetched": "2026-11-29",
+ "chapters": [
+  {
+   "n": 1,
+   "slug": "ma-1-accounting-for-management",
+   "title": "Accounting for Management",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "xReX9LOcZAY",
+       1080
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-data-and-information",
+     "title": "2 Data and information",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-what-makes-good-information",
+     "title": "3 What makes good information?",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-main-managerial-processes",
+     "title": "4 The main managerial processes",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-different-levels-of-planning",
+     "title": "5 The different levels of planning",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-comparison-of-management-accounting-with-financial-accounting",
+     "title": "6 Comparison of management accounting with financial accounting",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slug": "ma-2-sources-of-data",
+   "title": "Sources of Data",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "ChXkmG78gxo",
+       810
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-primary-and-secondary-sources-of-data",
+     "title": "2 Primary and secondary sources of data",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-internal-and-external-sources-data",
+     "title": "3 Internal and external sources data",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-sampling",
+     "title": "4 Sampling",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-sampling-methods",
+     "title": "5 Sampling methods",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-big-data",
+     "title": "6 Big data",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slug": "ma-3-presenting-information",
+   "title": "Presenting Information",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "__UjWkEBSic",
+       690
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-tables",
+     "title": "2 Tables",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-charts-and-graphs",
+     "title": "3 Charts and graphs",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slug": "ma-4-cost-classification-and-behaviour",
+   "title": "Cost Classification and Behaviour",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "5y1C05KGeaI",
+       815
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-cost-classification",
+     "title": "1 Cost classification",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-cost-behaviour",
+     "title": "2 Cost behaviour",
+     "level": 2,
+     "videos": [
+      [
+       "bqngiaLp0sg",
+       1264
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-responsibility-centres",
+     "title": "3 Responsibility centres",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-just-in-time-system",
+     "title": "4 The Just-in-time system",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slug": "ma-5-ordering-and-accounting-for-inventory",
+   "title": "Ordering and Accounting for Inventory",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "14U3oMIrRqo",
+       1438
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-documents-used-within-a-business-for-the-ordering-purchasing-receiving-and-issuing-of-goods",
+     "title": "2 Documents used within a business for the ordering, purchasing, receiving and issuing of goods.",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-valuation-of-inventory",
+     "title": "3 The valuation of inventory",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slug": "ma-6-inventory-control",
+   "title": "Inventory Control",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "2BhDMbzi0TI",
+       1462
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-costs-involved",
+     "title": "2 Costs involved",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-minimising-costs",
+     "title": "3 Minimising costs",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-eoq-formula",
+     "title": "4 The EOQ formula",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-quantity-discounts",
+     "title": "5 Quantity discounts",
+     "level": 2,
+     "videos": [
+      [
+       "_Z62QSKem3c",
+       693
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-economic-batch-quantity",
+     "title": "6 The Economic Batch Quantity",
+     "level": 2,
+     "videos": [
+      [
+       "PAmIrmfPl6w",
+       877
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-re-order-level-and-safety-inventories",
+     "title": "7 Re-order level and ‘safety’ inventories",
+     "level": 2,
+     "videos": [
+      [
+       "WeHgeNCEUUs",
+       988
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slug": "ma-7-accounting-for-labour",
+   "title": "Accounting for Labour",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "qYyC3i9-VDk",
+       1460
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-direct-and-indirect-labour-costs",
+     "title": "2 Direct and indirect labour costs",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-remuneration-methods",
+     "title": "3 Remuneration methods",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-labour-ratios",
+     "title": "4 Labour ratios",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slug": "ma-8-accounting-for-overheads",
+   "title": "Accounting for Overheads",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "xyVKfzwiC60",
+       1379
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-absorption-of-overheads",
+     "title": "2 Absorption of overheads",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-first-problem-more-than-one-product-produced-in-the-same-factory",
+     "title": "3 First problem – more than one product produced in the same factory",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-second-problem-more-than-one-department-in-the-factory",
+     "title": "4 Second problem – more than one department in the factory.",
+     "level": 2,
+     "videos": [
+      [
+       "kzxbFydNXwM",
+       959
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-reapportionment-of-service-cost-centre-overheads",
+     "title": "5 Reapportionment of service cost centre overheads",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-inter-service-work-done",
+     "title": "Inter-Service Work Done",
+     "level": 4,
+     "videos": [
+      [
+       "QWRoKw2cIdA",
+       1196
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slug": "ma-9-the-management-accountants-profit-statement-absorption-costing",
+   "title": "The Management Accountant’s Profit Statement – Absorption Costing",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "j1HvmZJf4Qg",
+       1606
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-illustration",
+     "title": "2 Illustration",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-hourly-absorption-rates",
+     "title": "3 Hourly absorption rates",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slug": "ma-10-the-management-accountants-profit-statement-marginal-costing",
+   "title": "The Management Accountant’s Profit Statement – Marginal Costing",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "PeYiszuKO48",
+       1658
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-overview",
+     "title": "1 Overview",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-contribution",
+     "title": "2 Contribution",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slug": "ma-11-process-costing-introduction",
+   "title": "Process Costing – Introduction",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "o4YG491Kd2M",
+       537
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-calculation-of-cost-per-unit",
+     "title": "2 Calculation of cost per unit",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-process-t-accounts",
+     "title": "3 Process T-Accounts",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-problem-areas",
+     "title": "4 Problem areas",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slug": "ma-12-process-costing-losses",
+   "title": "Process Costing – Losses",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "PfhfVJQFw2s",
+       720
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-normal-loss",
+     "title": "2 Normal loss",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-normal-loss-with-a-scrap-value",
+     "title": "3 Normal loss with a scrap value",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-abnormal-losses",
+     "title": "4 Abnormal losses",
+     "level": 2,
+     "videos": [
+      [
+       "97HRMkLvZqM",
+       1492
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-abnormal-gains",
+     "title": "5 Abnormal Gains",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slug": "ma-13-process-costing-joint-products",
+   "title": "Process Costing – Joint Products",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "SnO4X4f4Py4",
+       1613
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-accounting-treatment",
+     "title": "2 Accounting treatment",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-physical-units-basis",
+     "title": "3 Physical units basis",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-market-value-basis",
+     "title": "4 Market value basis",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-net-realisable-value-approach",
+     "title": "5 Net-realisable value approach",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slug": "ma-14-job-batch-and-service-costing",
+   "title": "Job, Batch, and Service Costing",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "b0grzYQbpZc",
+       614
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-job-costing",
+     "title": "2 Job Costing",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-batch-costing",
+     "title": "3 Batch costing",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-service-costing",
+     "title": "4 Service costing",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slug": "ma-15-alternative-cost-accounting",
+   "title": "Alternative Cost Accounting",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-activity-based-costing-abc",
+     "title": "2 Activity based costing (ABC)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-target-costing",
+     "title": "3 Target costing",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-life-cycle-costing",
+     "title": "4 Life-cycle costing",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-total-quality-management",
+     "title": "5 Total quality management",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slug": "ma-16-budgeting",
+   "title": "Budgeting",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "pl3g3qJ1oBM",
+       524
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-what-is-budgeting",
+     "title": "2 What is budgeting",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-benefits-of-budgeting",
+     "title": "3 Benefits of budgeting",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-principal-budget-factor",
+     "title": "4 Principal budget factor",
+     "level": 2,
+     "videos": [
+      [
+       "pz7KcrE569U",
+       1172
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-the-preparation-of-budgets",
+     "title": "5 The preparation of budgets",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-type-of-budgets",
+     "title": "6 Type of budgets",
+     "level": 2,
+     "videos": [
+      [
+       "ln-V_6zRb04",
+       1254
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-cash-budgets",
+     "title": "7 Cash budgets",
+     "level": 2,
+     "videos": [
+      [
+       "HljwPTn7e9Q",
+       799
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slug": "ma-17-behavioural-aspects-of-budgeting",
+   "title": "Behavioural Aspects of Budgeting",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "GeL-JhtT5EY",
+       310
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-motivation",
+     "title": "2 Motivation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-factors-that-influence-motivation",
+     "title": "3 Factors that influence motivation",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-participation-in-the-preparation-of-budgets",
+     "title": "4 Participation in the preparation of budgets",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-impact-of-targets",
+     "title": "5 The impact of targets",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-incentive-schemes",
+     "title": "6 Incentive schemes",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "slug": "ma-18-semi-variable-costs",
+   "title": "Semi-Variable Costs",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "ImIImCkc1NY",
+       792
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-high-low-method",
+     "title": "2 High-Low Method",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-problems-with-the-high-low-approach",
+     "title": "3 Problems with the high-low approach",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-regression",
+     "title": "4 Regression",
+     "level": 2,
+     "videos": [
+      [
+       "k0Z0RBo_fuM",
+       1258
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-problems-with-regression-analysis",
+     "title": "5 Problems with regression analysis",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-correlation-coefficient",
+     "title": "6 The correlation coefficient",
+     "level": 2,
+     "videos": [
+      [
+       "1W8dICltw0M",
+       972
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-coefficient-of-determination",
+     "title": "7 Coefficient of determination",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "slug": "ma-19-time-series-analysis",
+   "title": "Time Series Analysis",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "rl338y34Ecg",
+       2160
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-definitions",
+     "title": "2 Definitions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-moving-averages",
+     "title": "3 Moving averages",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-multiplicative-model",
+     "title": "4 The multiplicative model",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "slug": "ma-20-index-numbers",
+   "title": "Index Numbers",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "sy_cGcHuH98",
+       1828
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-simple-index-numbers",
+     "title": "2 Simple index numbers",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-laspeyre-and-paasche-index-numbers",
+     "title": "3 Laspeyre and Paasche index numbers",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-advantages-and-disadvantages",
+     "title": "4 Advantages and disadvantages",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "slug": "ma-21-big-data",
+   "title": "Big Data",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "sqsBj_t2_8Q",
+       882
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-characteristics-of-big-data",
+     "title": "2 Characteristics of big data",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-types-of-big-data",
+     "title": "3 Types of big data",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-general-data-terms",
+     "title": "4 General data terms",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "slug": "ma-22-measures-of-average-and-of-dispersion",
+   "title": "Measures of Average and of Dispersion",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "Jrvya5S0y_g",
+       1751
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-frequency-distributions",
+     "title": "2 Frequency distributions",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-histogram-and-the-ogive",
+     "title": "3 The histogram and the ogive",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-measures-of-average",
+     "title": "4 Measures of average",
+     "level": 2,
+     "videos": [
+      [
+       "BxWI87-5d0s",
+       1111
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-measures-of-dispersion",
+     "title": "5 Measures of dispersion",
+     "level": 2,
+     "videos": [
+      [
+       "FuhqnRRSk5E",
+       1901
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "slug": "ma-23-the-normal-distribution",
+   "title": "The Normal distribution",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "leFuqw45c2Y",
+       2498
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-histogram-revisited",
+     "title": "2 The histogram revisited",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-normal-distribution",
+     "title": "3 The normal distribution",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "slug": "ma-24-interest",
+   "title": "Interest",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "i5IjulqQ8Oc",
+       1009
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-simple-interest",
+     "title": "2 Simple interest",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-compound-interest",
+     "title": "3 Compound interest",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-effective-rate",
+     "title": "4 Effective Rate",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-discounting",
+     "title": "5 Discounting",
+     "level": 2,
+     "videos": [
+      [
+       "lL0slxEeCe4",
+       1546
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-annuities",
+     "title": "6 Annuities",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-perpetuities",
+     "title": "7 Perpetuities",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "slug": "ma-25-investment-appraisal",
+   "title": "Investment Appraisal",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "11K0jfOvKhY",
+       1553
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-net-present-value",
+     "title": "2 Net Present Value",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-internal-rate-of-return",
+     "title": "3 Internal Rate of Return",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-payback-period",
+     "title": "4 Payback Period",
+     "level": 2,
+     "videos": [
+      [
+       "NWshCJxGs0w",
+       754
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "slug": "ma-26-variance-analysis",
+   "title": "Variance Analysis",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "TZ1fJrirNko",
+       1450
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-total-variances",
+     "title": "2 Total variances",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-analysis-of-cost-variances",
+     "title": "3 Analysis of cost variances",
+     "level": 2,
+     "videos": [
+      [
+       "LgGE8dp7w44",
+       1348
+      ],
+      [
+       "7T5zzErm_1w",
+       1048
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-sales-variances",
+     "title": "4 Sales Variances",
+     "level": 2,
+     "videos": [
+      [
+       "tF71W_r-OZ4",
+       428
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-marginal-costing",
+     "title": "5 Marginal costing",
+     "level": 2,
+     "videos": [
+      [
+       "hM5aWHO1A5k",
+       448
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "slug": "ma-27-performance-measurement-overview",
+   "title": "Performance Measurement Overview",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-mission-statement",
+     "title": "2 The Mission Statement",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-goals-and-objectives",
+     "title": "3 Goals and Objectives",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-critical-success-factors-and-key-performance-indicators",
+     "title": "4 Critical Success Factors and Key Performance Indicators",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "slug": "ma-28-financial-performance-measurement",
+   "title": "Financial Performance Measurement",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "rQDic2dakrc",
+       952
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-the-main-areas",
+     "title": "2 The main areas",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-worked-example",
+     "title": "3 Worked example",
+     "level": 2,
+     "videos": [
+      [
+       "RTm9ym5x5HE",
+       1314
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-limitations-of-ratio-analysis",
+     "title": "4 Limitations of ratio analysis",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "slug": "ma-29-non-financial-performance-measurement",
+   "title": "Non-Financial Performance Measurement",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "FKB62h_EnDI",
+       1631
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-fitzgerald-and-moon",
+     "title": "2 Fitzgerald and Moon",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-kaplan-and-nortons-balance-scorecard",
+     "title": "3 Kaplan and Nortons Balance Scorecard",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-value-for-money",
+     "title": "4 Value for money",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "slug": "ma-30-divisional-performance-measurement",
+   "title": "Divisional Performance Measurement",
+   "sections": [
+    {
+     "anchor": "",
+     "title": "(intro)",
+     "level": 2,
+     "videos": [
+      [
+       "3Lv8Joy_jlo",
+       981
+      ]
+     ]
+    },
+    {
+     "anchor": "ch-introduction",
+     "title": "1 Introduction",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-return-on-investment-roi",
+     "title": "2 Return on Investment (ROI)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-residual-income-ri",
+     "title": "3 Residual Income (RI)",
+     "level": 2,
+     "videos": []
+    },
+    {
+     "anchor": "ch-advantages-and-limitations-of-roi-and-ri",
+     "title": "4 Advantages and limitations of ROI and RI",
+     "level": 2,
+     "videos": []
+    }
+   ]
+  }
+ ]
+}
