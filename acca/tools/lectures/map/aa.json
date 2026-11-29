@@ -707,5 +707,12 @@
   }
  },
  "unused": [],
- "notes": "OpenTuition's AA notes have one video per chapter (two in chapter 25: fraud, then laws and regulations), so each chapter's video goes to the outcomes that chapter covers. Outcomes on scepticism, accounting estimates, small entities, service organisations, share capital, not-for-profit audits and the final review have no matching chapter video and rely on ch."
+ "notes": "OpenTuition's AA notes have one video per chapter (two in chapter 25: fraud, then laws and regulations), so each chapter's video goes to the outcomes that chapter covers. Outcomes on scepticism, accounting estimates, small entities, service organisations, share capital, not-for-profit audits and the final review have no matching chapter video and rely on ch.",
+ "rev": [
+  "match",
+  "check"
+ ],
+ "checked": [
+  "No changes: every match agrees with its chapter (one video per chapter, two in ch25) and the outcome text."
+ ]
 }

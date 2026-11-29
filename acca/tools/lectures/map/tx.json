@@ -170,7 +170,8 @@
   },
   "b3d": {
    "v": [
-    "mJBsoYGKOWs"
+    "mJBsoYGKOWs",
+    "717QeOPNja8"
    ],
    "ch": 5
   },
@@ -264,7 +265,9 @@
    "ch": 2
   },
   "b5e": {
-   "v": [],
+   "v": [
+    "OFYoFEDhBDs"
+   ],
    "ch": 2
   },
   "b5f": {
@@ -609,7 +612,8 @@
   },
   "f2b": {
    "v": [
-    "rEcn5eNB8K4"
+    "rEcn5eNB8K4",
+    "GtGtqN2WBuk"
    ],
    "ch": 24
   },
@@ -651,5 +655,14 @@
   }
  },
  "unused": [],
- "notes": "Each video is taken to cover its own section up to the next section with a video; chapter 1’s two lectures go to every A1/A2 outcome. Outcomes on planning, the child benefit charge, IHT payment and VAT going concerns have no clear video and rely on ch."
+ "notes": "Each video is taken to cover its own section up to the next section with a video; chapter 1’s two lectures go to every A1/A2 outcome. Outcomes on planning, IHT payment and VAT going concerns have no clear video and rely on ch.",
+ "rev": [
+  "match",
+  "check"
+ ],
+ "checked": [
+  "b3d: added 717QeOPNja8 (ch5: its run covers sections 6-7, preparing the P&M computation and the full pro forma).",
+  "f2b: added GtGtqN2WBuk (ch24: its run covers section 7, VAT invoices, which the outcome asks for).",
+  "b5e: added OFYoFEDhBDs (ch2: its run covers section 8, the child benefit income tax charge)."
+ ]
 }
