@@ -1,0 +1,607 @@
+{
+ "o": {
+  "a1a": {
+   "v": [
+    "pKQlopxu450",
+    "2D-wl45ksSQ",
+    "OgVaJnzqD9Y",
+    "mPkv8RI8REs"
+   ],
+   "ch": 1
+  },
+  "a1b": {
+   "v": [
+    "z1KlflXZ1jU"
+   ],
+   "ch": 1
+  },
+  "a1c": {
+   "v": [
+    "z1KlflXZ1jU"
+   ],
+   "ch": 1
+  },
+  "a1d": {
+   "v": [
+    "z1KlflXZ1jU"
+   ],
+   "ch": 1
+  },
+  "a1e": {
+   "v": [
+    "z1KlflXZ1jU",
+    "xs8GepYSn20"
+   ],
+   "ch": 1
+  },
+  "a2a": {
+   "v": [
+    "tFMbG_F8f6g",
+    "I2YS2QVx6cc"
+   ],
+   "ch": 1
+  },
+  "a2b": {
+   "v": [
+    "I2YS2QVx6cc",
+    "tFMbG_F8f6g"
+   ],
+   "ch": 1
+  },
+  "a2c": {
+   "v": [
+    "puVMwOST36k",
+    "d2qx5oVwjXs"
+   ],
+   "ch": 1
+  },
+  "a2d": {
+   "v": [
+    "puVMwOST36k"
+   ],
+   "ch": 1
+  },
+  "a3a": {
+   "v": [
+    "cS3qxF_baOY"
+   ],
+   "ch": 2
+  },
+  "a3b": {
+   "v": [
+    "cS3qxF_baOY"
+   ],
+   "ch": 2
+  },
+  "a3c": {
+   "v": [
+    "cS3qxF_baOY"
+   ],
+   "ch": 2
+  },
+  "a3d": {
+   "v": [
+    "cS3qxF_baOY"
+   ],
+   "ch": 2
+  },
+  "a3e": {
+   "v": [],
+   "ch": 2
+  },
+  "a4a": {
+   "v": [
+    "M_NrCgZednE"
+   ],
+   "ch": 23
+  },
+  "a4b": {
+   "v": [
+    "M_NrCgZednE"
+   ],
+   "ch": 23
+  },
+  "a4c": {
+   "v": [],
+   "ch": 23
+  },
+  "a4d": {
+   "v": [],
+   "ch": 23
+  },
+  "a4e": {
+   "v": [
+    "V4NwEnzdCGY",
+    "7R2SltBY41o",
+    "7UkfdsmoxVE"
+   ],
+   "ch": 23
+  },
+  "a4f": {
+   "v": [
+    "ImD-uVIHh6g",
+    "Svo2zTGNyCc",
+    "iIUxiNMalls",
+    "pV95fjD63Ow"
+   ],
+   "ch": 23
+  },
+  "a4g": {
+   "v": [
+    "eAoGp8Zx2T0",
+    "xIQGi1jXtfs"
+   ],
+   "ch": 25
+  },
+  "b1a": {
+   "v": [
+    "EhrzbbTWFgU",
+    "0bOdCnwSKu0",
+    "nZ5KGzxCdnM",
+    "C6_HNWDFpPI"
+   ],
+   "ch": 5
+  },
+  "b1b": {
+   "v": [
+    "NNkqt89foxA"
+   ],
+   "ch": 5
+  },
+  "b1c": {
+   "v": [
+    "o0L5ClsDR8g",
+    "mxRSCOCM9Yo"
+   ],
+   "ch": 5
+  },
+  "b1d": {
+   "v": [
+    "mxRSCOCM9Yo",
+    "o0L5ClsDR8g"
+   ],
+   "ch": 5
+  },
+  "b1e": {
+   "v": [
+    "ayxc20z7DNk",
+    "IuHMT4UdO64"
+   ],
+   "ch": 5
+  },
+  "b2a": {
+   "v": [
+    "Lkst-z-Tvvc"
+   ],
+   "ch": 6
+  },
+  "b2b": {
+   "v": [
+    "Lkst-z-Tvvc",
+    "AiXiuvSih-U",
+    "v9v0bWh6HOQ"
+   ],
+   "ch": 6
+  },
+  "b2c": {
+   "v": [
+    "NtSwmctJHeQ",
+    "3Vxo3IQS36o",
+    "PLlVI3L-ozM"
+   ],
+   "ch": 6
+  },
+  "b3a": {
+   "v": [
+    "TW42xGtxAPQ"
+   ],
+   "ch": 7
+  },
+  "b3b": {
+   "v": [
+    "Yl4WxKaO4UY",
+    "DCnDzUEeBHA"
+   ],
+   "ch": 7
+  },
+  "b3c": {
+   "v": [
+    "XX93prfFs1Y",
+    "DCnDzUEeBHA"
+   ],
+   "ch": 7
+  },
+  "b3d": {
+   "v": [],
+   "ch": 7
+  },
+  "b4a": {
+   "v": [
+    "aGZOACyj73k",
+    "wGqSll8dPxY"
+   ],
+   "ch": 10
+  },
+  "b4b": {
+   "v": [
+    "E7n-DbKZs5g"
+   ],
+   "ch": 10
+  },
+  "b5a": {
+   "v": [
+    "pqP624qY5Eg"
+   ],
+   "ch": 11
+  },
+  "b5b": {
+   "v": [
+    "0xP4_YPNXVE"
+   ],
+   "ch": 11
+  },
+  "b5c": {
+   "v": [
+    "0xP4_YPNXVE"
+   ],
+   "ch": 11
+  },
+  "b5d": {
+   "v": [
+    "ZHIN1WXxFC8"
+   ],
+   "ch": 11
+  },
+  "b5e": {
+   "v": [
+    "GGIYSosHlXs"
+   ],
+   "ch": 11
+  },
+  "b5f": {
+   "v": [
+    "AS6WC4tu-TQ",
+    "bJw4ZTUpeQ0"
+   ],
+   "ch": 11
+  },
+  "b6a": {
+   "v": [
+    "mKs0xyzkl2A",
+    "IMB2dOIGt_M",
+    "f0INc8Zm-kQ",
+    "oN8Xd5V5m2Q"
+   ],
+   "ch": 12
+  },
+  "b6b": {
+   "v": [
+    "f0INc8Zm-kQ"
+   ],
+   "ch": 12
+  },
+  "b6c": {
+   "v": [
+    "AnkHOqPqZgM",
+    "xyfGqkW81Pc",
+    "Dg8ukmaECw4"
+   ],
+   "ch": 12
+  },
+  "b7a": {
+   "v": [
+    "KTC3YLD-p9k"
+   ],
+   "ch": 13
+  },
+  "b7b": {
+   "v": [
+    "KTC3YLD-p9k",
+    "IE5QX-RbYVs",
+    "_H_VTkHsagE"
+   ],
+   "ch": 13
+  },
+  "b7c": {
+   "v": [
+    "KTC3YLD-p9k"
+   ],
+   "ch": 13
+  },
+  "b7d": {
+   "v": [
+    "FsbSbyZ5v14",
+    "gopMIENwT9k",
+    "pla6JswJUf0"
+   ],
+   "ch": 13
+  },
+  "b7e": {
+   "v": [
+    "FsbSbyZ5v14",
+    "gopMIENwT9k",
+    "pla6JswJUf0"
+   ],
+   "ch": 13
+  },
+  "b7f": {
+   "v": [
+    "NCdXqFQuAEI"
+   ],
+   "ch": 14
+  },
+  "b8a": {
+   "v": [
+    "_8l_EvfE9EI"
+   ],
+   "ch": 15
+  },
+  "b8b": {
+   "v": [
+    "Cwqk7tbhPhw",
+    "jiYl2umNt78"
+   ],
+   "ch": 15
+  },
+  "b8c": {
+   "v": [
+    "Vp9V-T1bzK0",
+    "bHmhVmLvnHA",
+    "iyXH6i0AUPA",
+    "87umuv02Xl0"
+   ],
+   "ch": 15
+  },
+  "b9a": {
+   "v": [
+    "c4yEDFIr9wc",
+    "QCELzPzHclA",
+    "JZDLSJAPouk",
+    "47UE9hSnFNo"
+   ],
+   "ch": 8
+  },
+  "b9b": {
+   "v": [],
+   "ch": 3
+  },
+  "b9c": {
+   "v": [
+    "iKdlBQCg5IU",
+    "xs8GepYSn20",
+    "mKY-kJ7cj38"
+   ],
+   "ch": 9
+  },
+  "b9d": {
+   "v": [
+    "8KJfZq4U9Jc",
+    "hQOzJR_Szg8"
+   ],
+   "ch": 19
+  },
+  "b9e": {
+   "v": [
+    "QUjQtH61a9I",
+    "HUEhvZqgrc8"
+   ],
+   "ch": 19
+  },
+  "b9f": {
+   "v": [],
+   "ch": 2
+  },
+  "b10a": {
+   "v": [
+    "_YeJPdkCijk",
+    "cc1ee26o5FM",
+    "P-HWucRgM6I",
+    "xxZG8IVdmDY"
+   ],
+   "ch": 16
+  },
+  "b10b": {
+   "v": [
+    "xxZG8IVdmDY",
+    "fR6bIdALRMo",
+    "vufo0KpSkuE",
+    "ezJxVXlN6JE"
+   ],
+   "ch": 16
+  },
+  "b10c": {
+   "v": [],
+   "ch": 16
+  },
+  "b10d": {
+   "v": [],
+   "ch": 16
+  },
+  "b10e": {
+   "v": [],
+   "ch": 16
+  },
+  "b10f": {
+   "v": [
+    "F0sWlGlEGCE",
+    "ezJxVXlN6JE",
+    "vufo0KpSkuE"
+   ],
+   "ch": 16
+  },
+  "b11a": {
+   "v": [
+    "ocOau0lS5SE"
+   ],
+   "ch": 5
+  },
+  "b12a": {
+   "v": [
+    "O2XIidQDHMo"
+   ],
+   "ch": 17
+  },
+  "b12b": {
+   "v": [
+    "e_pVsqWND4k",
+    "O2XIidQDHMo"
+   ],
+   "ch": 17
+  },
+  "c1a": {
+   "v": [],
+   "ch": 20
+  },
+  "c1b": {
+   "v": [],
+   "ch": 20
+  },
+  "c1c": {
+   "v": [],
+   "ch": 20
+  },
+  "c1d": {
+   "v": [],
+   "ch": 20
+  },
+  "c2a": {
+   "v": [
+    "nkzIU9ePqkc",
+    "UHvJIyuxeRI",
+    "71wTpfMC3w8",
+    "4zsrc1DXUIM"
+   ],
+   "ch": 20
+  },
+  "c2b": {
+   "v": [
+    "roza_LURqc4",
+    "e4fdVSrlJIo",
+    "8SkNVKv5LkQ",
+    "qb8aaxKv44g"
+   ],
+   "ch": 20
+  },
+  "c2c": {
+   "v": [],
+   "ch": 20
+  },
+  "c2d": {
+   "v": [],
+   "ch": 20
+  },
+  "c2e": {
+   "v": [],
+   "ch": 20
+  },
+  "c3a": {
+   "v": [],
+   "ch": 20
+  },
+  "c3b": {
+   "v": [],
+   "ch": 20
+  },
+  "c3c": {
+   "v": [],
+   "ch": 4
+  },
+  "c3d": {
+   "v": [
+    "4cAIUsMcmsg",
+    "vLWoUWa60kg",
+    "Buex1uwO6-4"
+   ],
+   "ch": 22
+  },
+  "c4a": {
+   "v": [],
+   "ch": 20
+  },
+  "d1a": {
+   "v": [],
+   "ch": 3
+  },
+  "d1b": {
+   "v": [],
+   "ch": 3
+  },
+  "d1c": {
+   "v": [],
+   "ch": 3
+  },
+  "d1d": {
+   "v": [
+    "tYaGBckDVeY",
+    "jkPeydiyKpc",
+    "Szq8iex6KRM"
+   ],
+   "ch": 4
+  },
+  "d2a": {
+   "v": [
+    "TXnmkaAEYwg",
+    "znKzd3Apdag",
+    "Uu5sCPRtHcc",
+    "ImD-uVIHh6g"
+   ],
+   "ch": 23
+  },
+  "d2b": {
+   "v": [
+    "M_NrCgZednE",
+    "KdBqyRi1j5c",
+    "0-DI9dIWKyI",
+    "_RonnszRoLw"
+   ],
+   "ch": 23
+  },
+  "d2c": {
+   "v": [
+    "T4EhqJOrTrY",
+    "0hhIdkw6Rws",
+    "P1naeEoO0SI",
+    "3NvHE9Vet0M"
+   ],
+   "ch": 24
+  },
+  "d2d": {
+   "v": [
+    "V4NwEnzdCGY",
+    "7R2SltBY41o",
+    "zcSPdGz0Bk0",
+    "tnHUJbpWKaI"
+   ],
+   "ch": 23
+  },
+  "d2e": {
+   "v": [
+    "pV95fjD63Ow"
+   ],
+   "ch": 24
+  },
+  "d2f": {
+   "v": [],
+   "ch": 23
+  },
+  "d2g": {
+   "v": [],
+   "ch": 23
+  },
+  "d2h": {
+   "v": [
+    "49mt-owShZA"
+   ],
+   "ch": 24
+  }
+ },
+ "unused": [
+  "kkEbucTd_O8",
+  "rb3f3u3tH14",
+  "Nr54TYHel1k",
+  "4ntla4OFTUI",
+  "jvQOA5o5jQo",
+  "9xcZE-BbA-Y"
+ ],
+ "notes": "OpenTuition FR has one or more videos per section; outcomes with no matching section (IFRS 18 presentation, ISSB/IFRS S1, interpretation limits, costs of contracts and revenue specifics) point to their chapter only. Conceptual Framework presentation, IFRS 7 disclosure, two of the four borrowing-cost parts and one long gearing video are left unused as no outcome is clearly theirs."
+}

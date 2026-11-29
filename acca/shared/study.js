@@ -32,6 +32,16 @@
   // Tap-to-define (acca/shared/gloss.js): the terms in whatever the page draws become buttons with a definition
   const G = window.AccaGloss;
   const glossReady = G ? A.gloss('../data/').then(list => G.init(list) && (G.watch(page), true)) : Promise.resolve(false);
+  // OpenTuition's lectures for the outcomes (acca/shared/lecture.js): a line on each outcome's row and on the lesson's
+  // first card; nothing is drawn until the paper's list has come, and nothing plays until a video is tapped
+  const LX = window.AccaLecture, lectureReady = LX ? LX.init('../data/') : Promise.resolve(false);
+  function lectureLine(box, o, at) {
+    lectureReady.then(ok => {
+      if (!ok || !LX.has(o.id) || !box.isConnected || box.querySelector('.lx-open')) return;
+      box.insertAdjacentHTML(at || 'afterbegin', LX.row(o.id));
+      box.querySelector('.lx-open').onclick = () => { A.sound.page(); LX.open(o.id, `${o.ref} · ${capOf(o) || o.text}`); };
+    });
+  }
   // (a part is learnt from its own file alone: the paper's other parts are not fetched or parsed for it)
   A.bank('../data/', mode === 'set' && qs.get('set') ? [qs.get('set')] : undefined).then(x => { b = x; start(); }, e => { console.error(e); page.innerHTML = empty('warn', 'The questions could not be loaded', 'Check the connection and reload the page.', '<button type="button" class="btn-solid" onclick="location.reload()">Reload</button>'); });
 
@@ -150,6 +160,7 @@
       };
       li.querySelector('[data-act="lesson"]').onclick = () => { A.sound.page(); begin(o); if (done.includes(o.id)) showLesson(o, false); else pretest(o); };
       li.querySelector('[data-act="questions"]').onclick = () => { A.sound.page(); begin(o); ask(); };
+      lectureLine(li.querySelector('.po-go'), o);
     });
   }
   function begin(o) { onOverview = false; opened = o.id; cur = o; streak = []; asked = new Set(); again = []; count = 0; title.textContent = `${part.code || part.id.toUpperCase()} · ${part.title}`; }
@@ -177,6 +188,7 @@
     window.scrollTo(0, 0);
     AccaLesson.render(document.getElementById('deck-box'), { o, L, start,
       action: ready ? { label: first ? 'Start the questions' : 'Back to the questions', go: () => { A.sound.page(); ask(); } } : null });
+    const idea = document.querySelector('#deck-box .lc-idea'); if (idea) lectureLine(idea, o, 'beforeend');
   }
   // The next question of the outcome: one not in the current run of right answers and not the last one asked.
   // In a part, the run of three must also hold a 2-mark question and, where the exam has them, a case: each place
@@ -314,6 +326,7 @@
     fit(true); lessonBtn.hidden = true;
     page.innerHTML = '<div class="fit-fill" id="deck-box"></div>';
     AccaLesson.render(document.getElementById('deck-box'), { o, L: b.lessons[o.id] || { points: [] }, start: 'visual', action: { label: 'Back to the questions', go: back } });
+    const idea = document.querySelector('#deck-box .lc-idea'); if (idea) lectureLine(idea, o, 'beforeend');
   }
 
   // ---------- One question ----------

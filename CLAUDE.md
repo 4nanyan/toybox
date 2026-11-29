@@ -106,7 +106,9 @@ This repository is public. Never put personal or sensitive information in it:
   (`?mode=review`), group `acca`, because review/ cannot ask its kinds of question; the course's `reviewHref` is
   acca/review/, which goes to the paper with items due. Lessons are decks of cards (acca/shared/lesson.js: big idea,
   points, a picture drawn in the page, flip-card terms, a stepped example, traps, a quick check); questions may carry a
-  table or a chart drawn from data; MA's, PM's and FM's pages offer the exam's formulae and tables and TX's its tax rates (acca/shared/formulae.js). Practice
+  table or a chart drawn from data; an outcome's row and its lesson's first card offer OpenTuition's lectures on it
+  (data/lectures.js: video ids and chapter links only, built from acca/tools/lectures/: fetch.js, a map per paper
+  matched and checked by two agents as match.md says, build.js; check_paper.js checks it); MA's, PM's and FM's pages offer the exam's formulae and tables and TX's its tax rates (acca/shared/formulae.js). Practice
   (acca/shared/study.js) follows the research on learning named in ROADMAP.md ("How ACCA practice teaches"): a try before
   each lesson, answers given as Sure / Not sure / I don't know, misses that come back (keys `acca-<paper>-missed-v1`,
   `acca-<paper>-conf-v1`), the key points recalled from memory near the end of a lesson, an unfinished lesson
@@ -172,7 +174,8 @@ This repository is public. Never put personal or sensitive information in it:
 - Requests to other sites (owner, 2026-11-21): allowed for AI features the learner turns on, such as AI marking of
   written answers. The learner enters their own API key on the page (kept in this browser only, never in code or the
   repository); an answer is sent only when the learner asks for it to be marked, and the page says where it goes.
-  Nothing a page needs to open or work loads from another site, and every page keeps working without the network:
+  The ACCA study pages may also play OpenTuition's free lectures in YouTube's player (youtube-nocookie.com), loaded
+  only when the learner taps a video (owner, 2026-11-29; acca/shared/lecture.js). Nothing a page needs to open or work loads from another site, and every page keeps working without the network:
   when the AI is off, blocked or fails, marking falls back to the marking guide (a checklist of points). Fonts stay
   self-hosted subsets (shared/fonts/, shared/fonts.css, built by
   shared/tools/build_fonts.py; run it with `--check` after adding text with new characters). The arcade lobby's pack

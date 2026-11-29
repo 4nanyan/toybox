@@ -681,6 +681,15 @@ Owner, 2026-11-29: PM and FM are switched off (`OFF_STEPS` in shared/toybox.js: 
 data and saved progress stay, and their own pages still open; the course's page lists them, closed, under "Later"). The
 course lists BT, MA, FA, LW, FR, TX, AA, in that order.
 
+Owner, 2026-11-29: OpenTuition's free lectures are offered on the seven papers' study pages: a line on each outcome's
+row and on its lesson's first card opens a sheet of the videos matched to it, played in YouTube's player
+(youtube-nocookie) only when tapped; offline or blocked, the chapter's page on OpenTuition is left. Only video ids
+and links are kept (OpenTuition's licence forbids copying its notes). Data: acca/<paper>/data/lectures.js, built by
+acca/tools/lectures/ (fetch.js collects the chapters, sections and video ids; one agent per paper matches them to the
+outcomes and a second checks every match, match.md; build.js writes the file). Rerun fetch.js and the matching when
+OpenTuition changes its videos. LW: OpenTuition teaches the English variant, the app the global one, so its
+international trade and dispute outcomes have only a chapter link.
+
 **The exam it aims at** (ACCA pages found by search; accaglobal.com could not be opened from the build machine, so
 medium-high certainty; check there before sitting it): on-demand computer-based exam, 2 hours, 100 marks, pass
 50%. Section A: 46 objective test questions (30 x 2 marks, 16 x 1 mark); Section B: 6 multi-task questions of 4
