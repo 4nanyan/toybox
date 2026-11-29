@@ -185,6 +185,7 @@
   },
   "b2c": {
    "v": [
+    "Lkst-z-Tvvc",
     "NtSwmctJHeQ",
     "3Vxo3IQS36o",
     "PLlVI3L-ozM"
@@ -552,7 +553,7 @@
     "M_NrCgZednE",
     "KdBqyRi1j5c",
     "0-DI9dIWKyI",
-    "_RonnszRoLw"
+    "eAoGp8Zx2T0"
    ],
    "ch": 23
   },
@@ -601,7 +602,17 @@
   "Nr54TYHel1k",
   "4ntla4OFTUI",
   "jvQOA5o5jQo",
-  "9xcZE-BbA-Y"
+  "9xcZE-BbA-Y",
+  "_RonnszRoLw"
  ],
- "notes": "OpenTuition FR has one or more videos per section; outcomes with no matching section (IFRS 18 presentation, ISSB/IFRS S1, interpretation limits, costs of contracts and revenue specifics) point to their chapter only. Conceptual Framework presentation, IFRS 7 disclosure, two of the four borrowing-cost parts and one long gearing video are left unused as no outcome is clearly theirs."
+ "notes": "OpenTuition FR has one or more videos per section; outcomes with no matching section (IFRS 18 presentation, ISSB/IFRS S1, interpretation limits, costs of contracts and revenue specifics) point to their chapter only. Conceptual Framework presentation, IFRS 7 disclosure, two of the four borrowing-cost parts and one long gearing video are left unused as no outcome is clearly theirs.",
+ "rev": [
+  "match",
+  "check"
+ ],
+ "checked": [
+  "b2c: added Lkst-z-Tvvc first (ch6: the intro video's run covers section 2, research and development, the teaching before the internally generated examples).",
+  "d2b: replaced _RonnszRoLw with eAoGp8Zx2T0 (ch25: its run covers section 1, the investment in associate in the group statement of financial position, which the outcome asks for; _RonnszRoLw is the associate adjustments).",
+  "a3e and b9f (ISSB, IFRS S1): left without a video; the ch2 section on the ISSB is newer than the chapter's one video, as ch3 (IFRS 18) shows the lectures have not been re-recorded for the new topics."
+ ]
 }

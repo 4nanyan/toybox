@@ -91,7 +91,8 @@
   },
   "c1c": {
    "v": [
-    "ASmShFOzXqc"
+    "ASmShFOzXqc",
+    "t2kzr8XiJWc"
    ],
    "ch": 2
   },
@@ -218,7 +219,8 @@
   "d4e": {
    "v": [
     "DDbvJ3ZdjQI",
-    "AbEW7aKx9rw"
+    "AbEW7aKx9rw",
+    "MSqm8Q32TXE"
    ],
    "ch": 13
   },
@@ -228,7 +230,8 @@
   },
   "d4g": {
    "v": [
-    "AbEW7aKx9rw"
+    "AbEW7aKx9rw",
+    "MSqm8Q32TXE"
    ],
    "ch": 7
   },
@@ -385,14 +388,16 @@
   },
   "d10b": {
    "v": [
-    "sPKEGl7Gfr8"
+    "sPKEGl7Gfr8",
+    "WHR0h73u83I"
    ],
    "ch": 13
   },
   "d10c": {
    "v": [
     "n4H85izo2o8",
-    "sPKEGl7Gfr8"
+    "sPKEGl7Gfr8",
+    "WHR0h73u83I"
    ],
    "ch": 13
   },
@@ -476,7 +481,9 @@
    "ch": 16
   },
   "f1a": {
-   "v": [],
+   "v": [
+    "ksb0wF_1Juc"
+   ],
    "ch": 3
   },
   "f1b": {
@@ -723,5 +730,17 @@
   }
  },
  "unused": [],
- "notes": "One video per section on most chapters; outcomes with no video section of their own (governance, directors' duties, discounts received, petty cash, receivables basics, incomplete records by equation) rely on ch. Uncertain coverage (revalued disposals, estimate changes, continuous inventory, SOCE) was left empty."
+ "notes": "One video per section on most chapters; outcomes with no video section of their own (governance, directors' duties, discounts received, petty cash, receivables basics, incomplete records by equation) rely on ch. Uncertain coverage (revalued disposals, estimate changes, continuous inventory, SOCE) was left empty.",
+ "rev": [
+  "match",
+  "check"
+ ],
+ "checked": [
+  "f1a: added ksb0wF_1Juc (ch 3 \"Balancing the accounts\" video, whose run covers section 6 \"The trial balance\").",
+  "c1c: added t2kzr8XiJWc after the intro (ch 2 video whose run covers section 6 \"The Accounting Equation\").",
+  "d4g: added MSqm8Q32TXE (ch 6 \"Sale of non-current assets\" video, whose run covers section 8 \"The non-current assets register\").",
+  "d4e: added MSqm8Q32TXE last (its run covers ch 6 section 7 \"Revaluation of non-current assets\").",
+  "d10b: added WHR0h73u83I (ch 13 \"Dividends\" video, whose run covers section 8 \"Reserves\").",
+  "d10c: added WHR0h73u83I (its run covers ch 13 section 9 \"The issue of shares\")."
+ ]
 }
