@@ -677,6 +677,9 @@ Owner, 2026-11-19: the arcade's release waits; the language part is kept up; an 
 `acca/`, Business and Technology (BT) first, with the aim that studying only this is enough to pass. Rules in
 CLAUDE.md ("ACCA exam prep"); format of the content in `acca/tools/FORMAT.md`.
 
+Owner, 2026-11-29: PM and FM are switched off (`OFF_STEPS` in shared/toybox.js: hidden, not deleted; their pages,
+data and saved progress stay, and their own pages still open). The course lists BT, MA, FA, LW, FR, TX, AA, in that order.
+
 **The exam it aims at** (ACCA pages found by search; accaglobal.com could not be opened from the build machine, so
 medium-high certainty; check there before sitting it): on-demand computer-based exam, 2 hours, 100 marks, pass
 50%. Section A: 46 objective test questions (30 x 2 marks, 16 x 1 mark); Section B: 6 multi-task questions of 4

@@ -997,6 +997,13 @@
           desc: { en: 'IFRS standards, groups, interpreting accounts', fr: 'Normes IFRS, groupes, analyse des comptes', 'zh-Hans': '国际财务报告准则、集团、报表分析', ja: 'IFRS基準、グループ、財務諸表分析', ko: 'IFRS 기준, 그룹, 재무제표 분석', de: 'IFRS-Standards, Konzerne, Abschlussanalyse' }
         },
         {
+          id: 'acca-tx', href: 'acca/tx/', group: 'skills',
+          parts: ACCA_TX_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-tx-${id}-v1`,
+            href: `acca/tx/study/?set=${id}`, soon: !ACCA_TX_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
+          name: { en: 'Taxation (TX-UK)', fr: 'Taxation (TX-UK)', 'zh-Hans': 'Taxation (TX-UK)', ja: 'Taxation (TX-UK)', ko: 'Taxation (TX-UK)', de: 'Taxation (TX-UK)' },
+          desc: { en: 'Income tax, capital gains, inheritance tax, corporation tax, VAT', fr: 'Impôt sur le revenu, plus-values, droits de succession, impôt sur les sociétés, TVA', 'zh-Hans': '个人所得税、资本利得税、遗产税、公司税、增值税', ja: '所得税、キャピタルゲイン税、相続税、法人税、付加価値税', ko: '소득세, 자본이득세, 상속세, 법인세, 부가가치세', de: 'Einkommensteuer, Veräußerungsgewinne, Erbschaftsteuer, Körperschaftsteuer, Umsatzsteuer' }
+        },
+        {
           id: 'acca-aa', href: 'acca/aa/', group: 'skills',
           parts: ACCA_AA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-aa-${id}-v1`,
             href: `acca/aa/study/?set=${id}`, soon: !ACCA_AA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
@@ -1016,13 +1023,6 @@
             href: `acca/fm/study/?set=${id}`, soon: !ACCA_FM_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
           name: { en: 'Financial Management (FM)', fr: 'Financial Management (FM)', 'zh-Hans': 'Financial Management (FM)', ja: 'Financial Management (FM)', ko: 'Financial Management (FM)', de: 'Financial Management (FM)' },
           desc: { en: 'Working capital, investment appraisal, finance, risk', fr: 'Fonds de roulement, investissements, financement, risques', 'zh-Hans': '营运资本、投资评估、融资、风险', ja: '運転資本、投資評価、資金調達、リスク', ko: '운전자본, 투자 평가, 자금 조달, 위험', de: 'Working Capital, Investitionsrechnung, Finanzierung, Risiko' }
-        },
-        {
-          id: 'acca-tx', href: 'acca/tx/', group: 'skills',
-          parts: ACCA_TX_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-tx-${id}-v1`,
-            href: `acca/tx/study/?set=${id}`, soon: !ACCA_TX_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
-          name: { en: 'Taxation (TX-UK)', fr: 'Taxation (TX-UK)', 'zh-Hans': 'Taxation (TX-UK)', ja: 'Taxation (TX-UK)', ko: 'Taxation (TX-UK)', de: 'Taxation (TX-UK)' },
-          desc: { en: 'Income tax, capital gains, inheritance tax, corporation tax, VAT', fr: 'Impôt sur le revenu, plus-values, droits de succession, impôt sur les sociétés, TVA', 'zh-Hans': '个人所得税、资本利得税、遗产税、公司税、增值税', ja: '所得税、キャピタルゲイン税、相続税、法人税、付加価値税', ko: '소득세, 자본이득세, 상속세, 법인세, 부가가치세', de: 'Einkommensteuer, Veräußerungsgewinne, Erbschaftsteuer, Körperschaftsteuer, Umsatzsteuer' }
         }
       ]
     }
@@ -1112,7 +1112,11 @@
   COURSES.forEach(c => c.steps.forEach(st => { if (st.soon) st.soon = st.soon.filter(k => !OFF_KINDS.includes(k)); }));
   // A step whose kinds are all switched off has no part left: it is left out (its page sends the visitor to the
   // course's page, see renderLevel). Steps still to come (soon) and steps that are one app (no parts) stay
-  COURSES.forEach(c => { c.steps = c.steps.filter(st => !(Array.isArray(st.parts) && !st.parts.length && !(st.soon && st.soon.length))); });
+  // Steps switched off (hidden, not deleted: their pages, data and saved progress stay). A switched-off step's own
+  // page still opens; it is left out of every list, count and suggestion
+  const OFF_STEPS = ['acca-pm', 'acca-fm'];
+  const ownStep = page === 'level' ? document.body.dataset.step : null;
+  COURSES.forEach(c => { c.steps = c.steps.filter(st => !(OFF_STEPS.includes(st.id) && st.id !== ownStep) && !(Array.isArray(st.parts) && !st.parts.length && !(st.soon && st.soon.length))); });
   window.ToyboxCatalog = { courses: COURSES };
   if (page === 'placement') return;
   const units = step => step.parts || (step.storageKey ? [step] : []);
