@@ -678,7 +678,8 @@ Owner, 2026-11-19: the arcade's release waits; the language part is kept up; an 
 CLAUDE.md ("ACCA exam prep"); format of the content in `acca/tools/FORMAT.md`.
 
 Owner, 2026-11-29: PM and FM are switched off (`OFF_STEPS` in shared/toybox.js: hidden, not deleted; their pages,
-data and saved progress stay, and their own pages still open). The course lists BT, MA, FA, LW, FR, TX, AA, in that order.
+data and saved progress stay, and their own pages still open; the course's page lists them, closed, under "Later"). The
+course lists BT, MA, FA, LW, FR, TX, AA, in that order.
 
 **The exam it aims at** (ACCA pages found by search; accaglobal.com could not be opened from the build machine, so
 medium-high certainty; check there before sitting it): on-demand computer-based exam, 2 hours, 100 marks, pass

@@ -118,6 +118,12 @@ main {
   text-transform: uppercase;
   color: var(--text-2);
 }
+/* Steps switched off wait, closed, under "Later" at the foot of a course's page */
+.later-steps summary { display: flex; align-items: center; gap: 8px; min-height: 44px; margin-bottom: 0; cursor: pointer; list-style: none; }
+.later-steps summary::-webkit-details-marker { display: none; }
+.later-steps summary::after { content: ''; width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); }
+.later-steps[open] summary::after { transform: rotate(-135deg) translateY(-1px); }
+.later-steps[open] summary { margin-bottom: 12px; }
 
 .meter {
   display: block;
