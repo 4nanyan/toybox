@@ -34,6 +34,8 @@
 .lx-title { display: flex; align-items: baseline; gap: 10px; margin: 10px 0 0; font-size: 15px; line-height: 1.35; }
 .lx-title span { flex: none; font-family: var(--ff-display); font-size: 15px; color: var(--text-2); }
 .lx-title small { color: var(--text-2); white-space: nowrap; }
+.lx-yt { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 13.5px; color: var(--text); font-weight: 600; }
+.lx-yt svg { width: 14px; height: 14px; }
 .lx-src { margin: 14px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-2); }
 .lx-src a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--text); font-weight: 600; }
 .lx-src a svg { width: 14px; height: 14px; }

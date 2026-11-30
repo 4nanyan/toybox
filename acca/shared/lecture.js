@@ -29,7 +29,8 @@
     return `<button type="button" class="lx-open" data-lecture="${esc(id)}"><span class="lx-ic">${svg(PLAY)}</span>
       <span class="lx-txt"><b>${n ? 'Watch the lecture' : 'Read the chapter'}</b><small>${n ? `${n === 1 ? '1 video' : `${n} videos`} · ${mins(t)} · OpenTuition` : 'OpenTuition’s notes'}</small></span></button>`;
   }
-  // The sheet: one row per video (its section's title and length); a tap puts YouTube's player in its place
+  // The sheet: one row per video (its section's title and length); a tap puts YouTube's player in its place. "Open in
+// YouTube" plays it in YouTube's own app or site, where the learner's own account applies (no ads with Premium)
   let dlg = null;
   function open(id, label) {
     const e = entry(id); if (!e) return;
@@ -41,7 +42,8 @@
       <header class="lx-head"><div><p class="lx-kicker">Lecture</p><h2>${esc(c ? c[1] : 'OpenTuition')}</h2>${o ? `<p class="lx-for">${esc(o)}</p>` : ''}</div>
         <button type="button" class="lx-x" aria-label="Close">${svg(X)}</button></header>
       <ol class="lx-list">${e.v.map(([vid, sec, ch, anchor, title, start, len, part], i) => { const name = start ? part : title; return `<li><div class="lx-frame" data-v="${esc(vid)}" data-s="${start ? Math.floor(start) : 0}"><button type="button" class="lx-play" aria-label="Play: ${esc(name)}">${svg(PLAY)}</button></div>
-        <p class="lx-title"><span>${i + 1}</span>${esc(name)} <small>${start ? `from ${clock(start)} · ${mins(len)}` : mins(sec)}${ch !== e.ch ? ` · chapter ${ch}` : ''}</small></p></li>`; }).join('')}</ol>
+        <p class="lx-title"><span>${i + 1}</span>${esc(name)} <small>${start ? `from ${clock(start)} · ${mins(len)}` : mins(sec)}${ch !== e.ch ? ` · chapter ${ch}` : ''}</small></p>
+        <a class="lx-yt" href="https://www.youtube.com/watch?v=${encodeURIComponent(vid)}${start ? `&amp;t=${Math.floor(start)}s` : ''}" target="_blank" rel="noopener noreferrer">Open in YouTube ${svg(OUT)}</a></li>`; }).join('')}</ol>
       <p class="lx-src">Lectures by OpenTuition, played from YouTube. ${c ? `<a href="${esc(chapterUrl(c))}" target="_blank" rel="noopener noreferrer">Chapter ${c[0]} on OpenTuition ${svg(OUT)}</a>` : ''}</p>
       <p class="lx-off" hidden>No connection: the videos need the internet.</p>
     </div>`;
