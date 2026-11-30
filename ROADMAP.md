@@ -689,6 +689,7 @@ acca/tools/lectures/ (fetch.js collects the chapters, sections and video ids; on
 outcomes and a second checks every match, match.md; build.js writes the file). Rerun fetch.js and the matching when
 OpenTuition changes its videos. LW: OpenTuition teaches the English variant, the app the global one, so its
 international trade and dispute outcomes have only a chapter link.
+Next: timed sections for BT and AA (one video per chapter), see acca/tools/lectures/TODO.md.
 
 **The exam it aims at** (ACCA pages found by search; accaglobal.com could not be opened from the build machine, so
 medium-high certainty; check there before sitting it): on-demand computer-based exam, 2 hours, 100 marks, pass
