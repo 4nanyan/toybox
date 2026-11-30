@@ -55,14 +55,12 @@
   // The stage a pack opens on: the first without a "+" on EASY (the words are the point), else the first
   const openStage = (c, t) => { const sg = stagesOf(c, t).find(x => !plusOn(t, x.n)); return sg ? sg.n : 1; };
   const mineWords = c => { const on = P.mine.boxes(); return P.mine.list(c.id).filter(([, b]) => on.has(b)).length; };
-  // A stage's name and the language it is written in: the UI language, or English where a title has no such
-  // text (so a zh-Hant page converts only what is Chinese). A pack of one stage is named by the pack
+  // A stage's name (English, like the rest of the page). A pack of one stage is named by the pack
   function nameOf(c, t, sg, many) {
     const text = P.stageName(t, sg);
     // (bare: only its number so far; the name comes with the pack's data)
     if (!text) return { text: many ? T.lbStage(sg.n) : P.trackName(c, t), lang: '', bare: many };
-    const own = sg.title && typeof sg.title === 'object' ? !!sg.title[ARC.lang.data] : true;
-    return { text, lang: own ? '' : 'en' };
+    return { text, lang: '' };
   }
   const langAttr = l => (l ? ` lang="${l}"` : '');
   // A difficulty not played yet shows its letter on a pip (X for EXTREME: E is EASY)
@@ -84,8 +82,7 @@
   // the pack's data arrives (a stage name, a count of words to learn) PLAY, the ladder, the pack button and the
   // rows of the set list stay the very nodes they were: a tap is lost when its node is replaced between finger
   // down and finger up (game builder's finding), and the focus stays where it is. A piece is compared by the
-  // markup it was made from (kept on the node), not by what it holds now: on a zh-Hant page shared/hant.js
-  // rewrites the text of every piece after it is drawn. A piece that stays is never moved either (taking a
+  // markup it was made from (kept on the node), not by what it holds now. A piece that stays is never moved either (taking a
   // node out and putting it back also drops a press that is on it): what is gone leaves first, a changed piece
   // is swapped where it stands, a new one is put in beside its neighbours
   function patch(box, html) {

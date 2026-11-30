@@ -9,23 +9,20 @@ This repository is public. Never put personal or sensitive information in it:
 - Secrets live only in GitHub Actions secrets; personal data is stored encrypted (state.enc).
 - Logs print only counts and error types, never what was looked up or who sent it.
 - Code and comments are written in English.
-- Keep the owner's nationality, native language and location unguessable: English is the base
-  language, and other languages are added together for every supported language, never one alone.
-- Language pickers list languages by their own names: Latin-script names first in
-  alphabetical order, then other scripts in Unicode order. Currently: Deutsch, English, 中文（简体）, 中文（繁體）,
-  日本語, 한국어 (German on since 2026-11-12, UTC; new content needs German too). 中文（繁體） (zh-Hant) has no texts of its own: pages read the zh-Hans texts and shared/hant.js converts
-  them (regenerate it with shared/tools/build_hant.py when zh-Hans text changes; taught text keeps its own lang so
-  it is never converted). French is no longer a UI language (2026-11-11): its texts and data columns stay in the files,
-  unused; new content does not need French. English is the default. A learning app leaves out the language it
-  teaches (Hiragana Studio has no 日本語, Hangul Studio has no 한국어, the English course has no English). Spanish and
-  French are courses, not UI languages: their pages offer every UI language.
+- Keep the owner's nationality, native language and location unguessable: no local time zones, no hint of a
+  native language. English is the only UI language (owner, 2026-12-01: the site is for personal use): every other UI
+  language (German, French, Chinese, Japanese, Korean) was deleted, not hidden, with its texts, meaning columns,
+  pickers and the Traditional Chinese converter. Do not add UI languages, translations of the interface or
+  meanings in other languages. Taught text (the words and sentences of a course, kana, Hangul, pinyin, traditional
+  characters as a course feature) is content and stays in its own language, marked with its lang. The English course
+  was deleted the same day.
 - Follow international standards and widely accepted conventions wherever one exists, e.g.
-  BCP 47 language tags (en, de, zh-Hans, zh-Hant, ja, ko), ISO 8601 dates, ISO 639/3166 codes,
+  BCP 47 language tags (en for the UI; ja, ko, zh-Hans, zh-Hant, fr, es for taught text), ISO 8601 dates, ISO 639/3166 codes,
   Unicode and UTF-8, WCAG accessibility, semantic HTML, and established romanization systems
   (Hepburn for Japanese, Revised Romanization for Korean, Hanyu Pinyin for Chinese).
   When no standard exists, use the most common practice and note the choice.
 - Courses and their steps are listed in shared/toybox.js; the home page and each course page
-  (japanese/, chinese/, korean/, english/, french/, spanish/) render from it. A new app gets its own folder and an entry
+  (japanese/, chinese/, korean/, french/, spanish/) render from it. A new app gets its own folder and an entry
   there; a series of similar parts (e.g. HSK word lists) shares one app that takes the part from the URL.
   Keep each app small (about 50 cards) so progress stays easy to finish.
 - What the platform is (owner, 2026-11-25): a collection of subjects whose scope and marking criteria are fixed outside
@@ -98,7 +95,7 @@ This repository is public. Never put personal or sensitive information in it:
   English only, as the exams are; the words-first and arcade rules do not apply to it (`noArcade`). It is a course in
   `COURSES` like the others (Learn grid, edit toggle, Today, Continue, the daily goal and streak through
   `ToyboxApp.opened/answered`), so its catalogue labels (goal, step text, the kind `outcomes`, the groups `knowledge` and `skills`: the exam levels)
-  follow the UI-language rules. Each paper is a step with a folder `acca/<paper>/` (level page, `study/`, `mock/`:
+  are in English like the rest of the UI. Each paper is a step with a folder `acca/<paper>/` (level page, `study/`, `mock/`:
   thin pages naming the paper in `<body data-paper>` and loading acca/shared/panel.js, study.js, mock.js) and
   `data/`. Its parts are the syllabus' subject areas in code order (`ACCA_<PAPER>_PARTS`, `ACCA_<PAPER>_LIVE` in
   shared/toybox.js; `node acca/tools/check_paper.js` fails if they differ from acca/<paper>/data/outcomes.js); the
@@ -131,7 +128,7 @@ This repository is public. Never put personal or sensitive information in it:
   paper's page, which check_paper.js compares). A paper's page is a dashboard drawn by acca/shared/panel.js from
   data/outcomes.js alone (loaded by the page itself, so the dashboard comes with the first paint); it must never
   need the part files.
-- Every part has a short name (a few words, in every UI language) saying what is in it, never just "Part 3":
+- Every part has a short name (a few words, in English) saying what is in it, never just "Part 3":
   `PART_TITLES` in shared/part-names.js (goals: shared/part-goals.js), written by the build scripts. Group similar items into a part (Chinese words:
   chinese/tools/group_words.py and themes.py); parts that mirror others share their names.
 - One shared platform for every language: a study app is built from the shared parts so any course (and any
@@ -158,7 +155,7 @@ This repository is public. Never put personal or sensitive information in it:
   key `toybox-theme`) says otherwise, so anything new must read well in both (look at it with the key set to
   `dark`). `node shared/tools/tests/contrast.js` must pass after any change of colour (WCAG 2.2 AA),
   `node shared/tools/tests/theme.js` after a change to the theme script or Me, and `node shared/tools/tests/ui.js`
-  after a change of layout (every kind of page, every UI language, both themes: nothing off the side). The arcade keeps its own
+  after a change of layout (every kind of page, both themes: nothing off the side). The arcade keeps its own
   look; the tab bar is a floating capsule on every page (owner, 2026-11-28): with a gliding highlight on the learning pages, and in the arcade in its own dark with the open tab in white and no highlight. The shell files the
   arcade shares (shared/app.css, app.js, review.js) give their colours as `var(--name, fallback)` because the arcade
   does not load ui.css. Plan and state: ROADMAP.md

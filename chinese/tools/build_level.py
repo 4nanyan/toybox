@@ -333,15 +333,16 @@ if talk:
     tt, k = [], 0
     for c in tparts:
         ids=list(dict.fromkeys(t[0] for t in talk[k:k+c])); k+=c
-        langs = (('en',0),('fr',1),('ja',2),('ko',3),('zh-Hans',4)) + ((('de',5),) if all(len(sits[i]) > 5 for i in ids) else ())
-        tt.append({l: ' · '.join(sits[i][0] if li == 4 else sits[i][li+1 if li < 4 else li] for i in ids[:3]) + (' …' if len(ids) > 3 else '') for l, li in langs})
+        # Named in English (the only UI language) from each situation's English name, sits[i][1]
+        tt.append({'en': ' · '.join(sits[i][1] for i in ids[:3]) + (' …' if len(ids) > 3 else '')})
     titles['talk']=tt
 # Hand-written names (chinese/data/src/part-names.txt) replace the made ones
 for l in open(SP+'part-names.txt', encoding='utf-8'):
     if l.startswith(f'zh-hsk{n} '):
         key, *nm = l.rstrip('\n').split('|'); _, kind, k = key.split()
-        assert len(nm) in (5, 6) and kind in titles and int(k) <= len(titles[kind]), l
-        titles[kind][int(k)-1] = dict(zip(TH.LANGS, nm))
+        # English first; any further names on the line (older sources) are ignored
+        assert nm and nm[0].strip() and kind in titles and int(k) <= len(titles[kind]), l
+        titles[kind][int(k)-1] = {'en': nm[0]}
         if kind == 'words' and 'examples' in titles: titles['examples'][int(k)-1] = titles[kind][int(k)-1]
 data={'id':f'hsk{n}','name':f'HSK {n}','titles':titles,'words':W,'grammar':grow,'gloss':gloss,'parts':{'words':sizes,'grammar':gparts}}
 if talk: data['talk']=talk; data['situations']=sits; data['parts']['talk']=tparts

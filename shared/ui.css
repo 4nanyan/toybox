@@ -78,8 +78,6 @@
   --label-track: 0.16em;
   --ff-serif: 'Songti SC', 'STSong', 'Hiragino Mincho ProN', 'Yu Mincho', 'AppleMyungjo', 'Nanum Myeongjo', 'Noto Serif CJK SC', 'Noto Serif CJK JP', 'Noto Serif CJK KR', 'Source Han Serif', Georgia, 'Times New Roman', serif;
 }
-/* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
-:root:lang(zh-Hant) { --ff-ui: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
 
 :root[data-theme="dark"] {
   color-scheme: dark;

@@ -196,10 +196,12 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     # The catalog shows the same parts, names and goals: the sizes in shared/toybox.js (SENT_SIZES), the names in
     # shared/part-names.js (SENT_TITLES) and the goals in shared/part-goals.js (SENT_GOALS), generated blocks
     # (of a goal the level pages show only the "can" line, so only that goes to shared/part-goals.js)
-    can = {k: [{'can': g['can']} for g in gs] for k, gs in goals.items()}
+    # The catalog's names and goals are English only (the only UI language), as { en }
+    can = {k: [{'can': {'en': g['can']['en']}} for g in gs] for k, gs in goals.items()}
+    en_titles = {k: [{'en': t['en']} for t in ts] for k, ts in titles.items()}
     if CATALOG and (titles or goals):
         for path, name, note, value in (('shared/toybox.js', 'SENT_SIZES', '', sizes),
-                                        ('shared/part-names.js', 'SENT_TITLES', ' from the @title lines', titles),
+                                        ('shared/part-names.js', 'SENT_TITLES', ' from the @title lines', en_titles),
                                         ('shared/part-goals.js', 'SENT_GOALS', ' from the @goal lines', can)):
             tb = open(path, encoding='utf-8').read()
             a, b = tb.index(f'  // BEGIN {name}'), tb.index(f'  // END {name}')

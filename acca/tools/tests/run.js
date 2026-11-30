@@ -30,7 +30,7 @@ async function answer(page, bad, how) {
 
 (async () => {
   // The part and its outcomes: read from the page's own data
-  const first = await open({ storage: { 'toybox-lang': 'en' } });
+  const first = await open();
   await first.page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?mode=mixed`);
   await first.page.waitForFunction(u => window[`ACCA_${u}_DATA`] && Object.keys(window[`ACCA_${u}_DATA`]).length, U, { timeout: 60000 });
   const found = await first.page.evaluate(([u, want, run]) => {
@@ -52,7 +52,7 @@ async function answer(page, bad, how) {
   for (const o of os) {
     for (const [pi, plan] of PLANS.entries()) {
       const key = `acca-${PAPER}-${part}-v1`, where = `${o} ${plan}`;
-      const s = await open({ storage: { 'toybox-lang': 'en', [key]: { mastered: [], st: { [o]: [1, 0] }, last: {}, pre: { [o]: 1 } } } });
+      const s = await open({ storage: { [key]: { mastered: [], st: { [o]: [1, 0] }, last: {}, pre: { [o]: 1 } } } });
       await s.context.addInitScript(seed => { let x = seed; Math.random = () => (x = (x * 1664525 + 1013904223) % 4294967296) / 4294967296; }, pi * 31 + 3);
       await s.page.goto(ORIGIN + `/toybox/acca/${PAPER}/study/?set=${part}`); await s.page.waitForSelector('.po-hero');
       await s.page.click(`.po-row[data-o="${o}"] .po-head`); await s.page.click(`.po-row[data-o="${o}"] [data-act="questions"]`);

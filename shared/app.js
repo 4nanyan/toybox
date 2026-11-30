@@ -8,7 +8,7 @@
 //   a missed day uses one by itself and keeps the streak. Worked out again from the days on every read, so nothing
 //   else is stored.
 // - Continue: the study apps record the part opened last in `toybox-last-v1` { v, key, url, course, total, at, title };
-//   title is the part's name in every language ({} when it has none), saved once the app's data has loaded, so
+//   title is the part's name ({ en }; {} when it has none), saved once the app's data has loaded, so
 //   Today shows it without loading every part's name; level and progress come from the catalog (shared/toybox.js).
 // - Tab bar: Today, Learn, Review (with the number due today), Arcade, Me. Only on the browsing pages; practice,
 //   lessons, the level test and a running arcade round stay full screen.
@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-30.9';
+  const BUILD = '2026-11-30.10';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -51,111 +51,12 @@
       appTitle: 'App', aboutTitle: 'About', privacy: 'Privacy', credits: 'Credits',
       deviceNote: 'Everything you do here stays on this device; nothing is sent anywhere.',
       momentTitle: 'Daily goal reached', momentFreeze: 'You earned a streak freeze', reviewTitle: 'Review'
-    },
-    de: {
-      wlTitle: n => (n === 1 ? '1 Wort zu lernen' : `${n} Wörter zu lernen`), wlGo: n => (n === 1 ? 'Dieses Wort lernen' : `Diese ${n} lernen`), wlDrop: 'Kenne ich (entfernen)',
-      wlHint: 'Auf EASY verpasst. Tippe × bei Wörtern, die du schon kennst.', wlFrom: n => (n === 1 ? '1 Wort, das du in der Arcade verpasst hast' : `${n} Wörter, die du in der Arcade verpasst hast`), wlBack: 'Zurück zur Stage',
-      tabs: { today: 'Heute', learn: 'Lernen', review: 'Wiederholen', arcade: 'Arcade', me: 'Ich' }, tabsLabel: 'Hauptmenü',
-      due: n => `Heute ${n} zu wiederholen`,
-      streak: n => (n === 1 ? '1 Tag in Folge' : `${n} Tage in Folge`),
-      goalTitle: 'Tagesziel', goalMore: n => `Noch ${n}`, goalMet: 'Ziel erreicht', goalMetSub: 'Jede weitere Karte ist ein Bonus.',
-      unit: 'Karten', ring: (n, g) => `${n} von ${g} Karten heute`, cards: n => (n === 1 ? '1 Karte' : `${n} Karten`),
-      goalAsk: 'Dein Tagesziel', goalAskSub: 'Wie viele Karten am Tag? Wähle ein Ziel, das du halten kannst; ändern kannst du es unter „Ich“.',
-      week: 'Diese Woche', dayMet: 'Ziel erreicht', dayFrozen: 'Serienschutz genutzt', dayToday: 'heute',
-      cont: 'Weiter', startKicker: 'Start', startTitle: 'Finde dein Niveau', startSub: 'Mach den 3-Minuten-Einstufungstest oder beginne bei Etappe 1.',
-      reviewDue: 'Karten heute zu wiederholen', reviewGo: 'Wiederholung starten', reviewClear: 'Heute alles wiederholt', reviewRest: 'Heute ist nichts fällig', reviewSoon: 'Was du lernst, kommt ab morgen hierher zurück',
-      myCourses: 'Meine Kurse', notStarted: 'Noch nicht begonnen',
-      install: 'Damit dein Fortschritt bleibt: Füge Toybox zum Home-Bildschirm hinzu. Tippe auf Teilen, dann auf „Zum Home-Bildschirm“.', close: 'Schließen',
-      learnTitle: 'Lernen', now: s => `Jetzt: ${s}`, levelTest: 'Einstufungstest', levelTestSub: 'In etwa 3 Minuten herausfinden, wo du anfängst', levelTestPick: 'Wähle eine Sprache',
-      themeTitle: 'Darstellung', themeAuto: 'Automatisch', themeLight: 'Hell', themeDark: 'Dunkel', themeNote: '„Automatisch“ folgt der Einstellung dieses Geräts.',
-      meTitle: 'Ich', streakNow: 'Aktuelle Serie', days: n => (n === 1 ? '1 Tag' : `${n} Tage`), bestStreak: s => `Rekord: ${s}`,
-      freezes: 'Serienschutz', freezeHave: (n, m) => `${n} von ${m}`,
-      freezeNote: 'Für je 7 Tage in Folge mit erreichtem Ziel bekommst du einen (höchstens 2). Ein verpasster Tag verbraucht automatisch einen, so setzt ein schlechter Tag deine Serie nicht zurück.',
-      totals: 'Bisher', totalCards: 'Karten geübt', totalMastered: 'gelernt', totalDays: 'Tage geübt',
-      goalSet: 'Tagesziel', goalSetNote: 'Jede Karte, die du beim Üben, Wiederholen und in den Schrift-Studios beantwortest, zählt. Arcade-Noten zählen nicht.',
-      appTitle: 'App', aboutTitle: 'Über Toybox', privacy: 'Datenschutz', credits: 'Quellen',
-      deviceNote: 'Alles, was du hier tust, bleibt auf diesem Gerät; nichts wird irgendwohin gesendet.',
-      momentTitle: 'Tagesziel erreicht', momentFreeze: 'Du hast einen Serienschutz verdient', reviewTitle: 'Wiederholen'
-    },
-    'zh-Hans': {
-      wlTitle: n => `要学的词：${n} 个`, wlGo: n => `学这 ${n} 个`, wlDrop: '我认识（移除）',
-      wlHint: '在 EASY 中答错的词。已经认识的，点 × 移除。', wlFrom: n => `街机里答错的 ${n} 个词`, wlBack: '回到关卡',
-      tabs: { today: '今天', learn: '学习', review: '复习', arcade: '街机', me: '我的' }, tabsLabel: '主菜单',
-      due: n => `今天要复习 ${n} 张`,
-      streak: n => `连续 ${n} 天`,
-      goalTitle: '今日目标', goalMore: n => `还差 ${n} 张`, goalMet: '目标达成', goalMetSub: '接下来的每一张都是额外收获。',
-      unit: '张', ring: (n, g) => `今天 ${n}/${g} 张`, cards: n => `${n} 张`,
-      goalAsk: '你的每日目标', goalAskSub: '每天练多少张卡片？选一个能坚持的数量，之后可以在“我的”里修改。',
-      week: '本周', dayMet: '已达成', dayFrozen: '用了一张补签卡', dayToday: '今天',
-      cont: '继续', startKicker: '开始', startTitle: '找到你的水平', startSub: '做 3 分钟的水平测试，或从第 1 步开始。',
-      reviewDue: '今天要复习的卡片', reviewGo: '开始复习', reviewClear: '今天已复习完', reviewRest: '今天没有要复习的', reviewSoon: '掌握的内容从明天起会回到这里',
-      myCourses: '我的课程', notStarted: '还没开始',
-      install: '想保住进度，就把 Toybox 添加到主屏幕：点“分享”，再点“添加到主屏幕”。', close: '关闭',
-      learnTitle: '学习', now: s => `当前：${s}`, levelTest: '水平测试', levelTestSub: '大约 3 分钟，找到适合你的起点', levelTestPick: '选择语言',
-      themeTitle: '外观', themeAuto: '自动', themeLight: '浅色', themeDark: '深色', themeNote: '“自动”跟随这台设备的设置。',
-      meTitle: '我的', streakNow: '当前连续', days: n => `${n} 天`, bestStreak: s => `最长：${s}`,
-      freezes: '补签卡', freezeHave: (n, m) => `${n}/${m} 张`,
-      freezeNote: '每连续 7 天达成目标就得到一张（最多 2 张）。漏掉一天时会自动用掉一张，所以偶尔一天没练，连续记录也不会清零。',
-      totals: '累计', totalCards: '练过的卡片', totalMastered: '已掌握', totalDays: '练习天数',
-      goalSet: '每日目标', goalSetNote: '在练习、复习和文字工作室里答的每张卡片都算，街机的音符不算。',
-      appTitle: '应用', aboutTitle: '关于', privacy: '隐私', credits: '致谢',
-      deviceNote: '你在这里的一切都只保存在这台设备上，不会发送到任何地方。',
-      momentTitle: '今日目标达成', momentFreeze: '获得一张补签卡', reviewTitle: '复习'
-    },
-    ja: {
-      wlTitle: n => `覚える単語：${n}語`, wlGo: n => `この${n}語を覚える`, wlDrop: '知っている（外す）',
-      wlHint: 'EASYで間違えた単語です。知っている単語は × で外せます。', wlFrom: n => `アーケードで間違えた${n}語`, wlBack: 'ステージに戻る',
-      tabs: { today: '今日', learn: '学ぶ', review: '復習', arcade: 'アーケード', me: 'マイページ' }, tabsLabel: 'メインメニュー',
-      due: n => `今日の復習 ${n}枚`,
-      streak: n => `${n}日連続`,
-      goalTitle: '今日の目標', goalMore: n => `あと${n}枚`, goalMet: '目標達成', goalMetSub: 'ここからの1枚はボーナスです。',
-      unit: '枚', ring: (n, g) => `今日 ${n}/${g}枚`, cards: n => `${n}枚`,
-      goalAsk: '1日の目標', goalAskSub: '1日に何枚やりますか？続けられる数を選びましょう。マイページでいつでも変えられます。',
-      week: '今週', dayMet: '達成', dayFrozen: '連続記録の保護を使用', dayToday: '今日',
-      cont: '続ける', startKicker: 'スタート', startTitle: '自分のレベルを知る', startSub: '3分のレベルテストか、ステップ1から始めましょう。',
-      reviewDue: '今日復習するカード', reviewGo: '復習を始める', reviewClear: '今日の復習は完了', reviewRest: '今日の復習はありません', reviewSoon: '覚えたものは明日からここに戻ってきます',
-      myCourses: 'マイコース', notStarted: 'まだ始めていません',
-      install: '進み具合を残すには、Toyboxをホーム画面に追加しましょう。共有をタップして「ホーム画面に追加」を選びます。', close: '閉じる',
-      learnTitle: '学ぶ', now: s => `いま：${s}`, levelTest: 'レベルテスト', levelTestSub: '約3分で、どこから始めるかがわかります', levelTestPick: '言語を選ぶ',
-      themeTitle: '外観', themeAuto: '自動', themeLight: 'ライト', themeDark: 'ダーク', themeNote: '「自動」はこの端末の設定に合わせます。',
-      meTitle: 'マイページ', streakNow: '連続記録', days: n => `${n}日`, bestStreak: s => `最長：${s}`,
-      freezes: '連続記録の保護', freezeHave: (n, m) => `${n}/${m}枚`,
-      freezeNote: '目標を7日続けて達成するごとに1枚もらえます（最大2枚）。できなかった日には自動で1枚使われるので、1日休んでも連続記録は途切れません。',
-      totals: 'これまで', totalCards: '練習したカード', totalMastered: '覚えた', totalDays: '練習した日',
-      goalSet: '1日の目標', goalSetNote: '練習・復習・文字スタジオで答えたカードがすべて数えられます。アーケードのノーツは数えません。',
-      appTitle: 'アプリ', aboutTitle: 'Toyboxについて', privacy: 'プライバシー', credits: 'クレジット',
-      deviceNote: 'ここでの記録はすべてこの端末の中だけに保存され、どこにも送られません。',
-      momentTitle: '今日の目標達成', momentFreeze: '連続記録の保護を1枚もらいました', reviewTitle: '復習'
-    },
-    ko: {
-      wlTitle: n => `배울 단어 ${n}개`, wlGo: n => `이 ${n}개만 배우기`, wlDrop: '아는 단어예요 (빼기)',
-      wlHint: 'EASY에서 틀린 단어예요. 이미 아는 단어는 ×로 빼세요.', wlFrom: n => `아케이드에서 틀린 단어 ${n}개`, wlBack: '스테이지로 돌아가기',
-      tabs: { today: '오늘', learn: '배우기', review: '복습', arcade: '아케이드', me: '나' }, tabsLabel: '메인 메뉴',
-      due: n => `오늘 복습 ${n}개`,
-      streak: n => `${n}일 연속`,
-      goalTitle: '오늘의 목표', goalMore: n => `${n}장만 더!`, goalMet: '목표 달성', goalMetSub: '이제부터는 모두 보너스예요.',
-      unit: '장', ring: (n, g) => `오늘 ${n}/${g}장`, cards: n => `${n}장`,
-      goalAsk: '하루 목표', goalAskSub: '하루에 몇 장 할까요? 꾸준히 할 수 있는 만큼 고르세요. ‘나’에서 언제든 바꿀 수 있어요.',
-      week: '이번 주', dayMet: '달성', dayFrozen: '연속 기록 보호권 사용', dayToday: '오늘',
-      cont: '이어하기', startKicker: '시작', startTitle: '내 레벨 찾기', startSub: '3분 레벨 테스트를 하거나 1단계부터 시작하세요.',
-      reviewDue: '오늘 복습할 카드', reviewGo: '복습 시작', reviewClear: '오늘 복습 완료', reviewRest: '오늘은 복습할 게 없어요', reviewSoon: '외운 것은 내일부터 여기로 돌아와요',
-      myCourses: '내 과정', notStarted: '아직 시작 전',
-      install: '진행 기록을 지키려면 Toybox를 홈 화면에 추가하세요. 공유를 누른 뒤 ‘홈 화면에 추가’를 고르면 돼요.', close: '닫기',
-      learnTitle: '배우기', now: s => `지금 ${s}`, levelTest: '레벨 테스트', levelTestSub: '3분이면 어디서 시작할지 알 수 있어요', levelTestPick: '언어 고르기',
-      themeTitle: '화면 모드', themeAuto: '자동', themeLight: '밝게', themeDark: '어둡게', themeNote: '‘자동’은 이 기기의 설정을 따릅니다.',
-      meTitle: '나', streakNow: '연속 기록', days: n => `${n}일`, bestStreak: s => `최고: ${s}`,
-      freezes: '연속 기록 보호권', freezeHave: (n, m) => `${n}/${m}개`,
-      freezeNote: '7일 연속으로 목표를 달성할 때마다 1개를 받아요(최대 2개). 못 한 날에는 자동으로 1개가 쓰여서, 하루 쉬어도 연속 기록이 끊기지 않아요.',
-      totals: '지금까지', totalCards: '연습한 카드', totalMastered: '외운 것', totalDays: '연습한 날',
-      goalSet: '하루 목표', goalSetNote: '연습, 복습, 글자 스튜디오에서 답한 카드가 모두 들어가요. 아케이드 노트는 빼고요.',
-      appTitle: '앱', aboutTitle: 'Toybox 소개', privacy: '개인정보', credits: '출처',
-      deviceNote: '여기서 한 모든 것은 이 기기에만 저장되고 어디로도 보내지지 않아요.',
-      momentTitle: '오늘의 목표 달성', momentFreeze: '연속 기록 보호권을 1개 받았어요', reviewTitle: '복습'
     }
   };
-  // zh-Hant reads the zh-Hans texts (shared/hant.js converts them on the page); anything else falls back to English
-  const text = lang => T[lang === 'zh-Hant' ? 'zh-Hans' : lang] || T[String(lang || '').split('-')[0]] || T.en;
-  const pageLang = () => document.documentElement.lang || 'en';
+  // English is the only page language (owner, 2026-12-01); the argument once named the language and is ignored
+  const text = () => T.en;
+  // The page language once chosen under Me is no longer used: forget the stored choice
+  try { localStorage.removeItem('toybox-lang'); } catch (e) {}
 
   const store = {
     get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
@@ -277,12 +178,12 @@
     let k = null; try { k = localStorage.getItem('toybox-recent'); } catch (e) {}
     return k ? { v: 1, key: k, url: '', course: courseOfKey(k), at: '' } : null;
   }
-  // The name of the part opened last, in every language ({ en, de, … }; {} for a part without one), from the app's data
+  // The name of the part opened last ({ en }; {} for a part without one), from the app's data
   function named(key, title) {
     const r = store.get(LAST_KEY);
     if (!r || r.key !== key || !title || typeof title !== 'object' || Array.isArray(title)) return;
     const t = {};
-    Object.keys(title).forEach(k => { if (typeof title[k] === 'string') t[k] = title[k]; });
+    if (typeof title.en === 'string') t.en = title.en;
     if (JSON.stringify(r.title) === JSON.stringify(t)) return;
     r.title = t;
     store.set(LAST_KEY, r);
@@ -326,7 +227,7 @@
   const HREF = { today: '', learn: 'learn/', review: 'review/', arcade: 'arcade/', me: 'me/' };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   function tabsHtml(active, opts) {
-    const L = text(opts.lang || pageLang()), due = opts.due;
+    const L = text(), due = opts.due;
     return Object.keys(HREF).map(k => {
       const badge = k === 'review' && due > 0 ? `<b class="tab-badge" aria-hidden="true">${due > 99 ? '99+' : due}</b>` : '';
       const label = k === 'review' && due > 0 ? `${L.tabs[k]} (${L.due(due)})` : L.tabs[k];
@@ -435,15 +336,15 @@
       document.body.appendChild(nav);
     }
     nav.className = 'tabbar' + (opts.dark ? ' dark' : '') + (nav.classList.contains('tb-live') ? ' tb-live' : '');
-    nav.setAttribute('aria-label', text(opts.lang || pageLang()).tabsLabel);
+    nav.setAttribute('aria-label', text().tabsLabel);
     if (opts.due === undefined) opts.due = dueToday(opts.courseOf);
     // An update touches only what changed, so the tab under the finger (or the keyboard) stays the same element and
     // the highlight moves in the same frame as the page
     const html = tabsHtml(active, opts), old = nav.querySelectorAll('a.tab');
     const fresh = document.createElement('div');
     fresh.innerHTML = html;
-    // Compared with what was written last time, not with the live markup: on zh-Hant shared/hant.js converts the
-    // labels in place, and rewriting a label under the finger would leave the tab looking pressed
+    // Compared with what was written last time, not with the live markup: rewriting a label under the finger would
+    // leave the tab looking pressed
     const src = [...fresh.children].map(a => [a.outerHTML, a.innerHTML]);
     if (old.length && old.length === src.length && nav.tbSrc) {
       [...fresh.children].forEach((a, i) => {
@@ -546,7 +447,7 @@
       const el = document.createElement('div');
       el.className = 'tb-peek tb-stand' + (tab === 'arcade' ? ' dark' : '');
       el.setAttribute('aria-hidden', 'true');
-      el.innerHTML = `<div class="tb-stand-top"><b>${esc(text(pageLang()).tabs[tab])}</b></div><div class="tb-stand-body"><i></i><i></i><i></i></div>`;
+      el.innerHTML = `<div class="tb-stand-top"><b>${esc(text().tabs[tab])}</b></div><div class="tb-stand-body"><i></i><i></i><i></i></div>`;
       document.body.appendChild(el);
       return (stand[tab] = el);
     };
@@ -602,7 +503,7 @@
   // ---------- The goal moment: once a day, calm (a ring that closes, a soft chime), no confetti ----------
   const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   function moment(opts) {
-    const L = text(pageLang()), info = streakInfo(), t = todayInfo();
+    const L = text(), info = streakInfo(), t = todayInfo();
     const old = document.getElementById('tb-goal'); if (old) old.remove();
     const el = document.createElement('div');
     el.id = 'tb-goal'; el.setAttribute('role', 'status');

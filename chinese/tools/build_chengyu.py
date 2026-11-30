@@ -17,7 +17,7 @@ for k in range(1, 7):
     hsk |= {l.split('\t')[0] for l in open(f'chinese/data/hsk{k}.tsv', encoding='utf-8') if not l.startswith('#')}
 assert not [h for h in hz if h in hsk], [h for h in hz if h in hsk]
 data = {'id': 'chengyu',
-        'name': {'en': 'Idioms and sayings', 'fr': 'Expressions et dictons', 'ja': '成語とことわざ', 'ko': '성어와 속담', 'de': 'Redewendungen und Sprichwörter'},
+        'name': {'en': 'Idioms and sayings'},
         'parts': {}}
 for part in dict.fromkeys(r[0] for r in rows):
     items = [r[1:] for r in rows if r[0] == part]

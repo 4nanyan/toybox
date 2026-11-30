@@ -20,7 +20,7 @@ assert not [h for h in hz if h in hsk or h in idioms], [h for h in hz if h in hs
 # The Korean meaning never shows the hanzi
 assert not [r for r in rows if re.search(r'[一-鿿]', r[6])], [r[1] for r in rows if re.search(r'[一-鿿]', r[6])]
 data = {'id': 'spoken',
-        'name': {'en': 'Everyday and screen', 'fr': 'Quotidien et écrans', 'ja': '日常とドラマ', 'ko': '일상과 드라마', 'de': 'Alltag und Bildschirm'},
+        'name': {'en': 'Everyday and screen'},
         'parts': {}}
 for part in dict.fromkeys(r[0] for r in rows):
     items = [r[1:] for r in rows if r[0] == part]

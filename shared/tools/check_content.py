@@ -1,6 +1,6 @@
 """Check the built course data for content errors a machine can find, so they are fixed before anyone pays for review.
 
-Usage (from the repo root; needs Node.js to read the data files, like shared/tools/missing_de.py):
+Usage (from the repo root; needs Node.js to read the data files):
     python3 shared/tools/check_content.py                      every live level
     python3 shared/tools/check_content.py ja-n5 zh-hsk2        only these levels (ids as in shared/toybox.js)
     python3 shared/tools/check_content.py --out <folder>       where the detailed list goes
@@ -17,18 +17,18 @@ Categories (a finding is a hint to look at, not proof of an error; several need 
      (the data's own glosses and word lists, and the short list of known synonyms below); duplicate options;
      an option equal to the question; in a gap card, a wrong option that makes the sentence of another card;
      in parts whose options are drawn from the other cards (pick the sentence, pick the meaning), two cards
-     with the same meaning in one UI language, so both answers fit
+     with the same English meaning, so both answers fit
   b  the same card twice in a level (within a part or across its parts)
-  c  translations: empty, the same as the text taught, much shorter or longer than is usual for that language
-     in that kind of part (ratio outliers), or left untranslated (Latin words in a ja/ko/zh column, CJK or
-     Hangul in a Latin-script column)
+  c  English translations: empty, the same as the text taught, much shorter or longer than is usual in that
+     kind of part (ratio outliers), or left untranslated (CJK or Hangul in the English text)
   d  a word card whose word is already a word card in a lower level of the same course (HSK, TOPIK, CEFR);
      idioms and spoken Chinese are also checked against every HSK word list
   e  Chinese: pinyin syllables against the characters (erhua 儿 counted with its syllable), pinyin with no tone
      mark at all over two or more syllables, tone numbers or v for ü
   f  Japanese: a kanji run in the taught column with no reading ({...}) after it, as the N5 style expects
 
-French is no longer a page language, so French columns are not checked unless French is the language taught.
+English is the only page language (2026-12-01): the other meaning columns (fr, zh-Hans, ja, ko, de) may still sit
+in the data files, but only English is checked, besides the column of the language taught.
 """
 import json
 import os
@@ -44,7 +44,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 DEFAULT_COLS = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
 LATIN_LANGS = {'en', 'fr', 'de', 'es'}
 CJK_LANGS = {'zh-Hans', 'ja', 'ko'}
-UNUSED = {'fr'}  # page languages no longer offered: their columns stay in the files, unchecked
+UI_LANG = 'en'  # the only page language: other meaning columns may stay in the files, unchecked
+
+
+def unchecked(lang):
+    return lang != UI_LANG
+
+
 # Lower levels first: a word card should not come back in a later level of the same course
 COURSE_ORDER = {
     'es': ['es-sounds', 'es-a1', 'es-a2', 'es-b1', 'es-b2', 'es-c1', 'es-c2'],
@@ -248,7 +254,7 @@ def latin_left(text, quotes_ok=False):
 
 
 def check_translation(R, level, where, src, tr, lang, src_lang, drill=False):
-    if lang in UNUSED:
+    if unchecked(lang):
         return
     if tr is None or not str(tr).strip():
         R.add(level, 'c', where, f'{lang}: empty translation')
@@ -280,7 +286,7 @@ def ratio_outliers(R, level, rows):
         if n < 6:
             continue
         for lang, tr in trs.items():
-            if lang in UNUSED or not tr:
+            if unchecked(lang) or not tr:
                 continue
             by[(kind, lang)].append((where, n, len(plain(tr, lang).replace(' ', '')), tr, plain(src, src_lang)))
     for (kind, lang), xs in by.items():
@@ -299,7 +305,7 @@ def same_meaning_in_part(R, level, part_where, cards, langs, what, app_skips_exa
     app_skips_exact: the apps already leave out an option whose meaning is exactly the answer's (the Chinese study
     and review apps do), so only meanings that differ in case, punctuation or a leading "to" are reported."""
     for lang in langs:
-        if lang in UNUSED:
+        if unchecked(lang):
             continue
         seen = defaultdict(list)
         for key, text, means in cards:
@@ -412,7 +418,7 @@ def check_sentence_reading(R, level, D, kind, rows, cols, taught, ratio_rows):
         where = f'{kind} q{n + 1}'
         # Questions and options are in the language taught (the others, when present, are their translations)
         for c, col in enumerate(cols):
-            if col in UNUSED and col != taught:
+            if unchecked(col) and col != taught:
                 continue
             qa = r[c + 1] if c + 1 < len(r) else None
             if not qa or not isinstance(qa, list):
@@ -439,7 +445,7 @@ def check_sentence_reading(R, level, D, kind, rows, cols, taught, ratio_rows):
         for field in ('title', 'body'):
             v = t.get(field) or {}
             for col in cols:
-                if col in UNUSED and col != taught:
+                if unchecked(col) and col != taught:
                     continue
                 if not str(v.get(col) or '').strip():
                     R.add(level, 'c', f'{kind} text {n + 1} {field}', f'{col}: empty')
@@ -567,7 +573,7 @@ def gap_options(R, level, where, sent, ans, wrong, meaning_of, full_sentences, m
             continue
         mw = meaning_of(w)
         if ma and mw:
-            for k, lang in ((1, 'en'), (3, 'ja'), (4, 'ko')):
+            for k, lang in ((1, 'en'),):
                 if k < len(ma) and k < len(mw) and norm_meaning(ma[k]) and norm_meaning(ma[k]) == norm_meaning(mw[k]):
                     R.add(level, 'a', where, f'the wrong option {w} means the same as the answer {ans} ({lang}: {ma[k]})')
                     break

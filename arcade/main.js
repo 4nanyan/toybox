@@ -14,7 +14,6 @@
   document.documentElement.lang = ARC.lang.page;
   document.body.dataset.theme = save.theme();
   document.body.classList.toggle('calm', ARC.quiet());
-  ARC.loadHant();
   if (ARC.audio) ARC.audio.init();
 
   // A round ended (finished, failed or stopped): keep what counts, then show the result

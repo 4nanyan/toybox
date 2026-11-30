@@ -1,12 +1,11 @@
 // The arcade's base (arcade/index.html loads it first of the arcade's own files): it creates the one global,
 // window.ARC, with the helpers, the language, the texts and the settings every other arcade file uses.
-// Loading it changes nothing: it reads storage and the browser's languages and writes only when asked to.
+// Loading it changes nothing: it reads storage and writes only when asked to.
 (() => {
   'use strict';
-  const I18N = window.ARCADE_I18N || { langs: [], ui: {} };
+  const I18N = window.ARCADE_I18N || { ui: {} };
   // Pure parts of the arcade also run in Node (tests), where there is no page
   const doc = typeof document !== 'undefined' ? document : null;
-  const nav = typeof navigator !== 'undefined' ? navigator : {};
   const media = q => !!(window.matchMedia && window.matchMedia(q).matches);
 
   // Build id: every arcade file is loaded with the same ?v=, so the one on this script names the build
@@ -70,40 +69,12 @@
   };
 
   // ---------- Language ----------
-  // The arcade has no picker of its own: the language is chosen under Me and saved for every page (a raw string,
-  // not JSON). A language marked hidden in i18n.js is neither offered nor detected
-  const LANG_IDS = (I18N.langs || []).filter(l => !l.hidden).map(l => l.id);
-  function detectLang() {
-    const stored = store.raw('toybox-lang');
-    if (stored && LANG_IDS.includes(stored)) return stored;
-    for (const l of nav.languages || [nav.language || 'en']) {
-      const x = String(l).toLowerCase();
-      const id = x.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(x) ? 'zh-Hant' : 'zh-Hans') : x.split('-')[0];
-      if (LANG_IDS.includes(id)) return id;
-    }
-    return 'en';
-  }
-  // page: the page language (<html lang>, the tab bar). data: the language whose texts and data columns are read:
-  // zh-Hant has no texts of its own, it reads the zh-Hans ones and shared/hant.js converts them on the page
-  const page = detectLang();
-  const lang = { page, data: page === 'zh-Hant' ? 'zh-Hans' : page };
-  const ui = I18N.ui || {};
-  // A text missing in one language reads English rather than "undefined"
-  const T = Object.assign({}, ui.en, ui[lang.data]);
-  const pick = names => (names && (names[lang.data] || names.en)) || '';
-  // The loader every page copies: the page stays hidden until the converter is there (or 4 s), so Simplified text
-  // never flashes on a Traditional page
-  function loadHant() {
-    if (lang.page !== 'zh-Hant' || window.ToyboxHant || document.getElementById('hant-js')) return;
-    const de = document.documentElement, show = () => { de.style.visibility = ''; };
-    de.style.visibility = 'hidden';
-    const s = document.createElement('script');
-    s.id = 'hant-js';
-    s.src = '../shared/hant.js?v=2026-11-27.1';
-    s.onload = s.onerror = show;
-    setTimeout(show, 4000);
-    document.head.appendChild(s);
-  }
+  // English is the only interface language. page: the page's language (<html lang>, the tab bar); data: the
+  // language whose texts and data columns are read
+  const lang = { page: 'en', data: 'en' };
+  const T = Object.assign({}, (I18N.ui || {}).en);
+  // A name given as { en } (packs, stage titles) or as plain text
+  const pick = names => (typeof names === 'string' ? names : names && names.en) || '';
 
   // ---------- Settings ----------
   // One flat object under one key; fields this file does not know (from later files, or from an older arcade) are
@@ -143,7 +114,7 @@
 
   window.ARC = {
     V, $, esc, unesc, store, clamp, shuffle, hash32, rng, on, off, emit,
-    I18N, LANG_IDS, lang, T, pick, loadHant,
+    I18N, lang, T, pick,
     PREFS_KEY, prefs, savePrefs, reducedMotion, quiet, DIFF_IDS, screen
   };
 })();

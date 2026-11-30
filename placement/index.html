@@ -15,9 +15,9 @@
   <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-27.1">
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
   <script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'#13120f':'#f6f3ed')}a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();</script>
-  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-27.1">
+  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-30.1">
   <!-- /head:shared -->
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-29.1">
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-30.1">
   <link rel="stylesheet" href="../shared/study.css?v=2026-11-25.3">
   <style>
     :root { --c: #3d6fd9; --c-rgb: 61, 111, 217; }
@@ -29,7 +29,6 @@
     .icon-btn { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: var(--r-ctl); background: none; color: var(--text-2); }
     .icon-btn svg { width: 18px; height: 18px; }
     .bar-title { flex: 1; min-width: 0; }
-    .bar-lang { font: inherit; font-size: 14px; color: var(--text); background: var(--surface); border: 0; border-radius: var(--r-ctl); padding: 10px 12px; min-height: 44px; box-shadow: var(--shadow-1); }
     .page { max-width: 640px; margin: 0 auto; padding: 16px 16px 48px; }
 
     /* Start and result cards */
@@ -66,7 +65,7 @@
     @media (hover: hover) { .opt:not(:disabled):hover { box-shadow: var(--shadow-1), inset 0 0 0 1.5px var(--c-ink); } .idk:not(:disabled):hover { background: var(--surface-2); } }
     .opt:not(:disabled):active { transform: scale(0.975); }
     .opt { transition: transform 0.12s var(--ease), box-shadow 0.2s, background-color 0.2s; }
-    .opt:focus-visible, .idk:focus-visible, .btn-solid:focus-visible, .btn-soft:focus-visible, .btn-line:focus-visible, .icon-btn:focus-visible, .bar-lang:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+    .opt:focus-visible, .idk:focus-visible, .btn-solid:focus-visible, .btn-soft:focus-visible, .btn-line:focus-visible, .icon-btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
     .opt.right { background: rgba(var(--good-rgb), 0.14); box-shadow: inset 0 0 0 2px var(--good); }
     .opt.wrong { background: rgba(var(--bad-rgb), 0.12); box-shadow: inset 0 0 0 2px var(--bad); }
     .idk { justify-self: center; min-height: 44px; padding: 0 18px; border-radius: 999px; font-size: 14px; font-weight: 700; color: var(--text-2); }
@@ -94,12 +93,11 @@
   <header class="bar">
     <a class="icon-btn" id="back" href="../"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></a>
     <div class="bar-title"><h1 id="title">Level test</h1></div>
-    <select class="bar-lang" id="lang"></select>
   </header>
   <main class="page" id="page"></main>
 
-  <script src="../shared/toybox.js?v=2026-11-30.1"></script>
-  <script src="i18n.js?v=2026-11-12.2"></script>
+  <script src="../shared/toybox.js?v=2026-11-30.2"></script>
+  <script src="i18n.js?v=2026-11-30.1"></script>
   <script src="../shared/cafe.js?v=2026-11-20.2"></script>
   <script>
   (() => {
@@ -107,13 +105,11 @@
     const $ = id => document.getElementById(id);
     const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const I = window.PLACE_I18N;
-    const LANG_KEY = 'toybox-lang', PLACED_KEY = 'toybox-placed-v1';
+    const PLACED_KEY = 'toybox-placed-v1';
     // The test: up to PER words a level; PASS right answers move up a level, MISS wrong answers stop the test.
     // 5 of 6 (83 %) is a mastery threshold in line with the usual 80 % (mastery learning); guessing through a
     // level by chance (4 options) has under 1 % odds
     const PER = 6, PASS = 5, MISS = 2;
-    // The language a course teaches is not offered as its interface language (CLAUDE.md)
-    const TAUGHT = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', french: 'fr', spanish: 'es' };
     const store = {
       get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
       set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
@@ -132,21 +128,8 @@
       complete: () => sfx([523, 659, 784, 1047], 0.12, 0.245)
     };
 
-    // pageLang: the page language (picker, <html lang>, saved choice); lang: the language of the texts and data read.
-    // zh-Hant reads the zh-Hans texts, and shared/hant.js converts them on the page.
-    const dataLang = l => (l === 'zh-Hant' ? 'zh-Hans' : l);
-    let pageLang = 'en', lang = 'en', T = I.ui.en;
-    function loadHant() {
-      if (pageLang !== 'zh-Hant' || window.ToyboxHant || document.getElementById('hant-js')) return;
-      const de = document.documentElement, show = () => { de.style.visibility = ''; };
-      de.style.visibility = 'hidden';
-      const s = document.createElement('script');
-      s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-27.1';
-      s.onload = s.onerror = show;
-      setTimeout(show, 4000);
-      document.head.appendChild(s);
-    }
+    // English is the only interface language
+    const lang = 'en', T = I.ui.en;
     let course = null, levels = [], before = [];
     let st = null; // the running test
     const pick = f => (f ? f[lang] || f.en : '');
@@ -156,17 +139,6 @@
       const id = new URLSearchParams(location.search).get('c') || '';
       const C = window.ToyboxCatalog;
       course = C && C.courses.find(c => c.id === id) || null;
-      // Chinese courses leave out both Chinese scripts
-      // A language listed in I.hidden (German, until its content is ready) is neither offered nor detected
-      const langs = Object.keys(I.names).filter(l => I.ui[dataLang(l)] && !(I.hidden || []).includes(l) && (!course || l.split('-')[0] !== TAUGHT[course.id].split('-')[0]));
-      let stored = null;
-      try { stored = localStorage.getItem(LANG_KEY); } catch (e) {}
-      const zh = l => (/^zh-(hant|tw|hk|mo)\b/i.test(l) ? 'zh-Hant' : 'zh-Hans');
-      pageLang = langs.includes(stored) ? stored
-        : (navigator.languages || ['en']).map(l => (l.toLowerCase().startsWith('zh') ? zh(l) : l.split('-')[0])).find(l => langs.includes(l))
-        || ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko'].find(l => langs.includes(l)) || langs[0];
-      lang = dataLang(pageLang);
-      $('lang').innerHTML = langs.map(l => `<option value="${l}" lang="${l}" ${l === pageLang ? 'selected' : ''}>${I.names[l]}</option>`).join('');
       if (!course) return;
       document.body.style.setProperty('--c', course.color);
       document.body.style.setProperty('--c-rgb', [1, 3, 5].map(i => parseInt(course.color.slice(i, i + 2), 16)).join(', '));
@@ -244,13 +216,9 @@
 
     // ---------- Screens ----------
     function syncChrome() {
-      T = I.ui[lang];
-      document.documentElement.lang = pageLang;
-      loadHant();
       $('title').textContent = T.title;
       document.title = `${T.title}${course ? ' · ' + pick(course.name) : ''} · Toybox`;
       $('back').setAttribute('aria-label', T.back);
-      $('lang').setAttribute('aria-label', T.language);
     }
     function placed() { const v = store.get(PLACED_KEY); return v && typeof v === 'object' ? v : {}; }
     function intro(note) {
@@ -353,16 +321,6 @@
       });
     }
 
-    $('lang').addEventListener('change', e => {
-      pageLang = e.target.value; lang = dataLang(pageLang);
-      try { localStorage.setItem(LANG_KEY, pageLang); } catch (err) {}
-      syncChrome();
-      if (!course || !levels.length) return start();
-      if (!st || !st.q) return intro();
-      if (st.done) return result();
-      // A new language mid-test: the same word, its options in the new language
-      if (!st.busy) { st.q = optionsFor(st.q.w, cache[levels[st.li].id]); drawQuestion(); }
-    });
     function start() {
       syncChrome();
       if (!course || !levels.length) { $('page').innerHTML = `<p class="msg">${esc(T.noTest)}</p>`; return; }

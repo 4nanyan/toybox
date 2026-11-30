@@ -10,7 +10,7 @@ let fails = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); 
   const U = ORIGIN + '/toybox/', LIGHT = '#f6f3ed', DARK = '#13120f';
   const state = page => page.evaluate(() => ({ theme: document.documentElement.getAttribute('data-theme'), bar: document.querySelector('meta[name="theme-color"]').content, stored: localStorage.getItem('toybox-theme') }));
   for (const scheme of ['light', 'dark']) {
-    const { browser, page, errors } = await open({ context: { viewport: { width: 390, height: 844 }, colorScheme: scheme }, storage: { 'toybox-lang': 'en' } });
+    const { browser, page, errors } = await open({ context: { viewport: { width: 390, height: 844 }, colorScheme: scheme } });
     const other = scheme === 'dark' ? 'light' : 'dark', is = (s, t) => (s.theme === 'dark') === (t === 'dark');
     await page.goto(U + 'me/'); await page.waitForSelector('[data-theme-pick]');
     let s = await state(page);

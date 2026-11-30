@@ -5,9 +5,7 @@
 // In "put the words in order" questions the word tiles fold away with one button, to read the question in full.
 (function () {
   const LONG = 16; // characters: an answer longer than this makes the row of cards
-  const SWIPE = { en: 'Swipe sideways to see them all · tap one to choose', fr: 'Glissez sur le côté pour tout voir · touchez pour choisir', 'zh-Hans': '左右滑动查看全部 · 点按选择',
-    ja: '左右にスワイプして全部見る・タップで選ぶ', ko: '옆으로 밀어서 모두 보고, 눌러서 고르세요',
-    de: 'Zur Seite wischen, um alle zu sehen · zum Auswählen antippen' };
+  const SWIPE = { en: 'Swipe sideways to see them all · tap one to choose' };
   let t = 0;
   function setup() {
     if (!document.body.classList.contains('fit')) return;
@@ -34,10 +32,9 @@
     // Tap a card to choose it; the row scrolls sideways (choosing by swiping a card up was taken out: it was easy to
     // set off by accident while scrolling)
     if (!opts.some(b => b.disabled)) {
-      const lang = (document.documentElement.lang || 'en').replace(/^zh-Hant/, 'zh-Hans'); // zh-Hant reads zh-Hans (shared/hant.js)
       const tip = document.createElement('p');
       tip.className = 'carousel-tip';
-      tip.textContent = (SWIPE[lang] || SWIPE[lang.split('-')[0]] || SWIPE.en);
+      tip.textContent = SWIPE.en;
       dots.after(tip);
     }
     // After answering, keep the chosen card in the middle (red when wrong, green when right)
@@ -49,8 +46,7 @@
   // "Put the words in order": the build area and the word tiles fold away with one button, so the question can
   // be read in full, and unfold again to answer. A question starts with its tiles out unless it does not fit beside
   // them; once opened the tiles stay open while the same question is on screen
-  const TILES = { en: ['Hide the words', 'Show the words'], fr: ['Masquer les mots', 'Afficher les mots'], 'zh-Hans': ['收起词块', '展开词块'],
-    ja: ['単語を閉じる', '単語を開く'], ko: ['단어 조각 접기', '단어 조각 펼치기'], de: ['Wörter ausblenden', 'Wörter einblenden'] };
+  const TILES = { en: ['Hide the words', 'Show the words'] };
   let openFor = null;
   const folded = new Set();
   function drawer() {
@@ -60,8 +56,7 @@
     const card = quiz.querySelector('.q-card');
     const key = card ? card.textContent : '';
     if (openFor !== null && openFor !== key) openFor = null;
-    const lang = (document.documentElement.lang || 'en').replace(/^zh-Hant/, 'zh-Hans');
-    const L = TILES[lang] || TILES[lang.split('-')[0]] || TILES.en;
+    const L = TILES.en;
     const btn = document.createElement('button');
     btn.type = 'button'; btn.className = 'tiles-btn';
     const show = () => {
@@ -116,7 +111,7 @@
   // bLang: the language of the bold examples (the language taught), so screen readers say them right (WCAG 3.1.2)
   function paras(list, esc, moreLabel, bLang) {
     // A bold run that is only Chinese characters in a course that does not teach Chinese or Japanese is the reader's
-    // own Chinese (a gloss in a zh-Hans lesson): it keeps the page language, so 中文（繁體） pages convert it
+    // own Chinese (a gloss in a Chinese-language lesson): it keeps the page language,
     // and in a course teaching an East Asian language, a bold run with none of its script (e.g. a German label) is the
     // reader's text too
     const own = t => bLang && ((!/^(ja|zh)/.test(bLang) && /[\u3400-\u9fff]/.test(t) && !/[A-Za-z\u00c0-\u024f\u3040-\u30ff\uac00-\ud7af]/.test(t))
@@ -160,27 +155,7 @@
     en: { cards: 'Cards', all: 'Full list', show: 'Show the meaning', again: 'Again', know: 'Got it', tap: 'Tap the card to turn it over', tapBack: 'Tap the card to turn it over · push it right for the previous card',
       swipe: 'Or push the card towards the button you want', set: (i, n) => `Set ${i} of ${n}`, setShort: i => `Set ${i}`,
       done: 'Set done', first: (f, k) => `${f} of ${k} known the first time`, next: 'Next set', redo: 'Go through it again',
-      undo: 'Back one card', allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered', answer: 'Show the answer', blank: 'What goes in the gap?', reset: 'Start the cards over', resetAsk: 'Clear every “Got it” in this part?', allKnown: 'You know every card in this set' },
-    fr: { cards: 'Cartes', all: 'Liste complète', show: 'Voir le sens', again: 'Encore', know: 'Je sais', tap: 'Touchez la carte pour la retourner', tapBack: 'Touchez la carte pour la retourner · poussez-la à droite pour la précédente',
-      swipe: 'Ou poussez la carte vers le bouton voulu', set: (i, n) => `Série ${i} sur ${n}`, setShort: i => `Série ${i}`,
-      done: 'Série terminée', first: (f, k) => `${f} sur ${k} sus du premier coup`, next: 'Série suivante', redo: 'La refaire',
-      undo: 'Carte précédente', allDone: 'Toutes les cartes vues', restart: 'Revenir à la première série', practice: 'Passer à la pratique', left: n => `encore ${n}`, mastered: 'Maîtrisé', answer: 'Voir la réponse', blank: 'Que manque-t-il ?', reset: 'Recommencer les cartes', resetAsk: 'Effacer tous les « Je sais » de cette partie ?', allKnown: 'Vous savez toutes les cartes de cette série' },
-    'zh-Hans': { cards: '卡片', all: '完整列表', show: '看意思', again: '再看', know: '记住了', tap: '点按卡片翻面', tapBack: '点按卡片翻面 · 向右推回到上一张',
-      swipe: '也可以把卡片推向想选的按钮', set: (i, n) => `第 ${i} 组，共 ${n} 组`, setShort: i => `第 ${i} 组`,
-      done: '本组完成', first: (f, k) => `${k} 张中 ${f} 张一次记住`, next: '下一组', redo: '再看一遍',
-      undo: '退回上一张', allDone: '全部看完了', restart: '回到第一组', practice: '开始练习', left: n => `还有 ${n} 张`, mastered: '已掌握', answer: '看答案', blank: '空白处填什么？', reset: '卡片从头开始', resetAsk: '清除本部分所有“记住了”吗？', allKnown: '本组卡片都记住了' },
-    ja: { cards: 'カード', all: '一覧', show: '意味を見る', again: 'もう一度', know: 'わかった', tap: 'カードをタップして裏返す', tapBack: 'タップで裏返す・右へ押すと前のカード',
-      swipe: '選びたいボタンのほうへカードを押し出してもOK', set: (i, n) => `${n}セット中${i}セット目`, setShort: i => `セット${i}`,
-      done: 'セット完了', first: (f, k) => `${k}枚中${f}枚を一回で覚えた`, next: '次のセット', redo: 'もう一度通す',
-      undo: '一枚戻る', allDone: '全部見た', restart: '最初のセットへ', practice: '練習を始める', left: n => `残り${n}枚`, mastered: '覚えた', answer: '答えを見る', blank: '空欄に入るのは？', reset: 'カードを最初から', resetAsk: 'このパートの「わかった」をすべて消しますか？', allKnown: 'このセットは全部わかった' },
-    ko: { cards: '카드', all: '전체 목록', show: '뜻 보기', again: '다시', know: '알아요', tap: '카드를 눌러 뒤집기', tapBack: '카드를 눌러 뒤집기 · 오른쪽으로 밀면 이전 카드',
-      swipe: '고르고 싶은 버튼 쪽으로 카드를 밀어도 돼요', set: (i, n) => `${n}묶음 중 ${i}번째`, setShort: i => `${i}번 묶음`,
-      done: '묶음 완료', first: (f, k) => `${k}장 중 ${f}장을 한 번에 알았어요`, next: '다음 묶음', redo: '한 번 더 보기',
-      undo: '이전 카드로', allDone: '모든 카드를 봤어요', restart: '첫 묶음으로', practice: '연습 시작', left: n => `${n}장 남음`, mastered: '외움', answer: '정답 보기', blank: '빈칸에 들어갈 말은?', reset: '카드 처음부터', resetAsk: '이 파트의 \'알아요\'를 모두 지울까요?', allKnown: '이 묶음은 모두 알아요' },
-    de: { cards: 'Karten', all: 'Ganze Liste', show: 'Bedeutung zeigen', again: 'Nochmal', know: 'Kann ich', tap: 'Tippe auf die Karte, um sie umzudrehen', tapBack: 'Tippe auf die Karte, um sie umzudrehen · nach rechts schieben für die vorige',
-      swipe: 'Oder schieb die Karte zu dem Knopf, den du willst', set: (i, n) => `Runde ${i} von ${n}`, setShort: i => `Runde ${i}`,
-      done: 'Runde geschafft', first: (f, k) => `${f} von ${k} gleich beim ersten Mal gewusst`, next: 'Nächste Runde', redo: 'Noch einmal durchgehen',
-      undo: 'Eine Karte zurück', allDone: 'Alle Karten gesehen', restart: 'Zurück zur ersten Runde', practice: 'Jetzt üben', left: n => `noch ${n}`, mastered: 'Gelernt', answer: 'Antwort zeigen', blank: 'Was gehört in die Lücke?', reset: 'Karten neu beginnen', resetAsk: 'Alle „Kann ich“ in diesem Teil löschen?', allKnown: 'Du kennst alle Karten dieser Runde' }
+      undo: 'Back one card', allDone: 'Every card seen', restart: 'Back to the first set', practice: 'Start practising', left: n => `${n} to go`, mastered: 'Mastered', answer: 'Show the answer', blank: 'What goes in the gap?', reset: 'Start the cards over', resetAsk: 'Clear every “Got it” in this part?', allKnown: 'You know every card in this set' }
   };
   const VIEW_KEY = 'toybox-list-view';
   // The cards marked "Got it", per part, kept on this device (and in backups, shared/toybox.js) until the learner starts
@@ -197,7 +172,7 @@
   const escH = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const view = () => { try { return localStorage.getItem(VIEW_KEY) === 'all' ? 'all' : 'deck'; } catch (e) { return 'deck'; } };
-  const Lof = () => DK[D.lang] || DK[String(D.lang).split('-')[0]] || DK.en;
+  const Lof = () => DK.en;
   const keysOf = () => D.items.map(D.key);
   const setCount = n => Math.max(1, Math.ceil(n / MAX_SET));
   // Sets of even size (50 cards: 7, 7, 7, 7, 7, 7, 8)
@@ -418,27 +393,10 @@
     en: { link: 'Report a mistake', title: 'Report a mistake', what: 'What is wrong?',
       kinds: { translation: 'The translation', taught: 'The word or sentence being learned', note: 'The explanation or note', options: 'The answer choices', other: 'Something else' },
       comment: 'Comment (optional)', holder: 'What should it say?', note: 'Nothing is sent automatically. The report holds only this card, your choice and your comment.',
-      copy: 'Copy report', copied: 'Copied.', copyFail: 'Copying did not work: select the text below and copy it.', mail: 'Send by email', close: 'Close', text: 'Report' },
-    de: { link: 'Fehler melden', title: 'Fehler melden', what: 'Was ist falsch?',
-      kinds: { translation: 'Die Übersetzung', taught: 'Das Wort oder der Satz, der gelernt wird', note: 'Die Erklärung oder Anmerkung', options: 'Die Antwortmöglichkeiten', other: 'Etwas anderes' },
-      comment: 'Kommentar (freiwillig)', holder: 'Was sollte dort stehen?', note: 'Es wird nichts automatisch gesendet. Der Bericht enthält nur diese Karte, deine Auswahl und deinen Kommentar.',
-      copy: 'Bericht kopieren', copied: 'Kopiert.', copyFail: 'Kopieren hat nicht geklappt: Markiere den Text unten und kopiere ihn.', mail: 'Per E-Mail senden', close: 'Schließen', text: 'Bericht' },
-    'zh-Hans': { link: '报告错误', title: '报告错误', what: '哪里有错？',
-      kinds: { translation: '翻译', taught: '所学的词或句子', note: '讲解或说明', options: '答案选项', other: '其他' },
-      comment: '补充说明（可不填）', holder: '应该是什么？', note: '不会自动发送任何内容。报告只包含这张卡片、你的选择和你的说明。',
-      copy: '复制报告', copied: '已复制。', copyFail: '没能复制：请选中下面的文字再复制。', mail: '用邮件发送', close: '关闭', text: '报告' },
-    ja: { link: '間違いを報告', title: '間違いを報告', what: 'どこが間違っていますか？',
-      kinds: { translation: '訳', taught: '学んでいる単語・文', note: '説明・メモ', options: '答えの選択肢', other: 'その他' },
-      comment: 'コメント（任意）', holder: '正しくはどうなりますか？', note: '自動では何も送信されません。報告に含まれるのは、このカードと選んだ項目、コメントだけです。',
-      copy: '報告をコピー', copied: 'コピーしました。', copyFail: 'コピーできませんでした。下の文を選択してコピーしてください。', mail: 'メールで送る', close: '閉じる', text: '報告' },
-    ko: { link: '오류 신고', title: '오류 신고', what: '무엇이 틀렸나요?',
-      kinds: { translation: '번역', taught: '배우는 단어나 문장', note: '설명이나 메모', options: '답 선택지', other: '기타' },
-      comment: '의견 (선택)', holder: '어떻게 되어야 하나요?', note: '자동으로 보내지는 것은 없어요. 신고에는 이 카드와 고른 항목, 의견만 들어가요.',
-      copy: '신고 내용 복사', copied: '복사했어요.', copyFail: '복사하지 못했어요. 아래 글을 선택해서 복사해 주세요.', mail: '이메일로 보내기', close: '닫기', text: '신고 내용' }
+      copy: 'Copy report', copied: 'Copied.', copyFail: 'Copying did not work: select the text below and copy it.', mail: 'Send by email', close: 'Close', text: 'Report' }
   };
   const KINDS = ['translation', 'taught', 'note', 'options', 'other'];
-  const pageLang = () => document.documentElement.lang || 'en';
-  const RL = () => { const l = pageLang().replace(/^zh-Hant/, 'zh-Hans'); return RP[l] || RP[l.split('-')[0]] || RP.en; };
+  const RL = () => RP.en;
   const linkHtml = (where, focusable) => `<button type="button" class="report-link" data-report="${where}"${focusable === false ? ' tabindex="-1"' : ''}>${escH(RL().link)}</button>`;
   // The texts on screen as plain lines: a block box starts a new line, a ruby reading follows in brackets
   const SKIP = '.report-link, .report-row, .speak, .deck-say, .deck-tick, svg, .pips, .num, .boxmove, .carousel-dots, .carousel-tip, .tiles-btn, script, style';
@@ -495,7 +453,7 @@
     const lines = ['Toybox mistake report', `Set: ${ctx.set || '-'}`, `Card: ${ctx.key || '-'}`, `Where: ${ctx.where}`,
       `Problem: ${kind ? RP.en.kinds[kind] : '-'}`, `Comment: ${c ? '\n' + indent(c, 2) : '-'}`, 'On screen:'];
     ctx.shown.forEach(([label, text]) => { if (text) lines.push(`  ${label}:`, indent(text, 4)); });
-    lines.push(`Page language: ${pageLang()}`, `Page: ${location.pathname}${location.search}`, `Versions: ${versions().join(', ') || '-'}`);
+    lines.push(`Page: ${location.pathname}${location.search}`, `Versions: ${versions().join(', ') || '-'}`);
     return lines.join('\n');
   }
   let rpReturn = null;

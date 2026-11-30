@@ -1,95 +1,94 @@
-"""Themes for grouping Chinese word parts, with their names in every UI language.
+"""Themes for grouping Chinese word parts, with their names (English, the only UI language).
 
 Used by group_words.py (which sorts a level's words into themed parts) and build_level.py (which turns the
 "=== part: <theme>" lines of a words file into part names). A theme that fills several parts is numbered
 (Work and business 1, 2, …). Grammar parts use the g-… names; HSK 1 has its own names.
-German (de) is an optional sixth name, the last in LANGS: a name without it gives no "de" key (pages show English).
+Names are written as one-entry tuples, indexed by LANGS (English only), and stored as { en }.
 """
 import os, re
 
 NAMES = {
     # HSK 1 (hand-grouped)
-    'who': ('Who, what, where', 'Qui, quoi, où', '谁、什么、哪儿', 'だれ・なに・どこ', '누가, 무엇을, 어디서', 'Wer, was, wo'),
-    'small': ('Small words, big jobs', 'Petits mots, grands rôles', '小词大用', '小さな言葉、大きな役割', '작지만 꼭 필요한 말', 'Kleine Wörter, große Wirkung'),
-    'numbers': ('Numbers, time and weather', 'Nombres, heures et météo', '数字、时间和天气', '数字・時間・天気', '숫자, 시간, 날씨', 'Zahlen, Uhrzeit und Wetter'),
-    'family': ('Family, friends and school', 'Famille, amis et école', '家人、朋友和学校', '家族・友だち・学校', '가족, 친구, 학교', 'Familie, Freunde und Schule'),
-    'life': ('Work, home and getting around', 'Travail, maison et transports', '工作、家里和出行', '仕事・家・移動', '일, 집, 이동', 'Arbeit, Zuhause und unterwegs'),
-    'meals': ('Food, shopping and good manners', 'Repas, achats et politesse', '吃饭、购物和礼貌用语', '食事・買い物・あいさつ', '음식, 쇼핑, 예의 표현', 'Essen, Einkaufen und Höflichkeit'),
+    'who': ('Who, what, where',),
+    'small': ('Small words, big jobs',),
+    'numbers': ('Numbers, time and weather',),
+    'family': ('Family, friends and school',),
+    'life': ('Work, home and getting around',),
+    'meals': ('Food, shopping and good manners',),
     # Themes for HSK 2-6
-    'people': ('People and relationships', 'Les gens et les relations', '人与关系', '人と人間関係', '사람과 관계', 'Menschen und Beziehungen'),
-    'body': ('Body and health', 'Corps et santé', '身体与健康', '体と健康', '몸과 건강', 'Körper und Gesundheit'),
-    'feelings': ('Feelings and character', 'Sentiments et caractère', '情感与性格', '気持ちと性格', '감정과 성격', 'Gefühle und Charakter'),
-    'food': ('Food and drink', 'Nourriture et boissons', '饮食', '食べ物と飲み物', '음식과 음료', 'Essen und Trinken'),
-    'home': ('Home and everyday things', 'Maison et objets du quotidien', '家居与日常用品', '家と日用品', '집과 생활용품', 'Zuhause und Dinge des Alltags'),
-    'money': ('Shopping and money', 'Achats et argent', '购物与金钱', '買い物とお金', '쇼핑과 돈', 'Einkaufen und Geld'),
-    'work': ('Work and business', 'Travail et affaires', '工作与商业', '仕事とビジネス', '일과 비즈니스', 'Arbeit und Wirtschaft'),
-    'study': ('School and learning', 'École et études', '学习与教育', '学校と勉強', '학교와 공부', 'Schule und Lernen'),
-    'travel': ('Places, travel and transport', 'Lieux, voyages et transports', '地点、旅行与交通', '場所・旅行・交通', '장소, 여행, 교통', 'Orte, Reisen und Verkehr'),
-    'nature': ('Nature, weather and animals', 'Nature, météo et animaux', '自然、天气和动物', '自然・天気・動物', '자연, 날씨, 동물', 'Natur, Wetter und Tiere'),
-    'time': ('Time, numbers and amounts', 'Temps, nombres et quantités', '时间、数字和数量', '時間・数・量', '시간, 숫자, 수량', 'Zeit, Zahlen und Mengen'),
-    'society': ('Society, law and government', 'Société, loi et État', '社会、法律与政府', '社会・法律・政治', '사회, 법, 정치', 'Gesellschaft, Recht und Staat'),
-    'culture': ('Arts, culture and leisure', 'Arts, culture et loisirs', '文化、艺术与休闲', '文化・芸術・余暇', '문화, 예술, 여가', 'Kunst, Kultur und Freizeit'),
-    'science': ('Science, technology and media', 'Sciences, technologie et médias', '科技与媒体', '科学技術とメディア', '과학, 기술, 미디어', 'Wissenschaft, Technik und Medien'),
-    'talk': ('Speaking and thinking', 'Parler et penser', '说话与思考', '話す・考える', '말하기와 생각', 'Sprechen und Denken'),
-    'actions': ('Doing and moving', 'Agir et bouger', '动作与行动', '動作と行動', '움직임과 행동', 'Tun und Bewegen'),
-    'change': ('Change, cause and effect', 'Changement, cause et effet', '变化与因果', '変化と因果', '변화, 원인과 결과', 'Veränderung, Ursache und Wirkung'),
-    'ideas': ('Ideas and abstract words', 'Idées et notions abstraites', '抽象概念', '抽象的な言葉', '추상적인 말', 'Ideen und abstrakte Begriffe'),
-    'describe': ('Describing things', 'Décrire les choses', '描述事物', '物事を描く言葉', '묘사하는 말', 'Dinge beschreiben'),
-    'linking': ('Linking words and adverbs', 'Mots de liaison et adverbes', '连接词与副词', 'つなぎの言葉と副詞', '연결어와 부사', 'Bindewörter und Adverbien'),
-    'mind': ('Thinking and deciding', 'Penser et décider', '思考与决定', '考える・決める', '생각하고 결정하기', 'Denken und Entscheiden'),
-    'social': ('Getting along with people', 'Vivre avec les autres', '与人相处', '人と関わる', '사람과 어울리기', 'Mit anderen umgehen'),
-    'move': ('Moving and handling things', 'Bouger et manier', '动作与操作', '体を動かす・物を扱う', '움직이고 다루기', 'Bewegen und Hantieren'),
-    'getdone': ('Getting things done', 'Mener à bien', '办事与完成', '物事を進める', '일을 해내기', 'Dinge erledigen'),
-    'have': ('Having, giving and receiving', 'Avoir, donner, recevoir', '拥有、给予与接受', '持つ・与える・受け取る', '갖고 주고받기', 'Haben, Geben und Bekommen'),
-    'looks': ('Size, shape and colour', 'Taille, forme et couleur', '大小、形状与颜色', '大きさ・形・色', '크기, 모양, 색', 'Größe, Form und Farbe'),
-    'quality': ('Good, bad and how good', 'Bon, mauvais et à quel point', '好坏与程度', '良し悪し', '좋고 나쁨', 'Gut, schlecht und wie gut'),
-    'manner': ('How things are and happen', 'Comment sont les choses', '状态与方式', '様子と状態', '상태와 방식', 'Wie Dinge sind und geschehen'),
-    'plans': ('Plans, ways and stages', 'Plans, méthodes et étapes', '计划、方法与阶段', '計画・方法・段階', '계획, 방법, 단계', 'Pläne, Wege und Stufen'),
-    'adverbs': ('Adverbs of time and degree', 'Adverbes de temps et de degré', '时间与程度副词', '時間と程度の副詞', '시간과 정도의 부사', 'Adverbien der Zeit und des Grades'),
-    'logic': ('Linking ideas', 'Relier les idées', '连接观点', '考えをつなぐ', '생각을 잇는 말', 'Gedanken verbinden'),
-    'grammar': ('Prepositions and particles', 'Prépositions et particules', '介词与助词', '前置詞と助詞', '전치사와 조사', 'Präpositionen und Partikeln'),
+    'people': ('People and relationships',),
+    'body': ('Body and health',),
+    'feelings': ('Feelings and character',),
+    'food': ('Food and drink',),
+    'home': ('Home and everyday things',),
+    'money': ('Shopping and money',),
+    'work': ('Work and business',),
+    'study': ('School and learning',),
+    'travel': ('Places, travel and transport',),
+    'nature': ('Nature, weather and animals',),
+    'time': ('Time, numbers and amounts',),
+    'society': ('Society, law and government',),
+    'culture': ('Arts, culture and leisure',),
+    'science': ('Science, technology and media',),
+    'talk': ('Speaking and thinking',),
+    'actions': ('Doing and moving',),
+    'change': ('Change, cause and effect',),
+    'ideas': ('Ideas and abstract words',),
+    'describe': ('Describing things',),
+    'linking': ('Linking words and adverbs',),
+    'mind': ('Thinking and deciding',),
+    'social': ('Getting along with people',),
+    'move': ('Moving and handling things',),
+    'getdone': ('Getting things done',),
+    'have': ('Having, giving and receiving',),
+    'looks': ('Size, shape and colour',),
+    'quality': ('Good, bad and how good',),
+    'manner': ('How things are and happen',),
+    'plans': ('Plans, ways and stages',),
+    'adverbs': ('Adverbs of time and degree',),
+    'logic': ('Linking ideas',),
+    'grammar': ('Prepositions and particles',),
     # Grammar parts
-    'g-first': ('First sentence patterns', 'Premières structures', '最基础的句型', 'はじめての文型', '첫 문장 패턴', 'Die ersten Satzmuster'),
-    'g-core': ('Core patterns', 'Structures essentielles', '核心句型', '基本の文型', '핵심 문형', 'Grundlegende Muster'),
-    'g-more': ('More patterns and nuance', 'Plus de structures et de nuances', '更多句型与语气', '文型とニュアンス', '더 많은 문형과 뉘앙스', 'Weitere Muster und Nuancen'),
+    'g-first': ('First sentence patterns',),
+    'g-core': ('Core patterns',),
+    'g-more': ('More patterns and nuance',),
     # Idioms
-    'cy-effort': ('Effort, study and success', 'Effort, étude et réussite', '努力、学习与成功', '努力・学び・成功', '노력, 공부, 성공', 'Fleiß, Lernen und Erfolg'),
-    'cy-people': ('People, feelings and relationships', 'Gens, sentiments et relations', '人、情感与关系', '人・気持ち・人間関係', '사람, 감정, 관계', 'Menschen, Gefühle und Beziehungen'),
-    'cy-wisdom': ('Situations and wisdom', 'Situations et sagesse', '处境与智慧', '状況と知恵', '상황과 지혜', 'Lebenslagen und Weisheit'),
-    'cy-sayings': ('Everyday sayings and slang', 'Dictons et argot du quotidien', '日常俗语和口语', '日常のことわざと口語', '일상 속담과 구어', 'Alltagssprüche und Umgangssprache'),
+    'cy-effort': ('Effort, study and success',),
+    'cy-people': ('People, feelings and relationships',),
+    'cy-wisdom': ('Situations and wisdom',),
+    'cy-sayings': ('Everyday sayings and slang',),
 }
-LANGS = ('en', 'fr', 'zh-Hans', 'ja', 'ko', 'de')
+LANGS = ('en',)
 
 # Short names, joined when one part holds several small themes (Food · Home · Money)
 SHORT = {
-    'people': ('People', 'Les gens', '人', '人', '사람', 'Menschen'), 'body': ('Body', 'Corps', '身体', '体', '몸', 'Körper'),
-    'feelings': ('Feelings', 'Sentiments', '情感', '気持ち', '감정', 'Gefühle'), 'food': ('Food', 'Cuisine', '饮食', '食べ物', '음식', 'Essen'),
-    'home': ('Home', 'Maison', '家居', '家', '집', 'Zuhause'), 'money': ('Money', 'Argent', '金钱', 'お金', '돈', 'Geld'),
-    'work': ('Work', 'Travail', '工作', '仕事', '일', 'Arbeit'), 'study': ('Study', 'Études', '学习', '勉強', '공부', 'Lernen'),
-    'travel': ('Places and travel', 'Lieux et voyages', '地点与出行', '場所と移動', '장소와 이동', 'Orte und Reisen'),
-    'nature': ('Nature', 'Nature', '自然', '自然', '자연', 'Natur'), 'time': ('Time and numbers', 'Temps et nombres', '时间与数字', '時間と数', '시간과 숫자', 'Zeit und Zahlen'),
-    'society': ('Society', 'Société', '社会', '社会', '사회', 'Gesellschaft'), 'culture': ('Culture', 'Culture', '文化', '文化', '문화', 'Kultur'),
-    'science': ('Science and media', 'Sciences et médias', '科技与媒体', '科学とメディア', '과학과 미디어', 'Wissenschaft und Medien'),
-    'talk': ('Speaking and thinking', 'Parler et penser', '说话与思考', '話す・考える', '말과 생각', 'Sprechen und Denken'),
-    'change': ('Change', 'Changement', '变化', '変化', '변화', 'Veränderung'), 'actions': ('Actions', 'Actions', '动作', '動作', '행동', 'Handlungen'),
-    'describe': ('Describing', 'Décrire', '描述', '描写', '묘사', 'Beschreiben'), 'ideas': ('Ideas', 'Idées', '概念', '概念', '개념', 'Ideen'),
-    'linking': ('Linking words', 'Liaisons', '连接词', 'つなぎ言葉', '연결어', 'Bindewörter'),
-    'mind': ('Thinking', 'Penser', '思考', '考える', '생각', 'Denken'), 'social': ('Getting along', 'Relations', '相处', '人付き合い', '어울리기', 'Miteinander'),
-    'move': ('Moving', 'Bouger', '动作', '動作', '움직임', 'Bewegung'), 'getdone': ('Getting things done', 'Mener à bien', '办事', '物事を進める', '일 처리', 'Dinge erledigen'),
-    'have': ('Giving and receiving', 'Donner et recevoir', '给予与接受', '授受', '주고받기', 'Geben und Nehmen'),
-    'looks': ('Size and colour', 'Taille et couleur', '大小与颜色', '大きさと色', '크기와 색', 'Größe und Farbe'),
-    'quality': ('Good and bad', 'Bon et mauvais', '好坏', '良し悪し', '좋고 나쁨', 'Gut und schlecht'),
-    'manner': ('How things are', 'États', '状态', '様子', '상태', 'Zustände'), 'plans': ('Plans and ways', 'Plans et méthodes', '计划与方法', '計画と方法', '계획과 방법', 'Pläne und Wege'),
-    'adverbs': ('Adverbs', 'Adverbes', '副词', '副詞', '부사', 'Adverbien'), 'logic': ('Linking ideas', 'Liaisons', '关联词', '接続', '연결어', 'Gedanken verbinden'),
-    'grammar': ('Prepositions', 'Prépositions', '介词', '前置詞', '전치사', 'Präpositionen'),
+    'people': ('People',), 'body': ('Body',),
+    'feelings': ('Feelings',), 'food': ('Food',),
+    'home': ('Home',), 'money': ('Money',),
+    'work': ('Work',), 'study': ('Study',),
+    'travel': ('Places and travel',),
+    'nature': ('Nature',), 'time': ('Time and numbers',),
+    'society': ('Society',), 'culture': ('Culture',),
+    'science': ('Science and media',),
+    'talk': ('Speaking and thinking',),
+    'change': ('Change',), 'actions': ('Actions',),
+    'describe': ('Describing',), 'ideas': ('Ideas',),
+    'linking': ('Linking words',),
+    'mind': ('Thinking',), 'social': ('Getting along',),
+    'move': ('Moving',), 'getdone': ('Getting things done',),
+    'have': ('Giving and receiving',),
+    'looks': ('Size and colour',),
+    'quality': ('Good and bad',),
+    'manner': ('How things are',), 'plans': ('Plans and ways',),
+    'adverbs': ('Adverbs',), 'logic': ('Linking ideas',),
+    'grammar': ('Prepositions',),
 }
 ORDER = ['people', 'body', 'feelings', 'food', 'home', 'money', 'work', 'study', 'travel', 'nature', 'time',
          'society', 'culture', 'science', 'talk', 'mind', 'social', 'move', 'getdone', 'have', 'change', 'actions',
          'looks', 'quality', 'manner', 'describe', 'plans', 'ideas', 'adverbs', 'logic', 'grammar', 'linking']
 
 
-STAGE = [('Basics', 'Les bases', '基础', '基本', '기본', 'Grundlagen'), ('Going further', 'Pour aller plus loin', '进阶', '発展', '심화', 'Vertiefung'),
-         ('More', 'Encore plus', '拓展', 'さらに', '더 나아가기', 'Noch mehr')]
+STAGE = [('Basics',), ('Going further',), ('More',)]
 
 
 def title(themes, samples=''):
@@ -105,7 +104,7 @@ def title(themes, samples=''):
 
 
 def name(theme, number=None):
-    """Part name in every language; number is added when a theme fills several parts."""
+    """Part name ({ en }); number is added when a theme fills several parts."""
     t = NAMES[theme]
     return {l: (f'{t[i]} {number}' if number else t[i]) for i, l in enumerate(LANGS) if i < len(t)}
 

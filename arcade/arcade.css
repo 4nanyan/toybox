@@ -20,8 +20,6 @@
   --col: min(520px, 100vw);
   color-scheme: dark;
 }
-/* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
-:root:lang(zh-Hant) { --ff: 'Inter', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Hiragino Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; }
 
 /* Themes: the same black room, three other lights (signage and the two decks). Ids are the saved ones */
 body[data-theme="sunset"] { --neon: #ff7a45; --neon-rgb: 255, 122, 69; --deck-a: #ffcf5c; --deck-b: #ff5f9e; }

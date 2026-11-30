@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-27.1">
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
   <script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'#13120f':'#f6f3ed')}a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();</script>
-  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-27.1">
+  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-30.1">
   <!-- /head:shared -->
   <style>
     /* The page's own colours; the ground, ink, lines and shadows come from shared/ui.css */
@@ -42,8 +42,6 @@
       --ff-char: 'Gowun Dodum', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
     }
     :root[data-theme="dark"] { --accent-soft: rgba(47, 91, 211, 0.2); --accent-text: #93aaf0; --guide: rgba(47, 91, 211, 0.4); }
-    /* Traditional Chinese pages: Taiwan and Hong Kong glyph shapes first */
-    :root:lang(zh-Hant) { --ff-ui: 'Inter Studio', system-ui, -apple-system, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Hiragino Sans', 'Yu Gothic', sans-serif; }
 
     *, *::before, *::after { box-sizing: border-box; }
 
@@ -160,19 +158,6 @@
     .set-row + .set-row { border-top: 1px solid var(--line); }
     .set-row[hidden] { display: none; }
     .next-only { justify-content: center; margin-top: 8px; }
-
-    .set-select {
-      appearance: none;
-      -webkit-appearance: none;
-      padding: 7px 30px 7px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--line-strong);
-      background: var(--surface-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 8px center / 14px;
-      color: var(--text);
-      font: inherit;
-      font-size: 14px;
-      cursor: pointer;
-    }
 
     #settings-btn[aria-expanded="true"] { background: var(--surface-2); color: var(--text); }
 
@@ -1164,38 +1149,6 @@
 
     .speak-mini svg { width: 13px; height: 13px; }
 
-    .reading-sub {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--text-3);
-    }
-
-
-
-    .script-toggle {
-      flex: none;
-      display: flex;
-      padding: 2px;
-      border-radius: var(--r-ctl);
-      background: var(--surface-2);
-    }
-
-    .script-toggle[hidden] { display: none; }
-
-    .script-toggle button {
-      padding: 4px 10px;
-      border-radius: var(--r-sm);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--text-3);
-    }
-
-    .script-toggle button[aria-pressed="true"] {
-      background: var(--surface);
-      color: var(--text);
-      box-shadow: var(--shadow-1);
-    }
-
     @media (max-width: 480px) {
       .brand-text { display: none; }
     }
@@ -1218,7 +1171,7 @@
     .set-sounds .icon-btn::after { content: attr(aria-label); font-size: 14px; font-weight: 600; white-space: nowrap; }
 </style>
   <link rel="stylesheet" href="../shared/study.css?v=2026-11-25.3">
-  <script src="../shared/study.js?v=2026-11-12.40" defer></script>
+  <script src="../shared/study.js?v=2026-11-30.1" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -1241,10 +1194,6 @@
       <div class="settings" id="settings" hidden>
         <div class="set-row set-sounds"><button type="button" class="icon-btn sound-btn" id="sound" aria-pressed="true" aria-label="Sound on"></button></div>
         <div class="set-row">
-          <span id="lang-label">Language</span>
-          <select id="lang" class="set-select"></select>
-        </div>
-        <div class="set-row">
           <span id="reading-label">Romaji</span>
           <label class="switch">
             <input type="checkbox" id="romaji-switch" checked aria-labelledby="reading-label">
@@ -1259,13 +1208,6 @@
           </label>
         </div>
         <div class="set-row"><button type="button" class="how-btn" id="how-btn"></button></div>
-        <div class="set-row" id="script-row" hidden>
-          <span id="script-label"></span>
-          <div class="script-toggle" id="script">
-            <button type="button" data-script="romaji" aria-label="Romanization">abc</button>
-            <button type="button" data-script="native" id="native-btn"></button>
-          </div>
-        </div>
       </div>
     </div>
   </header>
@@ -1280,9 +1222,9 @@
 
   <div class="sheet-backdrop" id="backdrop"></div>
 
-  <script src="i18n.js?v=2026-11-12.2"></script>
-  <script src="../shared/review.js?v=2026-11-25.1"></script>
-  <script src="../shared/app.js?v=2026-11-30.9"></script>
+  <script src="i18n.js?v=2026-11-30.1"></script>
+  <script src="../shared/review.js?v=2026-11-30.1"></script>
+  <script src="../shared/app.js?v=2026-11-30.10"></script>
   <script>
     // All 40 letters (basic and compound vowels, basic and double consonants)
     // plus starter syllables (consonant + ㅏ).
@@ -1427,41 +1369,9 @@
     const TIP_INDEX = new Map(CONFUSABLE.map(([a, b], i) => [pairKey(a, b), i]));
 
     /* ---------- Language ---------- */
-    // Shared with the Toybox index so the choice carries across pages
-    const LANG_KEY = 'toybox-lang';
-
-    const dataLang = l => (l === 'zh-Hant' ? 'zh-Hans' : l);
-    // A language marked hidden (German, until its content is ready) is neither offered nor detected
-    const LANGS = I18N.langs.filter(l => !l.hidden);
-    function detectLang() {
-      try {
-        const stored = localStorage.getItem(LANG_KEY) || '';
-        if (stored && I18N.ui[dataLang(stored)] && LANGS.some(x => x.id === stored)) return stored;
-      } catch (e) {}
-      for (const l of navigator.languages || [navigator.language || 'en']) {
-        const x = l.toLowerCase();
-        const id = x.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(x) ? 'zh-Hant' : 'zh-Hans') : x.split('-')[0];
-        if (I18N.ui[dataLang(id)] && LANGS.some(x => x.id === id)) return id;
-      }
-      return 'en';
-    }
-
-    // pageLang: the page language (picker, <html lang>, saved choice); lang: the language of the texts and data read.
-    // zh-Hant reads the zh-Hans texts, and shared/hant.js converts them on the page.
-    let pageLang = detectLang();
-    let lang = dataLang(pageLang);
-    let T = I18N.ui[lang];
-    function loadHant() {
-      if (pageLang !== 'zh-Hant' || window.ToyboxHant || document.getElementById('hant-js')) return;
-      const de = document.documentElement, show = () => { de.style.visibility = ''; };
-      de.style.visibility = 'hidden';
-      const s = document.createElement('script');
-      s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-27.1';
-      s.onload = s.onerror = show;
-      setTimeout(show, 4000);
-      document.head.appendChild(s);
-    }
+    // English is the only interface language
+    const lang = 'en';
+    const T = I18N.ui.en;
 
     // Hangul inside running text uses the glyph font so the described shapes are visible
     function wrapChars(text) {
@@ -1471,25 +1381,20 @@
     function tipFor(a, b) {
       const i = TIP_INDEX.get(pairKey(a, b));
       if (i === undefined) return null;
-      return wrapChars((lang !== 'en' && I18N.tips[lang] && I18N.tips[lang][i]) || CONFUSABLE[i][2]);
+      return wrapChars(CONFUSABLE[i][2]);
     }
 
     function mnemonicOf(item) {
       if (item.parts) return wrapChars(T.syllable(item.parts, reading(item)));
-      return wrapChars((lang !== 'en' && I18N.chars[lang] && I18N.chars[lang][item.char] && I18N.chars[lang][item.char][0]) || item.mnemonic);
+      return wrapChars(item.mnemonic);
     }
 
     function meaningOf(item) {
-      return (lang !== 'en' && I18N.chars[lang] && I18N.chars[lang][item.char] && I18N.chars[lang][item.char][1]) || item.example.meaning;
-    }
-
-    // English readers get the standard romanization; others get a hint in their own system
-    function nativeMode() {
-      return state.script === 'native' && !!I18N.sound[lang];
+      return item.example.meaning;
     }
 
     function reading(item) {
-      return (nativeMode() && I18N.sound[lang][item.char]) || item.romaji;
+      return item.romaji;
     }
 
     function catLabel(id) {
@@ -1522,7 +1427,7 @@
 
     function persist() {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({ mastered: [...mastered], sound: Sound.on, script: state.script, autoNext: state.auto }));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ mastered: [...mastered], sound: Sound.on, autoNext: state.auto }));
       } catch (e) {}
     }
 
@@ -1623,7 +1528,6 @@
       mode: 'explore',
       category: 'vowels',
       showRomaji: true,
-      script: saved.script === 'romaji' ? 'romaji' : 'native',
       selectedChar: 'ㅏ',
       sheetOpen: false,
       quiz: {
@@ -1649,9 +1553,7 @@
     const $mode = document.getElementById('mode');
     const $switch = document.getElementById('romaji-switch');
     const $auto = document.getElementById('auto-switch');
-    const $script = document.getElementById('script');
     const $sound = document.getElementById('sound');
-    const $lang = document.getElementById('lang');
 
     function itemsIn(cat) {
       if (cat === 'all') return HANGUL_DATA;
@@ -1705,24 +1607,11 @@
       $sound.setAttribute('aria-pressed', String(Sound.on));
       $sound.setAttribute('aria-label', Sound.on ? T.soundOn : T.soundOff);
       $sound.innerHTML = Sound.on ? ICON_SOUND_ON : ICON_SOUND_OFF;
-      document.getElementById('script-row').hidden = !I18N.sound[lang];
-      document.getElementById('script-label').textContent = T.scriptLabel || '';
-      const $native = document.getElementById('native-btn');
-      $native.textContent = T.nativeGlyph || '';
-      $native.setAttribute('aria-label', T.nativeName || '');
-      $script.querySelectorAll('button').forEach(btn => {
-        btn.setAttribute('aria-pressed', String(btn.dataset.script === state.script));
-      });
     }
 
     // Text that lives in the static markup
     function applyLanguage() {
-      document.documentElement.lang = pageLang;
-      loadHant();
-      $lang.value = pageLang;
-      $lang.setAttribute('aria-label', T.language);
       document.getElementById('subtitle').textContent = T.subtitle;
-      document.getElementById('lang-label').textContent = T.language;
       document.getElementById('settings-btn').setAttribute('aria-label', T.settings);
       document.getElementById('back').setAttribute('aria-label', T.back);
       document.getElementById('reading-label').textContent = T.reading;
@@ -1731,17 +1620,6 @@
       $mode.querySelector('[data-mode="explore"]').textContent = T.chart;
       $mode.querySelector('[data-mode="quiz"]').textContent = T.practice;
       renderChips();
-    }
-
-    function setLang(next) {
-      pageLang = next;
-      lang = dataLang(pageLang);
-      T = I18N.ui[lang];
-      try {
-        localStorage.setItem(LANG_KEY, pageLang);
-      } catch (e) {}
-      applyLanguage();
-      render();
     }
 
     /* ---------- Chart ---------- */
@@ -1827,7 +1705,6 @@
         <div class="paper"><span class="big ${c.char.length > 1 ? 'long' : ''}">${c.char}</span></div>
         <div class="reading">
           <span>${reading(c)}</span>
-          ${nativeMode() ? `<span class="reading-sub">${c.romaji}</span>` : ''}
           <button type="button" class="icon-btn speak-btn" data-speak="${c.say}" aria-label="${T.play}">${ICON_SPEAK}</button>
         </div>
         <div class="block">
@@ -2271,18 +2148,6 @@
       syncChrome();
     });
 
-    $script.addEventListener('click', e => {
-      const btn = e.target.closest('button[data-script]');
-      if (!btn || btn.dataset.script === state.script) return;
-      state.script = btn.dataset.script;
-      // Options were picked for the old notation, so pick a fresh question
-      if (state.quiz.current && !state.quiz.isAnswered) pickQuestion();
-      persist();
-      render();
-    });
-
-    $lang.addEventListener('change', e => setLang(e.target.value));
-
     const $settings = document.getElementById('settings');
     const $settingsBtn = document.getElementById('settings-btn');
 
@@ -2370,7 +2235,6 @@
       }
     });
 
-    $lang.innerHTML = LANGS.map(l => `<option value="${l.id}" lang="${l.id}">${l.name}</option>`).join('');
     applyLanguage();
     render();
     if (window.ToyboxReview) ToyboxReview.voiceCheck('ko', lang);

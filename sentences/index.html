@@ -21,9 +21,9 @@
   <link rel="stylesheet" href="../shared/fonts.css?v=2026-11-27.1">
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
   <script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'#13120f':'#f6f3ed')}a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();</script>
-  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-27.1">
+  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-30.1">
   <!-- /head:shared -->
-  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-29.1">
+  <link rel="stylesheet" href="../shared/toybox.css?v=2026-11-30.1">
     <style>
     :root {
       --c: #6d4bd8;
@@ -246,7 +246,7 @@
 </style>
 
   <link rel="stylesheet" href="../shared/study.css?v=2026-11-25.3">
-  <script src="../shared/study.js?v=2026-11-12.40" defer></script>
+  <script src="../shared/study.js?v=2026-11-30.1" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -255,7 +255,6 @@
     <button type="button" class="icon-btn" id="settings-btn" aria-haspopup="true" aria-expanded="false" aria-controls="settings"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg></button>
     <div class="settings" id="settings" hidden>
           <div class="set-row set-sounds"><button type="button" class="icon-btn" id="sound-btn"></button></div>
-      <label class="set-row"><span id="lang-label">Language</span><select id="lang"></select></label>
       <div class="set-row"><span id="auto-label">Auto next</span><label class="switch"><input type="checkbox" id="auto" aria-labelledby="auto-label"><span></span></label></div>
       <div class="set-row"><button type="button" class="how-btn" id="how-btn"></button></div>
       <div class="set-row"><button type="button" class="link-btn" id="reset"></button></div>
@@ -263,9 +262,9 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-30.1"></script>
-  <script src="../shared/review.js?v=2026-11-25.1"></script>
-  <script src="../shared/app.js?v=2026-11-30.9"></script>
+  <script src="i18n.js?v=2026-11-30.2"></script>
+  <script src="../shared/review.js?v=2026-11-30.1"></script>
+  <script src="../shared/app.js?v=2026-11-30.10"></script>
   <script>
   (() => {
     'use strict';
@@ -274,7 +273,6 @@
     const ACTIVE_SIZE = 5;     // sentences practiced at a time
     const REVIEW_SIZE = 10;
     const LONG_WORDS = 12;     // longer sentences: type only the key phrase, order phrase tiles (see sentences/tools/build.py)
-    const LANG_KEY = 'toybox-lang';
     const PREFS_KEY = 'sentences-prefs';
     const COURSE = {
       fr: { col: 1, speech: 'fr-FR', color: '#1f7a8c', rgb: '31, 122, 140', dir: 'french' },
@@ -310,51 +308,22 @@
     const LEARN = QS.get('learn') === '1', BACK = /^[a-z0-9-]+(\/\d{1,2})?$/.test(QS.get('back') || '') ? QS.get('back') : '';
     let lent = new Set(), wanted = new Set();
     const learning = () => wanted.size > 0;
-    const APPT = () => (window.ToyboxApp ? ToyboxApp.text(document.documentElement.lang || lang) : null);
+    const APPT = () => (window.ToyboxApp ? ToyboxApp.text(lang) : null);
     // Cache versions of the data files that changed after 2026-10-31
     const DATA_V = { c2: '2026-11-12.3', 'es-a1': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'es-a2': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'ja-kana': '2026-11-12.1', 'ja-n4': '2026-11-12.2', 'ja-n5': '2026-11-12.2', 'ko-topik2': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1', 'fr-c1': '2026-11-12.1', 'fr-c2': '2026-11-12.1' };
     const SHARED = ['c2'];
     const m = setId.match(/^(fr|es|ko|ja)-(a1|a2|b1|b2|c1|c2|topik[1-6]|sounds|hangul|kana|n[1-5])-([a-zA-Z]+)-(\d{1,2})$/);
     const LV = m ? m[2] : '';
-    // (a set not found is shown on the French course's colours: any course but one teaching a page language)
+    // (a set not found is shown on the French course's colours)
     const taught = m ? m[1] : 'fr';
     const C = COURSE[taught];
     document.documentElement.style.setProperty('--c', C.color);
     document.documentElement.style.setProperty('--c-rgb', C.rgb);
 
-    // ---------- Language (never the one being learned) ----------
-    // A language marked hidden (German, until its content is ready) is neither offered nor detected
-    const LANGS = I18N.langs.filter(l => l.id !== taught && !l.hidden);
-    const LANG_IDS = LANGS.map(l => l.id);
-    function detectLang() {
-      let stored = null;
-      try { stored = localStorage.getItem(LANG_KEY); } catch (e) {}
-      if (stored && LANG_IDS.includes(stored)) return stored;
-      for (const l of navigator.languages || [navigator.language || 'en']) {
-        const x = l.toLowerCase();
-        const id = x.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(x) ? 'zh-Hant' : 'zh-Hans') : x.split('-')[0];
-        if (LANG_IDS.includes(id)) return id;
-      }
-      // English, or else the first language offered (the list's order starts with Deutsch)
-      return ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko'].find(id => LANG_IDS.includes(id)) || LANG_IDS[0];
-    }
-    // pageLang: the page language (picker, <html lang>, saved choice); lang: the language of the texts and data read.
-    // zh-Hant reads the zh-Hans texts, and shared/hant.js converts them on the page.
-    const dataLang = l => (l === 'zh-Hant' ? 'zh-Hans' : l);
-    let pageLang = detectLang();
-    let lang = dataLang(pageLang);
-    let T = I18N.ui[lang];
-    function loadHant() {
-      if (pageLang !== 'zh-Hant' || window.ToyboxHant || document.getElementById('hant-js')) return;
-      const de = document.documentElement, show = () => { de.style.visibility = ''; };
-      de.style.visibility = 'hidden';
-      const s = document.createElement('script');
-      s.id = 'hant-js';
-      s.src = '../shared/hant.js?v=2026-11-27.1';
-      s.onload = s.onerror = show;
-      setTimeout(show, 4000);
-      document.head.appendChild(s);
-    }
+    // ---------- Language ----------
+    // English is the only interface language
+    const lang = 'en';
+    const T = I18N.ui.en;
     const prefs = Object.assign({ sound: true, autoNext: false }, store.get(PREFS_KEY) || {});
     // Auto next is off by default; the older 'auto' field was saved for everyone, so it is dropped
     delete prefs.auto;
@@ -487,14 +456,9 @@
       return true;
     }
     // Translations keep their spaces (plain() also folds Japanese text, which is only for the taught column)
-    // Content in the page language; where the data has none (German, until it is written) English, else the first
-    // other language. trTag: the lang attribute for what trCol() reads
-    const FALLBACK = ['en', 'fr', 'zh-Hans', 'ja', 'ko'];
-    const hasCol = l => { const c = colOf(l); return c !== undefined && c >= 0; };
-    const trLang = () => [lang, ...FALLBACK].find(l => l !== taught && hasCol(l)) || lang;
-    const trCol = () => colOf(trLang());
-    const trTag = () => (trLang() === lang ? pageLang : trLang());
-    const loc = o => (o ? [lang, ...FALLBACK.filter(l => l !== taught)].map(l => o[l]).find(v => v) || '' : '');
+    // Content in English, the interface language
+    const trCol = () => colOf(lang);
+    const loc = o => (o ? o[lang] || '' : '');
     const trOf = it => it.tr[trCol()].replace(/[[\]]/g, '');
     // Japanese: remember how each plain text (sentence, key phrase, tile, reading answer) is shown with ruby
     function rememberShown() {
@@ -721,15 +685,15 @@
 
     // ---------- Rendering ----------
     const highlight = raw => showT(raw).replace(/\[([^\]]+)\]/, '<b>$1</b>');
-    const noteHtml = it => (it.note ? `<span class="row-note" lang="${pageLang}">${esc(loc(it.note)).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</span>` : '');
+    const noteHtml = it => (it.note ? `<span class="row-note" lang="${lang}">${esc(loc(it.note)).replace(/&lt;(\/?)b&gt;/g, '<$1b>')}</span>` : '');
     function cardHtml(it) {
       const tick = mastered.has(it.key) ? `<span class="tick">${ICON_CHECK}</span>` : '';
       return `<button type="button" class="card sent-card" data-say="${esc(it.text)}" aria-label="${esc(T.play)}: ${esc(it.text)}">
-        ${tick}${it.ctx ? `<span class="ctx-line"><span class="who">A</span><span><span lang="${taught}">${showT(it.ctx[colOf(taught)])}</span><br><span lang="${trTag()}">${esc(it.ctx[trCol()])}</span></span></span>
+        ${tick}${it.ctx ? `<span class="ctx-line"><span class="who">A</span><span><span lang="${taught}">${showT(it.ctx[colOf(taught)])}</span><br><span lang="${lang}">${esc(it.ctx[trCol()])}</span></span></span>
         <span class="reply-line"><span class="who b">B</span><span><span class="sent-target" lang="${taught}">${highlight(it.raw)}</span>
-        <span class="mean" lang="${trTag()}">${esc(trOf(it))}</span></span></span>`
+        <span class="mean" lang="${lang}">${esc(trOf(it))}</span></span></span>`
         : `<span class="sent-target" lang="${taught}">${highlight(it.raw)}</span>
-        <span class="mean" lang="${trTag()}">${esc(trOf(it))}</span>${noteHtml(it)}`}
+        <span class="mean" lang="${lang}">${esc(trOf(it))}</span>${noteHtml(it)}`}
       </button>`;
     }
     function progressHtml() {
@@ -744,7 +708,7 @@
     function goalHtml() {
       const g = goalOf();
       if (!g) return '';
-      // The example is in the language taught, so it carries its own lang (and is never converted to zh-Hant)
+      // The example is in the language taught, so it carries its own lang
       const why = esc(loc(g.why)).replace('{ex}', `<span lang="${taught}">${esc(g.ex[taught] || '')}</span>`);
       return `<section class="goal-box"><p><b>${esc(T.goalWhy)}</b>${why}</p><p class="goal-can"><b>${esc(T.goalCan)}</b>${esc(loc(g.can))}</p></section>`;
     }
@@ -761,7 +725,7 @@
           <button type="button" class="gx" data-say="${esc(it.text)}" aria-label="${esc(T.play)}: ${esc(it.text)}">
             ${it.ctx ? `<span class="gx-mean" lang="${taught}">A: ${showT(it.ctx[colOf(taught)])}</span>` : ''}
             <span class="gx-text" lang="${taught}">${highlight(it.raw)}</span>
-            <span class="gx-mean" lang="${trTag()}">${esc(trOf(it))}</span></button>`).join('');
+            <span class="gx-mean" lang="${lang}">${esc(trOf(it))}</span></button>`).join('');
         return `<section class="lesson-sec"><h2><span class="n">${i + 1}</span>${esc(t.h)}</h2>${para}<div class="gx-list">${rows}</div></section>`;
       }).join('');
       return `<div class="lesson">${goalHtml()}${secs}<button type="button" class="lesson-go" data-mode="practice">${esc(T.toPractice)}</button></div>`;
@@ -781,17 +745,17 @@
     }
     // One card of the list's deck: the language taught on the front; the meaning and the note on the back
     function faceOf(it) {
-      const mean = `<span class="dk-mean" lang="${trTag()}">${esc(trOf(it))}</span><span class="dk-extra">${noteHtml(it)}</span>`;
+      const mean = `<span class="dk-mean" lang="${lang}">${esc(trOf(it))}</span><span class="dk-extra">${noteHtml(it)}</span>`;
       if (it.ctx) {
         return {
           front: `<span class="dk-a"><span class="who">A</span><span lang="${taught}">${showT(it.ctx[colOf(taught)])}</span></span><span class="dk-text" lang="${taught}">${highlight(it.raw)}</span>`,
-          back: `<span class="dk-a"><span class="who">A</span><span lang="${trTag()}">${esc(it.ctx[trCol()])}</span></span><span class="dk-small" lang="${taught}">${highlight(it.raw)}</span>${mean}`,
+          back: `<span class="dk-a"><span class="who">A</span><span lang="${lang}">${esc(it.ctx[trCol()])}</span></span><span class="dk-small" lang="${taught}">${highlight(it.raw)}</span>${mean}`,
           say: it.text
         };
       }
       // Grammar and example sentences: the key phrase is a gap to fill in your head, with the meaning as the clue
       if (!isWords() && /\[[^\]]+\]/.test(it.raw)) {
-        return { gap: true, front: `<span class="dk-text" lang="${taught}">${showT(it.raw).replace(/\[[^\]]+\]/, '<span class="dk-blank"></span>')}</span><span class="dk-hint" lang="${trTag()}">${esc(trOf(it))}</span>`,
+        return { gap: true, front: `<span class="dk-text" lang="${taught}">${showT(it.raw).replace(/\[[^\]]+\]/, '<span class="dk-blank"></span>')}</span><span class="dk-hint" lang="${lang}">${esc(trOf(it))}</span>`,
           back: `<span class="dk-text" lang="${taught}">${highlight(it.raw)}</span>${mean}`, say: it.text };
       }
       return { front: `<span class="${isWords() ? 'dk-big' : 'dk-text'}" lang="${taught}">${highlight(it.raw)}</span>`,
@@ -807,21 +771,21 @@
     // What A said, above a conversation question (with its own play button)
     // When B's own sentence is on the card (cloze, key phrase), A's line stays short so B's sentence fits the screen
     const ctxHtml = it => it.ctx ? `<div class="q-ctx${['cloze', 'type', 'dictate'].includes(qz.type) ? ' slim' : ''}"><span class="who">A</span><span><span class="q-ctx-target" lang="${taught}">${showT(it.ctx[colOf(taught)])}</span>
-      <span class="q-sub" lang="${trTag()}">${esc(it.ctx[trCol()])}</span></span><button type="button" class="speak" data-say="${esc(plain(it.ctx[colOf(taught)]))}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></div>` : '';
+      <span class="q-sub" lang="${lang}">${esc(it.ctx[trCol()])}</span></span><button type="button" class="speak" data-say="${esc(plain(it.ctx[colOf(taught)]))}" aria-label="${esc(T.play)}">${ICON_SPEAK}</button></div>` : '';
     const textOf = it => D.texts[kind][it.t];
-    // The text with a play button and, folded, its translation in the page language
+    // The text with a play button and, folded, its English translation
     function passageHtml(t, open) {
       return `<article class="passage"><h2 lang="${taught}">${showT(t.title[taught])}</h2>
         <p lang="${taught}">${showT(t.body[taught])}</p>
         <button type="button" class="speak" data-say="${esc(plain(t.body[taught]))}">${ICON_SPEAK}${esc(T.play)}</button>
-        <details${open ? ' open' : ''}><summary>${esc(T.showTr)}</summary><span lang="${t.body[lang] ? pageLang : trLang()}">${esc(loc(t.title))}. ${esc(loc(t.body))}</span></details></article>`;
+        <details${open ? ' open' : ''}><summary>${esc(T.showTr)}</summary><span lang="${lang}">${esc(loc(t.title))}. ${esc(loc(t.body))}</span></details></article>`;
     }
     function promptHtml(it) {
       if (it.reading) return `<span class="q-label">${esc(T.qRead)}</span><span class="q-read" lang="${taught}">${showT(it.q[0])}</span>${passageHtml(textOf(it))}`;
       return ctxHtml(it) + promptBody(it);
     }
     function promptBody(it) {
-      const tr = `<span class="q-mean" lang="${trTag()}">${esc(trOf(it))}</span>`;
+      const tr = `<span class="q-mean" lang="${lang}">${esc(trOf(it))}</span>`;
       // A conversation reply is chosen from what A said alone: which answer fits?
       if (qz.type === 'pick' && it.ctx) return `<span class="q-label">${esc(T.qReply)}</span>`;
       if (qz.type === 'pick') return `<span class="q-label">${esc(isWords() ? T.qPickWord : T.qPick)}</span>${tr}`;
@@ -833,7 +797,7 @@
         const blank = `<span class="blank">${qz.answered ? esc(it.chunk) : '&nbsp;'}</span>`;
         return `<span class="q-label">${esc(T.qCloze)}</span>
           <span class="q-target" lang="${taught}">${showT(it.raw).replace(/\[[^\]]+\]/, blank)}</span>
-          <span class="q-sub" lang="${trTag()}">${esc(trOf(it))}</span>`;
+          <span class="q-sub" lang="${lang}">${esc(trOf(it))}</span>`;
       }
       if (qz.type === 'order') return `<span class="q-label">${esc(it.ctx ? T.qOrderReply : T.qOrder)}</span>${tr}`;
       if (qz.type === 'dictate') {
@@ -849,7 +813,7 @@
         const blank = `<span class="blank">${qz.answered ? esc(it.chunk) : '&nbsp;'}</span>`;
         return `<span class="q-label">${esc(T.qTypeKey)}</span>
           <span class="q-target" lang="${taught}">${showT(it.raw).replace(/\[[^\]]+\]/, blank)}</span>
-          <span class="q-sub" lang="${trTag()}">${esc(trOf(it))}</span>`;
+          <span class="q-sub" lang="${lang}">${esc(trOf(it))}</span>`;
       }
       return `<span class="q-label">${esc(T.qType)}</span>${tr}`;
     }
@@ -878,7 +842,7 @@
         let cls = 'opt';
         if (qz.answered && o === ans) cls += ' right';
         else if (qz.answered && i === qz.chosen) cls += ' wrong';
-        return `<button type="button" class="${cls}" data-opt="${i}" lang="${qz.type === 'mean' ? pageLang : taught}" ${qz.answered ? 'disabled' : ''}><span class="num">${i + 1}</span>${qz.type === 'mean' ? esc(o) : qz.type === 'read' ? showT(o) : showByText.get(o) || esc(o)}</button>`;
+        return `<button type="button" class="${cls}" data-opt="${i}" lang="${qz.type === 'mean' ? lang : taught}" ${qz.answered ? 'disabled' : ''}><span class="num">${i + 1}</span>${qz.type === 'mean' ? esc(o) : qz.type === 'read' ? showT(o) : showByText.get(o) || esc(o)}</button>`;
       }).join('')}</div>`;
     }
     function feedbackHtml(it) {
@@ -890,7 +854,7 @@
       else if (qz.ok) msg = `<div class="feedback good" role="status">${esc(T.correct)}</div>`;
       else msg = `<div class="feedback bad" role="status">${esc(T.answer)}</div>`;
       return `${msg}<div class="after"><span class="after-target" lang="${taught}">${highlight(it.raw)}</span>
-        <span lang="${trTag()}">${esc(trOf(it))}</span>${noteHtml(it)}
+        <span lang="${lang}">${esc(trOf(it))}</span>${noteHtml(it)}
         <button type="button" class="speak" data-say="${esc(it.text)}">${ICON_SPEAK}${esc(T.play)}</button></div>`;
     }
     function quizHtml() {
@@ -930,7 +894,7 @@
       const pick3 = slips.length ? slips.slice(0, 3) : [0, Math.floor(items.length / 2), items.length - 1].map(i => items[i]).filter((it, i, a) => it && a.indexOf(it) === i);
       if (!pick3.length) return '';
       return `<section class="keep"><h3>${esc(slips.length ? T.againTitle : T.keepTitle)}</h3>${pick3.map(it => `
-        <button type="button" class="gx" data-say="${esc(it.text)}" aria-label="${esc(T.play)}: ${esc(it.text)}"><span class="gx-zh" lang="${taught}">${showT(it.raw).replace(/\[([^\]]*)\]/g, '<b>$1</b>')}</span><span class="gx-mean" lang="${trTag()}">${esc(trOf(it))}</span></button>`).join('')}
+        <button type="button" class="gx" data-say="${esc(it.text)}" aria-label="${esc(T.play)}: ${esc(it.text)}"><span class="gx-zh" lang="${taught}">${showT(it.raw).replace(/\[([^\]]*)\]/g, '<b>$1</b>')}</span><span class="gx-mean" lang="${lang}">${esc(trOf(it))}</span></button>`).join('')}
         <p class="keep-note">${esc(T.keepTap)}</p></section>`;
     }
     function doneHtml() {
@@ -971,8 +935,6 @@
     // Today's Continue card shows the part's name saved with the part opened last (shared/app.js)
     let nameSaved = false;
     function syncChrome() {
-      document.documentElement.lang = pageLang;
-      loadHant();
       const pt = D && D.titles && D.titles[kind] && D.titles[kind][partNo - 1];
       if (D && !nameSaved && window.ToyboxApp && ToyboxApp.named) { nameSaved = true; ToyboxApp.named(storageKey, pt || {}); }
       // CEFR levels, TOPIK or JLPT, or else the step's name
@@ -985,7 +947,6 @@
       $('back').setAttribute('aria-label', T.back);
       $('back').href = D ? levelHref() : `../${C.dir}/`;
       $('settings-btn').setAttribute('aria-label', T.settings);
-      $('lang-label').textContent = T.language;
       $('reset').textContent = T.reset;
       if (window.ToyboxReview) $('how-btn').textContent = ToyboxReview.coachTitle(lang);
       $('auto-label').textContent = T.autoNext;
@@ -993,7 +954,6 @@
       $('sound-btn').innerHTML = prefs.sound ? ICON_SOUND_ON : ICON_SOUND_OFF;
       $('sound-btn').setAttribute('aria-label', prefs.sound ? T.soundOn : T.soundOff);
       $('sound-btn').setAttribute('aria-pressed', String(prefs.sound));
-      $('lang').innerHTML = LANGS.map(l => `<option value="${l.id}" lang="${l.id}" ${l.id === pageLang ? 'selected' : ''}>${l.name}</option>`).join('');
     }
     function update() { syncChrome(); render(); }
 
@@ -1044,11 +1004,6 @@
       state.settings = !state.settings;
       $('settings').hidden = !state.settings;
       $('settings-btn').setAttribute('aria-expanded', String(state.settings));
-    });
-    $('lang').addEventListener('change', e => {
-      pageLang = e.target.value; lang = dataLang(pageLang); T = I18N.ui[lang];
-      try { localStorage.setItem(LANG_KEY, pageLang); } catch (err) {}
-      update();
     });
     $('auto').addEventListener('change', e => { prefs.autoNext = e.target.checked; store.set(PREFS_KEY, prefs); });
     $('sound-btn').addEventListener('click', () => {

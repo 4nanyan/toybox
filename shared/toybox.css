@@ -77,33 +77,6 @@ a.home-link:hover { background: var(--surface-2); }
 .logo span:nth-child(3) { background: #3f8f6b; border-radius: 50%; }
 .logo span:nth-child(4) { background: var(--text); border-radius: 3px; }
 
-.lang {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 12px;
-  border-radius: 999px;
-  background: var(--surface-2);
-  color: var(--text-2);
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.lang svg { width: 15px; height: 15px; flex: none; }
-
-.lang select {
-  appearance: none;
-  -webkit-appearance: none;
-  border: none;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  cursor: pointer;
-}
-
-.lang:focus-within { outline: 2px solid var(--text); outline-offset: 2px; }
-
 main {
   max-width: 720px;
   margin: 0 auto;
@@ -679,7 +652,7 @@ a.step-row:hover .chevron { color: var(--text); }
 .banner { background: var(--surface); box-shadow: var(--shadow-1); }
 .banner-glyph { opacity: 0.07; color: var(--text); }
 
-/* Backup: the same height and layout as the language cards */
+/* Backup: the same height and layout as the course cards */
 .course-grid .backup { align-self: stretch; height: 100%; }
 .backup summary { padding: 14px 16px 14px 14px; gap: 14px; justify-content: flex-start; color: var(--text); font-size: inherit; font-weight: inherit; height: 100%; }
 .backup summary .chevron { margin-left: auto; }
@@ -779,8 +752,6 @@ a.step-row:hover .chevron { color: var(--text); }
 .pill { font-size: 12.5px; padding: 4px 10px; }
 .review-dist-nums { font-size: 12px; }
 .step-desc { font-size: 14px; }
-.lang { min-height: 44px; padding: 0 14px; }
-.lang select { min-height: 44px; }
 .top-tools .icon-btn { width: 44px; height: 44px; }
 .home-link { min-height: 44px; }
 .arcade-mini { min-height: 44px; display: inline-flex; align-items: center; }

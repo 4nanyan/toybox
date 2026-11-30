@@ -5,13 +5,13 @@ only the level of the part it shows), and the PART_GOALS block in shared/part-go
 only the "can" line of each part, which is all they show).
 Run from the repository root: python3 chinese/tools/build_goals.py
 When a level's goals.js changes, bump its ?v= in chinese/study/index.html (one version for every level).
-German (de) is optional: two more texts at the end of a line, "why" and then "can".
+Only English is written (the only UI language). A line gives "why" and "can" in English; an older line with
+more languages (why en|fr|ja|ko|can en|fr|ja|ko[|why de|can de]) is read for its two English texts only.
 """
 import json, os, re
 
 SRC, TB = 'chinese/data/src/part-goals.txt', 'shared/part-goals.js'
 OUT = 'chinese/{level}/goals.js'  # the set zh-hsk1 lives in chinese/hsk1/
-LANGS = ['en', 'fr', 'ja', 'ko']
 
 tb = open(TB, encoding='utf-8').read()
 # Part sizes per set, from the catalog (shared/toybox.js): makeParts('chinese/study/', 'zh-hsk1', { words: [51, 50], ... })
@@ -26,11 +26,10 @@ for l in open(SRC, encoding='utf-8'):
         continue
     key, ex, *f = l.split('|')
     set_id, kind, n = key.split(' ')
-    assert len(f) in (8, 10) and all(x.strip() for x in f), ('8 texts needed (10 with German)', key)
+    assert len(f) in (2, 8, 10), ('"why" and "can" in English needed', key)
     assert set_id in sizes and kind in sizes[set_id] and 1 <= int(n) <= sizes[set_id][kind], ('no such part', key)
-    why, can = dict(zip(LANGS, f[:4])), dict(zip(LANGS, f[4:8]))
-    if len(f) == 10:
-        why['de'], can['de'] = f[8], f[9]
+    why, can = {'en': f[0]}, {'en': f[1] if len(f) == 2 else f[4]}
+    assert why['en'].strip() and can['en'].strip(), ('"why" and "can" in English needed', key)
     assert all(('{ex}' in w) == bool(ex) for w in why.values()), ('{ex} in every "why" when there is an example', key)
     parts = goals.setdefault(set_id, {}).setdefault(kind, [None] * sizes[set_id][kind])
     assert parts[int(n) - 1] is None, ('twice', key)

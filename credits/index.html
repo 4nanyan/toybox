@@ -12,7 +12,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <!-- head:shared (shared/tools/set_head.js writes this block) -->
   <script>(function(){var d=document.documentElement,m=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)'),ok=!!(window.CSS&&CSS.supports&&CSS.supports('color','color-mix(in srgb, red 50%, blue)'));function a(){var t=null;try{t=localStorage.getItem('toybox-theme')}catch(e){}var k=ok&&(t==='dark'||(t!=='light'&&!!m&&m.matches));if(k)d.setAttribute('data-theme','dark');else d.removeAttribute('data-theme');var c=document.querySelector('meta[name="theme-color"]');if(c)c.setAttribute('content',k?'#13120f':'#f6f3ed')}a();if(m&&m.addEventListener)m.addEventListener('change',a);window.toyboxTheme=a})();</script>
-  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-27.1">
+  <link rel="stylesheet" href="../shared/ui.css?v=2026-11-30.1">
   <!-- /head:shared -->
   <style>
     /* (colours: shared/ui.css) */
@@ -44,9 +44,6 @@
         Meanings and example sentences are written for Toybox.</li>
       <li>The home page brand line is drawn from outlines of Nunito ExtraBold, © The Nunito Project Authors,
         <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>.</li>
-      <li>The Traditional Chinese page language (中文（繁體）) is converted from the Simplified Chinese texts with
-        character and phrase mappings from <a href="https://github.com/BYVoid/OpenCC">OpenCC</a> (Open Chinese Convert) 1.4.2,
-        <a href="../shared/tools/LICENSE-OpenCC.txt">Apache License 2.0</a>; the selected mappings are reformatted in shared/hant.js.</li>
       <li>The fonts in shared/fonts/ are subsets, made for Toybox, of Inter (© 2016 The Inter Project Authors), Klee One
         (© 2020 The Klee Project Authors) and Gowun Dodum (© 2021 The Gowun Dodum Project Authors), each under the
         <a href="../shared/fonts/LICENSE-OFL.txt">SIL Open Font License 1.1</a>. They are served by this site; no font service is used.</li>

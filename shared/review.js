@@ -148,34 +148,10 @@
       dots: ['Each card has dots. A right answer fills one; fill them all and the card is mastered (2 in a row, 3 after a mistake).', 'Mastered cards come back in your review from the next day, spaced out so they stick.', 'No rush: take your time, and tap the speaker to hear it.'],
       words: ['Each word has 3 steps: choose it from its meaning, choose its meaning, then type it (or write what you hear).', 'A right answer moves it on a step, a mistake back one. After the 3rd step it is mastered.', 'Mastered words come back in your review from the next day, spaced out so they stick.'],
       read: ['Read the text, or listen to it, then answer its question.', 'Two right answers master a question; a mistake takes one back.', 'Mastered questions come back in your review from the next day, with their text.'],
-      steps: ['Each sentence has 4 steps: choose it, fill in the key phrase, put the words in order, then type it.', 'A right answer moves it on a step, a mistake back one. After the 4th step it is mastered.', 'Mastered sentences come back in your review from the next day, spaced out so they stick.'] },
-    fr: { noVoice: 'Aucune voix pour cette langue sur cet appareil : les mots risquent de ne pas être lus. Ajoutez-en une dans les réglages de parole de l\'appareil.', toast: 'Dans la boîte 1 · de retour demain', title: 'Comment marche l\'entraînement', ok: 'Compris',
-      dots: ['Chaque carte a des points. Une bonne réponse en remplit un ; quand tous sont remplis, la carte est acquise (2 de suite, 3 après une erreur).', 'Les cartes acquises reviennent en révision dès le lendemain, de plus en plus espacées pour durer.', 'Rien ne presse : prenez votre temps et touchez le haut-parleur pour écouter.'],
-      words: ['Chaque mot a 3 étapes : le choisir d\'après son sens, choisir son sens, puis le taper (ou écrire ce que vous entendez).', 'Une bonne réponse fait avancer d\'une étape, une erreur fait reculer d\'une. Après la 3e étape, il est acquis.', 'Les mots acquis reviennent en révision dès le lendemain, de plus en plus espacés pour durer.'],
-      read: ['Lisez le texte, ou écoutez-le, puis répondez à sa question.', 'Deux bonnes réponses et la question est acquise ; une erreur la fait reculer.', 'Les questions acquises reviennent en révision dès le lendemain, avec leur texte.'],
-      steps: ['Chaque phrase a 4 étapes : la choisir, compléter l\'expression clé, remettre les mots dans l\'ordre, puis l\'écrire.', 'Une bonne réponse fait avancer d\'une étape, une erreur fait reculer d\'une. Après la 4e étape, elle est acquise.', 'Les phrases acquises reviennent en révision dès le lendemain, de plus en plus espacées pour durer.'] },
-    'zh-Hans': { noVoice: '这台设备没有这种语言的语音，可能无法朗读。可以在设备的语音设置里添加。', toast: '放进复习盒 1 · 明天再见', title: '练习是怎么进行的', ok: '知道了',
-      dots: ['每张卡片都有小圆点。答对就点亮一个，全部点亮就算掌握（连续 2 次，答错过则 3 次）。', '掌握的卡片第二天起会进入复习，间隔越来越长，帮你记得更久。', '不用着急，慢慢来，点喇叭按钮可以听发音。'],
-      words: ['每个词有 3 步：根据意思选出这个词，选出它的意思，最后打出来（或听写）。', '答对前进一步，答错后退一步。完成第 3 步就算掌握。', '掌握的词第二天起会进入复习，间隔越来越长，帮你记得更久。'],
-      read: ['先读短文或听一遍，再回答问题。', '答对两次就算掌握这个问题，答错会退回一步。', '掌握的问题第二天起会连同短文一起进入复习。'],
-      steps: ['每个句子有 4 步：选择句子、填入关键表达、排列单词、最后写出来。', '答对前进一步，答错后退一步。完成第 4 步就算掌握。', '掌握的句子第二天起会进入复习，间隔越来越长，帮你记得更久。'] },
-    ja: { noVoice: 'この端末にはこの言語の音声がないため、読み上げられないことがあります。端末の読み上げ設定で追加できます。', toast: '復習の箱1へ · 明日また出ます', title: '練習のしくみ', ok: 'わかった',
-      dots: ['カードには点があります。正解するたびに1つ埋まり、全部埋まると「覚えた」になります（2回連続、間違えたあとは3回）。', '覚えたカードは翌日から復習に出てきます。間隔をだんだん空けて、長く覚えていられるようにします。', '急がなくて大丈夫。スピーカーで発音も聞いてみましょう。'],
-      words: ['単語ごとに3ステップ：意味から単語を選ぶ、単語の意味を選ぶ、入力する（または聞いて書く）。', '正解で1つ進み、間違えると1つ戻ります。3つ目を終えると「覚えた」になります。', '覚えた単語は翌日から復習に出てきます。間隔をだんだん空けて、長く覚えていられるようにします。'],
-      read: ['文章を読むか聞くかして、質問に答えましょう。', '2回正解するとその質問は「覚えた」になります。間違えると1つ戻ります。', '覚えた質問は翌日から、文章といっしょに復習に出てきます。'],
-      steps: ['文ごとに4つのステップがあります：選ぶ、キーフレーズを入れる、並べ替える、書く。', '正解で1つ進み、間違えると1つ戻ります。4つ目を終えると「覚えた」になります。', '覚えた文は翌日から復習に出てきます。間隔をだんだん空けて、長く覚えていられるようにします。'] },
-    ko: { noVoice: '이 기기에는 이 언어 음성이 없어서 발음이 안 나올 수 있어요. 기기의 음성(말하기) 설정에서 추가하면 들려요.', toast: '복습 상자 1로 · 내일 다시 나와요', title: '연습은 이렇게 해요', ok: '알겠어요',
-      dots: ['카드마다 점이 있어요. 맞히면 하나씩 채워지고, 다 채우면 외움이 돼요 (연속 2번, 틀린 적 있으면 3번).', '외운 카드는 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.', '서두를 필요 없어요. 스피커 버튼으로 발음도 들어 보세요.'],
-      words: ['단어마다 3단계예요: 뜻 보고 단어 고르기 → 단어의 뜻 고르기 → 직접 입력하기(또는 듣고 쓰기).', '맞히면 한 단계 앞으로, 틀리면 한 단계 뒤로 가요. 3단계를 마치면 외움이에요.', '외운 단어는 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.'],
-      read: ['글을 읽거나 듣고 질문에 답하세요.', '두 번 맞히면 그 질문은 외움이에요. 틀리면 한 단계 뒤로 가요.', '외운 질문은 다음 날부터 글과 함께 복습에 다시 나와요.'],
-      steps: ['문장마다 4단계예요: 고르기 → 핵심 표현 채우기 → 순서대로 놓기 → 직접 쓰기.', '맞히면 한 단계 앞으로, 틀리면 한 단계 뒤로 가요. 4단계를 마치면 외움이에요.', '외운 문장은 다음 날부터 복습에 다시 나와요. 간격을 점점 늘려서 오래 기억하게 해 줘요.'] },
-    de: { noVoice: 'Auf diesem Gerät gibt es keine Stimme für diese Sprache, darum werden Wörter eventuell nicht vorgelesen. Du kannst eine in den Sprachausgabe-Einstellungen deines Geräts hinzufügen.', toast: 'In Wiederholungsbox 1 · morgen wieder da', title: 'So funktioniert das Üben', ok: 'Verstanden',
-      dots: ['Jede Karte hat Punkte. Eine richtige Antwort füllt einen; sind alle gefüllt, hast du die Karte gelernt (2 hintereinander, 3 nach einem Fehler).', 'Gelernte Karten kommen ab dem nächsten Tag in deiner Wiederholung zurück, in wachsenden Abständen, damit sie hängen bleiben.', 'Keine Eile: Lass dir Zeit und tippe auf den Lautsprecher, um es zu hören.'],
-      words: ['Jedes Wort hat 3 Schritte: es nach seiner Bedeutung auswählen, seine Bedeutung auswählen, dann es tippen (oder aufschreiben, was du hörst).', 'Eine richtige Antwort bringt es einen Schritt weiter, ein Fehler einen zurück. Nach dem 3. Schritt hast du es gelernt.', 'Gelernte Wörter kommen ab dem nächsten Tag in deiner Wiederholung zurück, in wachsenden Abständen, damit sie hängen bleiben.'],
-      read: ['Lies den Text oder hör ihn dir an und beantworte dann seine Frage.', 'Zwei richtige Antworten, und die Frage ist gelernt; ein Fehler wirft sie einen Schritt zurück.', 'Gelernte Fragen kommen ab dem nächsten Tag mit ihrem Text in deiner Wiederholung zurück.'],
-      steps: ['Jeder Satz hat 4 Schritte: ihn auswählen, die Schlüsselwendung ergänzen, die Wörter ordnen und ihn dann tippen.', 'Eine richtige Antwort bringt ihn einen Schritt weiter, ein Fehler einen zurück. Nach dem 4. Schritt hast du ihn gelernt.', 'Gelernte Sätze kommen ab dem nächsten Tag in deiner Wiederholung zurück, in wachsenden Abständen, damit sie hängen bleiben.'] }
+      steps: ['Each sentence has 4 steps: choose it, fill in the key phrase, put the words in order, then type it.', 'A right answer moves it on a step, a mistake back one. After the 4th step it is mastered.', 'Mastered sentences come back in your review from the next day, spaced out so they stick.'] }
   };
-  const msg = lang => MSG[lang] || MSG.en;
+  // English is the only page language; the `lang` the apps still pass is ignored
+  const msg = () => MSG.en;
   const calm = () => window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   // A short note at the bottom of the screen
   function toast(text, ms) {
