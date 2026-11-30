@@ -16,7 +16,7 @@ State (2026-11-30, UTC):
 
 Captions: `acca/tools/lectures/captions.py <tmp folder> aa tx fa lw ma fr` (its header says how to install
 `youtube-transcript-api` into a temporary folder); it queues every long video without sections yet, and can be run
-again and again. On 2026-11-30 YouTube refused this IP from about 01:30 to at least 05:00 (UTC) after about 30 quick
+again and again. On 2026-11-30 YouTube refused this IP from about 01:30 to at least 05:00 UTC after about 30 quick
 requests in the morning: start it on a fresh day, and never fetch fast. yt-dlp 2025.10.14, the last that runs on the Mac's Python 3.9, no longer reads
 YouTube. The captions stay outside the repository: they are OpenTuition's lectures.
 
