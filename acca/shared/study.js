@@ -35,6 +35,8 @@
   // OpenTuition's lectures for the outcomes (acca/shared/lecture.js): a line on each outcome's row and on the lesson's
   // first card; nothing is drawn until the paper's list has come, and nothing plays until a video is tapped
   const LX = window.AccaLecture, lectureReady = LX ? LX.init('../data/') : Promise.resolve(false);
+  // (pull down at the top of the part's page or a lesson for the newest version; practice, body.fit, is left alone)
+  if (window.ToyboxApp && ToyboxApp.pull) ToyboxApp.pull();
   function lectureLine(box, o, at) {
     lectureReady.then(ok => {
       if (!ok || !LX.has(o.id) || !box.isConnected || box.querySelector('.lx-open')) return;
