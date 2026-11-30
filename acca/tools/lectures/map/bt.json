@@ -14,19 +14,28 @@
   },
   "a1e": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     320
+    ]
    ],
    "ch": 1
   },
   "a1d": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     320
+    ]
    ],
    "ch": 1
   },
   "a1c": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     320
+    ]
    ],
    "ch": 1
   },
@@ -45,20 +54,29 @@
   },
   "a2c": {
    "v": [
-    "kxxboP4osmI"
+    [
+     "kxxboP4osmI",
+     240
+    ]
    ],
    "ch": 3
   },
   "a2b": {
    "v": [
-    "kxxboP4osmI"
+    [
+     "kxxboP4osmI",
+     340
+    ]
    ],
    "ch": 3
   },
   "a3a": {
    "v": [
     "t93XYEZHQcw",
-    "Rb1nN1iXWbg"
+    [
+     "Rb1nN1iXWbg",
+     140
+    ]
    ],
    "ch": 2
   },
@@ -70,13 +88,19 @@
   },
   "a3d": {
    "v": [
-    "hDzrstgAN5o"
+    [
+     "hDzrstgAN5o",
+     140
+    ]
    ],
    "ch": 6
   },
   "a3f": {
    "v": [
-    "hDzrstgAN5o"
+    [
+     "hDzrstgAN5o",
+     140
+    ]
    ],
    "ch": 6
   },
@@ -88,79 +112,118 @@
   },
   "a4b": {
    "v": [
-    "Rb1nN1iXWbg"
+    [
+     "Rb1nN1iXWbg",
+     860
+    ]
    ],
    "ch": 18
   },
   "a4e": {
    "v": [
-    "Rb1nN1iXWbg"
+    [
+     "Rb1nN1iXWbg",
+     1240
+    ]
    ],
    "ch": 18
   },
   "a4f": {
    "v": [
-    "Rb1nN1iXWbg"
+    [
+     "Rb1nN1iXWbg",
+     2020
+    ]
    ],
    "ch": 18
   },
   "a4g": {
    "v": [
-    "Rb1nN1iXWbg"
+    [
+     "Rb1nN1iXWbg",
+     140
+    ]
    ],
    "ch": 18
   },
   "a4c": {
    "v": [
-    "Rb1nN1iXWbg"
+    [
+     "Rb1nN1iXWbg",
+     1700
+    ]
    ],
    "ch": 18
   },
   "a4d": {
    "v": [
-    "Rb1nN1iXWbg"
+    [
+     "Rb1nN1iXWbg",
+     1840
+    ]
    ],
    "ch": 18
   },
   "a5a": {
    "v": [
-    "qJWlIcl7OX4"
+    [
+     "qJWlIcl7OX4",
+     680
+    ]
    ],
    "ch": 19
   },
   "a5c": {
    "v": [
-    "qJWlIcl7OX4"
+    [
+     "qJWlIcl7OX4",
+     860
+    ]
    ],
    "ch": 19
   },
   "a5b": {
    "v": [
-    "qJWlIcl7OX4"
+    [
+     "qJWlIcl7OX4",
+     160
+    ]
    ],
    "ch": 19
   },
   "a5f": {
    "v": [
-    "qJWlIcl7OX4"
+    [
+     "qJWlIcl7OX4",
+     1080
+    ]
    ],
    "ch": 19
   },
   "a5d": {
    "v": [
-    "qJWlIcl7OX4"
+    [
+     "qJWlIcl7OX4",
+     1420
+    ]
    ],
    "ch": 19
   },
   "a6a": {
    "v": [
-    "t93XYEZHQcw"
+    [
+     "t93XYEZHQcw",
+     140
+    ]
    ],
    "ch": 2
   },
   "a6b": {
    "v": [
-    "t93XYEZHQcw"
+    [
+     "t93XYEZHQcw",
+     140
+    ]
    ],
    "ch": 2
   },
@@ -170,7 +233,10 @@
   },
   "a7b": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     1520
+    ]
    ],
    "ch": 1
   },
@@ -196,13 +262,19 @@
   },
   "a8d": {
    "v": [
-    "t93XYEZHQcw"
+    [
+     "t93XYEZHQcw",
+     1060
+    ]
    ],
    "ch": 2
   },
   "a8c": {
    "v": [
-    "t93XYEZHQcw"
+    [
+     "t93XYEZHQcw",
+     720
+    ]
    ],
    "ch": 2
   },
@@ -214,13 +286,19 @@
   },
   "a8b": {
    "v": [
-    "t93XYEZHQcw"
+    [
+     "t93XYEZHQcw",
+     340
+    ]
    ],
    "ch": 2
   },
   "a8f": {
    "v": [
-    "t93XYEZHQcw"
+    [
+     "t93XYEZHQcw",
+     720
+    ]
    ],
    "ch": 2
   },
@@ -232,37 +310,55 @@
   },
   "b1a": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     1580
+    ]
    ],
    "ch": 1
   },
   "b1b": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     1580
+    ]
    ],
    "ch": 1
   },
   "b2a": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     440
+    ]
    ],
    "ch": 1
   },
   "b2b": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     1200
+    ]
    ],
    "ch": 1
   },
   "b2c": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     1100
+    ]
    ],
    "ch": 1
   },
   "b2d": {
    "v": [
-    "0Ga9bp744Mc"
+    [
+     "0Ga9bp744Mc",
+     1440
+    ]
    ],
    "ch": 1
   },
@@ -286,25 +382,37 @@
   },
   "b3b": {
    "v": [
-    "1kk1ngzd_OI"
+    [
+     "1kk1ngzd_OI",
+     160
+    ]
    ],
    "ch": 4
   },
   "b3c": {
    "v": [
-    "1kk1ngzd_OI"
+    [
+     "1kk1ngzd_OI",
+     660
+    ]
    ],
    "ch": 4
   },
   "b4a": {
    "v": [
-    "shKfaJM-M7s"
+    [
+     "shKfaJM-M7s",
+     660
+    ]
    ],
    "ch": 13
   },
   "b4c": {
    "v": [
-    "shKfaJM-M7s"
+    [
+     "shKfaJM-M7s",
+     660
+    ]
    ],
    "ch": 13
   },
@@ -316,19 +424,28 @@
   },
   "b4f": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     280
+    ]
    ],
    "ch": 5
   },
   "b5a": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1200
+    ]
    ],
    "ch": 21
   },
   "b5c": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1200
+    ]
    ],
    "ch": 21
   },
@@ -358,13 +475,19 @@
   },
   "c2b": {
    "v": [
-    "qAegxInMcZ8"
+    [
+     "qAegxInMcZ8",
+     560
+    ]
    ],
    "ch": 7
   },
   "c2c": {
    "v": [
-    "qAegxInMcZ8"
+    [
+     "qAegxInMcZ8",
+     560
+    ]
    ],
    "ch": 7
   },
@@ -376,7 +499,10 @@
   },
   "c2e": {
    "v": [
-    "qAegxInMcZ8"
+    [
+     "qAegxInMcZ8",
+     760
+    ]
    ],
    "ch": 7
   },
@@ -388,37 +514,55 @@
   },
   "c3c": {
    "v": [
-    "qAegxInMcZ8"
+    [
+     "qAegxInMcZ8",
+     1000
+    ]
    ],
    "ch": 7
   },
   "c3d": {
    "v": [
-    "5kxVY9KG8L0"
+    [
+     "5kxVY9KG8L0",
+     960
+    ]
    ],
    "ch": 8
   },
   "c3g": {
    "v": [
-    "5kxVY9KG8L0"
+    [
+     "5kxVY9KG8L0",
+     1240
+    ]
    ],
    "ch": 8
   },
   "c3i": {
    "v": [
-    "5kxVY9KG8L0"
+    [
+     "5kxVY9KG8L0",
+     1300
+    ]
    ],
    "ch": 8
   },
   "c4a": {
    "v": [
-    "qAegxInMcZ8"
+    [
+     "qAegxInMcZ8",
+     60
+    ]
    ],
    "ch": 7
   },
   "c4b": {
    "v": [
-    "qAegxInMcZ8"
+    [
+     "qAegxInMcZ8",
+     560
+    ]
    ],
    "ch": 7
   },
@@ -454,7 +598,10 @@
   },
   "c6e": {
    "v": [
-    "5kxVY9KG8L0"
+    [
+     "5kxVY9KG8L0",
+     360
+    ]
    ],
    "ch": 8
   },
@@ -476,14 +623,20 @@
   },
   "c7e": {
    "v": [
-    "hDzrstgAN5o"
+    [
+     "hDzrstgAN5o",
+     520
+    ]
    ],
    "ch": 6
   },
   "d1a": {
    "v": [
     "ss7wQYFMZhY",
-    "YvdBjjqM_dw"
+    [
+     "YvdBjjqM_dw",
+     560
+    ]
    ],
    "ch": 10
   },
@@ -495,13 +648,19 @@
   },
   "d1c": {
    "v": [
-    "ss7wQYFMZhY"
+    [
+     "ss7wQYFMZhY",
+     1020
+    ]
    ],
    "ch": 10
   },
   "d1d": {
    "v": [
-    "YvdBjjqM_dw"
+    [
+     "YvdBjjqM_dw",
+     460
+    ]
    ],
    "ch": 11
   },
@@ -519,13 +678,19 @@
   },
   "d3a": {
    "v": [
-    "shKfaJM-M7s"
+    [
+     "shKfaJM-M7s",
+     660
+    ]
    ],
    "ch": 13
   },
   "d3c": {
    "v": [
-    "shKfaJM-M7s"
+    [
+     "shKfaJM-M7s",
+     120
+    ]
    ],
    "ch": 13
   },
@@ -543,13 +708,19 @@
   },
   "d4b": {
    "v": [
-    "adWh12VpeB8"
+    [
+     "adWh12VpeB8",
+     120
+    ]
    ],
    "ch": 12
   },
   "d4c": {
    "v": [
-    "adWh12VpeB8"
+    [
+     "adWh12VpeB8",
+     1000
+    ]
    ],
    "ch": 12
   },
@@ -561,13 +732,19 @@
   },
   "d5b": {
    "v": [
-    "2btl8CFNu3A"
+    [
+     "2btl8CFNu3A",
+     140
+    ]
    ],
    "ch": 14
   },
   "d5c": {
    "v": [
-    "2btl8CFNu3A"
+    [
+     "2btl8CFNu3A",
+     460
+    ]
    ],
    "ch": 14
   },
@@ -579,7 +756,10 @@
   },
   "e1a": {
    "v": [
-    "t5zt3hblNU8"
+    [
+     "t5zt3hblNU8",
+     260
+    ]
    ],
    "ch": 15
   },
@@ -591,13 +771,19 @@
   },
   "e3a": {
    "v": [
-    "t5zt3hblNU8"
+    [
+     "t5zt3hblNU8",
+     80
+    ]
    ],
    "ch": 15
   },
   "e3c": {
    "v": [
-    "t5zt3hblNU8"
+    [
+     "t5zt3hblNU8",
+     480
+    ]
    ],
    "ch": 15
   },
@@ -609,7 +795,10 @@
   },
   "e4a": {
    "v": [
-    "t5zt3hblNU8"
+    [
+     "t5zt3hblNU8",
+     660
+    ]
    ],
    "ch": 15
   },
@@ -621,33 +810,51 @@
   },
   "e5c": {
    "v": [
-    "mmpk0yCMjqU"
+    [
+     "mmpk0yCMjqU",
+     160
+    ]
    ],
    "ch": 17
   },
   "f1a": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1400
+    ]
    ],
    "ch": 5
   },
   "f1b": {
    "v": [
-    "qAegxInMcZ8",
+    [
+     "qAegxInMcZ8",
+     340
+    ],
     "MkJJN9Xam2g"
    ],
    "ch": 7
   },
   "f1c": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1520
+    ]
    ],
    "ch": 5
   },
   "f2a": {
    "v": [
-    "qAegxInMcZ8",
-    "MkJJN9Xam2g"
+    [
+     "qAegxInMcZ8",
+     180
+    ],
+    [
+     "MkJJN9Xam2g",
+     1600
+    ]
    ],
    "ch": 7
   },
@@ -659,25 +866,37 @@
   },
   "f2e": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1940
+    ]
    ],
    "ch": 5
   },
   "f3a": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1600
+    ]
    ],
    "ch": 5
   },
   "f4a": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1740
+    ]
    ],
    "ch": 5
   },
   "f4c": {
    "v": [
-    "MkJJN9Xam2g"
+    [
+     "MkJJN9Xam2g",
+     1740
+    ]
    ],
    "ch": 5
   }
@@ -690,5 +909,14 @@
  ],
  "checked": [
   "a7a: removed the ch 2 PESTEL video (it teaches the environment frame, not how IT and information systems change business processes); ch 2 -> 9 (Business use of computers and IT)."
- ]
+ ],
+ "sections": {
+  "rev": [
+   "match",
+   "check"
+  ],
+  "checked": [
+   "f2e: 1740 opens a factory-closure dilemma; raising concerns internally, then externally, and whistleblower protection are taught from 32:20 (1940)."
+  ]
+ }
 }

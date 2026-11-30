@@ -1,30 +1,21 @@
-# Next: timed sections for BT and AA
+# Timed sections for BT and AA
 
-OpenTuition's BT and AA notes have one video per chapter (about 20 minutes each), so several outcomes open the
-same video at its start. With the moments where each topic begins, every outcome can play from its own part
-(YouTube's `start=`).
+OpenTuition's BT and AA notes have one video per chapter (about 20 minutes each), so several outcomes opened the
+same video at its start. With the moments where each topic begins, an outcome plays from its own part (YouTube's
+`start=`). How it is done: match.md, "Sections of a long video".
 
-Run this on a computer with an ordinary home connection: from the cloud build machine YouTube is blocked. The
-captions are free, and Claude reads them to find the sections (no other AI service is needed).
+State (2026-11-30, UTC):
+- **BT: done.** 20 videos split into 139 sections (raw/segments/bt.json); 73 of the 111 outcome-video links play
+  from a section (72 outcomes), the rest from the start. Matched by four agents, checked by four (one change).
+- **AA: waiting for captions.** YouTube refused caption requests from the build machine after about 30 in a row;
+  12 of the 30 AA videos are fetched (outside the repository). Fetch the rest a few at a time, 20 s apart, then:
+  sections (one agent per 10 videos), starts (one agent per group of chapters), the check, build, release.
 
-1. Install yt-dlp at a fixed version (`pip install yt-dlp==<version>`; note the version here when done).
-2. For every video id in `raw/bt.json` and `raw/aa.json`, fetch the English captions with their times:
-   `yt-dlp --skip-download --write-auto-subs --write-subs --sub-langs en --sub-format vtt -o "<tmp>/%(id)s" https://www.youtube.com/watch?v=<id>`
-3. Keep the captions outside the repository (a temporary folder): they are OpenTuition's lectures and are not
-   committed.
-4. From the captions, write `raw/segments/<paper>.json` = `{ "<videoId>": [{ "start": <seconds>, "title": "<a few
-   words>" }, ...] }`: only the moments and short titles, the first at 0.
-5. Extend the map: an entry of `v` may be `["<videoId>", <startSeconds>]`. One agent matches each outcome to its
-   section, a second checks every match (add the rule to match.md).
-6. Code:
-   - `build.js`: add the start to the end of each video's tuple.
-   - `acca/shared/lecture.js`: play `embed/<id>?start=<s>`; show "from 12:30 · 4 min" (the section's length) in the
-     sheet and the section's length on the outcome's line.
-   - `acca/tools/check_paper.js`: 0 ≤ start < the video's length.
-7. Check and release:
-   - `node acca/tools/check_paper.js`, `node acca/tools/test_score.js`, `node shared/tools/tests/ui.js`
-   - versions: `node acca/tools/bump_data.js`, `node shared/tools/bump.js --same acca/shared/*.css acca/shared/*.js`,
-     `node shared/tools/bump_build.js`
-   - check the commit author (noreply) and the diff, then push.
+Captions: `youtube-transcript-api` (pip, into a temporary folder), `YouTubeTranscriptApi().fetch(id,
+languages=['en', 'en-GB', 'en-US'])`. yt-dlp 2025.10.14, the last that runs on the Mac's Python 3.9, no longer reads
+YouTube. The captions stay outside the repository: they are OpenTuition's lectures.
+
+Not checked: the sheet in a real browser (the Mac had no browser for Playwright; lecture.js was run in Node against
+the built data with a stand-in page: titles, "from m:ss · n min", the player's `start`).
 
 The other five papers already have a video per section; decide later whether they need this too.

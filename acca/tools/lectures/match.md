@@ -36,6 +36,16 @@ Rules:
 How to read a chapter page: where a chapter has fewer videos than sections, a video sits at the start of a run of
 sections and covers them up to the next section with a video (the first matchers' reading, kept by the check).
 
+Sections of a long video (papers with one video per chapter, BT and AA): `raw/segments/<paper>.json` =
+`{ "<videoId>": [{ "start": <seconds>, "title": "<a few words>" }, ...] }`, the first at 0, found in the video's
+captions (fetched with youtube-transcript-api into a folder outside the repository; the captions are OpenTuition's and
+are never committed: only the moments and the short titles, written in our own words). An entry of `v` may then be
+`["<youtubeId>", <startSeconds>]`: the outcome plays from that moment (a section's start, or the 20-second block
+where its topic begins inside one). 0, or the plain id, plays the whole video: used when the outcome covers most of
+it or no single section fits. A wrong start is worse than none. One agent per group of chapters gives the starts,
+a second checks each start against the captions (within about 40 s); build.js adds `[start, the section's seconds,
+its title]` to the video's tuple.
+
 The check (second agent): read every entry of `map/<paper>.json` against the raw file and the outcome text; remove
 a video that does not teach the outcome, add one that clearly does and was missed, correct `ch` where another
 chapter fits better, keep `unused` right, then set `"rev": ["match", "check"]` and list what was changed in

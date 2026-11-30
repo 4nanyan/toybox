@@ -356,7 +356,11 @@ listed.filter(x => !have.includes(x)).forEach(x => warn('outcomes.js', `meta.con
         if (!outcomes.has(id)) err('lectures.js', `${id} is not a live outcome`);
         if (!chs.has(e.ch)) err('lectures.js', `${id}: no chapter ${e.ch}`);
         if (!Array.isArray(e.v) || e.v.length > 4) err('lectures.js', `${id}: 0 to 4 videos`);
-        else e.v.forEach(v => { if (!/^[A-Za-z0-9_-]{11}$/.test(v[0]) || !(v[1] > 0) || !chs.has(v[2]) || !isStr(v[4])) err('lectures.js', `${id}: video ${JSON.stringify(v).slice(0, 60)}`); });
+        else e.v.forEach(v => {
+          if (!/^[A-Za-z0-9_-]{11}$/.test(v[0]) || !(v[1] > 0) || !chs.has(v[2]) || !isStr(v[4])) err('lectures.js', `${id}: video ${JSON.stringify(v).slice(0, 60)}`);
+          // (played from a section: 0 < start < the video's length, and the section ends inside the video)
+          if (v.length > 5 && (!(v[5] > 0 && v[5] < v[1]) || !(v[6] > 0 && v[5] + v[6] <= v[1]) || !isStr(v[7]))) err('lectures.js', `${id}: section of ${v[0]} ${JSON.stringify(v.slice(5)).slice(0, 60)}`);
+        });
       });
       const mf = path.join(ROOT, 'tools', 'lectures', 'map', `${PAPER}.json`);
       const map = fs.existsSync(mf) ? JSON.parse(fs.readFileSync(mf, 'utf8')) : null;

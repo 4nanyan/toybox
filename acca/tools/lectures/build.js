@@ -19,10 +19,23 @@ for (const p of papers) {
       if (!vid[id]) vid[id] = [id, sec, c.n, all.length === 1 ? '' : s.anchor, title];
     }));
   });
+  // A video of a whole chapter has sections (raw/segments/<paper>.json, found in its captions); an outcome taught in
+  // one of them names its start in the map (["<id>", <seconds>]) and plays from there: the tuple then also carries
+  // [start, the seconds to the next section, the section's title]
+  const sf = path.join(HERE, 'raw', 'segments', `${p}.json`);
+  const seg = fs.existsSync(sf) ? JSON.parse(fs.readFileSync(sf, 'utf8')) : {};
   const o = {};
   Object.keys(map.o).sort().forEach(id => {
     const e = map.o[id];
-    o[id] = { ch: e.ch, v: e.v.map(v => { if (!vid[v]) throw new Error(`${p} ${id}: no video ${v}`); return vid[v]; }) };
+    o[id] = { ch: e.ch, v: e.v.map(v => {
+      const [vi, st] = Array.isArray(v) ? v : [v, 0];
+      if (!vid[vi]) throw new Error(`${p} ${id}: no video ${vi}`);
+      if (!st) return vid[vi];
+      const ss = seg[vi], len = vid[vi][1];
+      if (!ss || !(st > 0 && st < len)) throw new Error(`${p} ${id}: start ${st} of ${vi}`);
+      const at = ss.filter(s => s.start <= st).pop(), next = ss.find(s => s.start > st);
+      return vid[vi].concat([st, (next ? next.start : len) - st, at.title]);
+    }) };
   });
   const out = { src: `https://opentuition.com/acca/${p}/notes/`, fetched: raw.fetched, chapters: raw.chapters.map(c => [c.n, c.title, c.slug]), o };
   const U = p.toUpperCase();
@@ -30,6 +43,6 @@ for (const p of papers) {
     `// raw/${p}.json and map/${p}.json; do not edit by hand). Video ids and links only: the videos play from YouTube.\n` +
     `window.ACCA_${U}_LECTURES = ${JSON.stringify(out)};\n`;
   fs.writeFileSync(path.join(ROOT, p, 'data', 'lectures.js'), js);
-  const n = Object.values(o).filter(e => e.v.length).length;
-  console.log(`${p}: ${Object.keys(o).length} outcomes, ${n} with a video, ${(js.length / 1024).toFixed(1)} KB`);
+  const n = Object.values(o).filter(e => e.v.length).length, ns = Object.values(o).filter(e => e.v.some(v => v[5])).length;
+  console.log(`${p}: ${Object.keys(o).length} outcomes, ${n} with a video, ${ns} from a section, ${(js.length / 1024).toFixed(1)} KB`);
 }
