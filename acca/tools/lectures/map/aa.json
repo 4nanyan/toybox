@@ -27,14 +27,23 @@
   },
   "a1e": {
    "v": [
-    "aYbjfeOqgHA"
+    [
+     "aYbjfeOqgHA",
+     640
+    ]
    ],
    "ch": 1
   },
   "a1f": {
    "v": [
-    "aYbjfeOqgHA",
-    "zCq_q7ap9cU"
+    [
+     "aYbjfeOqgHA",
+     640
+    ],
+    [
+     "zCq_q7ap9cU",
+     880
+    ]
    ],
    "ch": 1
   },
@@ -58,7 +67,10 @@
   },
   "a2d": {
    "v": [
-    "aYbjfeOqgHA"
+    [
+     "aYbjfeOqgHA",
+     640
+    ]
    ],
    "ch": 1
   },
@@ -94,13 +106,19 @@
   },
   "a3b": {
    "v": [
-    "t8VG1witED0"
+    [
+     "t8VG1witED0",
+     100
+    ]
    ],
    "ch": 2
   },
   "a3c": {
    "v": [
-    "t8VG1witED0"
+    [
+     "t8VG1witED0",
+     1100
+    ]
    ],
    "ch": 2
   },
@@ -112,25 +130,37 @@
   },
   "a3e": {
    "v": [
-    "t8VG1witED0"
+    [
+     "t8VG1witED0",
+     1440
+    ]
    ],
    "ch": 2
   },
   "a3f": {
    "v": [
-    "t8VG1witED0"
+    [
+     "t8VG1witED0",
+     1100
+    ]
    ],
    "ch": 2
   },
   "a4a": {
    "v": [
-    "G5PODQZpp-4"
+    [
+     "G5PODQZpp-4",
+     100
+    ]
    ],
    "ch": 4
   },
   "a4b": {
    "v": [
-    "G5PODQZpp-4"
+    [
+     "G5PODQZpp-4",
+     580
+    ]
    ],
    "ch": 4
   },
@@ -160,7 +190,10 @@
   },
   "b1b": {
    "v": [
-    "WfpLfjd6Z2E"
+    [
+     "WfpLfjd6Z2E",
+     480
+    ]
    ],
    "ch": 7
   },
@@ -172,7 +205,10 @@
   },
   "b1d": {
    "v": [
-    "WfpLfjd6Z2E"
+    [
+     "WfpLfjd6Z2E",
+     800
+    ]
    ],
    "ch": 7
   },
@@ -189,43 +225,64 @@
   },
   "b3a": {
    "v": [
-    "w_IgV2XzAgQ"
+    [
+     "w_IgV2XzAgQ",
+     200
+    ]
    ],
    "ch": 9
   },
   "b3b": {
    "v": [
-    "w_IgV2XzAgQ"
+    [
+     "w_IgV2XzAgQ",
+     760
+    ]
    ],
    "ch": 9
   },
   "b3c": {
    "v": [
-    "zCq_q7ap9cU"
+    [
+     "zCq_q7ap9cU",
+     1060
+    ]
    ],
    "ch": 5
   },
   "b3d": {
    "v": [
-    "zCq_q7ap9cU"
+    [
+     "zCq_q7ap9cU",
+     1220
+    ]
    ],
    "ch": 5
   },
   "b4a": {
    "v": [
-    "lHfSoYHY_tM"
+    [
+     "lHfSoYHY_tM",
+     520
+    ]
    ],
    "ch": 8
   },
   "b4b": {
    "v": [
-    "GqO29F6_ktw"
+    [
+     "GqO29F6_ktw",
+     1200
+    ]
    ],
    "ch": 10
   },
   "b4c": {
    "v": [
-    "GqO29F6_ktw"
+    [
+     "GqO29F6_ktw",
+     1820
+    ]
    ],
    "ch": 10
   },
@@ -249,7 +306,10 @@
   },
   "b6a": {
    "v": [
-    "lHfSoYHY_tM"
+    [
+     "lHfSoYHY_tM",
+     340
+    ]
    ],
    "ch": 8
   },
@@ -261,19 +321,28 @@
   },
   "b6c": {
    "v": [
-    "lHfSoYHY_tM"
+    [
+     "lHfSoYHY_tM",
+     1160
+    ]
    ],
    "ch": 8
   },
   "b6d": {
    "v": [
-    "lHfSoYHY_tM"
+    [
+     "lHfSoYHY_tM",
+     1160
+    ]
    ],
    "ch": 8
   },
   "b6e": {
    "v": [
-    "lHfSoYHY_tM"
+    [
+     "lHfSoYHY_tM",
+     1160
+    ]
    ],
    "ch": 8
   },
@@ -291,19 +360,28 @@
   },
   "c1a": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     320
+    ]
    ],
    "ch": 12
   },
   "c1b": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     320
+    ]
    ],
    "ch": 12
   },
   "c1c": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     320
+    ]
    ],
    "ch": 12
   },
@@ -315,13 +393,19 @@
   },
   "c2b": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     1940
+    ]
    ],
    "ch": 12
   },
   "c2c": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     1040
+    ]
    ],
    "ch": 12
   },
@@ -333,7 +417,10 @@
   },
   "c3b": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     1300
+    ]
    ],
    "ch": 12
   },
@@ -369,19 +456,28 @@
   },
   "c4a": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     1940
+    ]
    ],
    "ch": 12
   },
   "c4b": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     1940
+    ]
    ],
    "ch": 12
   },
   "c4c": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     1940
+    ]
    ],
    "ch": 12
   },
@@ -434,19 +530,28 @@
   "d1a": {
    "v": [
     "0UqQA-O6Q4o",
-    "GqO29F6_ktw"
+    [
+     "GqO29F6_ktw",
+     2120
+    ]
    ],
    "ch": 16
   },
   "d1b": {
    "v": [
-    "GqO29F6_ktw"
+    [
+     "GqO29F6_ktw",
+     660
+    ]
    ],
    "ch": 10
   },
   "d1c": {
    "v": [
-    "GqO29F6_ktw"
+    [
+     "GqO29F6_ktw",
+     140
+    ]
    ],
    "ch": 10
   },
@@ -458,7 +563,10 @@
   },
   "d2b": {
    "v": [
-    "GqO29F6_ktw"
+    [
+     "GqO29F6_ktw",
+     1200
+    ]
    ],
    "ch": 10
   },
@@ -472,7 +580,10 @@
   },
   "d2e": {
    "v": [
-    "bHIpuE-15xk"
+    [
+     "bHIpuE-15xk",
+     1200
+    ]
    ],
    "ch": 12
   },
@@ -484,19 +595,28 @@
   },
   "d3b": {
    "v": [
-    "mBUigrL36hQ"
+    [
+     "mBUigrL36hQ",
+     100
+    ]
    ],
    "ch": 11
   },
   "d3c": {
    "v": [
-    "mBUigrL36hQ"
+    [
+     "mBUigrL36hQ",
+     240
+    ]
    ],
    "ch": 11
   },
   "d3d": {
    "v": [
-    "mBUigrL36hQ"
+    [
+     "mBUigrL36hQ",
+     1180
+    ]
    ],
    "ch": 11
   },
@@ -604,13 +724,19 @@
   },
   "e2b": {
    "v": [
-    "7C-0sfcEVo4"
+    [
+     "7C-0sfcEVo4",
+     480
+    ]
    ],
    "ch": 6
   },
   "e2c": {
    "v": [
-    "7C-0sfcEVo4"
+    [
+     "7C-0sfcEVo4",
+     480
+    ]
    ],
    "ch": 6
   },
@@ -622,13 +748,19 @@
   },
   "e2e": {
    "v": [
-    "7C-0sfcEVo4"
+    [
+     "7C-0sfcEVo4",
+     600
+    ]
    ],
    "ch": 6
   },
   "e2f": {
    "v": [
-    "7C-0sfcEVo4"
+    [
+     "7C-0sfcEVo4",
+     600
+    ]
    ],
    "ch": 6
   },
@@ -666,14 +798,23 @@
   },
   "e4d": {
    "v": [
-    "7C-0sfcEVo4",
-    "zCq_q7ap9cU"
+    [
+     "7C-0sfcEVo4",
+     760
+    ],
+    [
+     "zCq_q7ap9cU",
+     1060
+    ]
    ],
    "ch": 6
   },
   "e5a": {
    "v": [
-    "zCq_q7ap9cU",
+    [
+     "zCq_q7ap9cU",
+     220
+    ],
     "7olr65umcKA"
    ],
    "ch": 5
@@ -687,21 +828,33 @@
   },
   "e5c": {
    "v": [
-    "7C-0sfcEVo4",
+    [
+     "7C-0sfcEVo4",
+     200
+    ],
     "7olr65umcKA"
    ],
    "ch": 6
   },
   "e5d": {
    "v": [
-    "7C-0sfcEVo4"
+    [
+     "7C-0sfcEVo4",
+     760
+    ]
    ],
    "ch": 6
   },
   "e5e": {
    "v": [
-    "zCq_q7ap9cU",
-    "7C-0sfcEVo4"
+    [
+     "zCq_q7ap9cU",
+     780
+    ],
+    [
+     "7C-0sfcEVo4",
+     340
+    ]
    ],
    "ch": 5
   }
@@ -714,5 +867,15 @@
  ],
  "checked": [
   "No changes: every match agrees with its chapter (one video per chapter, two in ch25) and the outcome text."
- ]
+ ],
+ "sections": {
+  "rev": [
+   "match",
+   "check"
+  ],
+  "checked": [
+   "e5d: 'Material versus pervasive' (760) is the decision matrix (except for vs adverse vs disclaimer) with worked examples to the end; 200 only names the three types and their causes, which is e5c."
+  ],
+  "todo": "5 long videos still without captions (TODO.md)"
+ }
 }

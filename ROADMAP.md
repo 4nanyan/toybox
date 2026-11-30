@@ -690,8 +690,9 @@ outcomes and a second checks every match, match.md; build.js writes the file). R
 OpenTuition changes its videos. LW: OpenTuition teaches the English variant, the app the global one, so its
 international trade and dispute outcomes have only a chapter link.
 Timed sections (2026-11-30): BT's chapter-long videos are split into sections found in their captions
-(raw/segments/bt.json), and 72 BT outcomes play from their own section ("from 12:30 · 4 min"; match.md). AA next,
-once its captions are fetched: acca/tools/lectures/TODO.md.
+(raw/segments/bt.json), and 72 BT outcomes play from their own section ("from 12:30 · 4 min"; match.md); 48 AA
+outcomes likewise (11 of its 16 long videos so far). The player keeps to the section (lecture.js). The other papers'
+long videos wait for their captions: acca/tools/lectures/TODO.md.
 
 **The exam it aims at** (ACCA pages found by search; accaglobal.com could not be opened from the build machine, so
 medium-high certainty; check there before sitting it): on-demand computer-based exam, 2 hours, 100 marks, pass

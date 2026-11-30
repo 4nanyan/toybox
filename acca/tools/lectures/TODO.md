@@ -7,9 +7,12 @@ same video at its start. With the moments where each topic begins, an outcome pl
 State (2026-11-30, UTC):
 - **BT: done.** 20 videos split into 139 sections (raw/segments/bt.json); 73 of the 111 outcome-video links play
   from a section (72 outcomes), the rest from the start. Matched by four agents, checked by four (one change).
-- **AA: waiting for captions.** YouTube refused caption requests from the build machine after about 30 in a row;
-  12 of the 30 AA videos are fetched (outside the repository). Fetch the rest a few at a time, 20 s apart, then:
-  sections (one agent per 10 videos), starts (one agent per group of chapters), the check, build, release.
+- **AA: most done.** 11 of its 16 videos of 15 minutes or more are split (89 sections); 48 outcomes play from a
+  section (three agents matched, two checked; one change). The other 5 long videos wait for their captions: YouTube
+  refused caption requests from the build machine after about 30 in a row.
+- **TX, FA, LW, MA, FR: waiting for captions.** Their videos of 15 minutes or more (TX 54, FA 43, MA 32, FR 32,
+  LW 21) are queued; fetch them one at a time, 45 s apart, waiting 30 minutes when refused. Then per paper:
+  sections (one agent per about 10 videos), starts (one agent per about 25 outcomes), the check, build, release.
 
 Captions: `youtube-transcript-api` (pip, into a temporary folder), `YouTubeTranscriptApi().fetch(id,
 languages=['en', 'en-GB', 'en-US'])`. yt-dlp 2025.10.14, the last that runs on the Mac's Python 3.9, no longer reads
