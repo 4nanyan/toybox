@@ -341,7 +341,7 @@
   <script src="i18n.js?v=2026-11-30.1"></script>
   <script src="../data/word-notes.js?v=2026-11-30.1"></script>
   <script src="../../shared/review.js?v=2026-11-30.1"></script>
-  <script src="../../shared/app.js?v=2026-11-30.11"></script>
+  <script src="../../shared/app.js?v=2026-11-30.12"></script>
   <script>
   (() => {
     'use strict';
@@ -509,7 +509,8 @@
       return true;
     }
     const toneName = it => T.toneNames[it.tone];
-    const meanOf = it => (kind === 'tones' ? toneName(it) : (kind === 'talk' ? it.tr : it.mean) || '');
+    // (sentences: their English; reading questions: the question's English)
+    const meanOf = it => (kind === 'tones' ? toneName(it) : (kind === 'talk' || isCloze() ? it.tr : it.reading ? it.qtr : it.mean) || '');
     const quizMean = it => (LEAD_KINDS.includes(kind) ? meanOf(it).replace(/^[^:：]{1,20}[:：]\s*/, '') : meanOf(it));
     const isPinyin = () => PINYIN_KINDS.includes(kind);
     // Meaning of a pinyin part's example character (D.gloss: {character: en})
@@ -1110,7 +1111,9 @@
     function goalHtml() {
       const g = goalOf();
       if (!g) return '';
-      const why = esc(g.why[lang] || g.why.en).replace('{ex}', `<span lang="zh-CN">${esc(g.ex)}</span>`);
+      // (the pinyin parts' examples are pinyin letters, not characters: BCP 47 zh-Latn-pinyin)
+      const exLang = /[㐀-鿿]/.test(g.ex) ? 'zh-CN' : 'zh-Latn-pinyin';
+      const why = esc(g.why[lang] || g.why.en).replace('{ex}', `<span lang="${exLang}">${esc(g.ex)}</span>`);
       return `<section class="goal-box"><p><b>${esc(T.goalWhy)}</b>${why}</p><p class="goal-can"><b>${esc(T.goalCan)}</b>${esc(g.can[lang] || g.can.en)}</p></section>`;
     }
     function readingListHtml() {
@@ -1275,7 +1278,7 @@
         return `<div class="after">
           <span class="zh" lang="zh-CN">${esc(full(it))}</span>
           ${it.py ? `<span class="after-py">${esc(it.py)}</span>` : ''}
-          <span><strong lang="zh-CN">${esc(it.label)}</strong> · ${esc(it.note)}</span>
+          <span><strong>${esc(it.label).replace(/[㐀-鿿…＿，。？！]+/g, z => `<span lang="zh-CN">${z}</span>`)}</strong> · ${esc(it.note)}</span>
           ${opts ? `<ul class="opt-gloss">${opts}</ul>` : ''}
         </div>`;
       }
@@ -1364,7 +1367,8 @@
 
     function nextPartHref() {
       if (kind === 'reading') return partNo < window.ZH_READING.parts.length ? `?set=zh-${D.id}-reading-${partNo + 1}` : null;
-      if (kind === 'typing') return partNo < D.parts.words.length ? `?set=zh-${D.id}-typing-${partNo + 1}` : null;
+      // Typing and tone drill parts follow the word parts (they have no entry of their own in D.parts)
+      if (kind === 'typing' || kind === 'tonedrill') return partNo < D.parts.words.length ? `?set=zh-${D.id}-${kind}-${partNo + 1}` : null;
       const sizes = D.parts[kind];
       if (partNo < sizes.length) return `?set=zh-${D.id}-${kind}-${partNo + 1}`;
       // (kinds switched off in shared/app.js are not led on to: after the last part the level page is next)
@@ -1629,10 +1633,10 @@
     // The part opened last: Today's Continue card opens it again (shared/app.js)
     if (window.ToyboxApp) ToyboxApp.opened(storageKey);
     const script = document.createElement('script');
-    script.src = `../${m[1]}/data.js?v=2026-12-01.1`;
+    script.src = `../${m[1]}/data.js?v=2026-12-01.2`;
     if (m[1] === 'pinyin' || (kind === 'grammar' && GRAMMAR_LESSONS.includes(m[1])) || (kind === 'talk' && TALK_LESSONS.includes(m[1]))) {
       const ls = document.createElement('script');
-      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-30.1' : `lessons/${m[1]}-${kind}.js?v=2026-12-01.1`;
+      ls.src = m[1] === 'pinyin' ? 'lessons.js?v=2026-11-30.1' : `lessons/${m[1]}-${kind}.js?v=2026-12-01.2`;
       ls.onload = () => ready(() => { if (D && hasLesson() && !mastered.size) { state.mode = 'lesson'; update(); } });
       document.head.appendChild(ls);
     }
@@ -1655,7 +1659,7 @@
     let readingWait = null;
     if (kind === 'reading') {
       const rs = document.createElement('script');
-      rs.src = `../${m[1]}/reading.js?v=2026-12-01.1`;
+      rs.src = `../${m[1]}/reading.js?v=2026-12-01.2`;
       rs.onload = () => { if (readingWait) readingWait(); };
       rs.onerror = () => fail(T.loadFailed);
       document.head.appendChild(rs);
@@ -1664,7 +1668,7 @@
     // goals of every level. A part without goals still opens if the file cannot be read
     let goalsDone = false, goalsWait = null;
     const gs = document.createElement('script');
-    gs.src = `../${m[1]}/goals.js?v=2026-12-01.1`;
+    gs.src = `../${m[1]}/goals.js?v=2026-12-01.2`;
     gs.onload = gs.onerror = () => { goalsDone = true; if (goalsWait) goalsWait(); };
     document.head.appendChild(gs);
     document.head.appendChild(script);

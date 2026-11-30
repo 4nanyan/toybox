@@ -391,7 +391,7 @@
 丢|diū|to lose
 洗澡|xǐzǎo|to take a bath or shower
 起飞|qǐfēi|to take off
-起|qǐ|to rise; from (起 … on)
+起|qǐ|to rise; from (a time) on
 发生|fāshēng|to happen
 变|biàn|to change
 影响|yǐngxiǎng|to influence; influence
@@ -449,7 +449,7 @@
 当然|dāngrán|of course
 刚|gāng|just (a moment ago)
 特别|tèbié|especially; special
-越|yuè|the more … (越 … 越 …)
+越|yuè|the more … the more …
 比较|bǐjiào|relatively; to compare
 终于|zhōngyú|finally, at last
 总是|zǒngshì|always
@@ -459,7 +459,7 @@
 几乎|jīhū|almost
 不用|búyòng|no need to
 常|cháng|often
-一边|yìbiān|while (一边…一边…)
+一边|yìbiān|while (doing two things at once)
 极|jí|extremely
 大概|dàgài|probably; roughly
 最好|zuìhǎo|best; had better
@@ -477,7 +477,7 @@
 或者|huòzhě|or
 可是|kěshì|but
 只要|zhǐyào|as long as
-的话|dehuà|if (… 的话)
+的话|dehuà|if (placed after the clause)
 不但|búdàn|not only
 把|bǎ|(marks the object before the verb)
 被|bèi|by (passive)

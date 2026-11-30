@@ -273,8 +273,8 @@
       steps: [
         {
           id: 'kana', href: 'japanese/kana/',
-          // Basic hiragana in Hiragana Studio; voiced sounds, combinations and katakana in the sentences app (ja-kana)
-          parts: [{ kind: 'hiragana', n: 1, total: 55, storageKey: 'hiragana-studio-v1', href: 'hiragana/' },
+          // Basic hiragana in Hiragana Studio (its part's name is given here: no part names file has it); voiced sounds, combinations and katakana in the sentences app (ja-kana)
+          parts: [{ kind: 'hiragana', n: 1, total: 55, storageKey: 'hiragana-studio-v1', href: 'hiragana/', title: { en: 'The basic hiragana' } },
             ...makeParts('sentences/', 'ja-kana', SENT_SIZES['ja-kana'])],
           name: { en: 'Hiragana and katakana' },
           desc: { en: 'The two kana scripts and their sounds' }
@@ -818,7 +818,8 @@
         const RANKS = ['F', 'D', 'C', 'B', 'A', 'S', 'SS', 'SSS'];
         const local = JSON.parse(localStorage.getItem(key)) || {};
         Object.entries(data[key]).forEach(([k, r]) => {
-          if (!r || typeof r.score !== 'number') return;
+          // (the deleted English course's records are not brought back from an older backup)
+          if (!r || typeof r.score !== 'number' || EN_REC.test(k)) return;
           arcade++;
           const o = local[k];
           local[k] = !o ? r : {
@@ -839,7 +840,7 @@
     if (data[PLACED_KEY] && typeof data[PLACED_KEY] === 'object') {
       const pl = readPlaced();
       Object.entries(data[PLACED_KEY]).forEach(([cid, v]) => {
-        if (!v || !Array.isArray(v.skip)) return;
+        if (!v || !Array.isArray(v.skip) || cid === 'english') return;
         const mine = pl[cid] && Array.isArray(pl[cid].skip) ? pl[cid].skip : [];
         pl[cid] = { skip: [...new Set([...mine, ...v.skip.filter(x => typeof x === 'string')])], date: (pl[cid] && pl[cid].date) || v.date || '' };
       });
@@ -1069,15 +1070,15 @@
   // and words to learn, its arcade records (track ids en-…, the review-box pack mine-english), its placement and
   // the Continue card that pointed at it go too
   const EN_PART = /^en-(sounds|a1|a2|b1|b2|c1|c2)-[A-Za-z]+-\d{1,2}-v1$/;
+  const EN_REC = /^en-|^mine-english\|/;
   const enId = id => EN_PART.test(String(id).slice(0, String(id).indexOf('|')));
   function dropEnglish() {
     try {
       Object.keys(localStorage).filter(k => EN_PART.test(k)).forEach(k => localStorage.removeItem(k));
-      const enRec = k => /^en-|^mine-english\|/.test(k);
       [...ARCADE_RECS, 'arcade-grades-v1'].forEach(key => {
         const v = JSON.parse(localStorage.getItem(key) || 'null');
         if (!v || typeof v !== 'object' || Array.isArray(v)) return;
-        const old = Object.keys(v).filter(enRec);
+        const old = Object.keys(v).filter(k => EN_REC.test(k));
         if (old.length) { old.forEach(k => delete v[k]); localStorage.setItem(key, JSON.stringify(v)); }
       });
       const learn = JSON.parse(localStorage.getItem('toybox-learn-v1') || 'null');

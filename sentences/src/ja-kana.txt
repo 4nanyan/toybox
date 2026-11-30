@@ -26,8 +26,8 @@ hiraganaPlus.1|[ず]|zu
 hiraganaPlus.1|[ぜ]|ze
 hiraganaPlus.1|[ぞ]|zo
 hiraganaPlus.1|[だ]|da
-hiraganaPlus.1|[ぢ]|ji (ぢ, rare)
-hiraganaPlus.1|[づ]|zu (づ, rare)
+hiraganaPlus.1|[ぢ]|ji (the rare one, from ち)
+hiraganaPlus.1|[づ]|zu (the rare one, from つ)
 hiraganaPlus.1|[で]|de
 hiraganaPlus.1|[ど]|do
 hiraganaPlus.1|[ば]|ba
@@ -130,8 +130,8 @@ katakanaPlus.1|[ズ]|zu
 katakanaPlus.1|[ゼ]|ze
 katakanaPlus.1|[ゾ]|zo
 katakanaPlus.1|[ダ]|da
-katakanaPlus.1|[ヂ]|ji (ヂ, rare)
-katakanaPlus.1|[ヅ]|zu (ヅ, rare)
+katakanaPlus.1|[ヂ]|ji (the rare one, from チ)
+katakanaPlus.1|[ヅ]|zu (the rare one, from ツ)
 katakanaPlus.1|[デ]|de
 katakanaPlus.1|[ド]|do
 katakanaPlus.1|[バ]|ba

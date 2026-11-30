@@ -96,7 +96,7 @@
   </header>
   <main class="page" id="page"></main>
 
-  <script src="../shared/toybox.js?v=2026-11-30.2"></script>
+  <script src="../shared/toybox.js?v=2026-11-30.3"></script>
   <script src="i18n.js?v=2026-11-30.1"></script>
   <script src="../shared/cafe.js?v=2026-11-20.2"></script>
   <script>
@@ -164,6 +164,9 @@
     }
     const plain = t => String(t).replace(/[[\]]/g, '').replace(/\{[^}]*\}/g, '').trim();
     // Japanese words carry readings as 漢字{かな}: shown as ruby
+    // An English meaning may carry a note in the taught script, e.g. "to rise; from (起 … on)" or "quiet (な)": it
+    // would give the answer away (or say nothing to an English reader), so the option leaves such a note out
+    const english = m => { const t = String(m || '').replace(/\s*\([^()]*[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af][^()]*\)/g, '').trim(); return t || String(m || '').trim(); };
     const rubyHtml = t => esc(String(t).replace(/[[\]]/g, '')).replace(/([㐀-鿿々〆ヶ]+)\{([^}]+)\}/g, '<ruby>$1<rt>$2</rt></ruby>');
     async function wordsOf(step) {
       if (cache[step.id]) return cache[step.id];
@@ -172,18 +175,18 @@
       let words = [];
       if (href.startsWith('chinese/study/')) {
         const lvl = set.replace(/^zh-/, '').replace(/-words-\d+$/, '');
-        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-12-01.1`, 'ZH_LEVEL');
+        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-12-01.2`, 'ZH_LEVEL');
         // Word rows [hanzi, pinyin, en, traditional]: the meaning is English (the only UI language)
-        words = (D.words || []).map(r => ({ show: esc(r[0]), lang: 'zh-Hans', mean: r[2] || '' }));
+        words = (D.words || []).map(r => ({ show: esc(r[0]), lang: 'zh-Hans', mean: english(r[2]) }));
       } else {
         const file = set.replace(/-words-\d+$/, '');
-        const D = await loadScript(`../sentences/data/${file}.js?v=2026-12-01.1`, 'SENTENCES');
+        const D = await loadScript(`../sentences/data/${file}.js?v=2026-12-01.2`, 'SENTENCES');
         const cols = D.cols || ['es', 'en'];  // taught column first, then English
         const taught = cols[0];
         words = ((D.rows && D.rows.words) || []).map(r => ({
           show: taught === 'ja' ? rubyHtml(r[0]) : esc(plain(r[0])), lang: taught,
           // The English meaning (the only UI language)
-          mean: plain(cols.indexOf('en') > 0 ? r[cols.indexOf('en')] || '' : '')
+          mean: english(plain(cols.indexOf('en') > 0 ? r[cols.indexOf('en')] || '' : ''))
         }));
       }
       words = words.filter(w => w.mean);

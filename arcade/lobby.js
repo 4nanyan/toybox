@@ -925,6 +925,9 @@
       const have = cur.t && cur.t.kind !== 'mine' ? P.loaded(cur.t) : null;
       if (have) readLearn(have);
       if (cur.t) { S.setLast({ c: cur.c.id, t: cur.t.id, s: hasList() ? cur.n : 0 }); writeHash(); }
+      // (nothing cued: a hash that names no pack or course, such as a link to a removed pack, leaves the address,
+      // and the lobby asks for a language as on a first visit)
+      else if (!S.readHash(location.hash)) writeHash();
       drawAll();
       cuePreview();
     }
