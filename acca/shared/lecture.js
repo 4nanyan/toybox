@@ -58,7 +58,27 @@
     });
     function play(f) {
       off();
-      f.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(f.dataset.v)}?autoplay=1${+f.dataset.s ? `&amp;start=${+f.dataset.s}&amp;end=${+f.dataset.e}` : ''}&amp;rel=0&amp;playsinline=1" title="Lecture video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+      const end = +f.dataset.e;
+      f.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(f.dataset.v)}?autoplay=1${+f.dataset.s ? `&amp;start=${+f.dataset.s}&amp;end=${end}` : ''}&amp;rel=0&amp;playsinline=1${end ? `&amp;enablejsapi=1&amp;origin=${encodeURIComponent(location.origin)}` : ''}" title="Lecture video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+      if (end) stopAt(f.querySelector('iframe'), end);
+    }
+    // A section's end: iOS's player does not keep YouTube's end=, so the page listens to the player's time (YouTube's
+    // iframe messages, the ones its own API script sends; no script is loaded from YouTube) and pauses it there, once:
+    // played on after that, it goes on
+    function stopAt(fr, end) {
+      const ORIGIN = 'https://www.youtube-nocookie.com';
+      const send = m => { try { fr.contentWindow.postMessage(JSON.stringify(m), ORIGIN); } catch (e) { /* gone */ } };
+      let heard = false, done = false;
+      const hello = setInterval(() => { if (heard || !fr.isConnected) { clearInterval(hello); return; } send({ event: 'listening', id: 1, channel: 'widget' }); }, 400);
+      const on = ev => {
+        if (!fr.isConnected) { window.removeEventListener('message', on); return; }
+        if (ev.origin !== ORIGIN || ev.source !== fr.contentWindow) return;
+        let d; try { d = typeof ev.data === 'string' ? JSON.parse(ev.data) : ev.data; } catch (e) { return; }
+        heard = true;
+        const t = d && d.info && typeof d.info.currentTime === 'number' ? d.info.currentTime : -1;
+        if (!done && t >= end - 0.5) { done = true; send({ event: 'command', func: 'pauseVideo', args: [] }); }
+      };
+      window.addEventListener('message', on);
     }
     dlg.showModal();
   }
