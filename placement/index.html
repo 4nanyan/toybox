@@ -172,24 +172,21 @@
       let words = [];
       if (href.startsWith('chinese/study/')) {
         const lvl = set.replace(/^zh-/, '').replace(/-words-\d+$/, '');
-        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-11-12.58`, 'ZH_LEVEL');
-        // Word rows [hanzi, pinyin, en, fr, ja, ko, traditional, de]: German sits at the end; where it is missing or
-        // empty (a level without German) the meaning is English
-        const col = { en: 2, fr: 3, ja: 4, ko: 5, de: 7 };
-        words = (D.words || []).map(r => ({ show: esc(r[0]), lang: 'zh-Hans', mean: l => r[col[l] || 2] || r[2] }));
+        const D = await loadScript(`../chinese/${lvl}/data.js?v=2026-12-01.1`, 'ZH_LEVEL');
+        // Word rows [hanzi, pinyin, en, traditional]: the meaning is English (the only UI language)
+        words = (D.words || []).map(r => ({ show: esc(r[0]), lang: 'zh-Hans', mean: r[2] || '' }));
       } else {
         const file = set.replace(/-words-\d+$/, '');
-        const D = await loadScript(`../sentences/data/${file}.js?v=2026-11-12.11`, 'SENTENCES');
-        const cols = D.cols || ['es', 'en', 'fr', 'zh-Hans', 'ja', 'ko'];
+        const D = await loadScript(`../sentences/data/${file}.js?v=2026-12-01.1`, 'SENTENCES');
+        const cols = D.cols || ['es', 'en'];  // taught column first, then English
         const taught = cols[0];
         words = ((D.rows && D.rows.words) || []).map(r => ({
           show: taught === 'ja' ? rubyHtml(r[0]) : esc(plain(r[0])), lang: taught,
-          // The page language's meaning; where the data has none (German, until it is written) English, and in the
-          // English course the first other column
-          mean: l => plain(r[cols.indexOf(l)] != null && cols.indexOf(l) > 0 ? r[cols.indexOf(l)] : cols.indexOf('en') > 0 ? r[cols.indexOf('en')] : r[1])
+          // The English meaning (the only UI language)
+          mean: plain(cols.indexOf('en') > 0 ? r[cols.indexOf('en')] || '' : '')
         }));
       }
-      words = words.filter(w => w.mean('en'));
+      words = words.filter(w => w.mean);
       cache[step.id] = words;
       return words;
     }
@@ -202,11 +199,11 @@
       return optionsFor(w, words);
     }
     function optionsFor(w, words) {
-      const right = w.mean(lang);
+      const right = w.mean;
       const seen = new Set([right]);
       const wrong = [];
       for (const o of shuffle(words.slice())) {
-        const m = o.mean(lang);
+        const m = o.mean;
         if (!m || seen.has(m)) continue;
         seen.add(m); wrong.push(m);
         if (wrong.length === 3) break;

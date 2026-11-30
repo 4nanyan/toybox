@@ -1,23 +1,22 @@
 """Build sentences/data/<level>.js from sentences/src/<level>.txt.
 
 Usage (from the repo root): python3 sentences/tools/build.py c2 fr-c2 es-a1 ...
-Each source line is part|English|French|Chinese|Japanese|Korean with one [key phrase] in English
-and French. Parts keep the order in which they first appear.
+A source starts with "@cols" (its language columns: the language or languages taught, and English) and "@taught"
+(the columns that carry the brackets), e.g. "@cols es en" and "@taught es". The shared C2 set has "@cols en fr" and
+"@taught en fr": its English column is both the English translation and a column with brackets.
+Each source line is part|one text per column, with one [key phrase] in each taught column.
+Parts keep the order in which they first appear.
 A part written kind.N (grammar.1, grammar.2) is part N of that kind; a plain name is a kind with one part.
-A conversation line has ten columns after the part: what A says (five languages, no brackets), then B's
-reply (five languages, key phrase in brackets). The reply is the sentence studied; A's line is its context,
-stored in "ctx" next to "rows", so apps that know nothing of it still work with the replies.
-"@title part|English|French|Chinese|Japanese|Korean" names a part (stored in "titles").
-A source may start with "@cols" (its language columns) and "@taught" (the columns that carry the brackets);
-the default is "@cols en fr zh-Hans ja ko" and "@taught en fr". Spanish: "@cols es en fr zh-Hans ja ko",
-"@taught es", in sentences/src/es-<level>.txt (data/es-<level>.js, stored with its "cols").
-"@names" (optional, after @cols) lists the languages of the @title and @goal lines when they are more than the UI
-languages (e.g. "@names en fr zh-Hans ja ko" gives the part names and goals in those languages too).
+A conversation line has 2 x columns after the part: what A says (no brackets), then B's reply (key phrase in
+brackets). The reply is the sentence studied; A's line is its context, stored in "ctx" next to "rows", so apps that
+know nothing of it still work with the replies.
+"@title part|English" names a part (stored in "titles"). English is the only interface language: titles, goals,
+lessons, notes and the translations of reading texts are in English.
 In long sentences (more than LONG words) the app types only the key phrase and keeps it as one
 tile when ordering, so there the brackets must sit on word boundaries.
 "@shared <set>" (French C2: "@shared c2") says that the course also uses the parts of a set shared with another
-course (data/<set>.js, built first). Its -lessons and -notes files may then explain the shared parts too, in this
-course's UI languages; the sentences app reads them from this set's data when it shows a shared part.
+course (data/<set>.js, built first). Its -lessons and -notes files may then explain the shared parts too; the
+sentences app reads them from this set's data when it shows a shared part.
 """
 import json, re, sys
 
@@ -33,35 +32,30 @@ CATALOG = '--no-catalog' not in sys.argv
 for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     lines = [l.rstrip('\n') for l in open(f'sentences/src/{level}.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
     names, goal_by = {}, {}
-    UI = ['en', 'fr', 'zh-Hans', 'ja', 'ko']
-    COLS, TAUGHT = UI, ['en', 'fr']
-    declared, NAMES_L, SHARED_SET = False, None, None
+    UI = ['en']  # the interface language: titles, goals, lessons, notes
+    COLS = TAUGHT = SHARED_SET = None
     for l in lines:
         if l.startswith('@shared '): SHARED_SET = l[8:].strip()
-        if l.startswith('@cols '): COLS = l[6:].split(); declared = True
-        if l.startswith('@taught '): TAUGHT = l[8:].split(); declared = True
-        if l.startswith('@names '): NAMES_L = l[7:].split()
+        if l.startswith('@cols '): COLS = l[6:].split()
+        if l.startswith('@taught '): TAUGHT = l[8:].split()
+    assert COLS and TAUGHT, ('@cols and @taught are needed', level)
+    # The columns: the taught language(s) and English, nothing else
+    assert set(COLS) == set(TAUGHT) | {'en'} and len(set(COLS)) == len(COLS), ('@cols must be the taught columns and en', COLS)
     N, NT = len(COLS), len(TAUGHT)
-    # Names, goals and lessons are written in the course's UI languages: every column but the taught one
-    # (Spanish: en fr zh-Hans ja ko; Korean: en fr zh-Hans ja). The default sources keep all five.
-    if declared: UI = [c for c in COLS if c not in TAUGHT]
-    # Languages of the @title and @goal lines: the UI languages, or those given by @names (a superset of them)
-    NAMES_L = NAMES_L or UI
-    assert set(UI) <= set(NAMES_L), ('@names must list every UI language', NAMES_L)
     TC = [COLS.index(t) - N for t in TAUGHT]  # the taught columns, counted from the end of a row
-    lines = [l for l in lines if not l.startswith(('@cols ', '@taught ', '@names ', '@shared '))]
+    lines = [l for l in lines if not l.startswith(('@cols ', '@taught ', '@shared '))]
     def goal_line(l):
-        # @goal part|an example in each taught language|why x5|can x5 ({ex} in "why" becomes the example)
+        # @goal part|an example in each taught language|why|can (English; {ex} in "why" becomes the example)
         k, *f = l[6:].split('|')
-        assert all(x.strip() for x in f[NT:]), l[:60]
-        U = len(NAMES_L)
-        assert len(f) == NT + 2 * U, l[:60]
-        goal_by[k] = {'ex': dict(zip(TAUGHT, f[:NT])), 'why': dict(zip(NAMES_L, f[NT:NT + U])), 'can': dict(zip(NAMES_L, f[NT + U:]))}
+        assert len(f) == NT + 2 and all(x.strip() for x in f[NT:]), l[:60]  # a reading part may have no example
+        goal_by[k] = {'ex': dict(zip(TAUGHT, f[:NT])), 'why': {'en': f[NT]}, 'can': {'en': f[NT + 1]}}
+    def title_line(l):
+        k, *t = l[7:].split('|')
+        assert len(t) == 1 and t[0].strip(), l
+        names[k] = {'en': t[0]}
     for l in lines:
         if l.startswith('@title '):
-            k, *t = l[7:].split('|')
-            assert len(t) == len(NAMES_L) and all(x.strip() for x in t), l
-            names[k] = dict(zip(NAMES_L, t))
+            title_line(l)
         elif l.startswith('@goal '):
             goal_line(l)
     rows = [l.split('|') for l in lines if not l.startswith('@')]
@@ -103,10 +97,9 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     cur = None
     LANGS = COLS
     for l in rl:
-        if l.startswith(('@cols ', '@taught ')): continue
-        if l.startswith('@names '): assert l[7:].split() == NAMES_L, ('@names differs from the main source', l); continue
-        if l.startswith('@title '):
-            k, *t = l[7:].split('|'); assert len(t) == len(NAMES_L), l; names[k] = dict(zip(NAMES_L, t)); continue
+        if l.startswith('@cols '): assert l[6:].split() == COLS, ('@cols differs from the main source', l); continue
+        if l.startswith('@taught '): assert l[8:].split() == TAUGHT, ('@taught differs from the main source', l); continue
+        if l.startswith('@title '): title_line(l); continue
         if l.startswith('@goal '): goal_line(l); continue
         if l.startswith('=== '):
             p = l[4:].strip(); kind, _, n = p.partition('.')
@@ -135,7 +128,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
         assert not set(shared_parts) & set(sizes), ('a kind is in both sets', SHARED_SET)
         every.update(shared_parts)
     # Lessons (sentences/src/<level>-lessons.txt): "=== kind.N" starts a part's lesson, "@section 1 2 3" a section
-    # showing those rows of the part (numbered from 1), then one line per UI language: lang|heading|paragraph|...
+    # showing those rows of the part (numbered from 1), then its English line: en|heading|paragraph|...
     # (<b> allowed). Every row of a part with a lesson appears in exactly one of its sections.
     lessons = {}
     try:
@@ -160,8 +153,8 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
             if secs is None: continue
             got = sorted(x for sec in secs for x in sec['pats'])
             assert got == list(range(1, every[k][n] + 1)), ('every row of the part in exactly one section', k, n + 1)
-            for sec in secs: assert set(UI) <= set(sec), ('a section needs every UI language', k, n + 1, sec['pats'])
-    # Notes (sentences/src/<level>-notes.txt): "kind.N|row|note per UI language" explains one row (why this form),
+            for sec in secs: assert set(UI) <= set(sec), ('a section needs its English line', k, n + 1, sec['pats'])
+    # Notes (sentences/src/<level>-notes.txt): "kind.N|row|note in English" explains one row (why this form),
     # shown after answering and in the list (<b> only). Stored as data.notes[kind], one entry per row or null.
     notes = {}
     try:
@@ -172,7 +165,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
         p, row, *t = l.split('|')
         k, _, n = p.partition('.'); n = int(n or 1); row = int(row)
         assert k in every and n <= len(every[k]) and 1 <= row <= every[k][n - 1], ('no such row', l[:40])
-        assert len(t) == len(UI) and all(x.strip() for x in t), ('a note in every UI language', l[:60])
+        assert len(t) == len(UI) and all(x.strip() for x in t), ('a note in English', l[:60])
         assert not re.findall(r'<(?!/?b>)', ''.join(t)), ('only <b> in notes', l[:60])
         i = sum(every[k][:n - 1]) + row - 1
         arr = notes.setdefault(k, [None] * sum(every[k]))
@@ -181,7 +174,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     data = {'id': level, 'name': level.split('-')[-1].upper(), 'parts': sizes, 'rows': parts}
     if lessons: data['lessons'] = lessons
     if notes: data['notes'] = notes
-    if declared: data['cols'] = COLS
+    data['cols'] = COLS
     if SHARED_SET: data['shared'] = SHARED_SET
     if texts: data['texts'] = texts
     if ctx: data['ctx'] = ctx
@@ -196,12 +189,10 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
     # The catalog shows the same parts, names and goals: the sizes in shared/toybox.js (SENT_SIZES), the names in
     # shared/part-names.js (SENT_TITLES) and the goals in shared/part-goals.js (SENT_GOALS), generated blocks
     # (of a goal the level pages show only the "can" line, so only that goes to shared/part-goals.js)
-    # The catalog's names and goals are English only (the only UI language), as { en }
-    can = {k: [{'can': {'en': g['can']['en']}} for g in gs] for k, gs in goals.items()}
-    en_titles = {k: [{'en': t['en']} for t in ts] for k, ts in titles.items()}
+    can = {k: [{'can': g['can']} for g in gs] for k, gs in goals.items()}
     if CATALOG and (titles or goals):
         for path, name, note, value in (('shared/toybox.js', 'SENT_SIZES', '', sizes),
-                                        ('shared/part-names.js', 'SENT_TITLES', ' from the @title lines', en_titles),
+                                        ('shared/part-names.js', 'SENT_TITLES', ' from the @title lines', titles),
                                         ('shared/part-goals.js', 'SENT_GOALS', ' from the @goal lines', can)):
             tb = open(path, encoding='utf-8').read()
             a, b = tb.index(f'  // BEGIN {name}'), tb.index(f'  // END {name}')
@@ -214,7 +205,7 @@ for level in [a for a in sys.argv[1:] if not a.startswith('--')]:
                    f'  const {name} = {{'] + [f"    '{k}': {v}," for k, v in entries.items()] + ['  };', '']
             open(path, 'w', encoding='utf-8').write(tb[:a] + '\n'.join(out) + tb[b:])
     with open(f'sentences/data/{level}.js', 'w', encoding='utf-8') as o:
-        NAMES = {'en': 'English', 'de': 'German', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'zh-Hans': 'Chinese (Simplified)', 'ja': 'Japanese'}
+        NAMES = {'en': 'English', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'ja': 'Japanese'}
         ln = [NAMES[c] for c in COLS]
         o.write(f'// {data["name"]} sentences in ' + ', '.join(ln[:-1]) + ' and ' + ln[-1] + '.\n'
                 f'// Source: sentences/src/{level}.txt. [brackets] mark the key phrase. Original to this repo.\n'

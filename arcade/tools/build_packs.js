@@ -88,7 +88,7 @@ for (const t of tracks) {
     out = kinds.flatMap(k => data.parts[k]);
     const rows = sum(kinds.map(k => data[k].length));
     if (sum(out) !== rows) throw new Error(`${t.file}: parts add up to ${sum(out)}, rows ${rows}`);
-    // (hanzi, pinyin and the English meaning must be there; another language's empty cell reads English)
+    // (hanzi, pinyin and the English meaning must be there: rows [hanzi, pinyin, en(, traditional)])
     kinds.forEach(k => data[k].forEach((r, i) => sound(Array.isArray(r) && r.every(v => typeof v === 'string') && isText(r[0]) && isText(r[1]) && isText(r[2]), `${src} ${k} row ${i + 1}`)));
   } else if (t.kind === 'tones') {
     const src = `chinese/${t.file}/data.js`, rows = load(src, 'ZH_LEVEL').tones;

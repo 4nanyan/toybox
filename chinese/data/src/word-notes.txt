@@ -2,45 +2,45 @@
 # Only well-established analyses (as taught in standard textbooks, after the Shuowen jiezi); a character whose
 # origin is disputed or hidden by simplification has no entry rather than a folk story.
 #
-# @m part|en|fr|ja|ko|de               a meaning part and what it means
+# @m part|en                           a meaning part and what it means
 # @s part|pinyin                       a sound part and how it is read
 # char|s|meaning part|sound part       meaning + sound (most characters are built this way)
 # char|m|part|part                     two meanings combined
-# char|p|en|fr|ja|ko|de                a picture of what it means
+# char|p|en                            a picture of what it means
 # @mw word|measure word                a noun and the measure word it takes (shown as 一 + measure word + noun)
-# @note words|en|fr|ja|ko|de           words that are easy to mix up (space-separated) and how they differ
+# @note words|en                       words that are easy to mix up (space-separated) and how they differ
 
-@m 女|woman|femme|女|여자|Frau
-@m 口|mouth|bouche|口|입|Mund
-@m 亻|person (人 at the side)|personne (人 sur le côté)|人（にんべん）|사람(人의 변형)|Mensch (人 an der Seite)
-@m 钅|metal|métal|金属（かねへん）|쇠붙이|Metall
-@m 饣|food|nourriture|食べ物（しょくへん）|음식|Essen
-@m 讠|speech|parole|言葉（ごんべん）|말|Sprache, Rede
-@m 父|father|père|父|아버지|Vater
-@m 犭|animal|animal|けもの（けものへん）|짐승|Tier
-@m 艹|grass, plants|herbe, plantes|草（くさかんむり）|풀, 식물|Gras, Pflanzen
-@m 户|door|porte|戸|문|Tür
-@m 疒|illness|maladie|病気（やまいだれ）|병|Krankheit
-@m 阝|hill, wall|colline, rempart|丘（こざとへん）|언덕|Hügel, Mauer
-@m 月|moon, month|lune, mois|月|달|Mond, Monat
-@m 目|eye|œil|目|눈|Auge
-@m 日|sun, day|soleil, jour|太陽・日|해, 날|Sonne, Tag
-@m 木|tree, wood|arbre, bois|木|나무|Baum, Holz
-@m 雨|rain, weather|pluie, météo|雨・天気|비, 날씨|Regen, Wetter
-@m 冫|ice, cold|glace, froid|氷（にすい）|얼음, 추위|Eis, Kälte
-@m 心|heart, mind|cœur, esprit|心|마음|Herz, Geist
-@m 忄|heart (心 at the side)|cœur (心 sur le côté)|心（りっしんべん）|마음(心의 변형)|Herz (心 an der Seite)
-@m 宀|roof, house|toit, maison|屋根（うかんむり）|지붕, 집|Dach, Haus
-@m 氵|water|eau|水（さんずい）|물|Wasser
-@m 禾|grain|céréale|穀物（のぎへん）|곡식|Getreide
-@m 彡|streaks of light|traits de lumière|光の筋（さんづくり）|빛줄기|Lichtstrahlen
-@m 至|arrive|arriver|至る|이르다|ankommen
-@m 子|child|enfant|子ども|아이|Kind
-@m 田|field|champ|田|밭|Feld
-@m 力|strength|force|力|힘|Kraft
-@m 手|hand|main|手|손|Hand
-@m 豕|pig|cochon|豚|돼지|Schwein
-@m 门|door, gate|porte|門|문|Tür, Tor
+@m 女|woman
+@m 口|mouth
+@m 亻|person (人 at the side)
+@m 钅|metal
+@m 饣|food
+@m 讠|speech
+@m 父|father
+@m 犭|animal
+@m 艹|grass, plants
+@m 户|door
+@m 疒|illness
+@m 阝|hill, wall
+@m 月|moon, month
+@m 目|eye
+@m 日|sun, day
+@m 木|tree, wood
+@m 雨|rain, weather
+@m 冫|ice, cold
+@m 心|heart, mind
+@m 忄|heart (心 at the side)
+@m 宀|roof, house
+@m 氵|water
+@m 禾|grain
+@m 彡|streaks of light
+@m 至|arrive
+@m 子|child
+@m 田|field
+@m 力|strength
+@m 手|hand
+@m 豕|pig
+@m 门|door, gate
 
 @s 马|mǎ
 @s 尼|ní
@@ -142,21 +142,21 @@
 男|m|田|力
 看|m|手|目
 家|m|宀|豕
-人|p|a person walking, seen from the side|une personne qui marche, vue de profil|横から見た、歩く人|옆에서 본 걸어가는 사람|ein gehender Mensch, von der Seite gesehen
-口|p|an open mouth|une bouche ouverte|開いた口|벌린 입|ein offener Mund
-大|p|a person with arms and legs spread wide|une personne bras et jambes écartés|手足を大きく広げた人|팔다리를 활짝 벌린 사람|ein Mensch mit weit ausgebreiteten Armen und Beinen
-女|p|a woman kneeling, hands folded|une femme agenouillée, les mains jointes|ひざまずいて手を組む女性|무릎 꿇고 손을 모은 여자|eine kniende Frau mit gefalteten Händen
-子|p|a baby with its arms raised|un bébé qui lève les bras|両手を上げた赤ちゃん|두 팔을 든 아기|ein Baby, das die Arme hebt
-日|p|the sun|le soleil|太陽|해|die Sonne
-月|p|the crescent moon|le croissant de lune|三日月|초승달|die Mondsichel
-水|p|flowing water|de l'eau qui coule|流れる水|흐르는 물|fließendes Wasser
-火|p|flames|des flammes|燃える炎|타오르는 불꽃|Flammen
-雨|p|rain falling from the sky|la pluie qui tombe du ciel|空から降る雨|하늘에서 내리는 비|Regen, der vom Himmel fällt
-车|p|a cart seen from above (simplified)|un char vu d'en haut (simplifié)|上から見た車（簡体字）|위에서 본 수레(간체자)|ein Wagen, von oben gesehen (vereinfacht)
-牛|p|an ox's head with its horns|une tête de bœuf avec ses cornes|角のある牛の頭|뿔 달린 소의 머리|ein Rinderkopf mit Hörnern
-手|p|a hand with its fingers|une main et ses doigts|指を広げた手|손가락을 편 손|eine Hand mit ihren Fingern
-米|p|grains of rice|des grains de riz|米粒|쌀알|Reiskörner
-衣|p|a robe: collar and sleeves|une robe : col et manches|えりとそでのある衣|옷깃과 소매가 있는 옷|ein Gewand: Kragen und Ärmel
+人|p|a person walking, seen from the side
+口|p|an open mouth
+大|p|a person with arms and legs spread wide
+女|p|a woman kneeling, hands folded
+子|p|a baby with its arms raised
+日|p|the sun
+月|p|the crescent moon
+水|p|flowing water
+火|p|flames
+雨|p|rain falling from the sky
+车|p|a cart seen from above (simplified)
+牛|p|an ox's head with its horns
+手|p|a hand with its fingers
+米|p|grains of rice
+衣|p|a robe: collar and sleeves
 
 @mw 书|本
 @mw 衣服|件
@@ -208,22 +208,22 @@
 @mw 电影院|家
 @mw 课|节
 
-@note 二 两|两 counts things: 两个人, 两本书. 二 is the number itself, for counting and in longer numbers: 一、二、三, 十二, 第二.|两 compte des choses : 两个人, 两本书. 二 est le chiffre lui-même, pour compter et dans les nombres plus longs : 一、二、三, 十二, 第二.|两 は物を数えるときに使います：两个人、两本书。二 は数字そのもので、数を数えるときや長い数に使います：一、二、三、十二、第二。|两은 물건을 셀 때 써요: 两个人, 两本书. 二는 숫자 자체로, 숫자를 셀 때나 긴 수에 써요: 一、二、三, 十二, 第二.|两 zählt Dinge: 两个人, 两本书. 二 ist die Zahl selbst, zum Zählen und in längeren Zahlen: 一、二、三, 十二, 第二.
-@note 会 能 可以|会: a skill you have learned (我会说汉语). 能: you are able to, or it is possible (明天我能来). 可以: you are allowed to (这儿可以坐吗？).|会 : une compétence apprise (我会说汉语). 能 : être en mesure, ou c'est possible (明天我能来). 可以 : avoir le droit (这儿可以坐吗？).|会：習って身につけた技能（我会说汉语）。能：能力や状況的にできる（明天我能来）。可以：許可（这儿可以坐吗？）。|会: 배워서 익힌 능력(我会说汉语). 能: 능력이나 상황상 가능(明天我能来). 可以: 허락(这儿可以坐吗？).|Im Deutschen heißt alles „können“, im Chinesischen sind es drei Wörter. 会: eine gelernte Fähigkeit (我会说汉语). 能: in der Lage sein, oder es ist möglich (明天我能来). 可以: dürfen (这儿可以坐吗？).
-@note 不 没有|不 says no to habits, the present, the future and wishes: 我不喝茶. 没 (没有) says something did not happen, or that you don't have it: 我没去, 我没有钱. 有 always takes 没, never 不.|不 nie les habitudes, le présent, le futur et la volonté : 我不喝茶. 没 (没有) dit qu'une chose n'a pas eu lieu, ou qu'on ne l'a pas : 我没去, 我没有钱. 有 prend toujours 没, jamais 不.|不 は習慣・現在・未来・意志の否定：我不喝茶。没（没有）は「しなかった」「持っていない」：我没去、我没有钱。有 の否定は必ず 没 で、不 は使いません。|不는 습관, 현재, 미래, 의지를 부정해요: 我不喝茶. 没(没有)는 일어나지 않은 일이나 없음을 말해요: 我没去, 我没有钱. 有의 부정은 언제나 没이고 不는 쓰지 않아요.|不 verneint Gewohnheiten, die Gegenwart, die Zukunft und Wünsche: 我不喝茶. 没 (没有) sagt, dass etwas nicht geschehen ist oder dass man etwas nicht hat: 我没去, 我没有钱. 有 nimmt immer 没, nie 不.
-@note 想 要|想 is a wish, "would like to": 我想去中国. 要 is firmer: "want" with a noun (我要一杯茶), "going to" or "need to" with a verb. To say you don't want to, use 不想; 不要 means "don't".|想 est un souhait, « avoir envie de » : 我想去中国. 要 est plus ferme : « vouloir » avec un nom (我要一杯茶), « aller » ou « devoir » avec un verbe. Pour « ne pas vouloir », dites 不想 ; 不要 veut dire « ne … pas ! ».|想 は願い「〜したい」：我想去中国。要 はもっと強く、名詞の前で「ほしい」（我要一杯茶）、動詞の前で「〜するつもり・〜しなければ」。「〜したくない」は 不想 で、不要 は「〜しないで」です。|想은 바람, "~하고 싶다": 我想去中国. 要는 더 강해요. 명사 앞에선 "원하다"(我要一杯茶), 동사 앞에선 "~할 거다, ~해야 한다". "하기 싫다"는 不想이고, 不要는 "하지 마"예요.|想 ist ein Wunsch, „möchten“: 我想去中国. 要 ist bestimmter: „wollen“ mit einem Nomen (我要一杯茶), „vorhaben“ oder „müssen“ mit einem Verb. „Ich will nicht“ heißt 不想; 不要 heißt „tu das nicht!“.
-@note 看 看见|看 is to look or watch: 看电视. 看见 adds the result, "to see": 我看见他了 (I saw him). You can 看 and still not 看见.|看, c'est regarder : 看电视. 看见 ajoute le résultat, « voir » : 我看见他了 (je l'ai vu). On peut 看 sans 看见.|看 は「見る・眺める」：看电视。看见 は結果まで含めて「見えた・目に入った」：我看见他了。看 しても 看见 しないことがあります。|看은 "보다, 바라보다": 看电视. 看见은 결과까지 담아 "보였다, 봤다": 我看见他了. 看해도 看见 못 할 수 있어요.|看 heißt „schauen, ansehen“: 看电视. 看见 fügt das Ergebnis hinzu, „sehen“: 我看见他了 (ich habe ihn gesehen). Man kann 看 und trotzdem nicht 看见.
-@note 听 听见|听 is to listen: 听歌. 听见 adds the result, "to hear": 你听见了吗？ (did you hear it?).|听, c'est écouter : 听歌. 听见 ajoute le résultat, « entendre » : 你听见了吗？ (tu as entendu ?).|听 は「聞く・耳を傾ける」：听歌。听见 は結果まで含めて「聞こえた」：你听见了吗？|听은 "듣다, 귀 기울이다": 听歌. 听见은 결과까지 담아 "들리다, 들었다": 你听见了吗？|听 heißt „zuhören“: 听歌. 听见 fügt das Ergebnis hinzu, „hören“: 你听见了吗？ (hast du es gehört?).
-@note 知道 认识|知道 is to know a fact: 我知道他的名字. 认识 is to know a person, or to recognise something: 我认识他, 我认识这个字.|知道, c'est savoir un fait : 我知道他的名字. 认识, c'est connaître une personne, ou reconnaître quelque chose : 我认识他, 我认识这个字.|知道 は事実を「知っている」：我知道他的名字。认识 は人と「知り合いだ」、または見て「わかる」：我认识他、我认识这个字。|知道는 사실을 "알다": 我知道他的名字. 认识는 사람을 "알다(아는 사이다)" 또는 보고 "알아보다": 我认识他, 我认识这个字.|Wie „wissen“ und „kennen“ im Deutschen: 知道 heißt, eine Tatsache wissen: 我知道他的名字. 认识 heißt, eine Person kennen oder etwas wiedererkennen: 我认识他, 我认识这个字.
-@note 点 小时|点 is the time on the clock: 三点 (three o'clock). 小时 is how long: 三个小时 (three hours).|点, c'est l'heure à l'horloge : 三点 (trois heures). 小时, c'est la durée : 三个小时 (pendant trois heures).|点 は時刻：三点（3時）。小时 は時間の長さ：三个小时（3時間）。|点은 시각: 三点(3시). 小时는 시간의 길이: 三个小时(3시간).|点 ist die Uhrzeit: 三点 (drei Uhr). 小时 ist die Dauer: 三个小时 (drei Stunden).
-@note 分 分钟|分 is minutes on the clock: 三点十分 (ten past three). 分钟 is how many minutes: 十分钟 (ten minutes).|分, ce sont les minutes à l'horloge : 三点十分 (trois heures dix). 分钟, c'est la durée en minutes : 十分钟 (dix minutes).|分 は時刻の「分」：三点十分（3時10分）。分钟 は長さの「分間」：十分钟（10分間）。|分은 시각의 "분": 三点十分(3시 10분). 分钟은 길이의 "분 동안": 十分钟(10분).|分 sind die Minuten auf der Uhr: 三点十分 (zehn nach drei). 分钟 ist die Dauer in Minuten: 十分钟 (zehn Minuten).
-@note 时候 时间|时候 is a point in time: 什么时候？ (when?). 时间 is time as an amount: 我没有时间 (I have no time).|时候 est un moment : 什么时候？ (quand ?). 时间, c'est le temps disponible : 我没有时间 (je n'ai pas le temps).|时候 は「とき」：什么时候？（いつ？）。时间 は量としての「時間」：我没有时间（時間がない）。|时候는 "때": 什么时候？(언제?). 时间은 양으로서의 "시간": 我没有时间(시간이 없어요).|时候 ist ein Zeitpunkt: 什么时候？ (wann?). 时间 ist Zeit als Menge: 我没有时间 (ich habe keine Zeit).
-@note 块 元|Both are the yuan. 块 is what people say: 三块钱. 元 is the written form, on prices and receipts.|Les deux désignent le yuan. 块 est le mot de l'oral : 三块钱. 元 est la forme écrite, sur les prix et les tickets.|どちらも「元」。話し言葉では 块：三块钱。元 は値札やレシートなどの書き言葉です。|둘 다 "위안"이에요. 말할 때는 块: 三块钱. 元은 가격표나 영수증에 쓰는 글말이에요.|Beide sind der Yuan. 块 sagt man im Gespräch: 三块钱. 元 ist die Schriftform, auf Preisschildern und Quittungen.
-@note 号 日|Both are the day of the month. 号 is spoken: 五月一号. 日 is written: 5月1日.|Les deux désignent le jour du mois. 号 à l'oral : 五月一号. 日 à l'écrit : 5月1日.|どちらも「日にち」。話すときは 号：五月一号。書くときは 日：5月1日。|둘 다 "일(날짜)"이에요. 말할 때는 号: 五月一号. 글로 쓸 때는 日: 5月1日.|Beide sind der Tag im Monat. 号 sagt man: 五月一号. 日 schreibt man: 5月1日.
-@note 星期天 星期日|Both mean Sunday. 星期天 is more common in speech, 星期日 in writing.|Les deux veulent dire dimanche. 星期天 est plus courant à l'oral, 星期日 à l'écrit.|どちらも日曜日。話し言葉では 星期天、書き言葉では 星期日 が多いです。|둘 다 일요일이에요. 말할 때는 星期天, 글에서는 星期日를 많이 써요.|Beide heißen Sonntag. 星期天 ist im Gespräch üblicher, 星期日 in Texten.
-@note 这儿 这里 那儿 那里 哪儿 哪里|The 儿 and 里 forms mean the same: here, there, where. 这儿, 那儿 and 哪儿 sound northern and casual; 这里, 那里 and 哪里 are used everywhere.|Les formes en 儿 et en 里 ont le même sens : ici, là, où. 这儿, 那儿 et 哪儿 sonnent du Nord et familier ; 这里, 那里 et 哪里 s'emploient partout.|儿 と 里 の形は同じ意味（ここ・そこ・どこ）。这儿・那儿・哪儿 は北方風でくだけた感じ、这里・那里・哪里 はどこでも使えます。|儿 형과 里 형은 뜻이 같아요(여기, 거기, 어디). 这儿, 那儿, 哪儿는 북방식이고 편한 말투, 这里, 那里, 哪里는 어디서나 써요.|Die Formen mit 儿 und mit 里 bedeuten dasselbe: hier, dort, wo. 这儿, 那儿 und 哪儿 klingen nordchinesisch und locker; 这里, 那里 und 哪里 sagt man überall.
-@note 有点儿 一点儿|有点儿 comes before an adjective, usually for something a bit unwelcome: 有点儿冷. 一点儿 comes after it, "a little more": 便宜一点儿.|有点儿 se place avant l'adjectif, souvent pour un petit défaut : 有点儿冷. 一点儿 se place après, « un peu plus » : 便宜一点儿.|有点儿 は形容詞の前に置き、ふつう少し困ることに使います：有点儿冷。一点儿 は後ろに置き「もう少し」：便宜一点儿。|有点儿은 형용사 앞에 오고 보통 좀 별로인 것에 써요: 有点儿冷. 一点儿은 뒤에 와서 "조금 더": 便宜一点儿.|有点儿 steht vor einem Adjektiv, meist bei etwas leicht Unerwünschtem: 有点儿冷. 一点儿 steht dahinter, „ein bisschen mehr“: 便宜一点儿.
-@note 说 说话|说 takes what is said or a language: 说汉语, 他说："好。" 说话 is "to talk" and takes no object: 不要说话.|说 prend ce qui est dit ou une langue : 说汉语, 他说："好。" 说话 veut dire « parler, bavarder » et ne prend pas de complément : 不要说话.|说 は言う内容や言語を後ろに取ります：说汉语、他说："好。" 说话 は「話をする・しゃべる」で、目的語を取りません：不要说话。|说는 말하는 내용이나 언어를 뒤에 써요: 说汉语, 他说："好。" 说话는 "말하다, 이야기하다"로 목적어를 쓰지 않아요: 不要说话.|Nach 说 folgt das Gesagte oder eine Sprache: 说汉语, 他说："好。" 说话 heißt „reden“ und steht ohne Objekt: 不要说话.
-@note 睡 睡觉|睡觉 is "to sleep" on its own: 我要睡觉了. 睡 is used when more follows: 睡了八个小时.|睡觉 veut dire « dormir », employé seul : 我要睡觉了. 睡 s'emploie quand quelque chose suit : 睡了八个小时.|睡觉 は単独で「寝る」：我要睡觉了。後ろに何か続くときは 睡：睡了八个小时。|睡觉는 단독으로 "자다": 我要睡觉了. 뒤에 무언가 이어질 때는 睡: 睡了八个小时.|睡觉 heißt allein „schlafen (gehen)“: 我要睡觉了. 睡 nimmt man, wenn noch etwas folgt: 睡了八个小时.
-@note 学 学习|Both mean to study. 学 is shorter and more spoken, and also means "to learn how to": 学开车. 学习 is a bit more formal: 好好学习.|Les deux veulent dire étudier. 学 est plus court et plus oral, et veut aussi dire « apprendre à » : 学开车. 学习 est un peu plus soutenu : 好好学习.|どちらも「学ぶ」。学 は短く話し言葉的で、「〜を習う」にも使います：学开车。学习 は少しかための言い方です：好好学习。|둘 다 "공부하다". 学는 짧고 입말에 가까우며 "~을 배우다"에도 써요: 学开车. 学习는 조금 더 격식 있어요: 好好学习.|Beide heißen lernen. 学 ist kürzer und umgangssprachlicher und heißt auch „lernen, wie man etwas macht“: 学开车. 学习 ist etwas förmlicher: 好好学习.
-@note 读 看|读 is to read aloud, or to study: 读课文, 读大学. 看 is to read silently: 看书.|读, c'est lire à voix haute, ou faire des études : 读课文, 读大学. 看, c'est lire en silence : 看书.|读 は声に出して読む、または学校で学ぶ：读课文、读大学。看 は黙って読む：看书。|读는 소리 내어 읽거나 학교에 다니며 공부하는 것: 读课文, 读大学. 看은 눈으로 읽는 것: 看书.|读 heißt laut lesen oder studieren: 读课文, 读大学. 看 heißt still lesen: 看书.
+@note 二 两|两 counts things: 两个人, 两本书. 二 is the number itself, for counting and in longer numbers: 一、二、三, 十二, 第二.
+@note 会 能 可以|会: a skill you have learned (我会说汉语). 能: you are able to, or it is possible (明天我能来). 可以: you are allowed to (这儿可以坐吗？).
+@note 不 没有|不 says no to habits, the present, the future and wishes: 我不喝茶. 没 (没有) says something did not happen, or that you don't have it: 我没去, 我没有钱. 有 always takes 没, never 不.
+@note 想 要|想 is a wish, "would like to": 我想去中国. 要 is firmer: "want" with a noun (我要一杯茶), "going to" or "need to" with a verb. To say you don't want to, use 不想; 不要 means "don't".
+@note 看 看见|看 is to look or watch: 看电视. 看见 adds the result, "to see": 我看见他了 (I saw him). You can 看 and still not 看见.
+@note 听 听见|听 is to listen: 听歌. 听见 adds the result, "to hear": 你听见了吗？ (did you hear it?).
+@note 知道 认识|知道 is to know a fact: 我知道他的名字. 认识 is to know a person, or to recognise something: 我认识他, 我认识这个字.
+@note 点 小时|点 is the time on the clock: 三点 (three o'clock). 小时 is how long: 三个小时 (three hours).
+@note 分 分钟|分 is minutes on the clock: 三点十分 (ten past three). 分钟 is how many minutes: 十分钟 (ten minutes).
+@note 时候 时间|时候 is a point in time: 什么时候？ (when?). 时间 is time as an amount: 我没有时间 (I have no time).
+@note 块 元|Both are the yuan. 块 is what people say: 三块钱. 元 is the written form, on prices and receipts.
+@note 号 日|Both are the day of the month. 号 is spoken: 五月一号. 日 is written: 5月1日.
+@note 星期天 星期日|Both mean Sunday. 星期天 is more common in speech, 星期日 in writing.
+@note 这儿 这里 那儿 那里 哪儿 哪里|The 儿 and 里 forms mean the same: here, there, where. 这儿, 那儿 and 哪儿 sound northern and casual; 这里, 那里 and 哪里 are used everywhere.
+@note 有点儿 一点儿|有点儿 comes before an adjective, usually for something a bit unwelcome: 有点儿冷. 一点儿 comes after it, "a little more": 便宜一点儿.
+@note 说 说话|说 takes what is said or a language: 说汉语, 他说："好。" 说话 is "to talk" and takes no object: 不要说话.
+@note 睡 睡觉|睡觉 is "to sleep" on its own: 我要睡觉了. 睡 is used when more follows: 睡了八个小时.
+@note 学 学习|Both mean to study. 学 is shorter and more spoken, and also means "to learn how to": 学开车. 学习 is a bit more formal: 好好学习.
+@note 读 看|读 is to read aloud, or to study: 读课文, 读大学. 看 is to read silently: 看书.

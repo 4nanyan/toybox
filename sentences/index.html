@@ -264,7 +264,7 @@
 
   <script src="i18n.js?v=2026-11-30.2"></script>
   <script src="../shared/review.js?v=2026-11-30.1"></script>
-  <script src="../shared/app.js?v=2026-11-30.10"></script>
+  <script src="../shared/app.js?v=2026-11-30.11"></script>
   <script>
   (() => {
     'use strict';
@@ -274,16 +274,13 @@
     const REVIEW_SIZE = 10;
     const LONG_WORDS = 12;     // longer sentences: type only the key phrase, order phrase tiles (see sentences/tools/build.py)
     const PREFS_KEY = 'sentences-prefs';
+    // Every data file names its columns (D.cols): the language taught, then English (data/c2.js: en, fr)
     const COURSE = {
-      fr: { col: 1, speech: 'fr-FR', color: '#1f7a8c', rgb: '31, 122, 140', dir: 'french' },
-      // Spanish data files keep their own column order (D.cols: es, en, fr, zh-Hans, ja, ko)
-      es: { col: 0, speech: 'es-ES', color: '#c2410c', rgb: '194, 65, 12', dir: 'spanish', file: 'es-' },
-      // Korean (TOPIK levels): data/ko-<level>.js, columns from D.cols (TOPIK 1-3: ko, en, fr, de, zh-Hans, ja; TOPIK 4-6: ko, en, de, zh-Hans, ja)
-      ko: { col: 0, speech: 'ko-KR', color: '#2f5bd3', rgb: '47, 91, 211', dir: 'korean', file: 'ko-' },
-      // Japanese (kana and JLPT levels): data/ja-<level>.js, columns ja, en, fr, zh-Hans, ko
-      ja: { col: 0, speech: 'ja-JP', color: '#d9452b', rgb: '217, 69, 43', dir: 'japanese', file: 'ja-' }
+      fr: { speech: 'fr-FR', color: '#1f7a8c', rgb: '31, 122, 140', dir: 'french' },
+      es: { speech: 'es-ES', color: '#c2410c', rgb: '194, 65, 12', dir: 'spanish', file: 'es-' },
+      ko: { speech: 'ko-KR', color: '#2f5bd3', rgb: '47, 91, 211', dir: 'korean', file: 'ko-' },
+      ja: { speech: 'ja-JP', color: '#d9452b', rgb: '217, 69, 43', dir: 'japanese', file: 'ja-' }
     };
-    const COL = { en: 0, fr: 1, 'zh-Hans': 2, ja: 3, ko: 4 };
 
     const ICON_CHECK = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>';
     const ICON_SPEAK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -310,7 +307,7 @@
     const learning = () => wanted.size > 0;
     const APPT = () => (window.ToyboxApp ? ToyboxApp.text(lang) : null);
     // Cache versions of the data files that changed after 2026-10-31
-    const DATA_V = { c2: '2026-11-12.3', 'es-a1': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'es-a2': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'ja-kana': '2026-11-12.1', 'ja-n4': '2026-11-12.2', 'ja-n5': '2026-11-12.2', 'ko-topik2': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1', 'fr-c1': '2026-11-12.1', 'fr-c2': '2026-11-12.1' };
+    const DATA_V = { c2: '2026-12-01.1', 'es-a1': '2026-12-01.1', 'es-sounds': '2026-12-01.1', 'ko-topik1': '2026-12-01.1', 'ko-hangul': '2026-12-01.1', 'es-a2': '2026-12-01.1', 'es-b1': '2026-12-01.1', 'fr-a1': '2026-12-01.1', 'fr-sounds': '2026-12-01.1', 'ja-kana': '2026-12-01.1', 'ja-n4': '2026-12-01.1', 'ja-n5': '2026-12-01.1', 'ko-topik2': '2026-12-01.1', 'ko-topik3': '2026-12-01.1', 'es-b2': '2026-12-01.1', 'ko-topik4': '2026-12-01.1', 'ko-topik5': '2026-12-01.1', 'es-c1': '2026-12-01.1', 'es-c2': '2026-12-01.1', 'ja-n3': '2026-12-01.1', 'ko-topik6': '2026-12-01.1', 'ja-n2': '2026-12-01.1', 'fr-a2': '2026-12-01.1', 'ja-n1': '2026-12-01.1', 'fr-b1': '2026-12-01.1', 'fr-b2': '2026-12-01.1', 'fr-c1': '2026-12-01.1', 'fr-c2': '2026-12-01.1' };
     const SHARED = ['c2'];
     const m = setId.match(/^(fr|es|ko|ja)-(a1|a2|b1|b2|c1|c2|topik[1-6]|sounds|hangul|kana|n[1-5])-([a-zA-Z]+)-(\d{1,2})$/);
     const LV = m ? m[2] : '';
@@ -432,8 +429,8 @@
     }
 
     let D = null, kind = '', partNo = 0, items = [], storageKey = '';
-    // Where a language sits in a row: the data's own column order (D.cols) or the default en, fr, zh-Hans, ja, ko
-    const colOf = l => (D && D.cols ? D.cols.indexOf(l) : COL[l]);
+    // Where a language sits in a row: the data's own column order (D.cols)
+    const colOf = l => D.cols.indexOf(l);
     function buildItems() {
       const rows = D.rows[kind];
       const sizes = D.parts[kind];
@@ -448,7 +445,7 @@
       }
       items = rows.slice(start, start + sizes[partNo - 1]).map((r, i) => ({
         key: `s${start + i + 1}`, raw: r[colOf(taught)], text: plain(r[colOf(taught)]), chunk: chunkOf(r[colOf(taught)]), tr: r,
-        // Conversation parts: what A says before this reply (five languages)
+        // Conversation parts: what A says before this reply (the same columns)
         ctx: D.ctx && D.ctx[kind] ? D.ctx[kind][start + i] : null,
         // Why this form (from <level>-notes.txt), shown after answering and in the list
         note: D.notes && D.notes[kind] ? D.notes[kind][start + i] : null
@@ -1031,7 +1028,7 @@
     // French C2 takes its grammar, examples, conversation and reading parts from the shared C2 set (data/c2.js); every
     // other level has a file per language (data/<lang>-<level>.js). Word parts are never shared: data/fr-c2.js
     const FILE = taught === 'fr' && SHARED.includes(m[2]) && m[3] !== 'words' ? m[2] : `${taught}-${m[2]}`;
-    script.src = `data/${FILE}.js?v=${DATA_V[FILE] || '2026-10-31.3'}`;
+    script.src = `data/${FILE}.js?v=${DATA_V[FILE] || '2026-12-01.1'}`;
     // A course whose own set also explains the shared parts (French C2: data/fr-c2.js, "@shared c2" in its source)
     // adds that set's lessons and notes for this part to the shared data
     const OWN = `${taught}-${m[2]}`;
@@ -1040,7 +1037,7 @@
       if (!OVERLAY) return f();
       const base = window.SENTENCES;
       const o = document.createElement('script');
-      o.src = `data/${OVERLAY}.js?v=${DATA_V[OVERLAY] || '2026-10-31.3'}`;
+      o.src = `data/${OVERLAY}.js?v=${DATA_V[OVERLAY] || '2026-12-01.1'}`;
       o.onload = o.onerror = () => {
         const own = window.SENTENCES;
         window.SENTENCES = base;

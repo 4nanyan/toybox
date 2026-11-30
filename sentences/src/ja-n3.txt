@@ -5,574 +5,573 @@
 # (then casual for that speaker throughout it).
 # Japanese column: word tiles separated by single spaces (the app removes them), a reading after every kanji word
 # as 漢字{かんじ}, okurigana outside the braces, and one [key phrase] on tile boundaries.
-# Word and grammar lines: part|Japanese|English|German|Chinese (Simplified)|Korean
-# Conversation lines: part|A in the five languages|B's reply in the five languages (the reply carries the brackets)
-# German translations use Sie for polite Japanese and du between friends, as the Japanese does.
-# Floors are given as in Japan (二階 = floor 2; German erster Stock).
-@cols ja en de zh-Hans ko
+# Word and grammar lines: part|Japanese|English
+# Conversation lines: part|A in both columns|B's reply in both columns (the reply carries the brackets)
+# Floors are given as in Japan (二階 = floor 2).
+@cols ja en
 @taught ja
-@title words.1|Work and business|Arbeit und Geschäft|工作和商务|일과 비즈니스
-@title words.2|Society and news|Gesellschaft und Nachrichten|社会和新闻|사회와 뉴스
-@title words.3|Nature, weather and the environment|Natur, Wetter und Umwelt|自然、天气和环境|자연, 날씨, 환경
-@title words.4|Health and the body|Gesundheit und Körper|健康和身体|건강과 몸
-@title words.5|Feelings and personality|Gefühle und Charakter|感情和性格|감정과 성격
-@title words.6|Daily life and housing|Alltag und Wohnen|日常生活和住房|일상생활과 집
-@title words.7|Travel, culture and leisure|Reisen, Kultur und Freizeit|旅行、文化和休闲|여행, 문화, 여가
-@title words.8|Verbs, adjectives, adverbs and set phrases|Verben, Adjektive, Adverbien und feste Wendungen|动词、形容词、副词和固定说法|동사, 형용사, 부사, 관용 표현
-@title grammar.1|Change, decisions, timing and judgement|Veränderung, Entscheidungen, Zeitpunkt und Urteil|变化、决定、时机和判断|변화, 결정, 때, 판단
-@title grammar.2|Sources, viewpoints, tendencies and polite speech|Quellen, Standpunkte, Neigungen und Höflichkeitssprache|依据、立场、倾向和敬语|근거, 입장, 경향, 경어
-@title talk.1|At work: meetings, requests, the phone and apologies|Im Beruf: Besprechungen, Bitten, Telefon und Entschuldigungen|职场：开会、请求、电话和道歉|직장: 회의, 부탁, 전화, 사과
-@title talk.2|City office, bank, advice, plans and neighbours|Amt, Bank, Rat, Pläne und Nachbarn|市政府、银行、咨询、计划和邻居|구청, 은행, 상담, 약속, 이웃
-# @goal part|example in Japanese|why en|why de|why zh-Hans|why ko|can en|can de|can zh-Hans|can ko
-@goal words.1|来週までに報告書を提出してください。|At N3 you start working in Japanese: your boss is a 上司, a client a 取引先, and every task has a 締め切り. “{ex}”|Auf N3 fängst du an, auf Japanisch zu arbeiten: Dein Chef ist ein 上司, ein Kunde ein 取引先, und jede Aufgabe hat einen 締め切り. „{ex}“|到了N3，就要开始用日语工作了：上司叫 上司，客户叫 取引先，每项工作都有 締め切り。“{ex}”|N3에서는 일본어로 일하기 시작합니다. 상사는 上司, 거래처는 取引先, 모든 일에는 締め切り가 있습니다. “{ex}”|Recognise and type about 50 words for the office, jobs and business, and understand them in work emails, job ads and meetings.|Etwa 50 Wörter für Büro, Beruf und Geschäft erkennen und tippen, und sie in Arbeits-E-Mails, Stellenanzeigen und Besprechungen verstehen.|认识并能打出约50个关于办公室、职业和商务的词，并能在工作邮件、招聘广告和会议中看懂。|사무실, 직업, 비즈니스에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 업무 메일, 채용 공고, 회의에서 이해할 수 있습니다.
-@goal words.2|台風によって大きな被害が発生しました。|The news is where N3 words live: elections, prices, incidents and their causes. These are the words of headlines, written mostly in two-kanji compounds. “{ex}”|In den Nachrichten leben die N3-Wörter: Wahlen, Preise, Vorfälle und ihre Ursachen. Es sind die Wörter der Schlagzeilen, meist aus zwei Kanji. „{ex}“|新闻里到处是N3的词：选举、物价、事件和原因。这些是新闻标题里的词，多数是两个汉字组成的。“{ex}”|뉴스에는 N3 단어가 가득합니다. 선거, 물가, 사건과 그 원인. 대부분 한자 두 글자로 된 헤드라인의 말입니다. “{ex}”|Recognise and type about 50 words for society, politics, the economy and the news, and understand them in headlines and short news items.|Etwa 50 Wörter für Gesellschaft, Politik, Wirtschaft und Nachrichten erkennen und tippen, und sie in Schlagzeilen und kurzen Meldungen verstehen.|认识并能打出约50个关于社会、政治、经济和新闻的词，并能在新闻标题和短新闻中看懂。|사회, 정치, 경제, 뉴스에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 헤드라인과 짧은 뉴스에서 이해할 수 있습니다.
-@goal words.3|梅雨に入って、蒸し暑い日が続いています。|Japan has a rainy season, typhoons, earthquakes and four sharp seasons, and people talk about the weather all the time. “{ex}”|Japan hat eine Regenzeit, Taifune, Erdbeben und vier ausgeprägte Jahreszeiten, und über das Wetter wird ständig geredet. „{ex}“|日本有梅雨、台风、地震和分明的四季，人们总在谈论天气。“{ex}”|일본에는 장마, 태풍, 지진, 뚜렷한 사계절이 있고, 사람들은 늘 날씨 이야기를 합니다. “{ex}”|Recognise and type about 50 words for weather, landscape, natural disasters and the environment, and understand them in a forecast or a warning.|Etwa 50 Wörter für Wetter, Landschaft, Naturkatastrophen und Umwelt erkennen und tippen, und sie in einem Wetterbericht oder einer Warnung verstehen.|认识并能打出约50个关于天气、地形、自然灾害和环境的词，并能在天气预报或警报中看懂。|날씨, 지형, 자연재해, 환경에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 일기 예보나 경보에서 이해할 수 있습니다.
-@goal words.4|検査の結果、手術は必要ないそうです。|A visit to a Japanese clinic starts with a form about your 症状 and ends with a 検査 or a prescription. These words let you say what is wrong and follow what the doctor says. “{ex}”|Ein Besuch in einer japanischen Praxis beginnt mit einem Bogen zu deinen 症状 und endet mit einem 検査 oder einem Rezept. Mit diesen Wörtern sagst du, was dir fehlt, und verstehst den Arzt. „{ex}“|在日本看病，先要填一张问诊表写清症状，最后是做检查或开药。这些词能让你说清哪里不舒服，也听得懂医生的话。“{ex}”|일본 병원에서는 症状을 적는 문진표로 시작해 検査나 처방으로 끝납니다. 이 단어들로 어디가 아픈지 말하고 의사의 말을 따라갈 수 있습니다. “{ex}”|Recognise and type about 50 words for the body, symptoms, check-ups and treatment, and understand them on a medical form or at the doctor's.|Etwa 50 Wörter für Körper, Symptome, Untersuchungen und Behandlung erkennen und tippen, und sie auf einem Fragebogen oder beim Arzt verstehen.|认识并能打出约50个关于身体、症状、检查和治疗的词，并能在问诊表上或看病时看懂、听懂。|몸, 증상, 검사, 치료에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 문진표나 병원에서 이해할 수 있습니다.
-@goal words.5|試合に負けて、本当に悔しかったです。|Japanese has precise words for feelings English needs a sentence for: 悔しい, 懐かしい, 面倒くさい. Knowing them, you can say how you really feel and describe the people around you. “{ex}”|Das Japanische hat genaue Wörter für Gefühle, für die man im Deutschen einen Satz braucht: 悔しい, 懐かしい, 面倒くさい. Mit ihnen kannst du sagen, wie es dir wirklich geht, und die Menschen um dich beschreiben. „{ex}“|日语里有些表示心情的词，很难用一个词翻译：悔しい、懐かしい、面倒くさい。学会它们，就能说出真实的感受，也能描述身边的人。“{ex}”|일본어에는 悔しい, 懐かしい, 面倒くさい처럼 감정을 정확히 담은 말이 있습니다. 이 말들로 진짜 기분을 말하고 주변 사람을 묘사할 수 있습니다. “{ex}”|Recognise and type about 50 words for feelings and personality, and choose the right one to describe how someone feels or what they are like.|Etwa 50 Wörter für Gefühle und Charakter erkennen und tippen, und das richtige wählen, um zu beschreiben, wie sich jemand fühlt oder wie jemand ist.|认识并能打出约50个关于感情和性格的词，并能选对词来描述别人的心情或性格。|감정과 성격을 나타내는 약 50개의 단어를 알아보고 입력할 수 있으며, 누군가의 기분이나 성격을 묘사할 때 알맞은 말을 고를 수 있습니다.
-@goal words.6|生ごみは火曜日と金曜日に出してください。|Living in Japan means rules for rubbish, a landlord, a 玄関 for your shoes and a kitchen of your own. “{ex}”|In Japan zu wohnen heißt: Regeln für den Müll, ein Vermieter, ein 玄関 für die Schuhe und eine eigene Küche. „{ex}“|在日本生活，就要面对倒垃圾的规矩、房东、进门脱鞋的玄关和自己的厨房。“{ex}”|일본에서 살면 쓰레기 규칙, 집주인, 신발을 벗는 玄関, 그리고 자기 부엌이 생깁니다. “{ex}”|Recognise and type about 50 words for the home, housework, cooking and rubbish, and understand them in a rental contract, a recipe or a notice from the building.|Etwa 50 Wörter für Wohnung, Hausarbeit, Kochen und Müll erkennen und tippen, und sie in einem Mietvertrag, einem Rezept oder einem Aushang im Haus verstehen.|认识并能打出约50个关于住房、家务、做饭和垃圾的词，并能在租房合同、菜谱或楼里的通知中看懂。|집, 집안일, 요리, 쓰레기에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 임대 계약서, 요리법, 건물 안내문에서 이해할 수 있습니다.
-@goal words.7|京都で茶道を体験しました。|Temples, hot springs, tea ceremony, crowded festivals: travelling in Japan is full of culture, and these words take you beyond the station and the hotel. “{ex}”|Tempel, heiße Quellen, Teezeremonie, volle Feste: Reisen in Japan ist voller Kultur, und diese Wörter bringen dich über Bahnhof und Hotel hinaus. „{ex}“|寺庙、温泉、茶道、热闹的节日：在日本旅行处处是文化，这些词能让你不只会说车站和酒店。“{ex}”|절, 온천, 다도, 붐비는 축제. 일본 여행은 문화로 가득하고, 이 단어들은 역과 호텔을 넘어 더 멀리 데려다줍니다. “{ex}”|Recognise and type about 50 words for sightseeing, culture, the arts and free time, and understand them in a guidebook, a leaflet or a booking.|Etwa 50 Wörter für Sightseeing, Kultur, Kunst und Freizeit erkennen und tippen, und sie in einem Reiseführer, einem Faltblatt oder einer Buchung verstehen.|认识并能打出约50个关于观光、文化、艺术和休闲的词，并能在旅游指南、宣传单或预订中看懂。|관광, 문화, 예술, 여가에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 여행 안내서, 전단지, 예약에서 이해할 수 있습니다.
-@goal words.8|せっかく来たのに、店は休みでした。|Small words carry big feelings: せっかく, どうせ, さすが and まさか say what you expected and how you feel about it, and a few set phrases open every polite exchange. “{ex}”|Kleine Wörter tragen große Gefühle: せっかく, どうせ, さすが und まさか sagen, was man erwartet hat und wie man dazu steht, und ein paar feste Wendungen eröffnen jedes höfliche Gespräch. „{ex}“|小词带着大感情：せっかく、どうせ、さすが、まさか 说出你本来怎么想、现在有什么感受；几句固定说法则是每次礼貌交谈的开场白。“{ex}”|작은 말에 큰 감정이 담깁니다. せっかく, どうせ, さすが, まさか는 무엇을 기대했고 어떻게 느끼는지 말해 주고, 몇 가지 관용 표현은 모든 정중한 대화를 엽니다. “{ex}”|Recognise and type about 50 verbs, adjectives, adverbs and set phrases, choose adverbs such as 決して and 少しも that need a negative, and choose the right set phrase when visiting, leaving work or keeping someone waiting.|Etwa 50 Verben, Adjektive, Adverbien und feste Wendungen erkennen und tippen, Adverbien wie 決して und 少しも wählen, die eine Verneinung brauchen, und die richtige Wendung wählen, wenn du jemanden besuchst, Feierabend machst oder jemanden warten lässt.|认识并能打出约50个动词、形容词、副词和固定说法，能选对 決して、少しも 等需要否定的副词，并能在拜访、下班或让人久等时选对固定说法。|동사, 형용사, 부사, 관용 표현 약 50개를 알아보고 입력할 수 있으며, 決して, 少しも처럼 부정과 함께 쓰는 부사를 고르고, 방문할 때, 퇴근할 때, 기다리게 했을 때 알맞은 관용 표현을 고를 수 있습니다.
-@goal grammar.1|日本に来て、納豆が食べられるようになりました。|N3 grammar lets you talk about how things change and what was decided (ようになる, ことになる), where you are in an action (ところ, ばかり), and what you judge to be true or right (はず, わけ, べき). Timing words like うちに and 最中に put events in order. “{ex}”|Die N3-Grammatik lässt dich darüber sprechen, wie sich Dinge ändern und was beschlossen wurde (ようになる, ことになる), wo du in einer Handlung stehst (ところ, ばかり) und was du für wahr oder richtig hältst (はず, わけ, べき). Zeitwörter wie うちに und 最中に bringen Ereignisse in die richtige Reihenfolge. „{ex}“|N3的语法能表达事情怎样变化、决定了什么（ようになる、ことになる），动作进行到哪一步（ところ、ばかり），以及你认为什么是对的、应该的（はず、わけ、べき）。うちに、最中に 等表示时机的说法能理清事情的先后。“{ex}”|N3 문법으로 일이 어떻게 바뀌고 무엇이 정해졌는지(ようになる, ことになる), 동작이 어디쯤인지(ところ, ばかり), 무엇이 당연하고 옳은지(はず, わけ, べき)를 말할 수 있습니다. うちに, 最中に 같은 때를 나타내는 말은 일의 순서를 정리해 줍니다. “{ex}”|Recognise and choose between ようにする and ようになる, ことにする and ことになる, the forms of ところ and ばかり, and はず, わけ and べき; recognise and type ながら(も), ついでに, うちに and 最中に.|Zwischen ようにする und ようになる, ことにする und ことになる, den Formen von ところ und ばかり sowie はず, わけ und べき erkennen und wählen; ながら(も), ついでに, うちに und 最中に erkennen und tippen.|能认出并区分 ようにする 和 ようになる、ことにする 和 ことになる、ところ 和 ばかり 的各种形式，以及 はず、わけ、べき；认识并能打出 ながら（も）、ついでに、うちに 和 最中に。|ようにする와 ようになる, ことにする와 ことになる, ところ와 ばかり의 여러 형태, はず, わけ, べき를 알아보고 구별해 고를 수 있으며, ながら(も), ついでに, うちに, 最中に를 알아보고 입력할 수 있습니다.
-@goal grammar.2|天気予報によると、明日は雪が降るそうです。|N3 adds the patterns of news, reports and work: where information comes from (によると), from whose point of view (にとって, として), what something tends to be like (がち, っぽい, 気味), and the fuller polite speech used with customers and superiors. “{ex}”|N3 bringt die Muster von Nachrichten, Berichten und Arbeit: woher eine Information stammt (によると), aus wessen Sicht (にとって, として), wozu etwas neigt (がち, っぽい, 気味), und die vollständigere Höflichkeitssprache gegenüber Kunden und Vorgesetzten. „{ex}“|N3增加了新闻、报告和工作中常用的句型：消息来源（によると），站在谁的立场（にとって、として），有什么倾向（がち、っぽい、気味），以及对客人和上级用的更完整的敬语。“{ex}”|N3에서는 뉴스, 보고, 업무에서 쓰는 문형이 늘어납니다. 정보의 출처(によると), 누구의 입장인지(にとって, として), 어떤 경향인지(がち, っぽい, 気味), 그리고 손님과 윗사람에게 쓰는 더 완전한 경어입니다. “{ex}”|Recognise and choose between によって, によると, として, について, に対して and にとって; recognise and type っぽい, がち, 気味, さえ…ば, ても, としても, とか and やら and the passive-causative; and understand and choose honorific and humble verbs and させていただく.|Zwischen によって, によると, として, について, に対して und にとって erkennen und wählen; っぽい, がち, 気味, さえ…ば, ても, としても, とか und やら sowie das Passiv-Kausativ erkennen und tippen; und respektvolle und bescheidene Verben sowie させていただく verstehen und wählen.|能认出并区分 によって、によると、として、について、に対して 和 にとって；认识并能打出 っぽい、がち、気味、さえ…ば、ても、としても、とか、やら 和使役被动形；并能看懂、选对尊敬语、自谦语和 させていただく。|によって, によると, として, について, に対して, にとって를 알아보고 구별해 고를 수 있으며, っぽい, がち, 気味, さえ…ば, ても, としても, とか, やら, 사역수동을 알아보고 입력할 수 있고, 존경어, 겸양어, させていただく를 이해하고 고를 수 있습니다.
-@goal talk.1|申し訳ありませんが、その日はちょっと都合が悪くて…。|Japanese at work is about form as much as content: how to report to your boss, how to say no without saying no, what to say when you answer the phone and how to apologise to a customer. “{ex}”|Japanisch im Beruf dreht sich so sehr um die Form wie um den Inhalt: wie man dem Chef berichtet, wie man Nein sagt, ohne Nein zu sagen, was man am Telefon sagt und wie man sich bei einem Kunden entschuldigt. „{ex}“|职场日语既讲内容也讲形式：怎样向上司汇报，怎样不说“不”地拒绝，接电话时说什么，怎样向客人道歉。“{ex}”|직장의 일본어는 내용만큼 형식이 중요합니다. 상사에게 보고하는 법, ‘아니요’라고 하지 않고 거절하는 법, 전화를 받을 때 하는 말, 손님에게 사과하는 법. “{ex}”|Understand and choose the right reply in meetings, when asked for something at work, on business phone calls, and when someone complains or apologises.|In Besprechungen, bei Bitten im Beruf, bei geschäftlichen Telefonaten und bei Beschwerden und Entschuldigungen verstehen und die richtige Antwort wählen.|在会议上、工作中被请求时、商务电话中，以及别人投诉或道歉时，能听懂并选出合适的回答。|회의, 직장에서 부탁을 받을 때, 업무 전화, 누군가 불만을 말하거나 사과할 때 상대의 말을 이해하고 알맞은 대답을 고를 수 있습니다.
-@goal talk.2|住所が変わったんですが、どんな手続きが必要ですか。|Life in Japan runs through counters and conversations: the city office, the bank, a friend's advice, plans that change, a chat with the neighbours. “{ex}”|Das Leben in Japan läuft über Schalter und Gespräche: das Amt, die Bank, der Rat eines Freundes, Pläne, die sich ändern, ein Plausch mit den Nachbarn. „{ex}“|在日本生活离不开窗口和交谈：市政府、银行、朋友的建议、改来改去的计划、和邻居聊几句。“{ex}”|일본 생활은 창구와 대화로 이루어집니다. 구청, 은행, 친구의 조언, 바뀌는 약속, 이웃과의 잡담. “{ex}”|Understand and choose the right reply at the city office and the bank, when asking for or giving advice, when making or changing plans, and in small talk with neighbours, in polite and in casual Japanese.|Auf dem Amt und bei der Bank, beim Bitten um Rat und beim Raten, beim Planen und Umplanen und im Plausch mit Nachbarn verstehen und die richtige Antwort wählen, höflich und locker.|在市政府和银行、请教或给建议时、约定或更改计划时，以及和邻居闲聊时，无论是礼貌体还是简体，都能听懂并选出合适的回答。|구청과 은행, 조언을 구하거나 줄 때, 약속을 정하거나 바꿀 때, 이웃과의 잡담에서 정중한 말과 반말 모두 상대의 말을 이해하고 알맞은 대답을 고를 수 있습니다.
-words.1|[職場{しょくば}]|workplace|Arbeitsplatz|工作单位；职场|직장
-words.1|[上司{じょうし}]|boss; superior|Vorgesetzter; Vorgesetzte|上司；上级|상사
-words.1|[部下{ぶか}]|subordinate; member of your team|Mitarbeiter (im eigenen Team); Untergebene(r)|部下；下属|부하 직원
-words.1|[同僚{どうりょう}]|colleague|Kollege; Kollegin|同事|동료
-words.1|[取引先{とりひきさき}]|client; business partner|Geschäftspartner; Kunde (Firma)|客户；交易方|거래처
-words.1|[営業{えいぎょう}]|sales; being open for business|Vertrieb; Geschäftsbetrieb|销售；营业|영업
-words.1|[経営{けいえい}]|management (of a business)|Unternehmensführung|经营|경영
-words.1|[企業{きぎょう}]|company; enterprise|Unternehmen|企业|기업
-words.1|[商品{しょうひん}]|goods; item for sale|Ware; Artikel|商品|상품
-words.1|[製品{せいひん}]|product (manufactured)|Produkt; Erzeugnis|产品；制品|제품
-words.1|[打{う}ち合{あ}わせ]|(short) meeting; discussion|Besprechung; Absprache|碰头会；商量|미팅; 협의
-words.1|[契約{けいやく}]|contract|Vertrag|合同；契约|계약
-words.1|[締{し}め切{き}り]|deadline|Abgabefrist; Deadline|截止日期|마감
-words.1|[担当{たんとう}]|being in charge (of)|Zuständigkeit; zuständige Person|负责；负责人|담당
-words.1|[責任{せきにん}]|responsibility|Verantwortung|责任|책임
-words.1|[名刺{めいし}]|business card|Visitenkarte|名片|명함
-words.1|[資格{しかく}]|qualification|Qualifikation; Zertifikat|资格；资格证|자격; 자격증
-words.1|[能力{のうりょく}]|ability|Fähigkeit|能力|능력
-words.1|[経験{けいけん}]|experience|Erfahrung|经验；经历|경험
-words.1|[面接{めんせつ}]|(job) interview|Vorstellungsgespräch|面试|면접
-words.1|[職業{しょくぎょう}]|occupation; profession|Beruf|职业|직업
-words.1|[通勤{つうきん}]|commuting (to work)|Pendeln (zur Arbeit)|上下班；通勤|통근; 출퇴근
-words.1|[休暇{きゅうか}]|leave; holiday (from work)|Urlaub|休假|휴가
-words.1|[収入{しゅうにゅう}]|income|Einkommen|收入|수입
-words.1|[売{う}り上{あ}げ]|sales; turnover|Umsatz|销售额|매출
-words.1|[予算{よさん}]|budget|Budget|预算|예산
-words.1|[費用{ひよう}]|cost; expenses|Kosten|费用|비용
-words.1|[目標{もくひょう}]|goal; target|Ziel|目标|목표
-words.1|[作業{さぎょう}]|work; task (hands-on)|Arbeit; Arbeitsschritt|作业；（具体的）工作|작업
-words.1|[事務{じむ}]|office work; administration|Büroarbeit; Verwaltung|事务；办公室工作|사무
-words.1|[指示{しじ}]|instructions|Anweisung|指示|지시
-words.1|[報告{ほうこく}する]|to report|berichten; melden|报告；汇报|보고하다
-words.1|[提出{ていしゅつ}する]|to hand in; to submit|einreichen; abgeben|提交；交|제출하다
-words.1|[確認{かくにん}する]|to check; to confirm|überprüfen; bestätigen|确认|확인하다
-words.1|[応募{おうぼ}する]|to apply (for a job or a contest)|sich bewerben|应聘；报名参加|응모하다; 지원하다
-words.1|[採用{さいよう}する]|to hire; to adopt (an idea)|einstellen; übernehmen (eine Idee)|录用；采用|채용하다; 채택하다
-words.1|[就職{しゅうしょく}する]|to get a job|eine Stelle bekommen|就业；找到工作|취직하다
-words.1|[退職{たいしょく}する]|to leave one's job; to retire|aus dem Beruf ausscheiden; in Rente gehen|离职；退休|퇴직하다
-words.1|[転勤{てんきん}する]|to be transferred (to another office)|versetzt werden|调动工作；调职|전근하다
-words.1|[協力{きょうりょく}する]|to cooperate|zusammenarbeiten; mithelfen|合作；协助|협력하다
-words.1|[管理{かんり}する]|to manage; to look after|verwalten|管理|관리하다
-words.1|[交渉{こうしょう}する]|to negotiate|verhandeln|交涉；谈判|협상하다; 교섭하다
-words.1|[成功{せいこう}する]|to succeed|Erfolg haben|成功|성공하다
-words.1|[失敗{しっぱい}する]|to fail; to make a mistake|scheitern; einen Fehler machen|失败|실패하다
-words.1|[努力{どりょく}する]|to make an effort|sich anstrengen|努力|노력하다
-words.1|[申{もう}し込{こ}む]|to apply; to sign up|sich anmelden; beantragen|申请；报名|신청하다
-words.1|[引{ひ}き受{う}ける]|to take on (a job or a task)|übernehmen (eine Aufgabe)|接受；承担|맡다
-words.1|[任{まか}せる]|to leave (something) to someone|(jemandem etwas) überlassen|交给；委托|맡기다
-words.1|[断{ことわ}る]|to refuse; to turn down|ablehnen|拒绝|거절하다
-words.1|[稼{かせ}ぐ]|to earn (money)|(Geld) verdienen|挣（钱）|(돈을) 벌다
-words.2|[社会{しゃかい}]|society|Gesellschaft|社会|사회
-words.2|[政治{せいじ}]|politics|Politik|政治|정치
-words.2|[経済{けいざい}]|economy|Wirtschaft|经济|경제
-words.2|[政府{せいふ}]|government|Regierung|政府|정부
-words.2|[国民{こくみん}]|the people (of a nation); citizens|Volk; Staatsbürger|国民|국민
-words.2|[市民{しみん}]|citizens (of a city)|Bürger (einer Stadt)|市民|시민
-words.2|[住民{じゅうみん}]|residents|Einwohner; Anwohner|居民|주민
-words.2|[地域{ちいき}]|area; region; local community|Gebiet; Region|地区；地域|지역
-words.2|[都市{とし}]|city|Stadt; Großstadt|城市|도시
-words.2|[首都{しゅと}]|capital (city)|Hauptstadt|首都|수도
-words.2|[国際{こくさい}]|international|international|国际|국제
-words.2|[選挙{せんきょ}]|election|Wahl|选举|선거
-words.2|[法律{ほうりつ}]|law|Gesetz|法律|법률
-words.2|[制度{せいど}]|system (of rules)|System; Regelung|制度|제도
-words.2|[権利{けんり}]|right (legal)|Recht; Anspruch|权利|권리
-words.2|[義務{ぎむ}]|duty; obligation|Pflicht|义务|의무
-words.2|[税金{ぜいきん}]|tax|Steuer|税；税金|세금
-words.2|[物価{ぶっか}]|prices (cost of living)|Preise; Lebenshaltungskosten|物价|물가
-words.2|[景気{けいき}]|business conditions; the economy|Konjunktur|景气；经济形势|경기
-words.2|[失業{しつぎょう}]|unemployment; losing one's job|Arbeitslosigkeit|失业|실업
-words.2|[平和{へいわ}]|peace|Frieden|和平|평화
-words.2|[戦争{せんそう}]|war|Krieg|战争|전쟁
-words.2|[事件{じけん}]|incident; case (crime)|Vorfall; Fall|事件；案件|사건
-words.2|[犯人{はんにん}]|criminal; culprit|Täter; Täterin|犯人|범인
-words.2|[警察{けいさつ}]|police|Polizei|警察|경찰
-words.2|[被害{ひがい}]|damage; harm|Schaden|受害；损失|피해
-words.2|[原因{げんいん}]|cause|Ursache|原因|원인
-words.2|[結果{けっか}]|result|Ergebnis|结果|결과
-words.2|[影響{えいきょう}]|influence; effect|Einfluss; Auswirkung|影响|영향
-words.2|[調査{ちょうさ}]|survey; investigation|Umfrage; Untersuchung|调查|조사
-words.2|[情報{じょうほう}]|information|Information|信息；情报|정보
-words.2|[記事{きじ}]|article (in the news)|Artikel|报道；文章|기사
-words.2|[記者{きしゃ}]|reporter; journalist|Reporter; Journalistin|记者|기자
-words.2|[番組{ばんぐみ}]|programme (TV or radio)|Sendung|节目|프로그램
-words.2|[報道{ほうどう}]|news coverage; report|Berichterstattung|报道|보도
-words.2|[人口{じんこう}]|population|Bevölkerung; Einwohnerzahl|人口|인구
-words.2|[差別{さべつ}]|discrimination|Diskriminierung|歧视|차별
-words.2|[危険{きけん}]|danger; dangerous|Gefahr; gefährlich|危险|위험
-words.2|[発表{はっぴょう}する]|to announce; to present|bekannt geben; präsentieren|发表；公布|발표하다
-words.2|[放送{ほうそう}する]|to broadcast|senden; ausstrahlen|广播；播放|방송하다
-words.2|[賛成{さんせい}する]|to agree; to be in favour|dafür sein; zustimmen|赞成|찬성하다
-words.2|[反対{はんたい}する]|to oppose; to be against|dagegen sein|反对|반대하다
-words.2|[増加{ぞうか}する]|to increase|zunehmen; steigen|增加|증가하다
-words.2|[減少{げんしょう}する]|to decrease|abnehmen; sinken|减少|감소하다
-words.2|[発生{はっせい}する]|to occur; to break out|auftreten; sich ereignen|发生|발생하다
-words.2|[逮捕{たいほ}する]|to arrest|festnehmen|逮捕|체포하다
-words.2|[防{ふせ}ぐ]|to prevent; to protect against|verhindern; vorbeugen|防止；预防|막다; 방지하다
-words.2|[守{まも}る]|to protect; to keep (a rule or a promise)|schützen; einhalten|保护；遵守|지키다
-words.2|[伝{つた}える]|to tell; to pass on|mitteilen; weitergeben|转告；传达|전하다
-words.2|[支{ささ}える]|to support|unterstützen; stützen|支撑；支持|지탱하다; 받쳐 주다
-words.3|[環境{かんきょう}]|environment|Umwelt|环境|환경
-words.3|[地球{ちきゅう}]|the earth|die Erde|地球|지구
-words.3|[宇宙{うちゅう}]|space; the universe|Weltall; Universum|宇宙|우주
-words.3|[気候{きこう}]|climate|Klima|气候|기후
-words.3|[気温{きおん}]|(air) temperature|Lufttemperatur|气温|기온
-words.3|[温度{おんど}]|temperature|Temperatur|温度|온도
-words.3|[湿度{しつど}]|humidity|Luftfeuchtigkeit|湿度|습도
-words.3|[梅雨{つゆ}]|rainy season (June to July)|Regenzeit (Juni bis Juli)|梅雨季节|장마
-words.3|[雷{かみなり}]|thunder; lightning|Donner; Blitz|雷；打雷|천둥; 번개
-words.3|[嵐{あらし}]|storm|Sturm|暴风雨|폭풍
-words.3|[霧{きり}]|fog; mist|Nebel|雾|안개
-words.3|[虹{にじ}]|rainbow|Regenbogen|彩虹|무지개
-words.3|[大雨{おおあめ}]|heavy rain|Starkregen|大雨|큰비; 폭우
-words.3|[洪水{こうずい}]|flood|Hochwasser; Überschwemmung|洪水|홍수
-words.3|[津波{つなみ}]|tsunami|Tsunami|海啸|쓰나미; 해일
-words.3|[災害{さいがい}]|disaster|Katastrophe|灾害|재해
-words.3|[火山{かざん}]|volcano|Vulkan|火山|화산
-words.3|[波{なみ}]|wave|Welle|波浪|파도
-words.3|[岸{きし}]|shore; bank|Ufer; Küste|岸|물가; 기슭
-words.3|[砂{すな}]|sand|Sand|沙子|모래
-words.3|[岩{いわ}]|rock|Fels|岩石|바위
-words.3|[土{つち}]|earth; soil|Erde; Boden|土|흙
-words.3|[坂{さか}]|slope; hill (road)|Hang; ansteigende Straße|坡；坡道|비탈길; 언덕길
-words.3|[谷{たに}]|valley|Tal|山谷|골짜기
-words.3|[畑{はたけ}]|field (for vegetables)|Feld; Acker|旱田；菜地|밭
-words.3|[植物{しょくぶつ}]|plant|Pflanze|植物|식물
-words.3|[生{い}き物{もの}]|living thing; creature|Lebewesen|生物|생물
-words.3|[種{たね}]|seed|Samen|种子|씨앗
-words.3|[枝{えだ}]|branch|Ast; Zweig|树枝|가지
-words.3|[資源{しげん}]|resources|Ressourcen; Rohstoffe|资源|자원
-words.3|[エネルギー]|energy|Energie|能源；能量|에너지
-words.3|[温暖化{おんだんか}]|(global) warming|Erderwärmung|气候变暖|온난화
-words.3|[汚染{おせん}]|pollution|Verschmutzung|污染|오염
-words.3|[夕日{ゆうひ}]|setting sun|Abendsonne|夕阳|석양
-words.3|[紅葉{こうよう}]|autumn leaves|Herbstlaub|红叶|단풍
-words.3|[吹{ふ}く]|to blow|wehen; blasen|吹；刮|불다
-words.3|[積{つ}もる]|to pile up (snow)|liegen bleiben; sich anhäufen (Schnee)|积；堆积|쌓이다
-words.3|[凍{こお}る]|to freeze|gefrieren|结冰；冻|얼다
-words.3|[溶{と}ける]|to melt|schmelzen|融化|녹다
-words.3|[枯{か}れる]|to wither; to die (plants)|verwelken; absterben|枯萎|시들다; 마르다
-words.3|[散{ち}る]|to fall (petals, leaves)|abfallen (Blüten, Blätter)|凋谢；飘落|지다; 떨어지다
-words.3|[育{そだ}つ]|to grow (up)|aufwachsen; wachsen|成长；生长|자라다
-words.3|[冷{ひ}える]|to get cold|kalt werden; abkühlen|变冷；变凉|차가워지다; 추워지다
-words.3|[暮{く}れる]|to get dark (day); to end (year)|dunkel werden; zu Ende gehen|天黑；（一年）将尽|저물다
-words.3|[避難{ひなん}する]|to evacuate; to take shelter|sich in Sicherheit bringen|避难|대피하다
-words.3|[節約{せつやく}する]|to save; to economise|sparen|节约；节省|절약하다
-words.3|[蒸{む}し暑{あつ}い]|hot and humid|schwül|闷热|무덥다
-words.3|[激{はげ}しい]|violent; intense|heftig|激烈；剧烈|심하다; 격렬하다
-words.3|[穏{おだ}やか]|calm; mild|ruhig; mild|平静；温和|온화하다
-words.3|[リサイクル]|recycling|Recycling|回收利用|재활용
-words.4|[健康{けんこう}]|health|Gesundheit|健康|건강
-words.4|[体調{たいちょう}]|physical condition|Befinden; körperliche Verfassung|身体状况|몸 상태; 컨디션
-words.4|[症状{しょうじょう}]|symptom|Symptom|症状|증상
-words.4|[頭痛{ずつう}]|headache|Kopfschmerzen|头痛|두통
-words.4|[鼻水{はなみず}]|runny nose|laufende Nase|鼻涕|콧물
-words.4|[吐{は}き気{け}]|nausea|Übelkeit|恶心|구역질; 메스꺼움
-words.4|[寒気{さむけ}]|chill; shivers|Schüttelfrost; Frösteln|发冷；寒战|오한
-words.4|[虫歯{むしば}]|tooth decay; bad tooth|Karies; kariöser Zahn|蛀牙|충치
-words.4|[骨{ほね}]|bone|Knochen|骨头|뼈
-words.4|[筋肉{きんにく}]|muscle|Muskel|肌肉|근육
-words.4|[肌{はだ}]|skin|Haut|皮肤|피부
-words.4|[心臓{しんぞう}]|heart (organ)|Herz (Organ)|心脏|심장
-words.4|[胃{い}]|stomach|Magen|胃|위
-words.4|[腰{こし}]|lower back; hips|unterer Rücken; Hüfte|腰|허리
-words.4|[膝{ひざ}]|knee|Knie|膝盖|무릎
-words.4|[肘{ひじ}]|elbow|Ellbogen|胳膊肘|팔꿈치
-words.4|[額{ひたい}]|forehead|Stirn|额头|이마
-words.4|[唇{くちびる}]|lip|Lippe|嘴唇|입술
-words.4|[舌{した}]|tongue|Zunge|舌头|혀
-words.4|[汗{あせ}]|sweat|Schweiß|汗|땀
-words.4|[涙{なみだ}]|tears|Tränen|眼泪|눈물
-words.4|[息{いき}]|breath|Atem|呼吸；气息|숨
-words.4|[体重{たいじゅう}]|body weight|Körpergewicht|体重|체중; 몸무게
-words.4|[身長{しんちょう}]|height (of a person)|Körpergröße|身高|키
-words.4|[栄養{えいよう}]|nutrition|Ernährung; Nährstoffe|营养|영양
-words.4|[睡眠{すいみん}]|sleep|Schlaf|睡眠|수면
-words.4|[食欲{しょくよく}]|appetite|Appetit|食欲|식욕
-words.4|[患者{かんじゃ}]|patient|Patient; Patientin|患者；病人|환자
-words.4|[看護師{かんごし}]|nurse|Pflegekraft|护士|간호사
-words.4|[診察{しんさつ}]|medical examination|ärztliche Untersuchung|诊察；看病|진찰
-words.4|[検査{けんさ}]|test; check-up|Untersuchung; Test|检查|검사
-words.4|[手術{しゅじゅつ}]|operation; surgery|Operation|手术|수술
-words.4|[治療{ちりょう}]|treatment|Behandlung|治疗|치료
-words.4|[予防{よぼう}]|prevention|Vorbeugung|预防|예방
-words.4|[保険証{ほけんしょう}]|health insurance card|Versichertenkarte|医保卡；保险证|건강 보험증
-words.4|[ストレス]|stress|Stress|压力|스트레스
-words.4|[アレルギー]|allergy|Allergie|过敏|알레르기
-words.4|[救急車{きゅうきゅうしゃ}]|ambulance|Krankenwagen|救护车|구급차
-words.4|[吐{は}く]|to vomit; to breathe out|sich übergeben; ausatmen|吐；呕吐|토하다; (숨을) 내쉬다
-words.4|[冷{ひ}やす]|to cool; to chill|kühlen|冷敷；冰镇|식히다; 차게 하다
-words.4|[温{あたた}める]|to warm (up)|wärmen; aufwärmen|加热；温暖|데우다; 따뜻하게 하다
-words.4|[腫{は}れる]|to swell|anschwellen|肿|붓다
-words.4|[鍛{きた}える]|to train; to build up (the body)|trainieren; stärken|锻炼|단련하다
-words.4|[我慢{がまん}する]|to put up with; to hold back|aushalten; sich zurückhalten|忍耐；忍住|참다
-words.4|[回復{かいふく}する]|to recover|sich erholen|恢复|회복하다
-words.4|[うがいする]|to gargle|gurgeln|漱口|가글하다
-words.4|[診{み}る]|to examine (a patient)|(einen Patienten) untersuchen|看（病）；诊察|진찰하다; 보다
-words.4|[かゆい]|itchy|juckend|痒|가렵다
-words.4|[だるい]|sluggish; heavy and tired|schlapp; matt|没劲；倦怠|나른하다
-words.4|[苦{くる}しい]|painful; hard to bear|qualvoll; schwer|难受；痛苦|괴롭다; 힘들다
-words.5|[性格{せいかく}]|personality; character|Charakter|性格|성격
-words.5|[感情{かんじょう}]|emotion|Gefühl; Emotion|感情|감정
-words.5|[自信{じしん}]|confidence|Selbstvertrauen|自信|자신감
-words.5|[勇気{ゆうき}]|courage|Mut|勇气|용기
-words.5|[笑顔{えがお}]|smile; smiling face|Lächeln|笑脸；笑容|웃는 얼굴
-words.5|[機嫌{きげん}]|mood|Laune|情绪；心情|기분; 심기
-words.5|[幸{しあわ}せ]|happiness; happy|Glück; glücklich|幸福|행복; 행복하다
-words.5|[不安{ふあん}]|anxiety; uneasy|Sorge; Unruhe; besorgt|不安|불안; 불안하다
-words.5|[満足{まんぞく}]|satisfaction; satisfied|Zufriedenheit; zufrieden|满足；满意|만족; 만족하다
-words.5|[不満{ふまん}]|dissatisfaction; complaint|Unzufriedenheit|不满|불만
-words.5|[不思議{ふしぎ}]|strange; mysterious|seltsam; rätselhaft|不可思议；奇怪|신기하다; 이상하다
-words.5|[感謝{かんしゃ}する]|to be grateful; to thank|dankbar sein|感谢|감사하다
-words.5|[緊張{きんちょう}する]|to get nervous|nervös sein|紧张|긴장하다
-words.5|[感動{かんどう}する]|to be moved|gerührt sein; bewegt sein|感动|감동하다
-words.5|[後悔{こうかい}する]|to regret|bereuen|后悔|후회하다
-words.5|[期待{きたい}する]|to expect; to hope for|erwarten; sich Hoffnungen machen|期待|기대하다
-words.5|[尊敬{そんけい}する]|to respect; to look up to|respektieren; verehren|尊敬|존경하다
-words.5|[興奮{こうふん}する]|to get excited|sich aufregen; begeistert sein|兴奋|흥분하다
-words.5|[落{お}ち込{こ}む]|to feel down|niedergeschlagen sein|情绪低落；消沉|우울해지다; 풀이 죽다
-words.5|[落{お}ち着{つ}く]|to calm down; to settle|sich beruhigen|冷静；平静下来|진정되다; 차분해지다
-words.5|[憧{あこが}れる]|to long for; to admire|sich sehnen nach; bewundern|向往；憧憬|동경하다
-words.5|[慌{あわ}てる]|to panic; to be flustered|in Hektik geraten|慌张|당황하다; 허둥대다
-words.5|[諦{あきら}める]|to give up|aufgeben|放弃；死心|포기하다
-words.5|[励{はげ}ます]|to encourage|ermutigen|鼓励|격려하다
-words.5|[慰{なぐさ}める]|to comfort|trösten|安慰|위로하다
-words.5|[褒{ほ}める]|to praise|loben|表扬；夸奖|칭찬하다
-words.5|[叱{しか}る]|to scold|schimpfen; tadeln|批评；训斥|꾸짖다; 혼내다
-words.5|[羨{うらや}ましい]|envious|neidisch|羡慕|부럽다
-words.5|[懐{なつ}かしい]|nostalgic; dear (from the past)|nostalgisch; vertraut von früher|怀念；令人怀念|그립다; 반갑다
-words.5|[悔{くや}しい]|frustrating; galling (after losing)|ärgerlich (über eine Niederlage)|不甘心；懊悔|분하다
-words.5|[情{なさ}けない]|pathetic; shameful|erbärmlich; beschämend|没出息；丢人|한심하다
-words.5|[面倒{めんどう}くさい]|too much trouble; a hassle|lästig; zu mühsam|麻烦；懒得做|귀찮다
-words.5|[気{き}の毒{どく}]|pitiful; unfortunate (for someone)|bedauernswert|可怜；令人同情|딱하다; 안되다
-words.5|[素直{すなお}]|frank; open; obedient|aufrichtig; folgsam|坦率；听话|솔직하다; 순순하다
-words.5|[正直{しょうじき}]|honest|ehrlich|诚实；老实|정직하다
-words.5|[おとなしい]|quiet; gentle|still; brav|老实；文静|얌전하다
-words.5|[賢{かしこ}い]|clever; wise|klug|聪明|현명하다; 똑똑하다
-words.5|[頑固{がんこ}]|stubborn|stur|顽固|완고하다; 고집이 세다
-words.5|[わがまま]|selfish; spoilt|egoistisch; verwöhnt|任性|제멋대로다
-words.5|[意地悪{いじわる}]|mean; nasty|gemein|坏心眼；刁难人|심술궂다
-words.5|[生意気{なまいき}]|cheeky; impertinent|frech; vorlaut|自大；傲慢|건방지다
-words.5|[真剣{しんけん}]|serious; earnest|ernsthaft|认真|진지하다
-words.5|[冷静{れいせい}]|calm; cool-headed|gelassen; besonnen|冷静|침착하다; 냉정하다
-words.5|[積極的{せっきょくてき}]|active; proactive|aktiv; engagiert|积极|적극적
-words.5|[消極的{しょうきょくてき}]|passive; reserved|passiv; zurückhaltend|消极|소극적
-words.5|[短気{たんき}]|short-tempered|ungeduldig; aufbrausend|急性子；没耐性|성급하다
-words.5|[のんき]|easy-going; carefree|sorglos; gemütlich|悠闲；不慌不忙|느긋하다; 태평하다
-words.5|[臆病{おくびょう}]|timid; cowardly|ängstlich; feige|胆小|겁이 많다
-words.5|[呆{あき}れる]|to be appalled; to be lost for words|fassungslos sein|（对人）无语；吃惊|어이가 없다
-words.5|[誇{ほこ}り]|pride|Stolz|骄傲；自豪|자부심; 긍지
-words.6|[生活{せいかつ}]|life; living|Leben; Alltag|生活|생활
-words.6|[暮{く}らし]|way of life; living|Lebensweise; Lebensunterhalt|日子；生活|생활; 살림
-words.6|[一人暮{ひとりぐ}らし]|living alone|Alleinleben|一个人生活；独居|혼자 사는 것; 자취
-words.6|[家庭{かてい}]|home; household|Familie; Haushalt|家庭|가정
-words.6|[住宅{じゅうたく}]|housing; house|Wohnung; Wohnhaus|住宅|주택
-words.6|[大家{おおや}さん]|landlord; landlady|Vermieter; Vermieterin|房东|집주인
-words.6|[管理人{かんりにん}]|caretaker; building manager|Hausmeister; Hausverwalter|管理员|관리인
-words.6|[玄関{げんかん}]|entrance (where shoes come off)|Eingang (wo man die Schuhe auszieht)|玄关；门口|현관
-words.6|[廊下{ろうか}]|corridor|Flur; Gang|走廊|복도
-words.6|[床{ゆか}]|floor|Fußboden|地板|바닥
-words.6|[天井{てんじょう}]|ceiling|Zimmerdecke|天花板|천장
-words.6|[屋根{やね}]|roof|Dach|屋顶|지붕
-words.6|[寝室{しんしつ}]|bedroom|Schlafzimmer|卧室|침실
-words.6|[居間{いま}]|living room|Wohnzimmer|客厅；起居室|거실
-words.6|[洗面所{せんめんじょ}]|washroom (with the basin)|Waschraum|盥洗室|세면실
-words.6|[蛇口{じゃぐち}]|tap|Wasserhahn|水龙头|수도꼭지
-words.6|[ベランダ]|balcony|Balkon|阳台|베란다
-words.6|[コンセント]|(power) socket|Steckdose|插座|콘센트
-words.6|[電池{でんち}]|battery|Batterie|电池|건전지
-words.6|[洗剤{せんざい}]|detergent|Waschmittel; Spülmittel|洗涤剂|세제
-words.6|[生{なま}ごみ]|kitchen waste|Küchenabfälle; Biomüll|厨余垃圾|음식물 쓰레기
-words.6|[粗大{そだい}ごみ]|bulky rubbish (furniture etc.)|Sperrmüll|大件垃圾|대형 쓰레기
-words.6|[家事{かじ}]|housework|Hausarbeit|家务|집안일
-words.6|[食器{しょっき}]|dishes; tableware|Geschirr|餐具|식기; 그릇
-words.6|[鍋{なべ}]|pot; pan|Topf|锅|냄비
-words.6|[包丁{ほうちょう}]|kitchen knife|Küchenmesser|菜刀|부엌칼
-words.6|[材料{ざいりょう}]|ingredients; materials|Zutaten; Material|材料；原料|재료
-words.6|[調味料{ちょうみりょう}]|seasoning|Würzmittel|调味料|조미료
-words.6|[光熱費{こうねつひ}]|utility bills (power and gas)|Nebenkosten (Strom und Gas)|水电燃气费|광열비; 공과금
-words.6|[留守{るす}]|being away from home|Abwesenheit (von zu Hause)|不在家|집을 비움; 부재
-words.6|[収納{しゅうのう}]|storage (space)|Stauraum|收纳|수납
-words.6|[手入{てい}れ]|care; upkeep|Pflege|保养；修整|손질
-words.6|[暮{く}らす]|to live|leben|生活；过日子|살다; 지내다
-words.6|[干{ほ}す]|to hang out to dry|zum Trocknen aufhängen|晾；晒|널다; 말리다
-words.6|[畳{たた}む]|to fold|zusammenlegen; falten|叠|개다; 접다
-words.6|[磨{みが}く]|to polish; to brush (teeth)|polieren; putzen (Zähne)|擦亮；刷（牙）|닦다
-words.6|[拭{ふ}く]|to wipe|abwischen|擦；擦拭|훔치다; 닦다
-words.6|[沸{わ}かす]|to boil (water)|(Wasser) kochen|烧开（水）|끓이다
-words.6|[炒{いた}める]|to stir-fry|anbraten|炒|볶다
-words.6|[煮{に}る]|to simmer; to boil (food)|köcheln lassen; kochen|煮；炖|삶다; 조리다
-words.6|[刻{きざ}む]|to chop finely|fein hacken|切碎|잘게 썰다
-words.6|[混{ま}ぜる]|to mix|mischen; verrühren|搅拌；混合|섞다
-words.6|[詰{つ}める]|to pack; to fill|einpacken; füllen|装；塞|채우다; 담다
-words.6|[むく]|to peel|schälen|剥（皮）；削（皮）|(껍질을) 벗기다
-words.6|[貼{は}る]|to stick (on)|kleben|贴|붙이다
-words.6|[散{ち}らかる]|to be messy|unordentlich herumliegen|乱七八糟；凌乱|어질러지다
-words.6|[散{ち}らかす]|to mess up; to scatter|Unordnung machen|弄乱|어지르다
-words.6|[分別{ぶんべつ}する]|to sort (rubbish)|(Müll) trennen|（垃圾）分类|(쓰레기를) 분리하다
-words.6|[清潔{せいけつ}]|clean; hygienic|sauber; hygienisch|清洁；干净|청결하다
-words.6|[快適{かいてき}]|comfortable|angenehm; komfortabel|舒适|쾌적하다
-words.7|[文化{ぶんか}]|culture|Kultur|文化|문화
-words.7|[伝統{でんとう}]|tradition|Tradition|传统|전통
-words.7|[歴史{れきし}]|history|Geschichte|历史|역사
-words.7|[芸術{げいじゅつ}]|art|Kunst|艺术|예술
-words.7|[作品{さくひん}]|work (of art)|Werk|作品|작품
-words.7|[展覧会{てんらんかい}]|exhibition|Ausstellung|展览会|전람회; 전시회
-words.7|[舞台{ぶたい}]|stage|Bühne|舞台|무대
-words.7|[劇場{げきじょう}]|theatre|Theater|剧场|극장
-words.7|[観客{かんきゃく}]|audience; spectators|Publikum; Zuschauer|观众|관객
-words.7|[行事{ぎょうじ}]|event (seasonal or annual)|Veranstaltung; Brauch|（例行的）活动|행사
-words.7|[名所{めいしょ}]|famous place; sight|Sehenswürdigkeit|名胜|명소
-words.7|[名物{めいぶつ}]|local speciality|Spezialität (eines Ortes)|特产；当地有名的东西|명물
-words.7|[温泉{おんせん}]|hot spring|heiße Quelle|温泉|온천
-words.7|[宿{やど}]|inn; place to stay|Unterkunft; Gasthaus|旅店；住处|숙소
-words.7|[観光客{かんこうきゃく}]|tourist|Tourist; Touristin|游客|관광객
-words.7|[観光地{かんこうち}]|tourist spot|Touristenort|旅游景点|관광지
-words.7|[日帰{ひがえ}り]|day trip|Tagesausflug|当天来回|당일치기
-words.7|[団体{だんたい}]|group|Gruppe|团体|단체
-words.7|[個人{こじん}]|individual; personal|Einzelperson; privat|个人|개인
-words.7|[国内{こくない}]|domestic; within the country|Inland|国内|국내
-words.7|[免税{めんぜい}]|tax-free; duty-free|steuerfrei; zollfrei|免税|면세
-words.7|[時差{じさ}]|time difference|Zeitverschiebung|时差|시차
-words.7|[乗客{じょうきゃく}]|passenger|Fahrgast; Passagier|乘客|승객
-words.7|[満員{まんいん}]|full (of people)|voll besetzt|满员；客满|만원
-words.7|[混雑{こんざつ}]|congestion; crowds|Gedränge; Andrang|混杂；拥挤（名词）|혼잡
-words.7|[遊園地{ゆうえんち}]|amusement park|Vergnügungspark|游乐园|놀이공원
-words.7|[登山{とざん}]|mountain climbing|Bergsteigen|登山|등산
-words.7|[茶道{さどう}]|tea ceremony|Teezeremonie|茶道|다도
-words.7|[書道{しょどう}]|calligraphy|Kalligrafie|书法|서예
-words.7|[生{い}け花{ばな}]|flower arranging|Ikebana; Blumenstecken|插花|꽃꽂이
-words.7|[入場料{にゅうじょうりょう}]|admission fee|Eintrittspreis|门票费；入场费|입장료
-words.7|[パスポート]|passport|Reisepass|护照|여권
-words.7|[キャンプ]|camping|Camping|露营|캠핑
-words.7|[記念{きねん}]|commemoration; memento|Andenken; Erinnerung|纪念|기념
-words.7|[旅{たび}]|journey|Reise|旅行；旅途|여행; 여정
-words.7|[風景{ふうけい}]|scenery; landscape|Landschaft|风景|풍경
-words.7|[案内所{あんないじょ}]|information desk|Informationsstelle|问讯处；咨询处|안내소
-words.7|[演奏{えんそう}する]|to perform (music)|(Musik) spielen; vortragen|演奏|연주하다
-words.7|[撮影{さつえい}する]|to film; to take photos|filmen; fotografieren|拍摄|촬영하다
-words.7|[鑑賞{かんしょう}する]|to enjoy; to appreciate (art)|(Kunst) genießen; betrachten|欣赏|감상하다
-words.7|[参加{さんか}する]|to take part|teilnehmen|参加|참가하다
-words.7|[見学{けんがく}する]|to visit and look round; to observe|besichtigen|参观|견학하다
-words.7|[体験{たいけん}する]|to experience; to try out|erleben; ausprobieren|体验|체험하다
-words.7|[宿泊{しゅくはく}する]|to stay (at a hotel)|übernachten|住宿|숙박하다
-words.7|[楽{たの}しむ]|to enjoy|genießen|享受；欣赏|즐기다
-words.7|[味{あじ}わう]|to taste; to savour|kosten; genießen|品尝；体味|맛보다
-words.7|[訪{おとず}れる]|to visit (a place)|besuchen (einen Ort)|访问；来到|방문하다; 찾다
-words.7|[寄{よ}る]|to drop in|vorbeischauen|顺便去|들르다
-words.7|[混{こ}む]|to be crowded|voll sein; überfüllt sein|拥挤|붐비다
-words.7|[空{す}く]|to be empty; to get less crowded|leer sein; sich leeren|空；人少|비다; 한산해지다
-words.8|[与{あた}える]|to give; to cause (an effect)|geben; verursachen|给予；造成|주다; 끼치다
-words.8|[得{え}る]|to gain; to obtain|erhalten; gewinnen|得到；获得|얻다
-words.8|[含{ふく}む]|to include; to contain|enthalten; einschließen|包含；含有|포함하다
-words.8|[加{くわ}える]|to add|hinzufügen|加；加上|더하다; 넣다
-words.8|[比{くら}べる]|to compare|vergleichen|比较|비교하다
-words.8|[表{あらわ}す]|to express; to show|ausdrücken; darstellen|表达；表示|나타내다
-words.8|[求{もと}める]|to ask for; to seek|verlangen; suchen|要求；寻求|구하다; 요구하다
-words.8|[認{みと}める]|to admit; to accept|zugeben; anerkennen|承认；认可|인정하다
-words.8|[疑{うたが}う]|to doubt; to suspect|bezweifeln; verdächtigen|怀疑|의심하다
-words.8|[信{しん}じる]|to believe|glauben|相信|믿다
-words.8|[避{さ}ける]|to avoid|vermeiden; meiden|避开；避免|피하다
-words.8|[扱{あつか}う]|to handle; to treat|behandeln; umgehen mit|对待；处理|다루다
-words.8|[確{たし}かめる]|to make sure; to check|sich vergewissern; nachprüfen|确认；查明|확인해 보다; 알아보다
-words.8|[慣{な}れる]|to get used to|sich gewöhnen an|习惯|익숙해지다
-words.8|[似合{にあ}う]|to suit; to look good on|stehen (Kleidung); passen|合适；相配|어울리다
-words.8|[当{あ}たり前{まえ}]|natural; obvious|selbstverständlich|理所当然|당연하다
-words.8|[適当{てきとう}]|suitable; careless (in casual use)|passend; nachlässig (umgangssprachlich)|适当；随便|적당하다; 대충이다
-words.8|[豊{ゆた}か]|rich; plentiful|reich; reichhaltig|丰富；富裕|풍부하다; 넉넉하다
-words.8|[正確{せいかく}]|accurate; exact|genau; korrekt|正确；准确|정확하다
-words.8|[意外{いがい}]|unexpected; surprising|unerwartet; überraschend|意外|뜻밖이다; 의외다
-words.8|[平気{へいき}]|fine; unbothered|gelassen; kein Problem|不在乎；没事|아무렇지 않다; 괜찮다
-words.8|[決{けっ}して]|never (with a negative)|niemals (mit Verneinung)|绝（不）；决（不）|결코
-words.8|[少{すこ}しも]|not at all (with a negative)|kein bisschen (mit Verneinung)|一点儿也（不）|조금도
-words.8|[まるで]|just like; as if|genau wie; als ob|简直；好像|마치
-words.8|[たとえ]|even if|selbst wenn|即使；哪怕|설령; 비록
-words.8|[いきなり]|suddenly; without warning|plötzlich; ohne Vorwarnung|突然；冷不防|갑자기; 느닷없이
-words.8|[次第{しだい}に]|gradually|allmählich|逐渐|점차; 차츰
-words.8|[ますます]|more and more|immer mehr|越来越|점점 더
-words.8|[せっかく]|specially; with all the trouble taken|extra; wo … schon einmal|特意；难得|모처럼; 애써
-words.8|[わざわざ]|going out of one's way (to)|extra; eigens|特意；专门|일부러; 굳이
-words.8|[わざと]|on purpose|absichtlich|故意|고의로; 일부러
-words.8|[ついに]|at last; finally|endlich; schließlich|终于|드디어; 마침내
-words.8|[さすが]|as you would expect (of)|wie zu erwarten (lobend)|不愧是；到底是|과연; 역시
-words.8|[やはり]|as I thought; after all|doch; wie erwartet|果然；还是|역시
-words.8|[なるべく]|as far as possible|möglichst|尽量；尽可能|되도록; 가능한 한
-words.8|[どうせ]|anyway (resigned)|sowieso (resigniert)|反正；横竖|어차피
-words.8|[実{じつ}は]|actually; to tell the truth|eigentlich; ehrlich gesagt|其实；说实话|사실은
-words.8|[まさか]|surely not; no way|doch nicht etwa; unmöglich|难道；怎么会|설마
-words.8|[一応{いちおう}]|just in case; for now|vorsichtshalber; erst einmal|姑且；以防万一|일단; 혹시 몰라서
-words.8|[相変{あいか}わらず]|as usual; as ever|wie immer; nach wie vor|仍然；照旧|여전히; 변함없이
-words.8|[うっかり]|carelessly; without thinking|aus Versehen; unachtsam|不留神；一不小心|깜빡; 무심코
-words.8|[ぎりぎり]|just barely; at the last moment|gerade noch; in letzter Minute|勉强；差一点|아슬아슬하게; 빠듯하게
-words.8|[しっかり]|firmly; properly|fest; ordentlich|结实；好好地|단단히; 제대로
-words.8|[のんびり]|in a relaxed way|gemütlich; entspannt|悠闲地|느긋하게; 한가로이
-words.8|[お世話{せわ}に なります]|thank you for your help (set phrase)|danke für Ihre Unterstützung (feste Wendung)|承蒙关照|신세 지겠습니다; 잘 부탁드립니다
-words.8|[恐{おそ}れ入{い}ります]|I'm sorry to trouble you; thank you (very polite)|verzeihen Sie; vielen Dank (sehr höflich)|不好意思；非常感谢（很客气）|송구합니다; 죄송합니다 (매우 정중)
-words.8|[お邪魔{じゃま}します]|excuse me for intruding (entering a home)|entschuldigen Sie die Störung (beim Eintreten)|打扰了（进别人家时）|실례하겠습니다 (남의 집에 들어갈 때)
-words.8|[かしこまりました]|certainly (to a customer or a superior)|sehr wohl; jawohl|明白了；好的（恭敬）|알겠습니다 (정중)
-words.8|[お待{ま}たせ しました]|sorry to have kept you waiting|entschuldigen Sie die Wartezeit|让您久等了|오래 기다리셨습니다
-words.8|[お先{さき}に 失礼{しつれい}します]|excuse me for leaving before you|ich gehe dann schon (höflich)|我先走了|먼저 실례하겠습니다
-grammar.1|毎日{まいにち} 野菜{やさい} を [食{た}べる ように して います]。|I make a point of eating vegetables every day.|Ich achte darauf, jeden Tag Gemüse zu essen.|我每天都尽量吃蔬菜。|매일 채소를 먹도록 하고 있어요.
-grammar.1|夜{よる} は 甘{あま}い 物{もの} を [食{た}べない ように して います]。|I try not to eat sweet things at night.|Abends versuche ich, nichts Süßes zu essen.|我晚上尽量不吃甜的东西。|밤에는 단것을 먹지 않도록 하고 있어요.
-grammar.1|これから は 時間{じかん} に [遅{おく}れない ように します]。|From now on I'll make sure I'm not late.|Ab jetzt sorge ich dafür, dass ich nicht zu spät komme.|今后我一定注意不迟到。|앞으로는 시간에 늦지 않도록 할게요.
-grammar.1|日本{にほん} に 来{き}て、 納豆{なっとう} が [食{た}べられる ように なりました]。|Since coming to Japan, I've become able to eat natto.|Seit ich in Japan bin, kann ich Natto essen.|来日本以后，我能吃纳豆了。|일본에 와서 낫토를 먹을 수 있게 되었어요.
-grammar.1|最近{さいきん}、 子{こ}ども が 一人{ひとり} で 本{ほん} を [読{よ}む ように なりました]。|Recently my child has started reading books on her own.|In letzter Zeit liest mein Kind allein Bücher.|最近孩子开始自己看书了。|요즘 아이가 혼자서 책을 읽게 되었어요.
-grammar.1|引{ひ}っ越{こ}して から、 あまり 料理{りょうり} を [しなく なりました]。|Since I moved, I've stopped cooking much.|Seit dem Umzug koche ich kaum noch.|搬家以后，我不怎么做饭了。|이사하고 나서 요리를 별로 안 하게 되었어요.
-grammar.1|健康{けんこう} の ため に、 毎朝{まいあさ} [走{はし}る こと に しました]。|For my health, I've decided to run every morning.|Für meine Gesundheit habe ich beschlossen, jeden Morgen zu laufen.|为了健康，我决定每天早上跑步。|건강을 위해 매일 아침 달리기로 했어요.
-grammar.1|今年{ことし} の 夏{なつ} は 旅行{りょこう} に [行{い}かない こと に しました]。|I've decided not to go on a trip this summer.|Ich habe beschlossen, diesen Sommer nicht zu verreisen.|今年夏天我决定不去旅行了。|올여름에는 여행을 가지 않기로 했어요.
-grammar.1|寝{ね}る 前{まえ} は スマホ を [見{み}ない こと に して います]。|I make it a rule not to look at my phone before bed.|Ich habe es mir zur Regel gemacht, vor dem Schlafen nicht aufs Handy zu schauen.|我给自己定了规矩，睡前不看手机。|자기 전에는 스마트폰을 보지 않기로 하고 있어요.
-grammar.1|来月{らいげつ}、 大阪{おおさか} に [転勤{てんきん} する こと に なりました]。|It's been decided that I'm being transferred to Osaka next month.|Es steht fest: Ich werde nächsten Monat nach Osaka versetzt.|我下个月要调到大阪工作了。|다음 달에 오사카로 전근 가게 되었어요.
-grammar.1|会議{かいぎ} は 木曜日{もくようび} に [行{おこな}う こと に なりました]。|It's been decided that the meeting will be on Thursday.|Die Besprechung findet nun am Donnerstag statt.|会议定在星期四举行了。|회의는 목요일에 하게 되었어요.
-grammar.1|この 部屋{へや} では たばこ を [吸{す}って は いけない こと に なって います]。|The rule is that you mustn't smoke in this room.|In diesem Raum darf man laut Regel nicht rauchen.|按规定，这个房间不能吸烟。|이 방에서는 담배를 피우면 안 되게 되어 있어요.
-grammar.1|弟{おとうと} は 毎日{まいにち} [ゲーム ばかり して います]。|My younger brother does nothing but play games every day.|Mein jüngerer Bruder spielt jeden Tag nur Videospiele.|我弟弟每天光玩游戏。|남동생은 매일 게임만 하고 있어요.
-grammar.1|彼{かれ} は いつも 文句{もんく} を [言{い}って ばかり います]。|He's always complaining.|Er beschwert sich ständig.|他总是光发牢骚。|그는 늘 불평만 해요.
-grammar.1|この パン は [焼{や}いた ばかり] です。|This bread has just been baked.|Dieses Brot ist ganz frisch gebacken.|这面包刚烤好。|이 빵은 막 구운 거예요.
-grammar.1|日本{にほん} に [来{き}た ばかり な ので]、 まだ 何{なに} も 分{わ}かりません。|I've only just come to Japan, so I don't know anything yet.|Ich bin gerade erst nach Japan gekommen und kenne mich noch nicht aus.|我刚来日本，还什么都不懂。|일본에 온 지 얼마 안 돼서 아직 아무것도 몰라요.
-grammar.1|今{いま} から [出{で}かける ところ] です。|I'm just about to go out.|Ich bin gerade dabei loszugehen.|我正要出门。|지금 막 나가려던 참이에요.
-grammar.1|今{いま}、 晩{ばん}ご飯{はん} を [作{つく}って いる ところ] です。|I'm in the middle of making dinner.|Ich koche gerade das Abendessen.|我正在做晚饭。|지금 저녁을 만들고 있는 중이에요.
-grammar.1|たった 今{いま}、 駅{えき} に [着{つ}いた ところ] です。|I've just this moment arrived at the station.|Ich bin gerade eben am Bahnhof angekommen.|我刚刚到车站。|방금 역에 도착했어요.
-grammar.1|もう 少{すこ}し で 電車{でんしゃ} に [乗{の}り遅{おく}れる ところ でした]。|I very nearly missed the train.|Fast hätte ich den Zug verpasst.|差一点就没赶上电车。|하마터면 전철을 놓칠 뻔했어요.
-grammar.1|鍵{かぎ} は かばん に [入{い}れた はず な のに]、 見{み}つかりません。|I'm sure I put the key in my bag, but I can't find it.|Ich habe den Schlüssel doch in die Tasche gesteckt, aber ich finde ihn nicht.|我明明把钥匙放进包里了，却找不到。|열쇠는 분명 가방에 넣었는데 찾을 수가 없어요.
-grammar.1|あんなに 練習{れんしゅう} した ん だ から、 [負{ま}ける はず が ありません]。|We practised so hard, there's no way we can lose.|Wir haben so viel trainiert, wir können unmöglich verlieren.|练了那么多，不可能输。|그렇게 연습했으니까 질 리가 없어요.
-grammar.1|昨日{きのう} [届{とど}く はず だった] 荷物{にもつ} が まだ 来{き}ません。|The parcel that should have arrived yesterday still hasn't come.|Das Paket, das gestern hätte ankommen sollen, ist immer noch nicht da.|本该昨天到的包裹还没来。|어제 도착했어야 할 짐이 아직 안 와요.
-grammar.1|十年{じゅうねん} も 日本{にほん} に いた なら、 日本語{にほんご} が 上手{じょうず} な [わけ です] ね。|If you were in Japan for ten years, no wonder your Japanese is so good.|Wenn Sie zehn Jahre in Japan waren, ist es kein Wunder, dass Ihr Japanisch so gut ist.|在日本待了十年啊，怪不得日语这么好。|일본에 10년이나 있었으면 일본어를 잘하는 게 당연하네요.
-grammar.1|こんな 難{むずか}しい 問題{もんだい}、 子{こ}ども に [分{わ}かる わけ が ありません]。|There's no way a child could understand such a hard problem.|So eine schwierige Aufgabe kann ein Kind unmöglich verstehen.|这么难的题，孩子不可能懂。|이렇게 어려운 문제를 아이가 알 리가 없어요.
-grammar.1|肉{にく} が [嫌{きら}いな わけ では ありません] が、 あまり 食{た}べません。|It's not that I dislike meat, but I don't eat much of it.|Es ist nicht so, dass ich Fleisch nicht mag, aber ich esse nicht viel davon.|我并不是讨厌吃肉，只是吃得不多。|고기를 싫어하는 건 아니지만 별로 안 먹어요.
-grammar.1|高{たか}い 物{もの} が [いつも いい わけ では ありません]。|Expensive things aren't always good.|Teure Dinge sind nicht immer gut.|贵的东西并不一定都好。|비싼 물건이 항상 좋은 건 아니에요.
-grammar.1|約束{やくそく} は [守{まも}る べき です]。|You should keep your promises.|Versprechen sollte man halten.|答应的事应该做到。|약속은 지켜야 해요.
-grammar.1|人{ひと} の 悪口{わるぐち} は [言{い}う べき では ありません]。|You shouldn't speak ill of others.|Man sollte nicht schlecht über andere reden.|不应该说别人的坏话。|남의 험담은 하지 말아야 해요.
-grammar.1|もっと 早{はや}く 病院{びょういん} に [行{い}く べき でした]。|I should have gone to the hospital sooner.|Ich hätte früher ins Krankenhaus gehen sollen.|我应该早点去医院的。|더 일찍 병원에 갔어야 했어요.
-grammar.1|[狭{せま}い ながらも]、 自分{じぶん} の 家{いえ} が 一番{いちばん} です。|Small as it is, my own home is the best.|Auch wenn es klein ist, das eigene Zuhause ist das beste.|虽然小，还是自己的家最好。|좁지만 내 집이 제일이에요.
-grammar.1|彼{かれ} は 体{からだ} に 悪{わる}い と [知{し}り ながら]、 たばこ を やめません。|He knows it's bad for him, yet he won't stop smoking.|Obwohl er weiß, dass es ungesund ist, hört er nicht auf zu rauchen.|他明知对身体不好，却不戒烟。|그는 몸에 나쁜 줄 알면서도 담배를 끊지 않아요.
-grammar.1|[残念{ざんねん} ながら]、 今回{こんかい} は 参加{さんか} できません。|Unfortunately, I can't take part this time.|Leider kann ich diesmal nicht teilnehmen.|很遗憾，这次我不能参加。|아쉽지만 이번에는 참가할 수 없어요.
-grammar.1|買{か}い物{もの} の [ついでに]、 郵便局{ゆうびんきょく} に 寄{よ}りました。|While I was out shopping, I dropped in at the post office.|Beim Einkaufen bin ich gleich noch bei der Post vorbeigegangen.|去买东西的时候，顺便去了趟邮局。|장 보는 김에 우체국에 들렀어요.
-grammar.1|コンビニ に [行{い}く ついでに]、 牛乳{ぎゅうにゅう} を 買{か}って きて くれる？|Since you're going to the convenience store, could you get some milk?|Wo du schon zum Laden an der Ecke gehst, bringst du Milch mit?|你去便利店的话，顺便帮我买瓶牛奶好吗？|편의점 가는 김에 우유 좀 사다 줄래?
-grammar.1|[若{わか}い うちに]、 いろいろ な 国{くに} へ 行{い}って みたい です。|I want to visit lots of countries while I'm young.|Solange ich jung bin, möchte ich viele Länder besuchen.|趁年轻，我想去各个国家看看。|젊을 때 여러 나라에 가 보고 싶어요.
-grammar.1|[温{あたた}かい うちに] 召{め}し上{あ}がって ください。|Please eat it while it's hot.|Bitte essen Sie, solange es noch warm ist.|请趁热吃。|따뜻할 때 드세요.
-grammar.1|[暗{くら}く ならない うちに] 帰{かえ}りましょう。|Let's go home before it gets dark.|Gehen wir nach Hause, bevor es dunkel wird.|趁天还没黑，我们回家吧。|어두워지기 전에 돌아갑시다.
-grammar.1|会議{かいぎ} の [最中{さいちゅう} に] 電話{でんわ} が 鳴{な}りました。|The phone rang in the middle of the meeting.|Mitten in der Besprechung klingelte das Telefon.|正开着会，电话响了。|한창 회의하는 중에 전화가 울렸어요.
-grammar.1|料理{りょうり} を して いる [最中{さいちゅう} に]、 停電{ていでん} に なりました。|There was a power cut right while I was cooking.|Gerade als ich kochte, fiel der Strom aus.|正在做饭的时候停电了。|한창 요리하고 있는데 정전이 됐어요.
-grammar.2|この 小説{しょうせつ} は 有名{ゆうめい}な 作家{さっか} [に よって] 書{か}かれました。|This novel was written by a famous author.|Dieser Roman wurde von einem berühmten Schriftsteller geschrieben.|这部小说是由一位著名作家写的。|이 소설은 유명한 작가에 의해 쓰였어요.
-grammar.2|国{くに} [に よって] 習慣{しゅうかん} が 違{ちが}います。|Customs differ from country to country.|Die Bräuche sind von Land zu Land verschieden.|国家不同，习惯也不同。|나라에 따라 습관이 달라요.
-grammar.2|台風{たいふう} [に よって] 多{おお}く の 家{いえ} が 被害{ひがい} を 受{う}けました。|Many houses were damaged by the typhoon.|Durch den Taifun wurden viele Häuser beschädigt.|很多房屋因台风受灾。|태풍으로 인해 많은 집이 피해를 입었어요.
-grammar.2|天気予報{てんきよほう} [に よると]、 明日{あした} は 雪{ゆき} が 降{ふ}る そう です。|According to the weather forecast, it's going to snow tomorrow.|Laut Wetterbericht soll es morgen schneien.|据天气预报说，明天会下雪。|일기 예보에 따르면 내일은 눈이 온대요.
-grammar.2|ニュース [に よると]、 電車{でんしゃ} の 料金{りょうきん} が 上{あ}がる らしい です。|According to the news, train fares are going up.|Laut den Nachrichten sollen die Bahnpreise steigen.|据新闻报道，电车票价好像要涨了。|뉴스에 따르면 전철 요금이 오른대요.
-grammar.2|彼女{かのじょ} は 通訳{つうやく} [として] 会議{かいぎ} に 参加{さんか} しました。|She took part in the meeting as an interpreter.|Sie nahm als Dolmetscherin an der Besprechung teil.|她作为翻译参加了会议。|그녀는 통역으로서 회의에 참가했어요.
-grammar.2|京都{きょうと} は 古{ふる}い お寺{てら} が 多{おお}い 町{まち} [として] 有名{ゆうめい} です。|Kyoto is famous as a city with many old temples.|Kyoto ist als Stadt mit vielen alten Tempeln bekannt.|京都作为古寺众多的城市而闻名。|교토는 오래된 절이 많은 도시로 유명해요.
-grammar.2|親{おや} [として]、 子{こ}ども の 安全{あんぜん} が 一番{いちばん} 心配{しんぱい} です。|As a parent, my child's safety is my biggest worry.|Als Mutter oder Vater sorge ich mich am meisten um die Sicherheit meines Kindes.|作为父母，我最担心孩子的安全。|부모로서 아이의 안전이 가장 걱정돼요.
-grammar.2|日本{にほん} の 歴史{れきし} [に ついて] レポート を 書{か}きました。|I wrote a report on Japanese history.|Ich habe einen Bericht über die japanische Geschichte geschrieben.|我写了一篇关于日本历史的报告。|일본 역사에 대해 리포트를 썼어요.
-grammar.2|その 件{けん} [に ついて は]、 後{あと}で 説明{せつめい} します。|As for that matter, I'll explain later.|Zu dieser Sache sage ich später etwas.|关于那件事，我稍后再说明。|그 건에 대해서는 나중에 설명할게요.
-grammar.2|先生{せんせい} [に 対{たい}して] 失礼{しつれい}な こと を 言{い}って は いけません。|You mustn't say rude things to your teacher.|Man darf zum Lehrer nichts Unhöfliches sagen.|不能对老师说失礼的话。|선생님에게 무례한 말을 하면 안 돼요.
-grammar.2|兄{あに} は 背{せ} が 高{たか}い の [に 対{たい}して]、 弟{おとうと} は 低{ひく}い です。|My older brother is tall, whereas my younger brother is short.|Mein älterer Bruder ist groß, mein jüngerer dagegen klein.|哥哥个子高，而弟弟个子矮。|형은 키가 큰 데 비해 남동생은 작아요.
-grammar.2|この 写真{しゃしん} は 私{わたし} [に とって] 宝物{たからもの} です。|This photo is a treasure to me.|Dieses Foto ist für mich ein Schatz.|这张照片对我来说是宝贝。|이 사진은 저에게 보물이에요.
-grammar.2|外国人{がいこくじん} [に とって]、 敬語{けいご} は 難{むずか}しい です。|For foreigners, polite language is difficult.|Für Ausländer ist die Höflichkeitssprache schwierig.|对外国人来说，敬语很难。|외국인에게 경어는 어려워요.
-grammar.2|彼{かれ} は もう 三十歳{さんじゅっさい} な のに、 [子{こ}どもっぽい] ところ が あります。|He's already thirty, but he can be childish.|Er ist schon dreißig, hat aber etwas Kindisches an sich.|他都三十岁了，还有孩子气的地方。|그는 벌써 서른인데 어린애 같은 데가 있어요.
-grammar.2|最近{さいきん}、 [忘{わす}れっぽく] なりました。|I've become forgetful lately.|In letzter Zeit bin ich vergesslich geworden.|最近变得爱忘事了。|요즘 잘 잊어버리게 됐어요.
-grammar.2|冬{ふゆ} は [風邪{かぜ} を ひきがち] です。|In winter I tend to catch colds.|Im Winter erkälte ich mich leicht.|冬天我容易感冒。|겨울에는 감기에 걸리기 쉬워요.
-grammar.2|彼{かれ} は 最近{さいきん}、 仕事{しごと} を [休{やす}みがち] です。|He's been missing a lot of work lately.|In letzter Zeit fehlt er oft bei der Arbeit.|他最近经常请假不上班。|그는 요즘 일을 자주 쉬어요.
-grammar.2|今日{きょう} は 少{すこ}し [風邪{かぜ}気味{ぎみ}] です。|I think I'm coming down with a slight cold today.|Heute bin ich ein bisschen erkältet.|今天有点感冒的样子。|오늘은 감기 기운이 좀 있어요.
-grammar.2|最近{さいきん} [太{ふと}り気味{ぎみ}] な ので、 甘{あま}い 物{もの} を 控{ひか}えて います。|I've been putting on a bit of weight lately, so I'm cutting down on sweets.|Ich habe in letzter Zeit etwas zugenommen, deshalb halte ich mich bei Süßem zurück.|最近有点发胖，所以在少吃甜食。|요즘 살이 좀 찐 것 같아서 단것을 줄이고 있어요.
-grammar.2|時間{じかん} [さえ あれば]、 もっと 旅行{りょこう} したい です。|If only I had the time, I'd travel more.|Wenn ich nur Zeit hätte, würde ich mehr reisen.|只要有时间，我想多去旅行。|시간만 있으면 여행을 더 하고 싶어요.
-grammar.2|この ボタン を [押{お}し さえ すれば]、 お湯{ゆ} が 出{で}ます。|All you have to do is press this button and hot water comes out.|Sie müssen nur diesen Knopf drücken, dann kommt heißes Wasser.|只要按这个按钮，就会出热水。|이 버튼만 누르면 뜨거운 물이 나와요.
-grammar.2|彼{かれ} は 忙{いそが}しくて、 [日曜日{にちようび} さえ] 休{やす}めません。|He's so busy he can't even rest on Sundays.|Er ist so beschäftigt, dass er nicht einmal sonntags freihat.|他忙得连星期天都不能休息。|그는 바빠서 일요일조차 쉬지 못해요.
-grammar.2|[いくら 考{かんが}えて も]、 答{こた}え が 分{わ}かりません。|However much I think about it, I can't work out the answer.|So sehr ich auch nachdenke, ich komme nicht auf die Antwort.|不管怎么想，都想不出答案。|아무리 생각해도 답을 모르겠어요.
-grammar.2|[たとえ 雨{あめ} が 降{ふ}って も]、 試合{しあい} は 行{おこな}われます。|Even if it rains, the match will go ahead.|Selbst wenn es regnet, findet das Spiel statt.|即使下雨，比赛也照常进行。|설령 비가 와도 시합은 열려요.
-grammar.2|今{いま} から [急{いそ}いだ と しても]、 九時{くじ} に は 間{ま}に合{あ}わない でしょう。|Even if we hurried now, we wouldn't make it by nine.|Selbst wenn wir uns jetzt beeilen, schaffen wir es wohl nicht bis neun.|就算现在赶过去，九点也来不及了吧。|지금부터 서두른다고 해도 9시에는 못 맞출 거예요.
-grammar.2|休{やす}み の 日{ひ} は [映画{えいが} を 見{み}る とか] 本{ほん} を 読{よ}む とか して います。|On my days off I do things like watching films or reading.|An freien Tagen schaue ich zum Beispiel Filme oder lese.|休息日我会看看电影、读读书什么的。|쉬는 날에는 영화를 보거나 책을 읽거나 해요.
-grammar.2|部屋{へや} に は [本{ほん} とか 雑誌{ざっし} とか] が たくさん あります。|There are lots of books, magazines and so on in the room.|Im Zimmer liegen viele Bücher, Zeitschriften und so weiter.|房间里有很多书啊、杂志啊什么的。|방에는 책이며 잡지 같은 게 많이 있어요.
-grammar.2|引{ひ}っ越{こ}し の 準備{じゅんび} [やら 仕事{しごと} やら] で、 毎日{まいにち} 忙{いそが}しい です。|What with preparing for the move and work, I'm busy every day.|Zwischen Umzugsvorbereitungen und Arbeit bin ich jeden Tag beschäftigt.|又是准备搬家又是工作，每天都很忙。|이사 준비며 일이며 매일 바빠요.
-grammar.2|子{こ}ども の 頃{ころ}、 母{はは} に 野菜{やさい} を [食{た}べさせられました]。|When I was a child, my mother made me eat vegetables.|Als Kind musste ich auf Geheiß meiner Mutter Gemüse essen.|小时候，妈妈总逼我吃蔬菜。|어렸을 때 엄마가 억지로 채소를 먹였어요.
-grammar.2|昨日{きのう} は 部長{ぶちょう} に 遅{おそ}く まで [残業{ざんぎょう} させられました]。|Yesterday the manager made me work overtime until late.|Gestern musste ich auf Anweisung des Abteilungsleiters bis spät Überstunden machen.|昨天被部长要求加班到很晚。|어제는 부장님 때문에 늦게까지 야근을 해야 했어요.
-grammar.2|駅{えき} で 一時間{いちじかん} も [待{ま}たされました]。|I was kept waiting at the station for a whole hour.|Ich musste am Bahnhof eine ganze Stunde warten.|在车站被晾了整整一个小时。|역에서 한 시간이나 기다려야 했어요.
-grammar.2|社長{しゃちょう} は もう [お帰{かえ}り に なりました]。|The company president has already left for the day.|Der Firmenchef ist schon gegangen.|社长已经回去了。|사장님은 벌써 퇴근하셨어요.
-grammar.2|先生{せんせい} が [おっしゃった] とおり に やって みました。|I tried doing it exactly as you said.|Ich habe es so gemacht, wie Sie gesagt haben.|我按照老师说的做了。|선생님께서 말씀하신 대로 해 봤어요.
-grammar.2|こちら の 資料{しりょう} を [ご覧{らん} ください]。|Please take a look at these materials.|Bitte sehen Sie sich diese Unterlagen an.|请看这份资料。|이 자료를 봐 주십시오.
-grammar.2|明日{あした} 三時{さんじ} に、 そちら に [伺{うかが}います]。|I'll come to your office at three tomorrow.|Ich komme morgen um drei zu Ihnen.|我明天三点去拜访您。|내일 3시에 찾아뵙겠습니다.
-grammar.2|会議{かいぎ} の 日程{にってい} は、 後{のち}ほど メール で [ご連絡{れんらく} します]。|I'll send you the meeting schedule by email later.|Den Termin der Besprechung teile ich Ihnen später per E-Mail mit.|会议日程稍后用邮件通知您。|회의 일정은 나중에 메일로 연락드리겠습니다.
-grammar.2|本日{ほんじつ} は 体調{たいちょう} が 悪{わる}い ので、 [休{やす}ませて いただきます]。|I'm not feeling well, so I'll be taking today off.|Da es mir nicht gut geht, nehme ich mir heute frei.|今天身体不舒服，请允许我请假一天。|오늘은 몸이 안 좋아서 쉬겠습니다.
-grammar.2|それでは、 説明{せつめい} [させて いただきます]。|Then allow me to explain.|Dann erlauben Sie mir, es zu erklären.|那么，请允许我来说明一下。|그럼 설명드리겠습니다.
-grammar.2|この 部屋{へや} を 少{すこ}し [使{つか}わせて いただけません か]。|Could I possibly use this room for a little while?|Dürfte ich diesen Raum kurz benutzen?|能让我用一下这个房间吗？|이 방을 잠깐 써도 될까요?
-talk.1|来週{らいしゅう} の 会議{かいぎ} です が、 何曜日{なんようび} が ご都合{つごう} よろしい でしょう か。|About next week's meeting: which day would suit you?|Zur Besprechung nächste Woche: Welcher Tag passt Ihnen?|关于下周的会议，您哪天方便？|다음 주 회의 말인데요, 무슨 요일이 편하세요?|[水曜日{すいようび} の 午後{ごご} なら] 大丈夫{だいじょうぶ} です。|Wednesday afternoon would be fine.|Mittwochnachmittag ginge.|星期三下午的话没问题。|수요일 오후라면 괜찮아요.
-talk.1|新{あたら}しい 企画{きかく} に ついて、 ご意見{いけん} を いただけます か。|Could I have your opinion on the new plan?|Könnte ich Ihre Meinung zum neuen Projekt hören?|关于新企划，能听听您的意见吗？|새 기획에 대해 의견을 주시겠어요?|いい と 思{おも}います が、 [費用{ひよう} が 少{すこ}し 高{たか}すぎる] かもしれません。|I think it's good, but the cost may be a little too high.|Ich finde es gut, aber die Kosten sind vielleicht etwas zu hoch.|我觉得不错，不过费用可能有点太高了。|좋다고 생각하지만 비용이 좀 너무 높을지도 몰라요.
-talk.1|すみません、 先{さき}ほど の 説明{せつめい} が よく 分{わ}からなかった ん です が。|Sorry, I didn't quite follow the explanation just now.|Entschuldigung, ich habe die Erklärung eben nicht ganz verstanden.|不好意思，刚才的说明我没太听懂。|죄송한데, 아까 설명을 잘 이해하지 못했어요.|では、 [もう 一度{いちど} 説明{せつめい} します] ね。|Then I'll explain it once more.|Dann erkläre ich es noch einmal.|那我再说明一遍吧。|그럼 다시 한번 설명할게요.
-talk.1|この 報告書{ほうこくしょ}、 いつ まで に 提出{ていしゅつ} すれば いい です か。|When do I need to hand in this report?|Bis wann muss ich diesen Bericht abgeben?|这份报告最晚什么时候交？|이 보고서는 언제까지 제출하면 돼요?|[金曜日{きんようび} まで に] お願{ねが}い します。|By Friday, please.|Bis Freitag, bitte.|请在星期五之前交。|금요일까지 부탁해요.
-talk.1|会議{かいぎ} の 結果{けっか} を 部長{ぶちょう} に 報告{ほうこく} して おいて くれます か。|Could you report the outcome of the meeting to the manager?|Könnten Sie dem Abteilungsleiter das Ergebnis der Besprechung melden?|你能把会议结果向部长汇报一下吗？|회의 결과를 부장님께 보고해 줄래요?|はい、 [今日中{きょうじゅう} に 報告{ほうこく} して おきます]。|Yes, I'll report it before the end of today.|Ja, ich melde es heute noch.|好的，我今天之内汇报。|네, 오늘 중으로 보고해 두겠습니다.
-talk.1|明日{あした} の 打{う}ち合{あ}わせ、 場所{ばしょ} は どこ に なりました か。|Where is tomorrow's meeting going to be?|Wo findet die Besprechung morgen statt?|明天的碰头会定在哪儿了？|내일 미팅 장소는 어디로 됐어요?|[三階{さんがい} の 会議室{かいぎしつ} に] なりました。|In the meeting room on floor 3.|Im Besprechungsraum im zweiten Stock.|定在三楼的会议室了。|3층 회의실로 됐어요.
-talk.1|田中{たなか}さん の 意見{いけん} に 賛成{さんせい} です か。|Do you agree with Tanaka's view?|Sind Sie mit Tanakas Meinung einverstanden?|你赞成田中的意见吗？|다나카 씨 의견에 찬성해요?|[基本的{きほんてき} に は 賛成{さんせい} です] が、 一{ひと}つ 気{き} に なる 点{てん} が あります。|Basically I agree, but there's one point that bothers me.|Im Grunde ja, aber ein Punkt stört mich.|基本上赞成，不过有一点我比较在意。|기본적으로는 찬성하지만 한 가지 마음에 걸리는 점이 있어요.
-talk.1|お先{さき}に 失礼{しつれい} します。|I'll be going now. (leaving work)|Ich gehe dann jetzt. (nach der Arbeit)|我先走了。|먼저 들어가겠습니다.|[お疲{つか}れさま でした]。|Thanks for your hard work. See you.|Schönen Feierabend.|辛苦了。|수고하셨습니다.
-talk.1|申{もう}し訳{わけ} ない ん です が、 この 資料{しりょう} を 英語{えいご} に 訳{やく}して いただけません か。|Sorry to ask, but could you translate these materials into English?|Es tut mir leid, aber könnten Sie diese Unterlagen ins Englische übersetzen?|不好意思，能请您把这份资料翻译成英语吗？|죄송한데, 이 자료를 영어로 번역해 주실 수 있을까요?|いい です よ。 [いつ まで に 必要{ひつよう}] です か。|Sure. When do you need it by?|Gern. Bis wann brauchen Sie es?|可以啊。什么时候要？|좋아요. 언제까지 필요해요?
-talk.1|今週末{こんしゅうまつ}、 イベント の 手伝{てつだ}い を お願{ねが}い できます か。|Could you help out at the event this weekend?|Könnten Sie dieses Wochenende bei der Veranstaltung helfen?|这个周末能请你帮忙做活动吗？|이번 주말에 행사 좀 도와주실 수 있어요?|すみません、 [その 日{ひ} は ちょっと 都合{つごう} が 悪{わる}くて]…。|I'm sorry, that day's a bit difficult for me...|Tut mir leid, an dem Tag passt es mir nicht so gut ...|不好意思，那天我不太方便……|죄송해요, 그날은 좀 사정이 있어서요….
-talk.1|悪{わる}い けど、 この 仕事{しごと}、 代{か}わって もらえない かな。|Sorry, but could you take this job over for me?|Sorry, könntest du diese Arbeit für mich übernehmen?|不好意思，这个工作你能替我做一下吗？|미안한데 이 일 좀 대신해 줄 수 있을까?|[今{いま} は 無理{むり} だ けど]、 午後{ごご} なら いい よ。|I can't right now, but this afternoon is fine.|Jetzt geht es nicht, aber am Nachmittag schon.|现在不行，下午的话可以。|지금은 안 되는데 오후라면 괜찮아.
-talk.1|来月{らいげつ} の 出張{しゅっちょう}、 行{い}って もらえます か。|Could you go on next month's business trip?|Könnten Sie die Dienstreise nächsten Monat übernehmen?|下个月的出差，你能去吗？|다음 달 출장, 가 줄 수 있어요?|はい、 [私{わたし} で よければ] 行{い}きます。|Yes, if I'm the right person, I'll go.|Ja, wenn ich Ihnen recht bin, fahre ich.|好的，如果我可以的话，我去。|네, 저라도 괜찮다면 갈게요.
-talk.1|この 仕事{しごと}、 君{きみ} に 任{まか}せて も いい かな。|Can I leave this job to you?|Kann ich dir diese Aufgabe überlassen?|这项工作可以交给你吗？|이 일, 자네한테 맡겨도 될까?|はい、 [ぜひ やらせて ください]。|Yes, please let me do it.|Ja, lassen Sie es mich bitte machen.|好的，请务必让我来做。|네, 꼭 맡겨 주세요.
-talk.1|明日{あした} の 会議{かいぎ}、 私{わたし} の 代{か}わり に 出{で}て くれません か。|Could you attend tomorrow's meeting in my place?|Könnten Sie morgen statt meiner an der Besprechung teilnehmen?|明天的会议，你能代替我出席吗？|내일 회의에 저 대신 나가 줄 수 있어요?|[申{もう}し訳{わけ} ありません が]、 明日{あした} は 一日{いちにち} 外出{がいしゅつ} して います。|I'm very sorry, but I'm out all day tomorrow.|Es tut mir sehr leid, aber ich bin morgen den ganzen Tag außer Haus.|非常抱歉，明天我一整天都在外面。|정말 죄송하지만 내일은 하루 종일 외근이에요.
-talk.1|締{し}め切{き}り を 一日{いちにち} 延{の}ばして いただけない でしょう か。|Would it be possible to extend the deadline by a day?|Wäre es möglich, die Frist um einen Tag zu verlängern?|截止日期能不能延后一天？|마감을 하루 늦춰 주실 수 없을까요?|[今回{こんかい} だけ です] よ。|Just this once, mind.|Aber nur dieses eine Mal.|就这一次啊。|이번만이에요.
-talk.1|今夜{こんや}、 みんな で 飲{の}み に 行{い}く ん だ けど、 一緒{いっしょ} に どう？|We're all going for a drink tonight. Want to come?|Wir gehen heute Abend alle was trinken. Kommst du mit?|今晚大家一起去喝酒，你也一起来吧？|오늘 밤에 다 같이 한잔하러 가는데 같이 갈래?|ありがとう。 でも [今日{きょう} は 遠慮{えんりょ} して おく] よ。|Thanks, but I'll give it a miss today.|Danke, aber heute verzichte ich lieber.|谢谢，不过今天我就不去了。|고마워. 근데 오늘은 사양할게.
-talk.1|はい、 山田商事{やまだしょうじ} で ございます。|Hello, Yamada Trading.|Yamada Trading, guten Tag.|您好，这里是山田商事。|네, 야마다상사입니다.|[いつも お世話{せわ} に なって おります]。 ABC の 林{はやし} と 申{もう}します。|Thank you for your continued business. This is Hayashi from ABC.|Vielen Dank für die gute Zusammenarbeit. Hier spricht Hayashi von ABC.|一直承蒙关照。我是ABC公司的林。|항상 신세 지고 있습니다. ABC의 하야시라고 합니다.
-talk.1|恐{おそ}れ入{い}ります が、 鈴木{すずき} 部長{ぶちょう} は いらっしゃいます か。|Excuse me, is Mr Suzuki, the department manager, there?|Verzeihung, ist Herr Suzuki, der Abteilungsleiter, zu sprechen?|不好意思，铃木部长在吗？|실례지만 스즈키 부장님 계십니까?|申{もう}し訳{わけ} ございません。 [鈴木{すずき} は ただいま 席{せき} を 外{はず}して おります]。|I'm very sorry. Suzuki is away from his desk at the moment.|Es tut mir leid. Herr Suzuki ist gerade nicht am Platz.|非常抱歉，铃木现在不在座位上。|죄송합니다. 스즈키는 지금 자리에 없습니다.
-talk.1|では、 お戻{もど}り に なったら、 お電話{でんわ} を いただける よう お伝{つた}え ください。|Then please ask him to call me back when he returns.|Dann richten Sie ihm bitte aus, mich zurückzurufen, wenn er wieder da ist.|那么等他回来后，请转告他给我回个电话。|그럼 돌아오시면 전화 부탁드린다고 전해 주세요.|[かしこまりました]。 念{ねん} の ため、 お電話番号{でんわばんごう} を お願{ねが}い できます か。|Certainly. Just to be sure, could I have your phone number?|Sehr gern. Könnte ich zur Sicherheit Ihre Telefonnummer haben?|好的。保险起见，能告诉我您的电话号码吗？|알겠습니다. 혹시 모르니 전화번호를 알려 주시겠어요?
-talk.1|もしもし、 聞{き}こえます か。|Hello, can you hear me?|Hallo, können Sie mich hören?|喂，听得见吗？|여보세요, 들리세요?|すみません、 [お電話{でんわ} が 少々{しょうしょう} 遠{とお}い よう な ん です が]。|Sorry, the line seems a little faint.|Entschuldigung, ich verstehe Sie leider etwas schlecht.|不好意思，电话声音好像有点小。|죄송한데 전화가 좀 잘 안 들리는 것 같아요.
-talk.1|伝言{でんごん} を お願{ねが}い できます か。|Could I leave a message?|Könnte ich eine Nachricht hinterlassen?|能帮我留个言吗？|메시지를 남겨도 될까요?|はい、 [承{うけたまわ}ります]。|Yes, I'll take it.|Ja, gern, ich notiere.|好的，请讲。|네, 말씀하세요.
-talk.1|失礼{しつれい} です が、 どちら様{さま} でしょう か。|Excuse me, may I ask who's calling?|Entschuldigung, mit wem spreche ich?|请问您是哪位？|실례지만 누구신지요?|[東西銀行{とうざいぎんこう} の 小林{こばやし} と 申{もう}します]。|This is Kobayashi from Tozai Bank.|Hier spricht Kobayashi von der Tozai Bank.|我是东西银行的小林。|도자이은행의 고바야시라고 합니다.
-talk.1|では、 失礼{しつれい} いたします。|Well then, goodbye.|Dann auf Wiederhören.|那我先挂了。|그럼 이만 끊겠습니다.|[お電話{でんわ} ありがとう ございました]。|Thank you for calling.|Vielen Dank für Ihren Anruf.|谢谢您的来电。|전화 주셔서 감사합니다.
-talk.1|すみません、 注文{ちゅうもん} した 物{もの} と 違{ちが}う 商品{しょうひん} が 届{とど}いた ん です が。|Excuse me, I've received a different item from the one I ordered.|Entschuldigung, ich habe einen anderen Artikel bekommen, als ich bestellt habe.|不好意思，送来的商品和我订的不一样。|저기요, 주문한 것과 다른 상품이 왔는데요.|[大変{たいへん} 申{もう}し訳{わけ} ございません]。 すぐ に お取{と}り替{か}え いたします。|We're terribly sorry. We'll exchange it right away.|Das tut uns sehr leid. Wir tauschen es sofort um.|非常抱歉，我们马上为您更换。|대단히 죄송합니다. 바로 교환해 드리겠습니다.
-talk.1|隣{となり} の 部屋{へや} が うるさくて、 眠{ねむ}れない ん です。|The room next door is so noisy I can't sleep.|Im Nebenzimmer ist es so laut, dass ich nicht schlafen kann.|隔壁房间太吵了，我睡不着。|옆방이 시끄러워서 잠을 못 자겠어요.|それ は [ご迷惑{めいわく} を おかけ しました]。 すぐ に 注意{ちゅうい} して きます。|We're sorry for the trouble. I'll go and have a word right away.|Entschuldigen Sie die Unannehmlichkeiten. Ich sage sofort Bescheid.|给您添麻烦了，我马上去提醒他们。|불편을 드려 죄송합니다. 바로 주의를 주고 오겠습니다.
-talk.1|昨日{きのう} は 遅刻{ちこく} して しまって、 すみません でした。|I'm sorry for being late yesterday.|Entschuldigen Sie, dass ich gestern zu spät gekommen bin.|昨天迟到了，对不起。|어제 지각해서 죄송했습니다.|[次{つぎ} から 気{き} を つけて] ください ね。|Please be careful from now on.|Passen Sie ab jetzt bitte auf.|下次注意点儿啊。|다음부터 조심해 주세요.
-talk.1|書類{しょるい} に 間違{まちが}い が ありました よ。|There was a mistake in the documents.|In den Unterlagen war ein Fehler.|文件里有错误哦。|서류에 틀린 데가 있었어요.|申{もう}し訳{わけ} ありません。 [すぐ に 直{なお}します]。|I'm sorry. I'll correct it right away.|Entschuldigung. Ich korrigiere es sofort.|对不起，我马上改。|죄송합니다. 바로 고치겠습니다.
-talk.1|注文{ちゅうもん} して から 三十分{さんじゅっぷん} も 待{ま}って いる ん です けど。|I've been waiting thirty minutes since I ordered.|Ich warte schon dreißig Minuten seit der Bestellung.|我点完菜已经等了三十分钟了。|주문하고 30분이나 기다리고 있는데요.|[大変{たいへん} お待{ま}たせ して おります]。 すぐ に お持{も}ち します。|We're very sorry for the wait. I'll bring it right away.|Entschuldigen Sie bitte die lange Wartezeit. Ich bringe es sofort.|让您久等了，马上给您端来。|오래 기다리시게 해서 죄송합니다. 바로 가져다드리겠습니다.
-talk.1|貸{か}した 本{ほん}、 まだ 返{かえ}して もらって ない けど。|You still haven't given me back the book I lent you.|Du hast mir das Buch, das ich dir geliehen habe, noch nicht zurückgegeben.|借你的书还没还我呢。|빌려준 책 아직 안 돌려받았는데.|ごめん、 [すっかり 忘{わす}れて た]。 明日{あした} 持{も}って くる ね。|Sorry, I completely forgot. I'll bring it tomorrow.|Sorry, das hab ich total vergessen. Ich bring es morgen mit.|对不起，我完全忘了。明天带来。|미안, 완전히 잊고 있었어. 내일 가져올게.
-talk.1|本当{ほんとう}に すみません でした。 二度{にど} と しません。|I'm truly sorry. I won't do it again.|Es tut mir wirklich leid. Es kommt nicht wieder vor.|真的很抱歉，再也不会了。|정말 죄송했습니다. 두 번 다시 안 그러겠습니다.|[分{わ}かって くれれば いい です] よ。|As long as you understand, that's fine.|Solange Sie es verstanden haben, ist es gut.|你明白就好。|알면 됐어요.
-talk.2|住所{じゅうしょ} が 変{か}わった ん です が、 どんな 手続{てつづ}き が 必要{ひつよう} です か。|I've moved house. What do I need to do?|Ich bin umgezogen. Welche Formalitäten brauche ich?|我搬家了，需要办什么手续？|주소가 바뀌었는데 어떤 절차가 필요해요?|[こちら の 用紙{ようし} に ご記入{きにゅう} ください]。|Please fill in this form.|Bitte füllen Sie dieses Formular aus.|请填写这张表。|이 용지에 기입해 주세요.
-talk.2|在留{ざいりゅう} カード は お持{も}ち です か。|Do you have your residence card with you?|Haben Sie Ihre Aufenthaltskarte dabei?|您带了在留卡吗？|재류 카드 가지고 계세요?|すみません、 [今日{きょう} は 持{も}って きて いません]。|Sorry, I haven't brought it today.|Entschuldigung, die habe ich heute nicht dabei.|不好意思，今天没带来。|죄송해요, 오늘은 안 가져왔어요.
-talk.2|番号{ばんごう} で お呼{よ}び します ので、 少々{しょうしょう} お待{ま}ち ください。|We'll call your number, so please wait a moment.|Wir rufen Ihre Nummer auf, bitte warten Sie einen Moment.|我们会叫号，请稍等。|번호로 불러 드릴 테니 잠시 기다려 주세요.|[どの くらい かかります か]。|How long will it take?|Wie lange dauert es?|大概要多久？|얼마나 걸려요?
-talk.2|口座{こうざ} を 開{ひら}きたい ん です が。|I'd like to open an account.|Ich möchte ein Konto eröffnen.|我想开个账户。|계좌를 만들고 싶은데요.|では、 [身分証明書{みぶんしょうめいしょ} と 印鑑{いんかん}] を お願{ねが}い します。|Then I'll need your ID and your personal seal, please.|Dann brauche ich bitte Ihren Ausweis und Ihren Namensstempel.|那么请出示身份证件和印章。|그럼 신분증과 도장을 부탁드립니다.
-talk.2|海外{かいがい} に お金{かね} を 送{おく}りたい ん です が、 手数料{てすうりょう} は いくら です か。|I'd like to send money abroad. How much is the fee?|Ich möchte Geld ins Ausland überweisen. Wie hoch ist die Gebühr?|我想往国外汇款，手续费是多少？|해외로 송금하고 싶은데 수수료는 얼마예요?|[金額{きんがく} に よって 違{ちが}います] ので、 こちら を ご覧{らん} ください。|It depends on the amount, so please have a look at this.|Das hängt vom Betrag ab, sehen Sie bitte hier.|根据金额不同，手续费也不同，请看这里。|금액에 따라 다르니까 이것을 봐 주세요.
-talk.2|カード を なくして しまった ん です。|I've lost my card.|Ich habe meine Karte verloren.|我的卡丢了。|카드를 잃어버렸어요.|[すぐ に お止{と}め します] ので、 お名前{なまえ} と 生年月日{せいねんがっぴ} を お願{ねが}い します。|We'll block it right away. Could I have your name and date of birth?|Wir sperren sie sofort. Ihren Namen und Ihr Geburtsdatum, bitte.|我们马上为您停用，请告诉我您的姓名和出生日期。|바로 정지해 드리겠습니다. 성함과 생년월일을 말씀해 주세요.
-talk.2|印鑑{いんかん} が ない 場合{ばあい} は、 どう すれば いい です か。|What should I do if I don't have a seal?|Was soll ich tun, wenn ich keinen Stempel habe?|没有印章的话该怎么办？|도장이 없는 경우에는 어떻게 하면 돼요?|[サイン でも 大丈夫{だいじょうぶ}] です よ。|A signature is fine too.|Eine Unterschrift geht auch.|签名也可以。|사인이라도 괜찮아요.
-talk.2|国民健康保険{こくみんけんこうほけん} の 手続{てつづ}き は どこ で できます か。|Where do I go to sign up for National Health Insurance?|Wo kann ich mich für die staatliche Krankenversicherung anmelden?|国民健康保险的手续在哪儿办？|국민건강보험 절차는 어디서 할 수 있어요?|[二階{にかい} の 三番{さんばん} 窓口{まどぐち}] で お願{ねが}い します。|At counter 3 on floor 2, please.|Am Schalter 3 im ersten Stock, bitte.|请到二楼三号窗口办理。|2층 3번 창구로 가세요.
-talk.2|最近{さいきん} よく 眠{ねむ}れない ん です が、 どう したら いい でしょう か。|I can't sleep well lately. What should I do?|In letzter Zeit schlafe ich schlecht. Was soll ich tun?|最近总是睡不好，我该怎么办呢？|요즘 잠을 잘 못 자는데 어떻게 하면 좋을까요?|[寝{ね}る 前{まえ} に スマホ を 見{み}ない ほう が いい] です よ。|You'd better not look at your phone before bed.|Sie sollten vor dem Schlafen nicht aufs Handy schauen.|睡前最好别看手机。|자기 전에 스마트폰을 안 보는 게 좋아요.
-talk.2|仕事{しごと} を 辞{や}めよう か どう か 迷{まよ}って いる ん です。|I can't decide whether to quit my job.|Ich überlege, ob ich kündigen soll.|我在犹豫要不要辞职。|일을 그만둘지 말지 고민하고 있어요.|[もう 少{すこ}し 様子{ようす} を 見{み}たら] どう です か。|Why not wait and see a little longer?|Warum warten Sie nicht noch etwas ab?|再观望一阵子怎么样？|조금 더 상황을 지켜보면 어때요?
-talk.2|日本語{にほんご} が なかなか 上手{じょうず} に ならなくて…。|My Japanese just isn't getting any better...|Mein Japanisch wird einfach nicht besser ...|我的日语怎么也提高不了……|일본어가 좀처럼 늘지 않아서요….|[毎日{まいにち} 少{すこ}し ずつ 続{つづ}ける こと が 大切{たいせつ}] です よ。|What matters is keeping at it a little every day.|Wichtig ist, jeden Tag ein bisschen dranzubleiben.|重要的是每天坚持一点点。|매일 조금씩 계속하는 게 중요해요.
-talk.2|彼女{かのじょ} の 誕生日{たんじょうび} に 何{なに} を あげたら いい と 思{おも}う？|What do you think I should give my girlfriend for her birthday?|Was meinst du, was soll ich meiner Freundin zum Geburtstag schenken?|你觉得我女朋友过生日送什么好？|여자 친구 생일에 뭘 주면 좋을 것 같아?|[本人{ほんにん} に 聞{き}いて みれば]？|Why don't you ask her yourself?|Frag sie doch selbst.|问问她本人呗？|본인한테 물어보면?
-talk.2|ちょっと 相談{そうだん} に 乗{の}って もらえません か。|Could I ask your advice about something?|Könnten Sie mir bei etwas einen Rat geben?|能跟您商量点事吗？|잠깐 상담 좀 해 주실 수 있어요?|いい です よ。 [どう した ん です か]。|Sure. What's the matter?|Gern. Was ist denn los?|好啊，怎么了？|좋아요. 무슨 일이에요?
-talk.2|引{ひ}っ越{こ}す なら、 駅{えき} の 近{ちか}く と 静{しず}かな 所{ところ}、 どっち が いい かな。|If I move, which is better: near the station or somewhere quiet?|Wenn ich umziehe, was ist besser: nahe am Bahnhof oder ruhig?|如果搬家，车站附近和安静的地方，哪个好呢？|이사한다면 역 근처랑 조용한 곳 중에 어디가 좋을까?|毎日{まいにち} 通勤{つうきん} する なら、 [駅{えき} に 近{ちか}い ほう が 便利{べんり}] だ よ。|If you commute every day, near the station is more convenient.|Wenn du jeden Tag pendelst, ist es nahe am Bahnhof praktischer.|如果每天上下班，离车站近更方便。|매일 출퇴근하면 역에서 가까운 쪽이 편해.
-talk.2|面接{めんせつ} で 緊張{きんちょう} しない 方法{ほうほう} って あります か。|Is there a way not to get nervous in interviews?|Gibt es einen Trick, im Vorstellungsgespräch nicht nervös zu werden?|有没有面试时不紧张的方法？|면접에서 긴장하지 않는 방법이 있어요?|[何度{なんど} も 練習{れんしゅう} して おけば] 大丈夫{だいじょうぶ} です よ。|If you practise it plenty of times beforehand, you'll be fine.|Wenn Sie es vorher oft üben, klappt das schon.|事先多练习几遍就没问题了。|미리 여러 번 연습해 두면 괜찮아요.
-talk.2|アドバイス、 ありがとう ございました。 やって みます。|Thanks for the advice. I'll give it a try.|Danke für den Rat. Ich probiere es aus.|谢谢您的建议，我试试看。|조언 감사합니다. 해 볼게요.|[うまく いく と いい です] ね。|I hope it goes well.|Hoffentlich klappt es.|希望一切顺利。|잘되면 좋겠네요.
-talk.2|今度{こんど} の 土曜日{どようび}、 空{あ}いて る？|Are you free this Saturday?|Hast du diesen Samstag Zeit?|这个星期六有空吗？|이번 토요일에 시간 있어?|[午前中{ごぜんちゅう} は 用事{ようじ} が ある けど]、 午後{ごご} なら 空{あ}いて る よ。|I've got something on in the morning, but I'm free in the afternoon.|Vormittags habe ich was vor, aber nachmittags habe ich Zeit.|上午有事，下午有空。|오전에는 볼일이 있는데 오후라면 시간 있어.
-talk.2|待{ま}ち合{あ}わせ、 何時{なんじ} に する？|What time shall we meet?|Um wie viel Uhr treffen wir uns?|几点见面？|몇 시에 만날까?|[二時{にじ} に 駅前{えきまえ} で] どう？|How about two o'clock in front of the station?|Wie wäre es um zwei vor dem Bahnhof?|两点在车站前面怎么样？|두 시에 역 앞에서 어때?
-talk.2|ごめん、 急{きゅう}に 仕事{しごと} が 入{はい}っちゃって、 明日{あした} 行{い}けなく なった。|Sorry, some work's suddenly come up and I can't make it tomorrow.|Sorry, mir ist plötzlich Arbeit dazwischengekommen, ich kann morgen nicht.|抱歉，突然有工作，明天去不了了。|미안, 갑자기 일이 생겨서 내일 못 가게 됐어.|[それ なら 仕方{しかた} ない] ね。 また 今度{こんど} に しよう。|Well, it can't be helped then. Let's do it another time.|Dann kann man nichts machen. Machen wir es ein andermal.|那也没办法，下次吧。|그럼 어쩔 수 없지. 다음에 하자.
-talk.2|予約{よやく} の 日{ひ} を 変更{へんこう} したい ん です が。|I'd like to change the date of my booking.|Ich möchte den Termin meiner Reservierung ändern.|我想改一下预约的日期。|예약 날짜를 변경하고 싶은데요.|かしこまりました。 [何日{なんにち} に なさいます か]。|Certainly. Which date would you like?|Gern. Auf welches Datum möchten Sie ändern?|好的，您想改到几号？|알겠습니다. 며칠로 하시겠어요?
-talk.2|雨{あめ} が 降{ふ}ったら、 バーベキュー は どう する？|What do we do about the barbecue if it rains?|Was machen wir mit dem Grillen, wenn es regnet?|如果下雨，烧烤怎么办？|비가 오면 바비큐는 어떻게 해?|[雨{あめ} なら 来週{らいしゅう} に 延期{えんき} しよう]。|If it rains, let's put it off till next week.|Wenn es regnet, verschieben wir es auf nächste Woche.|下雨的话就推迟到下周吧。|비가 오면 다음 주로 미루자.
-talk.2|すみません、 少{すこ}し 遅{おく}れそう です。|Sorry, it looks like I'll be a bit late.|Entschuldigung, ich werde mich wohl etwas verspäten.|不好意思，我可能会晚一点儿。|죄송해요, 좀 늦을 것 같아요.|分{わ}かりました。 [先{さき} に お店{みせ} に 入{はい}って います] ね。|OK. I'll go into the restaurant ahead of you, then.|In Ordnung. Ich gehe dann schon mal ins Lokal.|好的，那我先进店里等你。|알겠어요. 먼저 가게에 들어가 있을게요.
-talk.2|旅行{りょこう} の 日程{にってい}、 一日{いちにち} 早{はや}めて も いい？|Is it OK if we bring the trip forward by a day?|Ist es okay, wenn wir die Reise einen Tag vorverlegen?|旅行的日程提前一天可以吗？|여행 일정을 하루 앞당겨도 돼?|[私{わたし} は どっち でも いい] よ。|Either is fine with me.|Mir ist beides recht.|我哪个都行。|나는 어느 쪽이든 좋아.
-talk.2|おはよう ございます。 今日{きょう} も 暑{あつ}く なりそう です ね。|Good morning. Looks like it'll be hot again today.|Guten Morgen. Heute wird es wohl wieder heiß.|早上好。今天好像又要热起来了。|안녕하세요. 오늘도 더워질 것 같네요.|[本当{ほんとう} です ね]。 毎日{まいにち} 蒸{む}し暑{あつ}くて 嫌{いや} に なります。|It really does. These muggy days are getting me down.|Allerdings. Diese schwülen Tage machen mich fertig.|是啊，每天都这么闷热，真受不了。|정말 그래요. 매일 무더워서 지겨워요.
-talk.2|いつも 夜{よる} 遅{おそ}く まで うるさくて、 すみません。|Sorry about the noise late every night.|Entschuldigen Sie, dass es bei uns abends immer so lange laut ist.|每天晚上都吵到很晚，真不好意思。|매일 밤늦게까지 시끄러워서 죄송해요.|いえいえ、 [全然{ぜんぜん} 気{き} に なりません] よ。|Oh no, it doesn't bother me at all.|Ach was, das stört mich überhaupt nicht.|哪里哪里，一点儿也不在意。|아니에요, 전혀 신경 안 쓰여요.
-talk.2|これ、 田舎{いなか} から 送{おく}って きた みかん です。 よかったら どうぞ。|These are mandarins sent from my home town. Help yourself if you like.|Das sind Mandarinen aus meiner Heimat. Bedienen Sie sich gern.|这是老家寄来的橘子，不嫌弃的话请尝尝。|이거 고향에서 보내온 귤이에요. 괜찮으시면 드세요.|わあ、 [いつも すみません]。 いただきます。|Oh, you're always so kind. Thank you.|Oh, Sie sind immer so nett. Danke schön.|哇，总是让您费心了。那我就收下了。|와, 늘 감사해요. 잘 먹겠습니다.
-talk.2|最近{さいきん}、 お子{こ}さん、 大{おお}きく なりました ね。|Your child's really grown lately.|Ihr Kind ist in letzter Zeit richtig groß geworden.|您家孩子最近长大了不少啊。|요즘 아이가 많이 컸네요.|ええ、 [もう すぐ 小学生{しょうがくせい} な ん です] よ。|Yes, she'll be starting primary school soon.|Ja, bald kommt sie schon in die Grundschule.|是啊，马上就要上小学了。|네, 이제 곧 초등학생이에요.
-talk.2|来週{らいしゅう} の 日曜日{にちようび}、 町内{ちょうない} の 掃除{そうじ} が ある そう です よ。|I hear there's a neighbourhood clean-up next Sunday.|Nächsten Sonntag soll es eine Putzaktion im Viertel geben.|听说下个星期天社区要大扫除。|다음 주 일요일에 동네 청소가 있대요.|そう です か。 [何時{なんじ} から です か]。|Oh, really? What time does it start?|Ach so? Ab wie viel Uhr?|是吗？几点开始？|그래요? 몇 시부터예요?
-talk.2|旅行{りょこう} です か。 いい です ね。|Going on a trip? How nice.|Sie verreisen? Wie schön.|去旅行吗？真好啊。|여행 가세요? 좋겠네요.|ええ、 [ちょっと 実家{じっか} まで]。 三日{みっか} ほど 留守{るす} に します。|Yes, just back to my parents' place. I'll be away for about three days.|Ja, nur zu meinen Eltern. Ich bin etwa drei Tage weg.|是啊，回趟老家。大概三天不在家。|네, 잠깐 본가에 가요. 사흘쯤 집을 비워요.
-talk.2|何{なに} か 困{こま}った こと が あったら、 いつでも 言{い}って ください ね。|If you ever have any problems, just let me know.|Wenn Sie mal ein Problem haben, sagen Sie jederzeit Bescheid.|有什么困难的话，随时跟我说。|무슨 곤란한 일이 있으면 언제든지 말씀하세요.|[そう 言{い}って いただける と 心強{こころづよ}い です]。|It's reassuring to hear you say that.|Es beruhigt mich sehr, dass Sie das sagen.|听您这么说，我心里踏实多了。|그렇게 말씀해 주시니 든든해요.
+@title words.1|Work and business
+@title words.2|Society and news
+@title words.3|Nature, weather and the environment
+@title words.4|Health and the body
+@title words.5|Feelings and personality
+@title words.6|Daily life and housing
+@title words.7|Travel, culture and leisure
+@title words.8|Verbs, adjectives, adverbs and set phrases
+@title grammar.1|Change, decisions, timing and judgement
+@title grammar.2|Sources, viewpoints, tendencies and polite speech
+@title talk.1|At work: meetings, requests, the phone and apologies
+@title talk.2|City office, bank, advice, plans and neighbours
+# @goal part|example in Japanese|why|can (English)
+@goal words.1|来週までに報告書を提出してください。|At N3 you start working in Japanese: your boss is a 上司, a client a 取引先, and every task has a 締め切り. “{ex}”|Recognise and type about 50 words for the office, jobs and business, and understand them in work emails, job ads and meetings.
+@goal words.2|台風によって大きな被害が発生しました。|The news is where N3 words live: elections, prices, incidents and their causes. These are the words of headlines, written mostly in two-kanji compounds. “{ex}”|Recognise and type about 50 words for society, politics, the economy and the news, and understand them in headlines and short news items.
+@goal words.3|梅雨に入って、蒸し暑い日が続いています。|Japan has a rainy season, typhoons, earthquakes and four sharp seasons, and people talk about the weather all the time. “{ex}”|Recognise and type about 50 words for weather, landscape, natural disasters and the environment, and understand them in a forecast or a warning.
+@goal words.4|検査の結果、手術は必要ないそうです。|A visit to a Japanese clinic starts with a form about your 症状 and ends with a 検査 or a prescription. These words let you say what is wrong and follow what the doctor says. “{ex}”|Recognise and type about 50 words for the body, symptoms, check-ups and treatment, and understand them on a medical form or at the doctor's.
+@goal words.5|試合に負けて、本当に悔しかったです。|Japanese has precise words for feelings English needs a sentence for: 悔しい, 懐かしい, 面倒くさい. Knowing them, you can say how you really feel and describe the people around you. “{ex}”|Recognise and type about 50 words for feelings and personality, and choose the right one to describe how someone feels or what they are like.
+@goal words.6|生ごみは火曜日と金曜日に出してください。|Living in Japan means rules for rubbish, a landlord, a 玄関 for your shoes and a kitchen of your own. “{ex}”|Recognise and type about 50 words for the home, housework, cooking and rubbish, and understand them in a rental contract, a recipe or a notice from the building.
+@goal words.7|京都で茶道を体験しました。|Temples, hot springs, tea ceremony, crowded festivals: travelling in Japan is full of culture, and these words take you beyond the station and the hotel. “{ex}”|Recognise and type about 50 words for sightseeing, culture, the arts and free time, and understand them in a guidebook, a leaflet or a booking.
+@goal words.8|せっかく来たのに、店は休みでした。|Small words carry big feelings: せっかく, どうせ, さすが and まさか say what you expected and how you feel about it, and a few set phrases open every polite exchange. “{ex}”|Recognise and type about 50 verbs, adjectives, adverbs and set phrases, choose adverbs such as 決して and 少しも that need a negative, and choose the right set phrase when visiting, leaving work or keeping someone waiting.
+@goal grammar.1|日本に来て、納豆が食べられるようになりました。|N3 grammar lets you talk about how things change and what was decided (ようになる, ことになる), where you are in an action (ところ, ばかり), and what you judge to be true or right (はず, わけ, べき). Timing words like うちに and 最中に put events in order. “{ex}”|Recognise and choose between ようにする and ようになる, ことにする and ことになる, the forms of ところ and ばかり, and はず, わけ and べき; recognise and type ながら(も), ついでに, うちに and 最中に.
+@goal grammar.2|天気予報によると、明日は雪が降るそうです。|N3 adds the patterns of news, reports and work: where information comes from (によると), from whose point of view (にとって, として), what something tends to be like (がち, っぽい, 気味), and the fuller polite speech used with customers and superiors. “{ex}”|Recognise and choose between によって, によると, として, について, に対して and にとって; recognise and type っぽい, がち, 気味, さえ…ば, ても, としても, とか and やら and the passive-causative; and understand and choose honorific and humble verbs and させていただく.
+@goal talk.1|申し訳ありませんが、その日はちょっと都合が悪くて…。|Japanese at work is about form as much as content: how to report to your boss, how to say no without saying no, what to say when you answer the phone and how to apologise to a customer. “{ex}”|Understand and choose the right reply in meetings, when asked for something at work, on business phone calls, and when someone complains or apologises.
+@goal talk.2|住所が変わったんですが、どんな手続きが必要ですか。|Life in Japan runs through counters and conversations: the city office, the bank, a friend's advice, plans that change, a chat with the neighbours. “{ex}”|Understand and choose the right reply at the city office and the bank, when asking for or giving advice, when making or changing plans, and in small talk with neighbours, in polite and in casual Japanese.
+words.1|[職場{しょくば}]|workplace
+words.1|[上司{じょうし}]|boss; superior
+words.1|[部下{ぶか}]|subordinate; member of your team
+words.1|[同僚{どうりょう}]|colleague
+words.1|[取引先{とりひきさき}]|client; business partner
+words.1|[営業{えいぎょう}]|sales; being open for business
+words.1|[経営{けいえい}]|management (of a business)
+words.1|[企業{きぎょう}]|company; enterprise
+words.1|[商品{しょうひん}]|goods; item for sale
+words.1|[製品{せいひん}]|product (manufactured)
+words.1|[打{う}ち合{あ}わせ]|(short) meeting; discussion
+words.1|[契約{けいやく}]|contract
+words.1|[締{し}め切{き}り]|deadline
+words.1|[担当{たんとう}]|being in charge (of)
+words.1|[責任{せきにん}]|responsibility
+words.1|[名刺{めいし}]|business card
+words.1|[資格{しかく}]|qualification
+words.1|[能力{のうりょく}]|ability
+words.1|[経験{けいけん}]|experience
+words.1|[面接{めんせつ}]|(job) interview
+words.1|[職業{しょくぎょう}]|occupation; profession
+words.1|[通勤{つうきん}]|commuting (to work)
+words.1|[休暇{きゅうか}]|leave; holiday (from work)
+words.1|[収入{しゅうにゅう}]|income
+words.1|[売{う}り上{あ}げ]|sales; turnover
+words.1|[予算{よさん}]|budget
+words.1|[費用{ひよう}]|cost; expenses
+words.1|[目標{もくひょう}]|goal; target
+words.1|[作業{さぎょう}]|work; task (hands-on)
+words.1|[事務{じむ}]|office work; administration
+words.1|[指示{しじ}]|instructions
+words.1|[報告{ほうこく}する]|to report
+words.1|[提出{ていしゅつ}する]|to hand in; to submit
+words.1|[確認{かくにん}する]|to check; to confirm
+words.1|[応募{おうぼ}する]|to apply (for a job or a contest)
+words.1|[採用{さいよう}する]|to hire; to adopt (an idea)
+words.1|[就職{しゅうしょく}する]|to get a job
+words.1|[退職{たいしょく}する]|to leave one's job; to retire
+words.1|[転勤{てんきん}する]|to be transferred (to another office)
+words.1|[協力{きょうりょく}する]|to cooperate
+words.1|[管理{かんり}する]|to manage; to look after
+words.1|[交渉{こうしょう}する]|to negotiate
+words.1|[成功{せいこう}する]|to succeed
+words.1|[失敗{しっぱい}する]|to fail; to make a mistake
+words.1|[努力{どりょく}する]|to make an effort
+words.1|[申{もう}し込{こ}む]|to apply; to sign up
+words.1|[引{ひ}き受{う}ける]|to take on (a job or a task)
+words.1|[任{まか}せる]|to leave (something) to someone
+words.1|[断{ことわ}る]|to refuse; to turn down
+words.1|[稼{かせ}ぐ]|to earn (money)
+words.2|[社会{しゃかい}]|society
+words.2|[政治{せいじ}]|politics
+words.2|[経済{けいざい}]|economy
+words.2|[政府{せいふ}]|government
+words.2|[国民{こくみん}]|the people (of a nation); citizens
+words.2|[市民{しみん}]|citizens (of a city)
+words.2|[住民{じゅうみん}]|residents
+words.2|[地域{ちいき}]|area; region; local community
+words.2|[都市{とし}]|city
+words.2|[首都{しゅと}]|capital (city)
+words.2|[国際{こくさい}]|international
+words.2|[選挙{せんきょ}]|election
+words.2|[法律{ほうりつ}]|law
+words.2|[制度{せいど}]|system (of rules)
+words.2|[権利{けんり}]|right (legal)
+words.2|[義務{ぎむ}]|duty; obligation
+words.2|[税金{ぜいきん}]|tax
+words.2|[物価{ぶっか}]|prices (cost of living)
+words.2|[景気{けいき}]|business conditions; the economy
+words.2|[失業{しつぎょう}]|unemployment; losing one's job
+words.2|[平和{へいわ}]|peace
+words.2|[戦争{せんそう}]|war
+words.2|[事件{じけん}]|incident; case (crime)
+words.2|[犯人{はんにん}]|criminal; culprit
+words.2|[警察{けいさつ}]|police
+words.2|[被害{ひがい}]|damage; harm
+words.2|[原因{げんいん}]|cause
+words.2|[結果{けっか}]|result
+words.2|[影響{えいきょう}]|influence; effect
+words.2|[調査{ちょうさ}]|survey; investigation
+words.2|[情報{じょうほう}]|information
+words.2|[記事{きじ}]|article (in the news)
+words.2|[記者{きしゃ}]|reporter; journalist
+words.2|[番組{ばんぐみ}]|programme (TV or radio)
+words.2|[報道{ほうどう}]|news coverage; report
+words.2|[人口{じんこう}]|population
+words.2|[差別{さべつ}]|discrimination
+words.2|[危険{きけん}]|danger; dangerous
+words.2|[発表{はっぴょう}する]|to announce; to present
+words.2|[放送{ほうそう}する]|to broadcast
+words.2|[賛成{さんせい}する]|to agree; to be in favour
+words.2|[反対{はんたい}する]|to oppose; to be against
+words.2|[増加{ぞうか}する]|to increase
+words.2|[減少{げんしょう}する]|to decrease
+words.2|[発生{はっせい}する]|to occur; to break out
+words.2|[逮捕{たいほ}する]|to arrest
+words.2|[防{ふせ}ぐ]|to prevent; to protect against
+words.2|[守{まも}る]|to protect; to keep (a rule or a promise)
+words.2|[伝{つた}える]|to tell; to pass on
+words.2|[支{ささ}える]|to support
+words.3|[環境{かんきょう}]|environment
+words.3|[地球{ちきゅう}]|the earth
+words.3|[宇宙{うちゅう}]|space; the universe
+words.3|[気候{きこう}]|climate
+words.3|[気温{きおん}]|(air) temperature
+words.3|[温度{おんど}]|temperature
+words.3|[湿度{しつど}]|humidity
+words.3|[梅雨{つゆ}]|rainy season (June to July)
+words.3|[雷{かみなり}]|thunder; lightning
+words.3|[嵐{あらし}]|storm
+words.3|[霧{きり}]|fog; mist
+words.3|[虹{にじ}]|rainbow
+words.3|[大雨{おおあめ}]|heavy rain
+words.3|[洪水{こうずい}]|flood
+words.3|[津波{つなみ}]|tsunami
+words.3|[災害{さいがい}]|disaster
+words.3|[火山{かざん}]|volcano
+words.3|[波{なみ}]|wave
+words.3|[岸{きし}]|shore; bank
+words.3|[砂{すな}]|sand
+words.3|[岩{いわ}]|rock
+words.3|[土{つち}]|earth; soil
+words.3|[坂{さか}]|slope; hill (road)
+words.3|[谷{たに}]|valley
+words.3|[畑{はたけ}]|field (for vegetables)
+words.3|[植物{しょくぶつ}]|plant
+words.3|[生{い}き物{もの}]|living thing; creature
+words.3|[種{たね}]|seed
+words.3|[枝{えだ}]|branch
+words.3|[資源{しげん}]|resources
+words.3|[エネルギー]|energy
+words.3|[温暖化{おんだんか}]|(global) warming
+words.3|[汚染{おせん}]|pollution
+words.3|[夕日{ゆうひ}]|setting sun
+words.3|[紅葉{こうよう}]|autumn leaves
+words.3|[吹{ふ}く]|to blow
+words.3|[積{つ}もる]|to pile up (snow)
+words.3|[凍{こお}る]|to freeze
+words.3|[溶{と}ける]|to melt
+words.3|[枯{か}れる]|to wither; to die (plants)
+words.3|[散{ち}る]|to fall (petals, leaves)
+words.3|[育{そだ}つ]|to grow (up)
+words.3|[冷{ひ}える]|to get cold
+words.3|[暮{く}れる]|to get dark (day); to end (year)
+words.3|[避難{ひなん}する]|to evacuate; to take shelter
+words.3|[節約{せつやく}する]|to save; to economise
+words.3|[蒸{む}し暑{あつ}い]|hot and humid
+words.3|[激{はげ}しい]|violent; intense
+words.3|[穏{おだ}やか]|calm; mild
+words.3|[リサイクル]|recycling
+words.4|[健康{けんこう}]|health
+words.4|[体調{たいちょう}]|physical condition
+words.4|[症状{しょうじょう}]|symptom
+words.4|[頭痛{ずつう}]|headache
+words.4|[鼻水{はなみず}]|runny nose
+words.4|[吐{は}き気{け}]|nausea
+words.4|[寒気{さむけ}]|chill; shivers
+words.4|[虫歯{むしば}]|tooth decay; bad tooth
+words.4|[骨{ほね}]|bone
+words.4|[筋肉{きんにく}]|muscle
+words.4|[肌{はだ}]|skin
+words.4|[心臓{しんぞう}]|heart (organ)
+words.4|[胃{い}]|stomach
+words.4|[腰{こし}]|lower back; hips
+words.4|[膝{ひざ}]|knee
+words.4|[肘{ひじ}]|elbow
+words.4|[額{ひたい}]|forehead
+words.4|[唇{くちびる}]|lip
+words.4|[舌{した}]|tongue
+words.4|[汗{あせ}]|sweat
+words.4|[涙{なみだ}]|tears
+words.4|[息{いき}]|breath
+words.4|[体重{たいじゅう}]|body weight
+words.4|[身長{しんちょう}]|height (of a person)
+words.4|[栄養{えいよう}]|nutrition
+words.4|[睡眠{すいみん}]|sleep
+words.4|[食欲{しょくよく}]|appetite
+words.4|[患者{かんじゃ}]|patient
+words.4|[看護師{かんごし}]|nurse
+words.4|[診察{しんさつ}]|medical examination
+words.4|[検査{けんさ}]|test; check-up
+words.4|[手術{しゅじゅつ}]|operation; surgery
+words.4|[治療{ちりょう}]|treatment
+words.4|[予防{よぼう}]|prevention
+words.4|[保険証{ほけんしょう}]|health insurance card
+words.4|[ストレス]|stress
+words.4|[アレルギー]|allergy
+words.4|[救急車{きゅうきゅうしゃ}]|ambulance
+words.4|[吐{は}く]|to vomit; to breathe out
+words.4|[冷{ひ}やす]|to cool; to chill
+words.4|[温{あたた}める]|to warm (up)
+words.4|[腫{は}れる]|to swell
+words.4|[鍛{きた}える]|to train; to build up (the body)
+words.4|[我慢{がまん}する]|to put up with; to hold back
+words.4|[回復{かいふく}する]|to recover
+words.4|[うがいする]|to gargle
+words.4|[診{み}る]|to examine (a patient)
+words.4|[かゆい]|itchy
+words.4|[だるい]|sluggish; heavy and tired
+words.4|[苦{くる}しい]|painful; hard to bear
+words.5|[性格{せいかく}]|personality; character
+words.5|[感情{かんじょう}]|emotion
+words.5|[自信{じしん}]|confidence
+words.5|[勇気{ゆうき}]|courage
+words.5|[笑顔{えがお}]|smile; smiling face
+words.5|[機嫌{きげん}]|mood
+words.5|[幸{しあわ}せ]|happiness; happy
+words.5|[不安{ふあん}]|anxiety; uneasy
+words.5|[満足{まんぞく}]|satisfaction; satisfied
+words.5|[不満{ふまん}]|dissatisfaction; complaint
+words.5|[不思議{ふしぎ}]|strange; mysterious
+words.5|[感謝{かんしゃ}する]|to be grateful; to thank
+words.5|[緊張{きんちょう}する]|to get nervous
+words.5|[感動{かんどう}する]|to be moved
+words.5|[後悔{こうかい}する]|to regret
+words.5|[期待{きたい}する]|to expect; to hope for
+words.5|[尊敬{そんけい}する]|to respect; to look up to
+words.5|[興奮{こうふん}する]|to get excited
+words.5|[落{お}ち込{こ}む]|to feel down
+words.5|[落{お}ち着{つ}く]|to calm down; to settle
+words.5|[憧{あこが}れる]|to long for; to admire
+words.5|[慌{あわ}てる]|to panic; to be flustered
+words.5|[諦{あきら}める]|to give up
+words.5|[励{はげ}ます]|to encourage
+words.5|[慰{なぐさ}める]|to comfort
+words.5|[褒{ほ}める]|to praise
+words.5|[叱{しか}る]|to scold
+words.5|[羨{うらや}ましい]|envious
+words.5|[懐{なつ}かしい]|nostalgic; dear (from the past)
+words.5|[悔{くや}しい]|frustrating; galling (after losing)
+words.5|[情{なさ}けない]|pathetic; shameful
+words.5|[面倒{めんどう}くさい]|too much trouble; a hassle
+words.5|[気{き}の毒{どく}]|pitiful; unfortunate (for someone)
+words.5|[素直{すなお}]|frank; open; obedient
+words.5|[正直{しょうじき}]|honest
+words.5|[おとなしい]|quiet; gentle
+words.5|[賢{かしこ}い]|clever; wise
+words.5|[頑固{がんこ}]|stubborn
+words.5|[わがまま]|selfish; spoilt
+words.5|[意地悪{いじわる}]|mean; nasty
+words.5|[生意気{なまいき}]|cheeky; impertinent
+words.5|[真剣{しんけん}]|serious; earnest
+words.5|[冷静{れいせい}]|calm; cool-headed
+words.5|[積極的{せっきょくてき}]|active; proactive
+words.5|[消極的{しょうきょくてき}]|passive; reserved
+words.5|[短気{たんき}]|short-tempered
+words.5|[のんき]|easy-going; carefree
+words.5|[臆病{おくびょう}]|timid; cowardly
+words.5|[呆{あき}れる]|to be appalled; to be lost for words
+words.5|[誇{ほこ}り]|pride
+words.6|[生活{せいかつ}]|life; living
+words.6|[暮{く}らし]|way of life; living
+words.6|[一人暮{ひとりぐ}らし]|living alone
+words.6|[家庭{かてい}]|home; household
+words.6|[住宅{じゅうたく}]|housing; house
+words.6|[大家{おおや}さん]|landlord; landlady
+words.6|[管理人{かんりにん}]|caretaker; building manager
+words.6|[玄関{げんかん}]|entrance (where shoes come off)
+words.6|[廊下{ろうか}]|corridor
+words.6|[床{ゆか}]|floor
+words.6|[天井{てんじょう}]|ceiling
+words.6|[屋根{やね}]|roof
+words.6|[寝室{しんしつ}]|bedroom
+words.6|[居間{いま}]|living room
+words.6|[洗面所{せんめんじょ}]|washroom (with the basin)
+words.6|[蛇口{じゃぐち}]|tap
+words.6|[ベランダ]|balcony
+words.6|[コンセント]|(power) socket
+words.6|[電池{でんち}]|battery
+words.6|[洗剤{せんざい}]|detergent
+words.6|[生{なま}ごみ]|kitchen waste
+words.6|[粗大{そだい}ごみ]|bulky rubbish (furniture etc.)
+words.6|[家事{かじ}]|housework
+words.6|[食器{しょっき}]|dishes; tableware
+words.6|[鍋{なべ}]|pot; pan
+words.6|[包丁{ほうちょう}]|kitchen knife
+words.6|[材料{ざいりょう}]|ingredients; materials
+words.6|[調味料{ちょうみりょう}]|seasoning
+words.6|[光熱費{こうねつひ}]|utility bills (power and gas)
+words.6|[留守{るす}]|being away from home
+words.6|[収納{しゅうのう}]|storage (space)
+words.6|[手入{てい}れ]|care; upkeep
+words.6|[暮{く}らす]|to live
+words.6|[干{ほ}す]|to hang out to dry
+words.6|[畳{たた}む]|to fold
+words.6|[磨{みが}く]|to polish; to brush (teeth)
+words.6|[拭{ふ}く]|to wipe
+words.6|[沸{わ}かす]|to boil (water)
+words.6|[炒{いた}める]|to stir-fry
+words.6|[煮{に}る]|to simmer; to boil (food)
+words.6|[刻{きざ}む]|to chop finely
+words.6|[混{ま}ぜる]|to mix
+words.6|[詰{つ}める]|to pack; to fill
+words.6|[むく]|to peel
+words.6|[貼{は}る]|to stick (on)
+words.6|[散{ち}らかる]|to be messy
+words.6|[散{ち}らかす]|to mess up; to scatter
+words.6|[分別{ぶんべつ}する]|to sort (rubbish)
+words.6|[清潔{せいけつ}]|clean; hygienic
+words.6|[快適{かいてき}]|comfortable
+words.7|[文化{ぶんか}]|culture
+words.7|[伝統{でんとう}]|tradition
+words.7|[歴史{れきし}]|history
+words.7|[芸術{げいじゅつ}]|art
+words.7|[作品{さくひん}]|work (of art)
+words.7|[展覧会{てんらんかい}]|exhibition
+words.7|[舞台{ぶたい}]|stage
+words.7|[劇場{げきじょう}]|theatre
+words.7|[観客{かんきゃく}]|audience; spectators
+words.7|[行事{ぎょうじ}]|event (seasonal or annual)
+words.7|[名所{めいしょ}]|famous place; sight
+words.7|[名物{めいぶつ}]|local speciality
+words.7|[温泉{おんせん}]|hot spring
+words.7|[宿{やど}]|inn; place to stay
+words.7|[観光客{かんこうきゃく}]|tourist
+words.7|[観光地{かんこうち}]|tourist spot
+words.7|[日帰{ひがえ}り]|day trip
+words.7|[団体{だんたい}]|group
+words.7|[個人{こじん}]|individual; personal
+words.7|[国内{こくない}]|domestic; within the country
+words.7|[免税{めんぜい}]|tax-free; duty-free
+words.7|[時差{じさ}]|time difference
+words.7|[乗客{じょうきゃく}]|passenger
+words.7|[満員{まんいん}]|full (of people)
+words.7|[混雑{こんざつ}]|congestion; crowds
+words.7|[遊園地{ゆうえんち}]|amusement park
+words.7|[登山{とざん}]|mountain climbing
+words.7|[茶道{さどう}]|tea ceremony
+words.7|[書道{しょどう}]|calligraphy
+words.7|[生{い}け花{ばな}]|flower arranging
+words.7|[入場料{にゅうじょうりょう}]|admission fee
+words.7|[パスポート]|passport
+words.7|[キャンプ]|camping
+words.7|[記念{きねん}]|commemoration; memento
+words.7|[旅{たび}]|journey
+words.7|[風景{ふうけい}]|scenery; landscape
+words.7|[案内所{あんないじょ}]|information desk
+words.7|[演奏{えんそう}する]|to perform (music)
+words.7|[撮影{さつえい}する]|to film; to take photos
+words.7|[鑑賞{かんしょう}する]|to enjoy; to appreciate (art)
+words.7|[参加{さんか}する]|to take part
+words.7|[見学{けんがく}する]|to visit and look round; to observe
+words.7|[体験{たいけん}する]|to experience; to try out
+words.7|[宿泊{しゅくはく}する]|to stay (at a hotel)
+words.7|[楽{たの}しむ]|to enjoy
+words.7|[味{あじ}わう]|to taste; to savour
+words.7|[訪{おとず}れる]|to visit (a place)
+words.7|[寄{よ}る]|to drop in
+words.7|[混{こ}む]|to be crowded
+words.7|[空{す}く]|to be empty; to get less crowded
+words.8|[与{あた}える]|to give; to cause (an effect)
+words.8|[得{え}る]|to gain; to obtain
+words.8|[含{ふく}む]|to include; to contain
+words.8|[加{くわ}える]|to add
+words.8|[比{くら}べる]|to compare
+words.8|[表{あらわ}す]|to express; to show
+words.8|[求{もと}める]|to ask for; to seek
+words.8|[認{みと}める]|to admit; to accept
+words.8|[疑{うたが}う]|to doubt; to suspect
+words.8|[信{しん}じる]|to believe
+words.8|[避{さ}ける]|to avoid
+words.8|[扱{あつか}う]|to handle; to treat
+words.8|[確{たし}かめる]|to make sure; to check
+words.8|[慣{な}れる]|to get used to
+words.8|[似合{にあ}う]|to suit; to look good on
+words.8|[当{あ}たり前{まえ}]|natural; obvious
+words.8|[適当{てきとう}]|suitable; careless (in casual use)
+words.8|[豊{ゆた}か]|rich; plentiful
+words.8|[正確{せいかく}]|accurate; exact
+words.8|[意外{いがい}]|unexpected; surprising
+words.8|[平気{へいき}]|fine; unbothered
+words.8|[決{けっ}して]|never (with a negative)
+words.8|[少{すこ}しも]|not at all (with a negative)
+words.8|[まるで]|just like; as if
+words.8|[たとえ]|even if
+words.8|[いきなり]|suddenly; without warning
+words.8|[次第{しだい}に]|gradually
+words.8|[ますます]|more and more
+words.8|[せっかく]|specially; with all the trouble taken
+words.8|[わざわざ]|going out of one's way (to)
+words.8|[わざと]|on purpose
+words.8|[ついに]|at last; finally
+words.8|[さすが]|as you would expect (of)
+words.8|[やはり]|as I thought; after all
+words.8|[なるべく]|as far as possible
+words.8|[どうせ]|anyway (resigned)
+words.8|[実{じつ}は]|actually; to tell the truth
+words.8|[まさか]|surely not; no way
+words.8|[一応{いちおう}]|just in case; for now
+words.8|[相変{あいか}わらず]|as usual; as ever
+words.8|[うっかり]|carelessly; without thinking
+words.8|[ぎりぎり]|just barely; at the last moment
+words.8|[しっかり]|firmly; properly
+words.8|[のんびり]|in a relaxed way
+words.8|[お世話{せわ}に なります]|thank you for your help (set phrase)
+words.8|[恐{おそ}れ入{い}ります]|I'm sorry to trouble you; thank you (very polite)
+words.8|[お邪魔{じゃま}します]|excuse me for intruding (entering a home)
+words.8|[かしこまりました]|certainly (to a customer or a superior)
+words.8|[お待{ま}たせ しました]|sorry to have kept you waiting
+words.8|[お先{さき}に 失礼{しつれい}します]|excuse me for leaving before you
+grammar.1|毎日{まいにち} 野菜{やさい} を [食{た}べる ように して います]。|I make a point of eating vegetables every day.
+grammar.1|夜{よる} は 甘{あま}い 物{もの} を [食{た}べない ように して います]。|I try not to eat sweet things at night.
+grammar.1|これから は 時間{じかん} に [遅{おく}れない ように します]。|From now on I'll make sure I'm not late.
+grammar.1|日本{にほん} に 来{き}て、 納豆{なっとう} が [食{た}べられる ように なりました]。|Since coming to Japan, I've become able to eat natto.
+grammar.1|最近{さいきん}、 子{こ}ども が 一人{ひとり} で 本{ほん} を [読{よ}む ように なりました]。|Recently my child has started reading books on her own.
+grammar.1|引{ひ}っ越{こ}して から、 あまり 料理{りょうり} を [しなく なりました]。|Since I moved, I've stopped cooking much.
+grammar.1|健康{けんこう} の ため に、 毎朝{まいあさ} [走{はし}る こと に しました]。|For my health, I've decided to run every morning.
+grammar.1|今年{ことし} の 夏{なつ} は 旅行{りょこう} に [行{い}かない こと に しました]。|I've decided not to go on a trip this summer.
+grammar.1|寝{ね}る 前{まえ} は スマホ を [見{み}ない こと に して います]。|I make it a rule not to look at my phone before bed.
+grammar.1|来月{らいげつ}、 大阪{おおさか} に [転勤{てんきん} する こと に なりました]。|It's been decided that I'm being transferred to Osaka next month.
+grammar.1|会議{かいぎ} は 木曜日{もくようび} に [行{おこな}う こと に なりました]。|It's been decided that the meeting will be on Thursday.
+grammar.1|この 部屋{へや} では たばこ を [吸{す}って は いけない こと に なって います]。|The rule is that you mustn't smoke in this room.
+grammar.1|弟{おとうと} は 毎日{まいにち} [ゲーム ばかり して います]。|My younger brother does nothing but play games every day.
+grammar.1|彼{かれ} は いつも 文句{もんく} を [言{い}って ばかり います]。|He's always complaining.
+grammar.1|この パン は [焼{や}いた ばかり] です。|This bread has just been baked.
+grammar.1|日本{にほん} に [来{き}た ばかり な ので]、 まだ 何{なに} も 分{わ}かりません。|I've only just come to Japan, so I don't know anything yet.
+grammar.1|今{いま} から [出{で}かける ところ] です。|I'm just about to go out.
+grammar.1|今{いま}、 晩{ばん}ご飯{はん} を [作{つく}って いる ところ] です。|I'm in the middle of making dinner.
+grammar.1|たった 今{いま}、 駅{えき} に [着{つ}いた ところ] です。|I've just this moment arrived at the station.
+grammar.1|もう 少{すこ}し で 電車{でんしゃ} に [乗{の}り遅{おく}れる ところ でした]。|I very nearly missed the train.
+grammar.1|鍵{かぎ} は かばん に [入{い}れた はず な のに]、 見{み}つかりません。|I'm sure I put the key in my bag, but I can't find it.
+grammar.1|あんなに 練習{れんしゅう} した ん だ から、 [負{ま}ける はず が ありません]。|We practised so hard, there's no way we can lose.
+grammar.1|昨日{きのう} [届{とど}く はず だった] 荷物{にもつ} が まだ 来{き}ません。|The parcel that should have arrived yesterday still hasn't come.
+grammar.1|十年{じゅうねん} も 日本{にほん} に いた なら、 日本語{にほんご} が 上手{じょうず} な [わけ です] ね。|If you were in Japan for ten years, no wonder your Japanese is so good.
+grammar.1|こんな 難{むずか}しい 問題{もんだい}、 子{こ}ども に [分{わ}かる わけ が ありません]。|There's no way a child could understand such a hard problem.
+grammar.1|肉{にく} が [嫌{きら}いな わけ では ありません] が、 あまり 食{た}べません。|It's not that I dislike meat, but I don't eat much of it.
+grammar.1|高{たか}い 物{もの} が [いつも いい わけ では ありません]。|Expensive things aren't always good.
+grammar.1|約束{やくそく} は [守{まも}る べき です]。|You should keep your promises.
+grammar.1|人{ひと} の 悪口{わるぐち} は [言{い}う べき では ありません]。|You shouldn't speak ill of others.
+grammar.1|もっと 早{はや}く 病院{びょういん} に [行{い}く べき でした]。|I should have gone to the hospital sooner.
+grammar.1|[狭{せま}い ながらも]、 自分{じぶん} の 家{いえ} が 一番{いちばん} です。|Small as it is, my own home is the best.
+grammar.1|彼{かれ} は 体{からだ} に 悪{わる}い と [知{し}り ながら]、 たばこ を やめません。|He knows it's bad for him, yet he won't stop smoking.
+grammar.1|[残念{ざんねん} ながら]、 今回{こんかい} は 参加{さんか} できません。|Unfortunately, I can't take part this time.
+grammar.1|買{か}い物{もの} の [ついでに]、 郵便局{ゆうびんきょく} に 寄{よ}りました。|While I was out shopping, I dropped in at the post office.
+grammar.1|コンビニ に [行{い}く ついでに]、 牛乳{ぎゅうにゅう} を 買{か}って きて くれる？|Since you're going to the convenience store, could you get some milk?
+grammar.1|[若{わか}い うちに]、 いろいろ な 国{くに} へ 行{い}って みたい です。|I want to visit lots of countries while I'm young.
+grammar.1|[温{あたた}かい うちに] 召{め}し上{あ}がって ください。|Please eat it while it's hot.
+grammar.1|[暗{くら}く ならない うちに] 帰{かえ}りましょう。|Let's go home before it gets dark.
+grammar.1|会議{かいぎ} の [最中{さいちゅう} に] 電話{でんわ} が 鳴{な}りました。|The phone rang in the middle of the meeting.
+grammar.1|料理{りょうり} を して いる [最中{さいちゅう} に]、 停電{ていでん} に なりました。|There was a power cut right while I was cooking.
+grammar.2|この 小説{しょうせつ} は 有名{ゆうめい}な 作家{さっか} [に よって] 書{か}かれました。|This novel was written by a famous author.
+grammar.2|国{くに} [に よって] 習慣{しゅうかん} が 違{ちが}います。|Customs differ from country to country.
+grammar.2|台風{たいふう} [に よって] 多{おお}く の 家{いえ} が 被害{ひがい} を 受{う}けました。|Many houses were damaged by the typhoon.
+grammar.2|天気予報{てんきよほう} [に よると]、 明日{あした} は 雪{ゆき} が 降{ふ}る そう です。|According to the weather forecast, it's going to snow tomorrow.
+grammar.2|ニュース [に よると]、 電車{でんしゃ} の 料金{りょうきん} が 上{あ}がる らしい です。|According to the news, train fares are going up.
+grammar.2|彼女{かのじょ} は 通訳{つうやく} [として] 会議{かいぎ} に 参加{さんか} しました。|She took part in the meeting as an interpreter.
+grammar.2|京都{きょうと} は 古{ふる}い お寺{てら} が 多{おお}い 町{まち} [として] 有名{ゆうめい} です。|Kyoto is famous as a city with many old temples.
+grammar.2|親{おや} [として]、 子{こ}ども の 安全{あんぜん} が 一番{いちばん} 心配{しんぱい} です。|As a parent, my child's safety is my biggest worry.
+grammar.2|日本{にほん} の 歴史{れきし} [に ついて] レポート を 書{か}きました。|I wrote a report on Japanese history.
+grammar.2|その 件{けん} [に ついて は]、 後{あと}で 説明{せつめい} します。|As for that matter, I'll explain later.
+grammar.2|先生{せんせい} [に 対{たい}して] 失礼{しつれい}な こと を 言{い}って は いけません。|You mustn't say rude things to your teacher.
+grammar.2|兄{あに} は 背{せ} が 高{たか}い の [に 対{たい}して]、 弟{おとうと} は 低{ひく}い です。|My older brother is tall, whereas my younger brother is short.
+grammar.2|この 写真{しゃしん} は 私{わたし} [に とって] 宝物{たからもの} です。|This photo is a treasure to me.
+grammar.2|外国人{がいこくじん} [に とって]、 敬語{けいご} は 難{むずか}しい です。|For foreigners, polite language is difficult.
+grammar.2|彼{かれ} は もう 三十歳{さんじゅっさい} な のに、 [子{こ}どもっぽい] ところ が あります。|He's already thirty, but he can be childish.
+grammar.2|最近{さいきん}、 [忘{わす}れっぽく] なりました。|I've become forgetful lately.
+grammar.2|冬{ふゆ} は [風邪{かぜ} を ひきがち] です。|In winter I tend to catch colds.
+grammar.2|彼{かれ} は 最近{さいきん}、 仕事{しごと} を [休{やす}みがち] です。|He's been missing a lot of work lately.
+grammar.2|今日{きょう} は 少{すこ}し [風邪{かぜ}気味{ぎみ}] です。|I think I'm coming down with a slight cold today.
+grammar.2|最近{さいきん} [太{ふと}り気味{ぎみ}] な ので、 甘{あま}い 物{もの} を 控{ひか}えて います。|I've been putting on a bit of weight lately, so I'm cutting down on sweets.
+grammar.2|時間{じかん} [さえ あれば]、 もっと 旅行{りょこう} したい です。|If only I had the time, I'd travel more.
+grammar.2|この ボタン を [押{お}し さえ すれば]、 お湯{ゆ} が 出{で}ます。|All you have to do is press this button and hot water comes out.
+grammar.2|彼{かれ} は 忙{いそが}しくて、 [日曜日{にちようび} さえ] 休{やす}めません。|He's so busy he can't even rest on Sundays.
+grammar.2|[いくら 考{かんが}えて も]、 答{こた}え が 分{わ}かりません。|However much I think about it, I can't work out the answer.
+grammar.2|[たとえ 雨{あめ} が 降{ふ}って も]、 試合{しあい} は 行{おこな}われます。|Even if it rains, the match will go ahead.
+grammar.2|今{いま} から [急{いそ}いだ と しても]、 九時{くじ} に は 間{ま}に合{あ}わない でしょう。|Even if we hurried now, we wouldn't make it by nine.
+grammar.2|休{やす}み の 日{ひ} は [映画{えいが} を 見{み}る とか] 本{ほん} を 読{よ}む とか して います。|On my days off I do things like watching films or reading.
+grammar.2|部屋{へや} に は [本{ほん} とか 雑誌{ざっし} とか] が たくさん あります。|There are lots of books, magazines and so on in the room.
+grammar.2|引{ひ}っ越{こ}し の 準備{じゅんび} [やら 仕事{しごと} やら] で、 毎日{まいにち} 忙{いそが}しい です。|What with preparing for the move and work, I'm busy every day.
+grammar.2|子{こ}ども の 頃{ころ}、 母{はは} に 野菜{やさい} を [食{た}べさせられました]。|When I was a child, my mother made me eat vegetables.
+grammar.2|昨日{きのう} は 部長{ぶちょう} に 遅{おそ}く まで [残業{ざんぎょう} させられました]。|Yesterday the manager made me work overtime until late.
+grammar.2|駅{えき} で 一時間{いちじかん} も [待{ま}たされました]。|I was kept waiting at the station for a whole hour.
+grammar.2|社長{しゃちょう} は もう [お帰{かえ}り に なりました]。|The company president has already left for the day.
+grammar.2|先生{せんせい} が [おっしゃった] とおり に やって みました。|I tried doing it exactly as you said.
+grammar.2|こちら の 資料{しりょう} を [ご覧{らん} ください]。|Please take a look at these materials.
+grammar.2|明日{あした} 三時{さんじ} に、 そちら に [伺{うかが}います]。|I'll come to your office at three tomorrow.
+grammar.2|会議{かいぎ} の 日程{にってい} は、 後{のち}ほど メール で [ご連絡{れんらく} します]。|I'll send you the meeting schedule by email later.
+grammar.2|本日{ほんじつ} は 体調{たいちょう} が 悪{わる}い ので、 [休{やす}ませて いただきます]。|I'm not feeling well, so I'll be taking today off.
+grammar.2|それでは、 説明{せつめい} [させて いただきます]。|Then allow me to explain.
+grammar.2|この 部屋{へや} を 少{すこ}し [使{つか}わせて いただけません か]。|Could I possibly use this room for a little while?
+talk.1|来週{らいしゅう} の 会議{かいぎ} です が、 何曜日{なんようび} が ご都合{つごう} よろしい でしょう か。|About next week's meeting: which day would suit you?|[水曜日{すいようび} の 午後{ごご} なら] 大丈夫{だいじょうぶ} です。|Wednesday afternoon would be fine.
+talk.1|新{あたら}しい 企画{きかく} に ついて、 ご意見{いけん} を いただけます か。|Could I have your opinion on the new plan?|いい と 思{おも}います が、 [費用{ひよう} が 少{すこ}し 高{たか}すぎる] かもしれません。|I think it's good, but the cost may be a little too high.
+talk.1|すみません、 先{さき}ほど の 説明{せつめい} が よく 分{わ}からなかった ん です が。|Sorry, I didn't quite follow the explanation just now.|では、 [もう 一度{いちど} 説明{せつめい} します] ね。|Then I'll explain it once more.
+talk.1|この 報告書{ほうこくしょ}、 いつ まで に 提出{ていしゅつ} すれば いい です か。|When do I need to hand in this report?|[金曜日{きんようび} まで に] お願{ねが}い します。|By Friday, please.
+talk.1|会議{かいぎ} の 結果{けっか} を 部長{ぶちょう} に 報告{ほうこく} して おいて くれます か。|Could you report the outcome of the meeting to the manager?|はい、 [今日中{きょうじゅう} に 報告{ほうこく} して おきます]。|Yes, I'll report it before the end of today.
+talk.1|明日{あした} の 打{う}ち合{あ}わせ、 場所{ばしょ} は どこ に なりました か。|Where is tomorrow's meeting going to be?|[三階{さんがい} の 会議室{かいぎしつ} に] なりました。|In the meeting room on floor 3.
+talk.1|田中{たなか}さん の 意見{いけん} に 賛成{さんせい} です か。|Do you agree with Tanaka's view?|[基本的{きほんてき} に は 賛成{さんせい} です] が、 一{ひと}つ 気{き} に なる 点{てん} が あります。|Basically I agree, but there's one point that bothers me.
+talk.1|お先{さき}に 失礼{しつれい} します。|I'll be going now. (leaving work)|[お疲{つか}れさま でした]。|Thanks for your hard work. See you.
+talk.1|申{もう}し訳{わけ} ない ん です が、 この 資料{しりょう} を 英語{えいご} に 訳{やく}して いただけません か。|Sorry to ask, but could you translate these materials into English?|いい です よ。 [いつ まで に 必要{ひつよう}] です か。|Sure. When do you need it by?
+talk.1|今週末{こんしゅうまつ}、 イベント の 手伝{てつだ}い を お願{ねが}い できます か。|Could you help out at the event this weekend?|すみません、 [その 日{ひ} は ちょっと 都合{つごう} が 悪{わる}くて]…。|I'm sorry, that day's a bit difficult for me...
+talk.1|悪{わる}い けど、 この 仕事{しごと}、 代{か}わって もらえない かな。|Sorry, but could you take this job over for me?|[今{いま} は 無理{むり} だ けど]、 午後{ごご} なら いい よ。|I can't right now, but this afternoon is fine.
+talk.1|来月{らいげつ} の 出張{しゅっちょう}、 行{い}って もらえます か。|Could you go on next month's business trip?|はい、 [私{わたし} で よければ] 行{い}きます。|Yes, if I'm the right person, I'll go.
+talk.1|この 仕事{しごと}、 君{きみ} に 任{まか}せて も いい かな。|Can I leave this job to you?|はい、 [ぜひ やらせて ください]。|Yes, please let me do it.
+talk.1|明日{あした} の 会議{かいぎ}、 私{わたし} の 代{か}わり に 出{で}て くれません か。|Could you attend tomorrow's meeting in my place?|[申{もう}し訳{わけ} ありません が]、 明日{あした} は 一日{いちにち} 外出{がいしゅつ} して います。|I'm very sorry, but I'm out all day tomorrow.
+talk.1|締{し}め切{き}り を 一日{いちにち} 延{の}ばして いただけない でしょう か。|Would it be possible to extend the deadline by a day?|[今回{こんかい} だけ です] よ。|Just this once, mind.
+talk.1|今夜{こんや}、 みんな で 飲{の}み に 行{い}く ん だ けど、 一緒{いっしょ} に どう？|We're all going for a drink tonight. Want to come?|ありがとう。 でも [今日{きょう} は 遠慮{えんりょ} して おく] よ。|Thanks, but I'll give it a miss today.
+talk.1|はい、 山田商事{やまだしょうじ} で ございます。|Hello, Yamada Trading.|[いつも お世話{せわ} に なって おります]。 ABC の 林{はやし} と 申{もう}します。|Thank you for your continued business. This is Hayashi from ABC.
+talk.1|恐{おそ}れ入{い}ります が、 鈴木{すずき} 部長{ぶちょう} は いらっしゃいます か。|Excuse me, is Mr Suzuki, the department manager, there?|申{もう}し訳{わけ} ございません。 [鈴木{すずき} は ただいま 席{せき} を 外{はず}して おります]。|I'm very sorry. Suzuki is away from his desk at the moment.
+talk.1|では、 お戻{もど}り に なったら、 お電話{でんわ} を いただける よう お伝{つた}え ください。|Then please ask him to call me back when he returns.|[かしこまりました]。 念{ねん} の ため、 お電話番号{でんわばんごう} を お願{ねが}い できます か。|Certainly. Just to be sure, could I have your phone number?
+talk.1|もしもし、 聞{き}こえます か。|Hello, can you hear me?|すみません、 [お電話{でんわ} が 少々{しょうしょう} 遠{とお}い よう な ん です が]。|Sorry, the line seems a little faint.
+talk.1|伝言{でんごん} を お願{ねが}い できます か。|Could I leave a message?|はい、 [承{うけたまわ}ります]。|Yes, I'll take it.
+talk.1|失礼{しつれい} です が、 どちら様{さま} でしょう か。|Excuse me, may I ask who's calling?|[東西銀行{とうざいぎんこう} の 小林{こばやし} と 申{もう}します]。|This is Kobayashi from Tozai Bank.
+talk.1|では、 失礼{しつれい} いたします。|Well then, goodbye.|[お電話{でんわ} ありがとう ございました]。|Thank you for calling.
+talk.1|すみません、 注文{ちゅうもん} した 物{もの} と 違{ちが}う 商品{しょうひん} が 届{とど}いた ん です が。|Excuse me, I've received a different item from the one I ordered.|[大変{たいへん} 申{もう}し訳{わけ} ございません]。 すぐ に お取{と}り替{か}え いたします。|We're terribly sorry. We'll exchange it right away.
+talk.1|隣{となり} の 部屋{へや} が うるさくて、 眠{ねむ}れない ん です。|The room next door is so noisy I can't sleep.|それ は [ご迷惑{めいわく} を おかけ しました]。 すぐ に 注意{ちゅうい} して きます。|We're sorry for the trouble. I'll go and have a word right away.
+talk.1|昨日{きのう} は 遅刻{ちこく} して しまって、 すみません でした。|I'm sorry for being late yesterday.|[次{つぎ} から 気{き} を つけて] ください ね。|Please be careful from now on.
+talk.1|書類{しょるい} に 間違{まちが}い が ありました よ。|There was a mistake in the documents.|申{もう}し訳{わけ} ありません。 [すぐ に 直{なお}します]。|I'm sorry. I'll correct it right away.
+talk.1|注文{ちゅうもん} して から 三十分{さんじゅっぷん} も 待{ま}って いる ん です けど。|I've been waiting thirty minutes since I ordered.|[大変{たいへん} お待{ま}たせ して おります]。 すぐ に お持{も}ち します。|We're very sorry for the wait. I'll bring it right away.
+talk.1|貸{か}した 本{ほん}、 まだ 返{かえ}して もらって ない けど。|You still haven't given me back the book I lent you.|ごめん、 [すっかり 忘{わす}れて た]。 明日{あした} 持{も}って くる ね。|Sorry, I completely forgot. I'll bring it tomorrow.
+talk.1|本当{ほんとう}に すみません でした。 二度{にど} と しません。|I'm truly sorry. I won't do it again.|[分{わ}かって くれれば いい です] よ。|As long as you understand, that's fine.
+talk.2|住所{じゅうしょ} が 変{か}わった ん です が、 どんな 手続{てつづ}き が 必要{ひつよう} です か。|I've moved house. What do I need to do?|[こちら の 用紙{ようし} に ご記入{きにゅう} ください]。|Please fill in this form.
+talk.2|在留{ざいりゅう} カード は お持{も}ち です か。|Do you have your residence card with you?|すみません、 [今日{きょう} は 持{も}って きて いません]。|Sorry, I haven't brought it today.
+talk.2|番号{ばんごう} で お呼{よ}び します ので、 少々{しょうしょう} お待{ま}ち ください。|We'll call your number, so please wait a moment.|[どの くらい かかります か]。|How long will it take?
+talk.2|口座{こうざ} を 開{ひら}きたい ん です が。|I'd like to open an account.|では、 [身分証明書{みぶんしょうめいしょ} と 印鑑{いんかん}] を お願{ねが}い します。|Then I'll need your ID and your personal seal, please.
+talk.2|海外{かいがい} に お金{かね} を 送{おく}りたい ん です が、 手数料{てすうりょう} は いくら です か。|I'd like to send money abroad. How much is the fee?|[金額{きんがく} に よって 違{ちが}います] ので、 こちら を ご覧{らん} ください。|It depends on the amount, so please have a look at this.
+talk.2|カード を なくして しまった ん です。|I've lost my card.|[すぐ に お止{と}め します] ので、 お名前{なまえ} と 生年月日{せいねんがっぴ} を お願{ねが}い します。|We'll block it right away. Could I have your name and date of birth?
+talk.2|印鑑{いんかん} が ない 場合{ばあい} は、 どう すれば いい です か。|What should I do if I don't have a seal?|[サイン でも 大丈夫{だいじょうぶ}] です よ。|A signature is fine too.
+talk.2|国民健康保険{こくみんけんこうほけん} の 手続{てつづ}き は どこ で できます か。|Where do I go to sign up for National Health Insurance?|[二階{にかい} の 三番{さんばん} 窓口{まどぐち}] で お願{ねが}い します。|At counter 3 on floor 2, please.
+talk.2|最近{さいきん} よく 眠{ねむ}れない ん です が、 どう したら いい でしょう か。|I can't sleep well lately. What should I do?|[寝{ね}る 前{まえ} に スマホ を 見{み}ない ほう が いい] です よ。|You'd better not look at your phone before bed.
+talk.2|仕事{しごと} を 辞{や}めよう か どう か 迷{まよ}って いる ん です。|I can't decide whether to quit my job.|[もう 少{すこ}し 様子{ようす} を 見{み}たら] どう です か。|Why not wait and see a little longer?
+talk.2|日本語{にほんご} が なかなか 上手{じょうず} に ならなくて…。|My Japanese just isn't getting any better...|[毎日{まいにち} 少{すこ}し ずつ 続{つづ}ける こと が 大切{たいせつ}] です よ。|What matters is keeping at it a little every day.
+talk.2|彼女{かのじょ} の 誕生日{たんじょうび} に 何{なに} を あげたら いい と 思{おも}う？|What do you think I should give my girlfriend for her birthday?|[本人{ほんにん} に 聞{き}いて みれば]？|Why don't you ask her yourself?
+talk.2|ちょっと 相談{そうだん} に 乗{の}って もらえません か。|Could I ask your advice about something?|いい です よ。 [どう した ん です か]。|Sure. What's the matter?
+talk.2|引{ひ}っ越{こ}す なら、 駅{えき} の 近{ちか}く と 静{しず}かな 所{ところ}、 どっち が いい かな。|If I move, which is better: near the station or somewhere quiet?|毎日{まいにち} 通勤{つうきん} する なら、 [駅{えき} に 近{ちか}い ほう が 便利{べんり}] だ よ。|If you commute every day, near the station is more convenient.
+talk.2|面接{めんせつ} で 緊張{きんちょう} しない 方法{ほうほう} って あります か。|Is there a way not to get nervous in interviews?|[何度{なんど} も 練習{れんしゅう} して おけば] 大丈夫{だいじょうぶ} です よ。|If you practise it plenty of times beforehand, you'll be fine.
+talk.2|アドバイス、 ありがとう ございました。 やって みます。|Thanks for the advice. I'll give it a try.|[うまく いく と いい です] ね。|I hope it goes well.
+talk.2|今度{こんど} の 土曜日{どようび}、 空{あ}いて る？|Are you free this Saturday?|[午前中{ごぜんちゅう} は 用事{ようじ} が ある けど]、 午後{ごご} なら 空{あ}いて る よ。|I've got something on in the morning, but I'm free in the afternoon.
+talk.2|待{ま}ち合{あ}わせ、 何時{なんじ} に する？|What time shall we meet?|[二時{にじ} に 駅前{えきまえ} で] どう？|How about two o'clock in front of the station?
+talk.2|ごめん、 急{きゅう}に 仕事{しごと} が 入{はい}っちゃって、 明日{あした} 行{い}けなく なった。|Sorry, some work's suddenly come up and I can't make it tomorrow.|[それ なら 仕方{しかた} ない] ね。 また 今度{こんど} に しよう。|Well, it can't be helped then. Let's do it another time.
+talk.2|予約{よやく} の 日{ひ} を 変更{へんこう} したい ん です が。|I'd like to change the date of my booking.|かしこまりました。 [何日{なんにち} に なさいます か]。|Certainly. Which date would you like?
+talk.2|雨{あめ} が 降{ふ}ったら、 バーベキュー は どう する？|What do we do about the barbecue if it rains?|[雨{あめ} なら 来週{らいしゅう} に 延期{えんき} しよう]。|If it rains, let's put it off till next week.
+talk.2|すみません、 少{すこ}し 遅{おく}れそう です。|Sorry, it looks like I'll be a bit late.|分{わ}かりました。 [先{さき} に お店{みせ} に 入{はい}って います] ね。|OK. I'll go into the restaurant ahead of you, then.
+talk.2|旅行{りょこう} の 日程{にってい}、 一日{いちにち} 早{はや}めて も いい？|Is it OK if we bring the trip forward by a day?|[私{わたし} は どっち でも いい] よ。|Either is fine with me.
+talk.2|おはよう ございます。 今日{きょう} も 暑{あつ}く なりそう です ね。|Good morning. Looks like it'll be hot again today.|[本当{ほんとう} です ね]。 毎日{まいにち} 蒸{む}し暑{あつ}くて 嫌{いや} に なります。|It really does. These muggy days are getting me down.
+talk.2|いつも 夜{よる} 遅{おそ}く まで うるさくて、 すみません。|Sorry about the noise late every night.|いえいえ、 [全然{ぜんぜん} 気{き} に なりません] よ。|Oh no, it doesn't bother me at all.
+talk.2|これ、 田舎{いなか} から 送{おく}って きた みかん です。 よかったら どうぞ。|These are mandarins sent from my home town. Help yourself if you like.|わあ、 [いつも すみません]。 いただきます。|Oh, you're always so kind. Thank you.
+talk.2|最近{さいきん}、 お子{こ}さん、 大{おお}きく なりました ね。|Your child's really grown lately.|ええ、 [もう すぐ 小学生{しょうがくせい} な ん です] よ。|Yes, she'll be starting primary school soon.
+talk.2|来週{らいしゅう} の 日曜日{にちようび}、 町内{ちょうない} の 掃除{そうじ} が ある そう です よ。|I hear there's a neighbourhood clean-up next Sunday.|そう です か。 [何時{なんじ} から です か]。|Oh, really? What time does it start?
+talk.2|旅行{りょこう} です か。 いい です ね。|Going on a trip? How nice.|ええ、 [ちょっと 実家{じっか} まで]。 三日{みっか} ほど 留守{るす} に します。|Yes, just back to my parents' place. I'll be away for about three days.
+talk.2|何{なに} か 困{こま}った こと が あったら、 いつでも 言{い}って ください ね。|If you ever have any problems, just let me know.|[そう 言{い}って いただける と 心強{こころづよ}い です]。|It's reassuring to hear you say that.

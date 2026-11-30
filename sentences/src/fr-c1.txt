@@ -1,473 +1,471 @@
 # French C1 (CEFR), written for this repo. Standard metropolitan French (fr-FR) is the base; common Belgian, Swiss
 # and Québec usage is noted in the lessons and notes. Builds on fr-a1, fr-a2, fr-b1 and fr-b2 (no word of their word
-# parts repeats). [brackets] mark the key phrase in French. The course explains in English, German, Chinese, Japanese
-# and Korean.
-# Grammar lines: part|French|English|German|Chinese (Simplified)|Japanese|Korean
-# Conversation lines: part|A in the six languages|B's reply in the six languages (the reply carries the brackets)
+# parts repeats). [brackets] mark the key phrase in French.
+# Grammar lines: part|French|English
+# Conversation lines: part|A in both columns|B's reply in both columns (the reply carries the brackets)
 # Rows of the ordering exercise never contain guillemets: they would become word tiles of their own.
-@cols fr en de zh-Hans ja ko
+@cols fr en
 @taught fr
-@title grammar.1|Modality, the literary subjunctive, concession and hypothesis|Modalität, literarischer Subjonctif, Einräumung und Hypothese|情态、书面语虚拟式、让步和假设|モダリティ・文語の接続法・譲歩・仮定|양태, 문어체 접속법, 양보, 가정
-@title talk.1|Presentations, argumentation and academic discussion|Vorträge, Argumentation und wissenschaftliche Diskussion|学术报告、论证和学术讨论|発表・論証・学術的な議論|발표, 논증, 학술 토론
-# @goal part|example in French|why x5|can x5
-@goal grammar.1|Quand bien même il pleuvrait, nous partirions.|At C1 you say exactly how certain something is and on what condition it holds. Il se peut que, il n'est pas exclu que and force est de constater weigh a claim; quand bien même, pour peu que, si tant est que and à supposer que set a hypothesis; si riche soit-il and quelles que soient concede. “{ex}” Literature and the press add the imparfait and plus-que-parfait of the subjunctive (qu'il partît, eût-il su) and a literary ne (je ne saurais, je n'ose).|Auf C1 sagst du genau, wie sicher etwas ist und unter welcher Bedingung es gilt. il se peut que, il n'est pas exclu que und force est de constater gewichten eine Aussage; quand bien même, pour peu que, si tant est que und à supposer que stellen eine Hypothese auf; si riche soit-il und quelles que soient räumen etwas ein. „{ex}“ Literatur und Presse fügen das imparfait und plus-que-parfait des Subjonctif hinzu (qu'il partît, eût-il su) sowie ein literarisches ne (je ne saurais, je n'ose).|到了C1，你要能准确说出一件事有多大把握、在什么条件下成立。il se peut que、il n'est pas exclu que、force est de constater 用来衡量说法的分量；quand bien même、pour peu que、si tant est que、à supposer que 用来提出假设；si riche soit-il、quelles que soient 用来让步。“{ex}”文学作品和报刊还会用虚拟式未完成过去时和愈过去时（qu'il partît、eût-il su），以及书面语的 ne（je ne saurais、je n'ose）。|C1では、物事がどのくらい確かで、どんな条件で成り立つのかを正確に言います。il se peut que、il n'est pas exclu que、force est de constater は主張の確かさを示し、quand bien même、pour peu que、si tant est que、à supposer que は仮定を立て、si riche soit-il や quelles que soient は譲歩を表します。「{ex}」 文学や新聞では、接続法半過去・大過去（qu'il partît、eût-il su）や文語の ne（je ne saurais、je n'ose）も使われます。|C1에서는 어떤 일이 얼마나 확실한지, 어떤 조건에서 성립하는지를 정확히 말해요. il se peut que, il n'est pas exclu que, force est de constater는 주장의 무게를 재고, quand bien même, pour peu que, si tant est que, à supposer que는 가정을 세우고, si riche soit-il와 quelles que soient는 양보를 나타내요. “{ex}” 문학과 신문에는 접속법 반과거·대과거(qu'il partît, eût-il su)와 문어체 ne(je ne saurais, je n'ose)도 나와요.|Understand and type sentences that weigh how likely something is (il se peut que, il n'est pas exclu que, il y a fort à parier que, devoir and pouvoir in the past conditional), set a hypothesis (quand bien même, pour peu que, si tant est que, à supposer que, en admettant que, dans l'hypothèse où), concede (si riche soit-il, aussi… que, quel que, où que, qui que, quoi qu'il en soit, encore que); recognise the imparfait and plus-que-parfait of the subjunctive and the literary ne in reading.|Sätze verstehen und schreiben, die abwägen, wie wahrscheinlich etwas ist (il se peut que, il n'est pas exclu que, il y a fort à parier que, devoir und pouvoir im conditionnel passé), eine Hypothese aufstellen (quand bien même, pour peu que, si tant est que, à supposer que, en admettant que, dans l'hypothèse où) und etwas einräumen (si riche soit-il, aussi… que, quel que, où que, qui que, quoi qu'il en soit, encore que); beim Lesen das imparfait und plus-que-parfait des Subjonctif und das literarische ne erkennen.|能理解并输入以下句子：衡量可能性（il se peut que、il n'est pas exclu que、il y a fort à parier que、条件式过去时的 devoir 和 pouvoir），提出假设（quand bien même、pour peu que、si tant est que、à supposer que、en admettant que、dans l'hypothèse où），表示让步（si riche soit-il、aussi… que、quel que、où que、qui que、quoi qu'il en soit、encore que）；阅读时能认出虚拟式未完成过去时、愈过去时和书面语的 ne。|可能性を見積もる文（il se peut que、il n'est pas exclu que、il y a fort à parier que、条件法過去の devoir・pouvoir）、仮定を立てる文（quand bien même、pour peu que、si tant est que、à supposer que、en admettant que、dans l'hypothèse où）、譲歩の文（si riche soit-il、aussi… que、quel que、où que、qui que、quoi qu'il en soit、encore que）を理解して入力できます。読むときに接続法半過去・大過去と文語の ne を見分けられます。|가능성을 따지는 문장(il se peut que, il n'est pas exclu que, il y a fort à parier que, 조건법 과거의 devoir와 pouvoir), 가정을 세우는 문장(quand bien même, pour peu que, si tant est que, à supposer que, en admettant que, dans l'hypothèse où), 양보하는 문장(si riche soit-il, aussi… que, quel que, où que, qui que, quoi qu'il en soit, encore que)을 이해하고 입력할 수 있어요. 글을 읽을 때 접속법 반과거·대과거와 문어체 ne를 알아볼 수 있어요.
-@goal talk.1|Il n'en demeure pas moins que le statu quo coûte plus cher.|At C1 you give a structured talk, take questions without losing your thread and defend a position with evidence: you announce your plan, cite your sources, admit the limits of your work and conclude. “{ex}”|Auf C1 hältst du einen gegliederten Vortrag, beantwortest Fragen, ohne den Faden zu verlieren, und verteidigst eine Position mit Belegen: Du kündigst deine Gliederung an, nennst deine Quellen, räumst die Grenzen deiner Arbeit ein und ziehst ein Fazit. „{ex}“|到了C1，你要能做一场结构清晰的报告，回答提问时不乱思路，并用证据捍卫自己的立场：先介绍提纲，引用出处，承认研究的局限，最后作出结论。“{ex}”|C1では、構成のしっかりした発表をし、話の筋を失わずに質問に答え、根拠を挙げて立場を守ります。構成を予告し、出典を示し、研究の限界を認め、結論を述べます。「{ex}」|C1에서는 짜임새 있는 발표를 하고, 흐름을 잃지 않고 질문에 답하고, 근거를 들어 입장을 지켜요. 발표 구성을 미리 알리고, 출처를 밝히고, 연구의 한계를 인정하고, 결론을 내려요. “{ex}”|Understand common lines and choose the right reply when you open and structure a presentation, refer to a graph, answer and reframe questions, state a thesis and back it up, anticipate an objection, define your terms, admit the limits of a study, challenge a generalisation and conclude.|Gängige Sätze verstehen und die passende Antwort auswählen, wenn du einen Vortrag eröffnest und gliederst, auf eine Grafik verweist, Fragen beantwortest und einordnest, eine These aufstellst und belegst, einem Einwand zuvorkommst, deine Begriffe klärst, die Grenzen einer Studie einräumst, eine Verallgemeinerung infrage stellst und ein Fazit ziehst.|在开场并安排报告结构、提到图表、回答并重新界定问题、提出并论证观点、预先回应反对意见、界定术语、承认研究的局限、质疑以偏概全的说法以及作结论时，能听懂常用的话并选出合适的回答。|発表を始めて構成を示すとき、グラフに触れるとき、質問に答えて論点を整理するとき、主張を立てて裏づけるとき、反論を先取りするとき、用語を定義するとき、研究の限界を認めるとき、一般化に異を唱えるとき、結論を述べるときに、よく使う言葉を理解し、合う返事を選べます。|발표를 시작하고 구성을 밝힐 때, 그래프를 가리킬 때, 질문에 답하고 논점을 정리할 때, 주장을 세우고 뒷받침할 때, 반론을 예상할 때, 용어를 정의할 때, 연구의 한계를 인정할 때, 일반화에 이의를 제기할 때, 결론을 낼 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
-grammar.1|[Il se peut qu'il ait] oublié notre rendez-vous.|He may have forgotten our appointment.|Es kann sein, dass er unseren Termin vergessen hat.|他可能把我们的约会忘了。|彼は約束を忘れたのかもしれません。|그가 우리 약속을 잊어버렸을 수도 있어요.
-grammar.1|[Il n'est pas exclu que] la réunion soit reportée.|It can't be ruled out that the meeting will be postponed.|Es ist nicht ausgeschlossen, dass die Sitzung verschoben wird.|会议延期也不是没有可能。|会議が延期される可能性もなくはありません。|회의가 연기될 가능성도 배제할 수 없어요.
-grammar.1|Le train [aurait dû arriver] il y a une heure.|The train should have arrived an hour ago.|Der Zug hätte vor einer Stunde ankommen sollen.|火车一个小时前就应该到了。|列車は1時間前に着いているはずでした。|기차는 한 시간 전에 도착했어야 했어요.
-grammar.1|Vous [auriez pu me prévenir] plus tôt.|You could have warned me earlier.|Sie hätten mir früher Bescheid geben können.|您本可以早点通知我的。|もっと早く知らせてくださればよかったのに。|좀 더 일찍 알려 주실 수도 있었잖아요.
-grammar.1|Il [devait être] minuit quand ils sont rentrés.|It must have been midnight when they got home.|Es muss Mitternacht gewesen sein, als sie heimkamen.|他们回到家时大概已经半夜了。|彼らが帰ってきたのは真夜中ごろだったはずです。|그들이 집에 돌아왔을 때는 자정쯤이었을 거예요.
-grammar.1|[Il y a fort à parier que] les prix augmenteront encore.|It's a safe bet that prices will rise again.|Man kann darauf wetten, dass die Preise weiter steigen.|几乎可以肯定，物价还会上涨。|物価がまた上がるのはまず間違いありません。|물가가 또 오를 게 거의 확실해요.
-grammar.1|[Force est de constater que] la réforme a échoué.|One has to admit that the reform has failed.|Man muss feststellen, dass die Reform gescheitert ist.|我们不得不承认，这项改革失败了。|改革が失敗したことは認めざるをえません。|개혁이 실패했다는 것을 인정하지 않을 수 없어요.
-grammar.1|Ce projet [est susceptible d'intéresser] nos partenaires.|This project is likely to interest our partners.|Dieses Projekt könnte unsere Partner interessieren.|这个项目可能会引起我们合作伙伴的兴趣。|この企画は取引先の関心を引く可能性があります。|이 프로젝트는 우리 협력사들의 관심을 끌 만해요.
-grammar.1|[Il est à craindre que] la situation ne s'aggrave.|It is to be feared that the situation will get worse.|Es ist zu befürchten, dass sich die Lage verschlechtert.|恐怕局势会进一步恶化。|事態が悪化するおそれがあります。|상황이 악화될까 우려돼요.
-grammar.1|[Il semblerait que] le dossier soit incomplet.|It would seem that the file is incomplete.|Es scheint, dass die Akte unvollständig ist.|看来材料不太齐全。|書類に不備があるようです。|서류가 미비한 것 같아요.
-grammar.1|Il fallait [qu'il partît] avant l'aube.|He had to leave before dawn.|Er musste vor Tagesanbruch aufbrechen.|他必须在黎明前出发。|彼は夜明け前に発たなければなりませんでした。|그는 새벽이 오기 전에 떠나야 했어요.
-grammar.1|Elle craignait [qu'on ne la reconnût].|She was afraid of being recognised.|Sie fürchtete, man könnte sie erkennen.|她生怕被人认出来。|彼女は人に気づかれるのを恐れていました。|그녀는 누가 자기를 알아볼까 봐 두려웠어요.
-grammar.1|Bien qu'il [eût terminé] son travail, il resta au bureau.|Although he had finished his work, he stayed at the office.|Obwohl er seine Arbeit beendet hatte, blieb er im Büro.|虽然他已经做完了工作，却还是留在办公室里。|仕事を終えていたのに、彼は会社に残りました。|일을 다 끝냈는데도 그는 사무실에 남아 있었어요.
-grammar.1|Je doutais [qu'il vînt] à la fête.|I doubted he would come to the party.|Ich bezweifelte, dass er zum Fest kommen würde.|我当时怀疑他会不会来参加聚会。|彼がパーティーに来るとは思えませんでした。|그가 파티에 올지 의심스러웠어요.
-grammar.1|[Eût-il su] la vérité, il n'aurait rien dit.|Even if he had known the truth, he wouldn't have said anything.|Selbst wenn er die Wahrheit gekannt hätte, hätte er nichts gesagt.|即使他知道了真相，也什么都不会说。|たとえ真実を知っていたとしても、彼は何も言わなかったでしょう。|설령 진실을 알았더라도 그는 아무 말도 하지 않았을 거예요.
-grammar.1|[Qui l'eût cru] ? Le petit village est devenu célèbre.|Who would have thought it? The little village has become famous.|Wer hätte das gedacht? Das kleine Dorf ist berühmt geworden.|谁能想到呢？这个小村庄出名了。|だれが思っただろうか。あの小さな村が有名になった。|누가 그럴 줄 알았겠어요? 그 작은 마을이 유명해졌어요.
-grammar.1|[Quand bien même il pleuvrait], nous partirions.|Even if it rained, we would leave.|Selbst wenn es regnen sollte, würden wir losfahren.|就算下雨，我们也会出发。|たとえ雨が降っても、私たちは出発します。|설령 비가 온다 해도 우리는 떠날 거예요.
-grammar.1|[Pour peu qu'on l'encourage], il fait des merveilles.|Give him the slightest encouragement and he works wonders.|Wenn man ihn nur ein bisschen ermutigt, wirkt er Wunder.|只要稍微鼓励他一下，他就能创造奇迹。|少し励ましさえすれば、彼はすばらしい働きをします。|조금만 격려해 주면 그는 놀라운 일을 해내요.
-grammar.1|Nous signerons, [si tant est que] le contrat soit clair.|We'll sign, provided of course that the contract is clear.|Wir unterschreiben, sofern der Vertrag überhaupt klar ist.|我们会签字，前提是合同确实写得清楚。|契約がはっきりしていればの話ですが、署名します。|계약서가 명확하기만 하다면 서명할게요.
-grammar.1|[À supposer que] vous ayez raison, que proposez-vous ?|Supposing you're right, what do you suggest?|Angenommen, Sie haben recht: Was schlagen Sie vor?|假设您说得对，那您有什么建议？|仮にあなたが正しいとして、何を提案しますか。|당신 말이 맞다고 치면, 뭘 제안하시겠어요?
-grammar.1|[En admettant que] le budget soit voté, les travaux commenceront en mai.|Assuming the budget is passed, the work will start in May.|Vorausgesetzt, der Haushalt wird verabschiedet, beginnen die Arbeiten im Mai.|假如预算获得通过，工程将在五月开工。|予算が可決されたとすれば、工事は5月に始まります。|예산이 통과된다고 가정하면 공사는 5월에 시작될 거예요.
-grammar.1|[Pour autant que je sache], rien n'a été décidé.|As far as I know, nothing has been decided.|Soviel ich weiß, ist noch nichts entschieden.|据我所知，什么都还没决定。|私の知るかぎり、まだ何も決まっていません。|제가 아는 한 아무것도 결정되지 않았어요.
-grammar.1|[Si riche soit-il], il ne peut pas tout acheter.|However rich he may be, he can't buy everything.|So reich er auch sein mag, er kann nicht alles kaufen.|他再有钱，也不可能什么都买得到。|どんなに金持ちでも、彼に何でも買えるわけではありません。|그가 아무리 부자라도 모든 걸 살 수는 없어요.
-grammar.1|[Aussi surprenant que cela puisse paraître], il a refusé.|Surprising as it may seem, he said no.|So überraschend das auch scheinen mag, er hat abgelehnt.|这听起来可能很意外，但他拒绝了。|意外に思えるかもしれませんが、彼は断りました。|놀랍게 들릴지 모르지만 그는 거절했어요.
-grammar.1|[Quelles que soient] vos raisons, vous auriez dû appeler.|Whatever your reasons, you should have called.|Was auch immer Ihre Gründe sind, Sie hätten anrufen sollen.|不管您有什么理由，都应该打个电话。|どんな理由があったにせよ、電話はするべきでした。|이유가 무엇이든 전화는 하셨어야죠.
-grammar.1|[Où que tu ailles], je te suivrai.|Wherever you go, I'll follow you.|Wohin du auch gehst, ich folge dir.|不管你去哪儿，我都跟着你。|君がどこへ行こうと、ついていくよ。|네가 어디를 가든 따라갈게.
-grammar.1|[Qui que vous soyez], vous devez respecter les règles.|Whoever you are, you must follow the rules.|Wer Sie auch sind, Sie müssen die Regeln einhalten.|不管您是谁，都必须遵守规定。|あなたがどなたであっても、規則は守っていただきます。|당신이 누구든 규칙은 지켜야 해요.
-grammar.1|[Quoi qu'il en soit], la décision est prise.|Be that as it may, the decision has been made.|Wie dem auch sei, die Entscheidung ist gefallen.|不管怎样，决定已经做出了。|いずれにせよ、決定はもう下されました。|어쨌든 결정은 내려졌어요.
-grammar.1|[Pour intéressant qu'il soit], ce livre est trop long.|Interesting as it is, this book is too long.|So interessant es auch ist, dieses Buch ist zu lang.|这本书虽然有意思，但太长了。|おもしろいことはおもしろいが、この本は長すぎます。|이 책은 흥미롭긴 해도 너무 길어요.
-grammar.1|[Dût-il y passer] la nuit, il finira ce rapport.|Even if it takes him all night, he'll finish this report.|Und wenn er die ganze Nacht dafür braucht, er wird diesen Bericht fertig schreiben.|哪怕要熬一整夜，他也会把这份报告写完。|たとえ徹夜することになっても、彼はこの報告書を仕上げるでしょう。|밤을 새우는 한이 있어도 그는 이 보고서를 끝낼 거예요.
-grammar.1|[Qu'il pleuve ou qu'il vente], le marché a lieu.|Come rain or shine, the market goes ahead.|Ob es regnet oder stürmt, der Markt findet statt.|不管刮风下雨，集市都照常举行。|雨が降ろうが風が吹こうが、市場は開かれます。|비가 오든 바람이 불든 시장은 열려요.
-grammar.1|[Dans l'hypothèse où] les ventes baisseraient, nous réduirions les coûts.|If sales were to fall, we would cut costs.|Für den Fall, dass die Verkäufe zurückgehen, würden wir die Kosten senken.|如果销量下降，我们就会削减成本。|売り上げが落ちた場合には、経費を削減します。|매출이 떨어질 경우에는 비용을 줄일 거예요.
-grammar.1|Il a fait du bon travail, [encore qu'il ait] pris du retard.|He did a good job, although he did fall behind.|Er hat gute Arbeit geleistet, wenn er auch in Verzug geraten ist.|他干得不错，尽管进度有点落后。|いい仕事をしました。もっとも、遅れは出ましたが。|일을 잘하긴 했어요. 일정이 좀 늦어지긴 했지만요.
-grammar.1|Je [ne saurais] vous dire combien je suis touché.|I cannot tell you how touched I am.|Ich kann Ihnen gar nicht sagen, wie gerührt ich bin.|我无法向您表达我有多么感动。|どれほど感激しているか、言葉では言い表せません。|제가 얼마나 감동했는지 말로 다 할 수 없어요.
-grammar.1|Il [n'a cessé de] pleuvoir toute la semaine.|It hasn't stopped raining all week.|Es hat die ganze Woche unaufhörlich geregnet.|雨下了整整一个星期，一直没停。|一週間ずっと雨が降りやみませんでした。|일주일 내내 비가 그치지 않았어요.
-grammar.1|Je [n'ose] y croire.|I hardly dare believe it.|Ich wage es kaum zu glauben.|我简直不敢相信。|とても信じられません。|감히 믿을 수가 없어요.
-grammar.1|Elle est plus douée [qu'on ne le pense].|She's more gifted than people think.|Sie ist begabter, als man denkt.|她比大家想的更有天赋。|彼女は人が思っている以上に才能があります。|그녀는 사람들이 생각하는 것보다 재능이 있어요.
-grammar.1|Agissons [avant qu'il ne soit] trop tard.|Let's act before it is too late.|Handeln wir, bevor es zu spät ist.|趁现在还不太晚，赶快行动吧。|手遅れにならないうちに行動しましょう。|너무 늦기 전에 행동합시다.
-grammar.1|Je [ne puis] accepter cette proposition.|I cannot accept this proposal.|Ich kann diesen Vorschlag nicht annehmen.|我不能接受这个提议。|このご提案はお受けできかねます。|이 제안은 받아들일 수 없습니다.
-grammar.1|[Si je ne m'abuse], la réunion a lieu demain.|Unless I'm mistaken, the meeting is tomorrow.|Wenn ich mich nicht irre, ist die Sitzung morgen.|如果我没记错的话，会议是明天。|私の思い違いでなければ、会議は明日です。|제가 잘못 알고 있는 게 아니라면 회의는 내일이에요.
-talk.1|Vous pouvez commencer, nous vous écoutons.|You can begin, we're listening.|Sie können anfangen, wir hören Ihnen zu.|您可以开始了，我们洗耳恭听。|どうぞ始めてください。うかがいます。|시작하셔도 됩니다. 듣고 있겠습니다.|Merci. [Mon exposé s'articule autour de] trois axes.|Thank you. My talk is built around three main points.|Danke. Mein Vortrag gliedert sich in drei Schwerpunkte.|谢谢。我的报告围绕三个方面展开。|ありがとうございます。私の発表は三つの柱で構成されています。|감사합니다. 제 발표는 세 가지 축으로 구성되어 있습니다.
-talk.1|Par quoi allez-vous commencer ?|What are you going to start with?|Womit fangen Sie an?|您打算从哪里讲起？|何から始めますか。|무엇부터 시작하실 건가요?|[Dans un premier temps], je présenterai le contexte de l'étude.|First of all, I will present the background to the study.|Zunächst stelle ich den Hintergrund der Studie vor.|首先，我会介绍这项研究的背景。|まず、研究の背景をご説明します。|먼저 연구의 배경을 소개하겠습니다.
-talk.1|Et ensuite ?|And after that?|Und danach?|然后呢？|そのあとは？|그다음에는요?|[Je m'attarderai ensuite sur] les résultats les plus surprenants.|Then I will dwell on the most surprising results.|Danach gehe ich ausführlicher auf die überraschendsten Ergebnisse ein.|接着我会重点讲一讲最出人意料的结果。|次に、最も意外な結果を詳しく取り上げます。|이어서 가장 놀라운 결과를 자세히 다루겠습니다.
-talk.1|Vous avez combien de temps ?|How much time do you have?|Wie viel Zeit haben Sie?|您有多长时间？|持ち時間はどのくらいですか。|시간이 얼마나 있으세요?|Vingt minutes. [Je serai donc bref sur] la méthode.|Twenty minutes. So I will keep the method short.|Zwanzig Minuten. Zur Methode fasse ich mich also kurz.|二十分钟。所以方法部分我会简单带过。|20分です。ですから方法については手短にします。|20분입니다. 그래서 방법론은 간단히 말씀드리겠습니다.
-talk.1|On voit mal le graphique du fond de la salle.|You can hardly see the graph from the back of the room.|Von hinten im Saal sieht man die Grafik kaum.|从会场后面看不太清图表。|会場の後ろからはグラフがよく見えません。|강의실 뒤쪽에서는 그래프가 잘 안 보여요.|Pardon. [Comme vous pouvez le constater], la courbe monte après 2020.|Sorry. As you can see, the curve rises after 2020.|Entschuldigung. Wie Sie sehen, steigt die Kurve nach 2020 an.|抱歉。大家可以看到，曲线在2020年以后上升。|失礼しました。ご覧のとおり、曲線は2020年以降上昇しています。|죄송합니다. 보시다시피 곡선은 2020년 이후 상승합니다.
-talk.1|J'ai une question sur votre échantillon.|I have a question about your sample.|Ich habe eine Frage zu Ihrer Stichprobe.|我对您的样本有个问题。|サンプルについて質問があります。|표본에 대해 질문이 있습니다.|[Je vous remercie pour cette question], elle est essentielle.|Thank you for that question, it's a crucial one.|Vielen Dank für diese Frage, sie ist ganz wesentlich.|谢谢您提出这个问题，它非常关键。|ご質問ありがとうございます。とても大事な点です。|좋은 질문 감사합니다. 아주 중요한 점입니다.
-talk.1|Pourquoi n'avez-vous interrogé que des étudiants ?|Why did you only survey students?|Warum haben Sie nur Studierende befragt?|您为什么只调查了大学生？|なぜ学生だけを調査したのですか。|왜 대학생만 조사하셨나요?|[C'est une limite que je reconnais volontiers].|That's a limitation I readily acknowledge.|Das ist eine Schwäche, die ich gern einräume.|这是我乐于承认的一个局限。|それは私も率直に認める限界です。|그건 제가 기꺼이 인정하는 한계입니다.
-talk.1|Et les données de 2022, vous les avez prises en compte ?|And the 2022 data, did you take them into account?|Und die Daten von 2022, haben Sie die berücksichtigt?|那2022年的数据，您考虑进去了吗？|2022年のデータは考慮されましたか。|2022년 데이터도 반영하셨나요?|[Si je comprends bien votre question], vous parlez des chiffres officiels ?|If I understand your question correctly, you mean the official figures?|Wenn ich Ihre Frage richtig verstehe, meinen Sie die offiziellen Zahlen?|如果我没理解错的话，您指的是官方数据吧？|ご質問の趣旨は、公式の数字のことでしょうか。|질문을 제가 제대로 이해했다면, 공식 수치를 말씀하시는 건가요?
-talk.1|Avez-vous étudié l'effet sur les salaires ?|Did you study the effect on wages?|Haben Sie die Auswirkungen auf die Löhne untersucht?|您研究过对工资的影响吗？|賃金への影響は調べましたか。|임금에 미치는 영향도 연구하셨나요?|[Cela dépasse le cadre de cette étude], mais c'est une piste intéressante.|That goes beyond the scope of this study, but it's an interesting avenue.|Das geht über den Rahmen dieser Studie hinaus, ist aber ein interessanter Ansatz.|这超出了本研究的范围，不过是个有意思的方向。|それはこの研究の範囲を超えますが、興味深い視点です。|그건 이번 연구의 범위를 벗어나지만 흥미로운 방향입니다.
-talk.1|Vous pourriez donner un exemple concret ?|Could you give a concrete example?|Könnten Sie ein konkretes Beispiel nennen?|您能举个具体的例子吗？|具体例を挙げていただけますか。|구체적인 예를 들어 주실 수 있나요?|[Je pense notamment au cas de] la ville de Nantes.|I'm thinking in particular of the case of the city of Nantes.|Ich denke da vor allem an den Fall der Stadt Nantes.|我尤其想到南特市的例子。|特にナント市の例が思い浮かびます。|특히 낭트시의 사례를 들 수 있습니다.
-talk.1|Quelle est votre position sur cette question ?|What is your position on this question?|Wie stehen Sie zu dieser Frage?|您在这个问题上持什么立场？|この問題についてのお立場は？|이 문제에 대한 입장은 무엇인가요?|[Je défendrai l'idée selon laquelle] l'école doit s'adapter.|I will argue that schools must adapt.|Ich vertrete die Auffassung, dass sich die Schule anpassen muss.|我要论证的观点是：学校必须做出调整。|学校が変わるべきだという考えを主張したいと思います。|저는 학교가 변해야 한다는 주장을 펼치겠습니다.
-talk.1|Sur quoi vous appuyez-vous ?|What are you basing that on?|Worauf stützen Sie sich?|您的依据是什么？|何を根拠にしていますか。|무엇을 근거로 하시는 건가요?|[Plusieurs études tendent à montrer que] les élèves décrochent plus tôt.|Several studies tend to show that pupils drop out earlier.|Mehrere Studien deuten darauf hin, dass die Schüler früher abschalten.|多项研究倾向于表明，学生更早地掉队了。|複数の研究が、生徒がより早く脱落することを示唆しています。|여러 연구에 따르면 학생들이 더 일찍 학업에서 이탈하는 경향이 있습니다.
-talk.1|Certains disent exactement l'inverse.|Some people say exactly the opposite.|Manche behaupten genau das Gegenteil.|有些人的说法恰恰相反。|まったく逆のことを言う人もいます。|어떤 사람들은 정반대로 말하던데요.|[On pourrait m'objecter que] les moyens manquent, c'est vrai.|It could be objected that resources are lacking, that's true.|Man könnte mir entgegnen, dass die Mittel fehlen, das stimmt.|有人可能会反驳我说资源不足，这倒是真的。|資金が足りないという反論もありうるでしょう。それは事実です。|재원이 부족하다는 반론이 나올 수 있겠죠. 그건 사실입니다.
-talk.1|Alors, que répondez-vous à cela ?|So what is your answer to that?|Was antworten Sie darauf?|那您对此怎么回应？|それに対してどう答えますか。|그렇다면 그 점에 대해서는 어떻게 답하시겠어요?|[Il n'en demeure pas moins que] le statu quo coûte plus cher.|The fact remains that keeping things as they are costs more.|Dennoch bleibt es dabei, dass der Status quo teurer ist.|但维持现状的代价更高，这一点仍然成立。|それでもやはり、現状維持のほうが高くつくのです。|그렇다 해도 현 상태를 유지하는 쪽이 더 비싸게 든다는 사실은 변함없습니다.
-talk.1|Vous avez un argument décisif ?|Do you have a decisive argument?|Haben Sie ein entscheidendes Argument?|您有决定性的论据吗？|決め手となる論拠はありますか。|결정적인 논거가 있나요?|[J'en veux pour preuve] l'expérience menée en Finlande.|The experiment carried out in Finland proves my point.|Als Beleg dafür nenne ich den Versuch in Finnland.|在芬兰进行的实验就是证明。|その証拠に、フィンランドで行われた試みがあります。|핀란드에서 실시한 실험이 그 증거입니다.
-talk.1|D'où viennent ces chiffres ?|Where do these figures come from?|Woher stammen diese Zahlen?|这些数据是从哪儿来的？|この数字の出典は何ですか。|이 수치는 어디서 나온 건가요?|[Ils sont tirés d'un rapport] de l'Insee publié l'an dernier.|They're taken from a report by INSEE published last year.|Sie stammen aus einem Bericht des Insee vom letzten Jahr.|它们出自法国国家统计局去年发布的一份报告。|昨年公表された国立統計経済研究所の報告書によるものです。|작년에 발표된 프랑스 국립통계경제연구소 보고서에서 가져온 것입니다.
-talk.1|Votre méthode me paraît fragile.|Your method seems shaky to me.|Ihre Methode erscheint mir wackelig.|我觉得您的方法站不太住脚。|あなたの方法は少し心もとないように思えます。|당신의 방법론은 좀 취약해 보입니다.|[Je ne prétends pas à l'exhaustivité], mais les tendances sont nettes.|I'm not claiming to be exhaustive, but the trends are clear.|Ich erhebe keinen Anspruch auf Vollständigkeit, aber die Tendenzen sind eindeutig.|我并不是说面面俱到，但趋势是明显的。|網羅的だとは言いませんが、傾向ははっきりしています。|빠짐없이 다뤘다고 하지는 않겠지만 경향은 뚜렷합니다.
-talk.1|Ces deux phénomènes sont-ils vraiment liés ?|Are these two phenomena really linked?|Hängen diese beiden Phänomene wirklich zusammen?|这两个现象真的有关联吗？|この二つの現象は本当に関係があるのですか。|이 두 현상이 정말 관련이 있나요?|[Corrélation n'est pas causalité], je vous l'accorde.|Correlation is not causation, I grant you that.|Korrelation ist nicht Kausalität, das gebe ich zu.|相关不等于因果，这一点我承认。|相関は因果ではありません。それはおっしゃるとおりです。|상관관계가 인과 관계는 아니라는 점은 인정합니다.
-talk.1|Qu'entendez-vous exactement par précarité ?|What exactly do you mean by insecurity?|Was genau verstehen Sie unter Prekarität?|您说的“不稳定”具体是指什么？|「不安定」とは具体的にどういう意味ですか。|불안정이라는 게 정확히 무슨 뜻인가요?|[J'emploie ce terme au sens de] revenus irréguliers.|I'm using the term to mean irregular income.|Ich verwende den Begriff im Sinne von unregelmäßigem Einkommen.|我用这个词指的是收入不稳定。|この言葉は、収入が不規則という意味で使っています。|이 용어는 소득이 불규칙하다는 의미로 쓰고 있습니다.
-talk.1|Votre étude a-t-elle des points faibles ?|Does your study have any weak points?|Hat Ihre Studie Schwachstellen?|您的研究有什么不足之处吗？|あなたの研究に弱点はありますか。|연구에 약점이 있나요?|[Elle comporte certaines limites], notamment la taille du corpus.|It has some limitations, notably the size of the corpus.|Sie hat gewisse Grenzen, vor allem die Größe des Korpus.|它有一些局限，尤其是语料的规模。|いくつか限界があります。特にコーパスの規模です。|몇 가지 한계가 있는데, 특히 자료의 규모가 그렇습니다.
-talk.1|Le télétravail rend les gens moins productifs, point.|Working from home makes people less productive, full stop.|Homeoffice macht die Leute weniger produktiv, Punkt.|居家办公就是让人效率变低，没什么好说的。|在宅勤務は人の生産性を下げる。それだけのことです。|재택근무는 사람들의 생산성을 떨어뜨려요. 그게 다예요.|[Ce n'est pas si simple] : tout dépend du type de poste.|It's not that simple: it all depends on the kind of job.|So einfach ist das nicht: Es hängt ganz von der Art der Stelle ab.|没那么简单：这完全取决于是什么岗位。|そう単純ではありません。職種によって違います。|그렇게 간단하지 않아요. 직무에 따라 다 달라요.
-talk.1|Vous ne trouvez pas que j'ai raison ?|Don't you think I'm right?|Finden Sie nicht, dass ich recht habe?|您不觉得我说得对吗？|私が正しいと思いませんか。|제 말이 맞지 않나요?|[Sur le fond, je vous rejoins], mais pas sur la méthode.|On the substance I agree with you, but not on the method.|In der Sache stimme ich Ihnen zu, aber nicht bei der Methode.|在实质问题上我同意您，但方法上不同意。|本質的には同感ですが、やり方には賛成できません。|본질적으로는 동의하지만 방법에는 동의하지 않습니다.
-talk.1|Tout le monde sait que les jeunes ne votent plus.|Everyone knows young people don't vote any more.|Jeder weiß, dass junge Leute nicht mehr wählen gehen.|谁都知道年轻人不再投票了。|若者がもう投票しないのはだれでも知っています。|젊은이들이 더 이상 투표하지 않는다는 건 다들 알잖아요.|[C'est une généralisation hâtive] : ils votent moins, mais ils votent.|That's a sweeping generalisation: they vote less, but they do vote.|Das ist eine vorschnelle Verallgemeinerung: Sie wählen weniger, aber sie wählen.|这是以偏概全：他们是投票少了，但还是会投票。|それは早まった一般化です。投票は減っていますが、投票はしています。|그건 성급한 일반화예요. 투표를 덜 할 뿐이지, 투표는 해요.
-talk.1|Vous changez de sujet, là.|You're changing the subject there.|Jetzt wechseln Sie das Thema.|您这是在转移话题。|今、話をそらしていますね。|지금 화제를 돌리시는 거죠.|[Permettez-moi d'y revenir], c'est justement le cœur du problème.|Allow me to come back to it, it's precisely the heart of the problem.|Erlauben Sie mir, darauf zurückzukommen, genau das ist der Kern des Problems.|请允许我回到这一点上，这恰恰是问题的核心。|その点に戻らせてください。まさにそれが問題の核心なのです。|그 이야기로 돌아가겠습니다. 바로 그게 문제의 핵심이니까요.
-talk.1|Ça, c'est votre opinion, pas un fait.|That's your opinion, not a fact.|Das ist Ihre Meinung, keine Tatsache.|那是您的看法，不是事实。|それはあなたの意見で、事実ではありません。|그건 당신 의견이지 사실이 아니잖아요.|[Je me fonde pourtant sur] des données vérifiables.|Yet I'm basing myself on verifiable data.|Ich stütze mich aber auf überprüfbare Daten.|可我依据的是可以核实的数据。|でも、私は検証できるデータに基づいています。|하지만 저는 검증 가능한 데이터에 근거하고 있습니다.
-talk.1|Pour finir, que retenir de tout cela ?|To finish, what should we take away from all this?|Zum Schluss: Was sollte man von alldem mitnehmen?|最后，从这一切中我们该记住什么？|最後に、ここから何を学ぶべきでしょうか。|마지막으로, 이 모든 것에서 무엇을 기억해야 할까요?|[En définitive], le problème est moins technique que politique.|Ultimately, the problem is less technical than political.|Letztlich ist das Problem weniger technischer als politischer Natur.|归根结底，这个问题与其说是技术问题，不如说是政治问题。|結局のところ、問題は技術的というより政治的なのです。|결국 이 문제는 기술적이라기보다 정치적인 문제입니다.
-talk.1|Vous pourriez résumer votre propos ?|Could you sum up your argument?|Könnten Sie Ihre Ausführungen zusammenfassen?|您能概括一下您的观点吗？|お話を要約していただけますか。|말씀하신 내용을 요약해 주시겠어요?|[Pour résumer], trois facteurs expliquent la baisse.|To sum up, three factors explain the decline.|Zusammengefasst erklären drei Faktoren den Rückgang.|总结一下，有三个因素可以解释这种下降。|まとめると、減少の原因は三つあります。|요약하면, 세 가지 요인이 감소를 설명합니다.
-talk.1|Et pour la suite de vos recherches ?|And what about the next stage of your research?|Und wie geht es mit Ihrer Forschung weiter?|那您接下来的研究呢？|今後の研究については？|앞으로의 연구는요?|[Il serait intéressant d'élargir] l'étude à d'autres pays.|It would be interesting to extend the study to other countries.|Es wäre interessant, die Studie auf andere Länder auszuweiten.|把研究扩展到其他国家会很有意思。|研究を他の国にも広げられたら興味深いでしょう。|연구를 다른 나라로 확대해 보면 흥미로울 것입니다.
-talk.1|Nous avons dépassé l'horaire, il faut conclure.|We've run over time, we need to wrap up.|Wir haben die Zeit überschritten, wir müssen zum Schluss kommen.|我们已经超时了，得做个总结了。|時間を過ぎていますので、まとめてください。|시간을 넘겼으니 마무리해야겠습니다.|[Je conclurai donc sur] une question ouverte.|I will therefore close with an open question.|Ich schließe also mit einer offenen Frage.|那我就以一个开放性的问题作结。|では、ひとつの問いを投げかけて締めくくります。|그럼 열린 질문 하나로 마무리하겠습니다.
-talk.1|Merci beaucoup pour cette intervention.|Thank you very much for that talk.|Vielen Dank für diesen Beitrag.|非常感谢您的发言。|ご発表ありがとうございました。|발표 감사합니다.|[Merci de votre attention], je reste à votre disposition.|Thank you for your attention, I'm happy to take any questions.|Vielen Dank für Ihre Aufmerksamkeit, ich stehe Ihnen gern zur Verfügung.|谢谢大家的聆听，有问题欢迎随时问我。|ご清聴ありがとうございました。ご質問があればどうぞ。|경청해 주셔서 감사합니다. 궁금한 점이 있으면 말씀해 주세요.
+@title grammar.1|Modality, the literary subjunctive, concession and hypothesis
+@title talk.1|Presentations, argumentation and academic discussion
+# @goal part|example in French|why|can (English)
+@goal grammar.1|Quand bien même il pleuvrait, nous partirions.|At C1 you say exactly how certain something is and on what condition it holds. Il se peut que, il n'est pas exclu que and force est de constater weigh a claim; quand bien même, pour peu que, si tant est que and à supposer que set a hypothesis; si riche soit-il and quelles que soient concede. “{ex}” Literature and the press add the imparfait and plus-que-parfait of the subjunctive (qu'il partît, eût-il su) and a literary ne (je ne saurais, je n'ose).|Understand and type sentences that weigh how likely something is (il se peut que, il n'est pas exclu que, il y a fort à parier que, devoir and pouvoir in the past conditional), set a hypothesis (quand bien même, pour peu que, si tant est que, à supposer que, en admettant que, dans l'hypothèse où), concede (si riche soit-il, aussi… que, quel que, où que, qui que, quoi qu'il en soit, encore que); recognise the imparfait and plus-que-parfait of the subjunctive and the literary ne in reading.
+@goal talk.1|Il n'en demeure pas moins que le statu quo coûte plus cher.|At C1 you give a structured talk, take questions without losing your thread and defend a position with evidence: you announce your plan, cite your sources, admit the limits of your work and conclude. “{ex}”|Understand common lines and choose the right reply when you open and structure a presentation, refer to a graph, answer and reframe questions, state a thesis and back it up, anticipate an objection, define your terms, admit the limits of a study, challenge a generalisation and conclude.
+grammar.1|[Il se peut qu'il ait] oublié notre rendez-vous.|He may have forgotten our appointment.
+grammar.1|[Il n'est pas exclu que] la réunion soit reportée.|It can't be ruled out that the meeting will be postponed.
+grammar.1|Le train [aurait dû arriver] il y a une heure.|The train should have arrived an hour ago.
+grammar.1|Vous [auriez pu me prévenir] plus tôt.|You could have warned me earlier.
+grammar.1|Il [devait être] minuit quand ils sont rentrés.|It must have been midnight when they got home.
+grammar.1|[Il y a fort à parier que] les prix augmenteront encore.|It's a safe bet that prices will rise again.
+grammar.1|[Force est de constater que] la réforme a échoué.|One has to admit that the reform has failed.
+grammar.1|Ce projet [est susceptible d'intéresser] nos partenaires.|This project is likely to interest our partners.
+grammar.1|[Il est à craindre que] la situation ne s'aggrave.|It is to be feared that the situation will get worse.
+grammar.1|[Il semblerait que] le dossier soit incomplet.|It would seem that the file is incomplete.
+grammar.1|Il fallait [qu'il partît] avant l'aube.|He had to leave before dawn.
+grammar.1|Elle craignait [qu'on ne la reconnût].|She was afraid of being recognised.
+grammar.1|Bien qu'il [eût terminé] son travail, il resta au bureau.|Although he had finished his work, he stayed at the office.
+grammar.1|Je doutais [qu'il vînt] à la fête.|I doubted he would come to the party.
+grammar.1|[Eût-il su] la vérité, il n'aurait rien dit.|Even if he had known the truth, he wouldn't have said anything.
+grammar.1|[Qui l'eût cru] ? Le petit village est devenu célèbre.|Who would have thought it? The little village has become famous.
+grammar.1|[Quand bien même il pleuvrait], nous partirions.|Even if it rained, we would leave.
+grammar.1|[Pour peu qu'on l'encourage], il fait des merveilles.|Give him the slightest encouragement and he works wonders.
+grammar.1|Nous signerons, [si tant est que] le contrat soit clair.|We'll sign, provided of course that the contract is clear.
+grammar.1|[À supposer que] vous ayez raison, que proposez-vous ?|Supposing you're right, what do you suggest?
+grammar.1|[En admettant que] le budget soit voté, les travaux commenceront en mai.|Assuming the budget is passed, the work will start in May.
+grammar.1|[Pour autant que je sache], rien n'a été décidé.|As far as I know, nothing has been decided.
+grammar.1|[Si riche soit-il], il ne peut pas tout acheter.|However rich he may be, he can't buy everything.
+grammar.1|[Aussi surprenant que cela puisse paraître], il a refusé.|Surprising as it may seem, he said no.
+grammar.1|[Quelles que soient] vos raisons, vous auriez dû appeler.|Whatever your reasons, you should have called.
+grammar.1|[Où que tu ailles], je te suivrai.|Wherever you go, I'll follow you.
+grammar.1|[Qui que vous soyez], vous devez respecter les règles.|Whoever you are, you must follow the rules.
+grammar.1|[Quoi qu'il en soit], la décision est prise.|Be that as it may, the decision has been made.
+grammar.1|[Pour intéressant qu'il soit], ce livre est trop long.|Interesting as it is, this book is too long.
+grammar.1|[Dût-il y passer] la nuit, il finira ce rapport.|Even if it takes him all night, he'll finish this report.
+grammar.1|[Qu'il pleuve ou qu'il vente], le marché a lieu.|Come rain or shine, the market goes ahead.
+grammar.1|[Dans l'hypothèse où] les ventes baisseraient, nous réduirions les coûts.|If sales were to fall, we would cut costs.
+grammar.1|Il a fait du bon travail, [encore qu'il ait] pris du retard.|He did a good job, although he did fall behind.
+grammar.1|Je [ne saurais] vous dire combien je suis touché.|I cannot tell you how touched I am.
+grammar.1|Il [n'a cessé de] pleuvoir toute la semaine.|It hasn't stopped raining all week.
+grammar.1|Je [n'ose] y croire.|I hardly dare believe it.
+grammar.1|Elle est plus douée [qu'on ne le pense].|She's more gifted than people think.
+grammar.1|Agissons [avant qu'il ne soit] trop tard.|Let's act before it is too late.
+grammar.1|Je [ne puis] accepter cette proposition.|I cannot accept this proposal.
+grammar.1|[Si je ne m'abuse], la réunion a lieu demain.|Unless I'm mistaken, the meeting is tomorrow.
+talk.1|Vous pouvez commencer, nous vous écoutons.|You can begin, we're listening.|Merci. [Mon exposé s'articule autour de] trois axes.|Thank you. My talk is built around three main points.
+talk.1|Par quoi allez-vous commencer ?|What are you going to start with?|[Dans un premier temps], je présenterai le contexte de l'étude.|First of all, I will present the background to the study.
+talk.1|Et ensuite ?|And after that?|[Je m'attarderai ensuite sur] les résultats les plus surprenants.|Then I will dwell on the most surprising results.
+talk.1|Vous avez combien de temps ?|How much time do you have?|Vingt minutes. [Je serai donc bref sur] la méthode.|Twenty minutes. So I will keep the method short.
+talk.1|On voit mal le graphique du fond de la salle.|You can hardly see the graph from the back of the room.|Pardon. [Comme vous pouvez le constater], la courbe monte après 2020.|Sorry. As you can see, the curve rises after 2020.
+talk.1|J'ai une question sur votre échantillon.|I have a question about your sample.|[Je vous remercie pour cette question], elle est essentielle.|Thank you for that question, it's a crucial one.
+talk.1|Pourquoi n'avez-vous interrogé que des étudiants ?|Why did you only survey students?|[C'est une limite que je reconnais volontiers].|That's a limitation I readily acknowledge.
+talk.1|Et les données de 2022, vous les avez prises en compte ?|And the 2022 data, did you take them into account?|[Si je comprends bien votre question], vous parlez des chiffres officiels ?|If I understand your question correctly, you mean the official figures?
+talk.1|Avez-vous étudié l'effet sur les salaires ?|Did you study the effect on wages?|[Cela dépasse le cadre de cette étude], mais c'est une piste intéressante.|That goes beyond the scope of this study, but it's an interesting avenue.
+talk.1|Vous pourriez donner un exemple concret ?|Could you give a concrete example?|[Je pense notamment au cas de] la ville de Nantes.|I'm thinking in particular of the case of the city of Nantes.
+talk.1|Quelle est votre position sur cette question ?|What is your position on this question?|[Je défendrai l'idée selon laquelle] l'école doit s'adapter.|I will argue that schools must adapt.
+talk.1|Sur quoi vous appuyez-vous ?|What are you basing that on?|[Plusieurs études tendent à montrer que] les élèves décrochent plus tôt.|Several studies tend to show that pupils drop out earlier.
+talk.1|Certains disent exactement l'inverse.|Some people say exactly the opposite.|[On pourrait m'objecter que] les moyens manquent, c'est vrai.|It could be objected that resources are lacking, that's true.
+talk.1|Alors, que répondez-vous à cela ?|So what is your answer to that?|[Il n'en demeure pas moins que] le statu quo coûte plus cher.|The fact remains that keeping things as they are costs more.
+talk.1|Vous avez un argument décisif ?|Do you have a decisive argument?|[J'en veux pour preuve] l'expérience menée en Finlande.|The experiment carried out in Finland proves my point.
+talk.1|D'où viennent ces chiffres ?|Where do these figures come from?|[Ils sont tirés d'un rapport] de l'Insee publié l'an dernier.|They're taken from a report by INSEE published last year.
+talk.1|Votre méthode me paraît fragile.|Your method seems shaky to me.|[Je ne prétends pas à l'exhaustivité], mais les tendances sont nettes.|I'm not claiming to be exhaustive, but the trends are clear.
+talk.1|Ces deux phénomènes sont-ils vraiment liés ?|Are these two phenomena really linked?|[Corrélation n'est pas causalité], je vous l'accorde.|Correlation is not causation, I grant you that.
+talk.1|Qu'entendez-vous exactement par précarité ?|What exactly do you mean by insecurity?|[J'emploie ce terme au sens de] revenus irréguliers.|I'm using the term to mean irregular income.
+talk.1|Votre étude a-t-elle des points faibles ?|Does your study have any weak points?|[Elle comporte certaines limites], notamment la taille du corpus.|It has some limitations, notably the size of the corpus.
+talk.1|Le télétravail rend les gens moins productifs, point.|Working from home makes people less productive, full stop.|[Ce n'est pas si simple] : tout dépend du type de poste.|It's not that simple: it all depends on the kind of job.
+talk.1|Vous ne trouvez pas que j'ai raison ?|Don't you think I'm right?|[Sur le fond, je vous rejoins], mais pas sur la méthode.|On the substance I agree with you, but not on the method.
+talk.1|Tout le monde sait que les jeunes ne votent plus.|Everyone knows young people don't vote any more.|[C'est une généralisation hâtive] : ils votent moins, mais ils votent.|That's a sweeping generalisation: they vote less, but they do vote.
+talk.1|Vous changez de sujet, là.|You're changing the subject there.|[Permettez-moi d'y revenir], c'est justement le cœur du problème.|Allow me to come back to it, it's precisely the heart of the problem.
+talk.1|Ça, c'est votre opinion, pas un fait.|That's your opinion, not a fact.|[Je me fonde pourtant sur] des données vérifiables.|Yet I'm basing myself on verifiable data.
+talk.1|Pour finir, que retenir de tout cela ?|To finish, what should we take away from all this?|[En définitive], le problème est moins technique que politique.|Ultimately, the problem is less technical than political.
+talk.1|Vous pourriez résumer votre propos ?|Could you sum up your argument?|[Pour résumer], trois facteurs expliquent la baisse.|To sum up, three factors explain the decline.
+talk.1|Et pour la suite de vos recherches ?|And what about the next stage of your research?|[Il serait intéressant d'élargir] l'étude à d'autres pays.|It would be interesting to extend the study to other countries.
+talk.1|Nous avons dépassé l'horaire, il faut conclure.|We've run over time, we need to wrap up.|[Je conclurai donc sur] une question ouverte.|I will therefore close with an open question.
+talk.1|Merci beaucoup pour cette intervention.|Thank you very much for that talk.|[Merci de votre attention], je reste à votre disposition.|Thank you for your attention, I'm happy to take any questions.
 # Word parts: one word or set phrase per row, all of it in brackets; nouns carry their article. A noun after l'
-# shows its French gender in the meanings: (m.)/(f.) in English and German, （阳性）/（阴性）, （男性名詞）/（女性名詞）,
-# (남성 명사)/(여성 명사). The part names are the same as in Spanish and English C1.
-@title words.1|Academic and professional language|Wissenschaftliche und berufliche Sprache|学术和职场用语|学術と仕事の言葉|학술 및 직업 언어
-@title words.2|Economy, finance and law|Wirtschaft, Finanzen und Recht|经济、金融和法律|経済・金融・法律|경제, 금융, 법
-@title words.3|Science, health and the environment|Wissenschaft, Gesundheit und Umwelt|科学、健康和环境|科学・健康・環境|과학, 건강, 환경
-@title words.4|Politics, history and society|Politik, Geschichte und Gesellschaft|政治、历史和社会|政治・歴史・社会|정치, 역사, 사회
-@title words.5|Arts, culture and media|Kunst, Kultur und Medien|艺术、文化和媒体|芸術・文化・メディア|예술, 문화, 미디어
-@title words.6|Abstract verbs, nuanced adjectives and set phrases|Abstrakte Verben, nuancierte Adjektive und feste Wendungen|抽象动词、细腻的形容词和固定表达|抽象的な動詞・微妙な形容詞・決まった言い回し|추상 동사, 섬세한 형용사, 관용 표현
-@goal words.1|la problématique, l'état de l'art|University and the office share a vocabulary at C1: {ex}, le colloque, la feuille de route, le compromis. With these 50 words you can follow a seminar, write a report and take part in a formal meeting about a project.|Hochschule und Büro teilen sich auf C1 einen Wortschatz: {ex}, le colloque, la feuille de route, le compromis. Mit diesen 50 Wörtern kannst du einem Seminar folgen, einen Bericht schreiben und dich an einer förmlichen Projektbesprechung beteiligen.|到了C1，大学和职场用的是同一套词汇：{ex}、le colloque、la feuille de route、le compromis。学会这50个词，你就能听懂研讨课、撰写报告，并参加正式的项目会议。|C1では、大学と職場で共通の語彙を使います：{ex}、le colloque、la feuille de route、le compromis。この50語で、ゼミについていき、報告書を書き、プロジェクトの正式な会議に参加できます。|C1에서는 대학과 직장이 같은 어휘를 써요: {ex}, le colloque, la feuille de route, le compromis. 이 50개 단어로 세미나를 따라가고, 보고서를 쓰고, 프로젝트에 관한 공식 회의에 참여할 수 있어요.|Understand and use the words of research and of professional life: the parts of a thesis and a conference, planning and steering a project, roles in a hierarchy, reaching a consensus, and the stages of a career from the annual review to resignation.|Die Wörter der Forschung und des Berufslebens verstehen und benutzen: die Teile einer Abschlussarbeit und einer Tagung, Planung und Steuerung eines Projekts, Rollen in einer Hierarchie, das Finden eines Konsenses und die Stationen einer Laufbahn vom Jahresgespräch bis zur Kündigung.|理解并使用科研和职场的词汇：论文和学术会议的各个环节、项目的规划和管理、等级中的角色、达成共识，以及从年度考核到辞职的职业历程。|研究と職業生活の言葉を理解して使えます。論文や学会の構成、プロジェクトの計画と運営、組織での役割、合意の形成、年次面談から辞職までのキャリアの段階です。|연구와 직장 생활의 단어를 이해하고 쓸 수 있어요. 논문과 학회의 구성, 프로젝트의 계획과 운영, 조직 안의 역할, 합의 도출, 연례 면담부터 사직까지 경력의 단계를 다뤄요.
-@goal words.2|la conjoncture, la jurisprudence|Economic and legal news needs precise terms: {ex}, la dette publique, la présomption d'innocence. Learn them and you can read the business pages, understand a contract clause and follow a trial.|Wirtschafts- und Rechtsnachrichten brauchen genaue Begriffe: {ex}, la dette publique, la présomption d'innocence. Lerne sie, dann kannst du den Wirtschaftsteil lesen, eine Vertragsklausel verstehen und einem Prozess folgen.|经济和法律新闻需要精确的术语：{ex}、la dette publique、la présomption d'innocence。学会它们，你就能看懂财经版、读懂合同条款、跟上一场审判。|経済や法律のニュースには正確な用語が必要です：{ex}、la dette publique、la présomption d'innocence。これを覚えれば、経済面を読み、契約の条項を理解し、裁判の流れを追えます。|경제와 법률 뉴스에는 정확한 용어가 필요해요: {ex}, la dette publique, la présomption d'innocence. 이 단어들을 익히면 경제면을 읽고, 계약 조항을 이해하고, 재판을 따라갈 수 있어요.|Understand and use the words of macroeconomics, public finance, markets and investment, tax, contracts and disputes, criminal justice and the courts, and inheritance.|Die Wörter der Makroökonomie, der öffentlichen Finanzen, der Märkte und Geldanlage, der Steuern, der Verträge und Rechtsstreitigkeiten, der Strafjustiz und der Gerichte sowie des Erbrechts verstehen und benutzen.|理解并使用宏观经济、公共财政、市场与投资、税收、合同与纠纷、刑事司法与法院以及遗产继承方面的词汇。|マクロ経済、財政、市場と投資、税、契約と紛争、刑事司法と裁判、相続に関する言葉を理解して使えます。|거시 경제, 재정, 시장과 투자, 세금, 계약과 분쟁, 형사 사법과 법원, 상속에 관한 단어를 이해하고 쓸 수 있어요.
-@goal words.3|l'essai clinique, la neutralité carbone|Science reporting at C1 goes into method and detail: {ex}, la corrélation, le principe de précaution. These words let you read a health or climate article critically and discuss what a study really shows.|Wissenschaftsjournalismus auf C1 geht auf Methode und Einzelheiten ein: {ex}, la corrélation, le principe de précaution. Mit diesen Wörtern liest du einen Artikel über Gesundheit oder Klima kritisch und diskutierst, was eine Studie wirklich zeigt.|C1水平的科学报道会深入到方法和细节：{ex}、la corrélation、le principe de précaution。学会这些词，你就能批判性地阅读健康或气候方面的文章，并讨论一项研究到底说明了什么。|C1の科学報道は方法や細部にまで踏み込みます：{ex}、la corrélation、le principe de précaution。これらの言葉で、健康や気候の記事を批判的に読み、研究が本当に示していることを議論できます。|C1 수준의 과학 기사는 방법과 세부 내용까지 다뤄요: {ex}, la corrélation, le principe de précaution. 이 단어들로 건강이나 기후 기사를 비판적으로 읽고, 연구가 실제로 무엇을 보여 주는지 토론할 수 있어요.|Understand and use the words of epidemics and medical research, treatment and its after-effects, genetics, the climate and its risks, energy, agriculture and the scientific method.|Die Wörter der Epidemien und der medizinischen Forschung, der Behandlung und ihrer Folgen, der Genetik, des Klimas und seiner Risiken, der Energie, der Landwirtschaft und der wissenschaftlichen Methode verstehen und benutzen.|理解并使用流行病与医学研究、治疗及其后果、遗传学、气候及其风险、能源、农业以及科学方法方面的词汇。|感染症と医学研究、治療とその後遺症、遺伝学、気候とそのリスク、エネルギー、農業、科学的方法に関する言葉を理解して使えます。|전염병과 의학 연구, 치료와 후유증, 유전학, 기후와 그 위험, 에너지, 농업, 과학적 방법에 관한 단어를 이해하고 쓸 수 있어요.
-@goal words.4|la cohabitation, le devoir de mémoire|French public debate draws on institutions and history: {ex}, la Résistance, les Lumières, l'ascenseur social. With these words you can follow a political analysis, a history programme or a debate about French society.|Die öffentliche Debatte in Frankreich greift auf Institutionen und Geschichte zurück: {ex}, la Résistance, les Lumières, l'ascenseur social. Mit diesen Wörtern kannst du einer politischen Analyse, einer Geschichtssendung oder einer Debatte über die französische Gesellschaft folgen.|法国的公共讨论离不开政治制度和历史：{ex}、la Résistance、les Lumières、l'ascenseur social。学会这些词，你就能看懂政治分析、历史节目，或者关于法国社会的辩论。|フランスの公の議論は制度と歴史を踏まえています：{ex}、la Résistance、les Lumières、l'ascenseur social。これらの言葉で、政治分析や歴史番組、フランス社会をめぐる議論についていけます。|프랑스의 공적 토론은 제도와 역사를 바탕으로 해요: {ex}, la Résistance, les Lumières, l'ascenseur social. 이 단어들로 정치 분석, 역사 프로그램, 프랑스 사회에 관한 토론을 따라갈 수 있어요.|Understand and use the words of the institutions and the separation of powers, elections and parliament, political currents and regimes, colonial and wartime history, memory, and social cohesion and mobility.|Die Wörter der Institutionen und der Gewaltenteilung, der Wahlen und des Parlaments, der politischen Strömungen und Regime, der Kolonial- und Kriegsgeschichte, der Erinnerung sowie des gesellschaftlichen Zusammenhalts und Aufstiegs verstehen und benutzen.|理解并使用政治制度与三权分立、选举与议会、政治思潮与政体、殖民史与战争史、历史记忆以及社会凝聚与社会流动方面的词汇。|制度と三権分立、選挙と議会、政治の潮流と体制、植民地と戦争の歴史、記憶、社会の結束と階層移動に関する言葉を理解して使えます。|제도와 삼권 분립, 선거와 의회, 정치 사조와 체제, 식민지와 전쟁의 역사, 기억, 사회 통합과 계층 이동에 관한 단어를 이해하고 쓸 수 있어요.
-@goal words.5|la mise en abyme, la ligne éditoriale|Talking about a work or a newspaper at C1 means naming how it is made: {ex}, le narrateur, la tribune, le démenti. These words let you analyse a novel, a painting or a play and read the media with a critical eye.|Über ein Werk oder eine Zeitung auf C1 zu sprechen heißt, zu benennen, wie es gemacht ist: {ex}, le narrateur, la tribune, le démenti. Mit diesen Wörtern analysierst du einen Roman, ein Gemälde oder ein Theaterstück und liest die Medien mit kritischem Blick.|到了C1，谈论一部作品或一份报纸，就要说得出它是怎么做出来的：{ex}、le narrateur、la tribune、le démenti。学会这些词，你就能分析小说、绘画或戏剧，并以批判的眼光看待媒体。|C1で作品や新聞について語るには、それがどう作られているかを言葉にする必要があります：{ex}、le narrateur、la tribune、le démenti。これらの言葉で、小説や絵画、戯曲を分析し、メディアを批判的に読めます。|C1에서 작품이나 신문에 대해 말하려면 그것이 어떻게 만들어졌는지 짚을 수 있어야 해요: {ex}, le narrateur, la tribune, le démenti. 이 단어들로 소설, 그림, 희곡을 분석하고 언론을 비판적으로 읽을 수 있어요.|Understand and use the words of art movements and painting, patronage and exhibitions, theatre, narrative and figures of speech, poetry and publishing, and the newsroom: sources, ethics, ratings and controversy.|Die Wörter der Kunstströmungen und der Malerei, des Mäzenatentums und der Ausstellungen, des Theaters, des Erzählens und der Stilfiguren, der Lyrik und des Verlagswesens sowie der Redaktion verstehen und benutzen: Quellen, Berufsethik, Einschaltquoten und Kontroversen.|理解并使用艺术流派与绘画、赞助与展览、戏剧、叙事与修辞、诗歌与出版以及新闻编辑部方面的词汇：消息来源、职业道德、收视率和争议。|美術の潮流と絵画、メセナと展覧会、演劇、物語と修辞、詩と出版、そして報道の現場（情報源、職業倫理、視聴率、論争）に関する言葉を理解して使えます。|미술 사조와 회화, 후원과 전시, 연극, 서사와 수사법, 시와 출판, 그리고 보도 현장(취재원, 직업윤리, 시청률, 논란)에 관한 단어를 이해하고 쓸 수 있어요.
-@goal words.6|étayer, à l'aune de|What sets C1 apart is precision: {ex}, pallier, ténu, inéluctable. These verbs, adjectives and set phrases let you build an argument, qualify a claim and write in a register that sounds natural in an essay or a report.|Was C1 auszeichnet, ist Genauigkeit: {ex}, pallier, ténu, inéluctable. Mit diesen Verben, Adjektiven und festen Wendungen baust du ein Argument auf, relativierst eine Behauptung und schreibst in einem Register, das in einem Aufsatz oder einem Bericht natürlich klingt.|C1的特点是精确：{ex}、pallier、ténu、inéluctable。这些动词、形容词和固定表达能帮你构建论证、修正说法，并写出在论文或报告里显得自然的文体。|C1を特徴づけるのは正確さです：{ex}、pallier、ténu、inéluctable。これらの動詞、形容詞、決まった言い回しで、論を組み立て、主張に含みを持たせ、論文や報告書にふさわしい文体で書けます。|C1의 특징은 정확성이에요: {ex}, pallier, ténu, inéluctable. 이 동사, 형용사, 관용 표현으로 논증을 세우고, 주장을 다듬고, 논문이나 보고서에 자연스러운 문체로 쓸 수 있어요.|Understand and use the verbs of argument (étayer, corroborer, infirmer, réfuter, nuancer, préconiser), of cause and responsibility (découler de, relever de, incomber à), adjectives that judge an idea (pertinent, fallacieux, sous-jacent) and set phrases of written French (à l'aune de, eu égard à, faire fi de).|Die Verben des Argumentierens (étayer, corroborer, infirmer, réfuter, nuancer, préconiser), der Ursache und Zuständigkeit (découler de, relever de, incomber à), Adjektive, die eine Idee bewerten (pertinent, fallacieux, sous-jacent), und feste Wendungen des geschriebenen Französisch (à l'aune de, eu égard à, faire fi de) verstehen und benutzen.|理解并使用论证类动词（étayer、corroborer、infirmer、réfuter、nuancer、préconiser）、表示原因和职责的动词（découler de、relever de、incomber à）、评价观点的形容词（pertinent、fallacieux、sous-jacent）以及书面法语的固定表达（à l'aune de、eu égard à、faire fi de）。|論証の動詞（étayer、corroborer、infirmer、réfuter、nuancer、préconiser）、原因と責任の動詞（découler de、relever de、incomber à）、考えを評価する形容詞（pertinent、fallacieux、sous-jacent）、書き言葉の決まった言い回し（à l'aune de、eu égard à、faire fi de）を理解して使えます。|논증의 동사(étayer, corroborer, infirmer, réfuter, nuancer, préconiser), 원인과 책임의 동사(découler de, relever de, incomber à), 생각을 평가하는 형용사(pertinent, fallacieux, sous-jacent), 문어 프랑스어의 관용 표현(à l'aune de, eu égard à, faire fi de)을 이해하고 쓸 수 있어요.
-words.1|[la problématique]|central question, research question|die Problemstellung, die Leitfrage|核心问题，研究问题|問題設定，研究課題|핵심 문제, 연구 문제
-words.1|[la démarche]|approach, process; step taken|die Vorgehensweise; der Schritt|做法，思路；（办事的）步骤|取り組み方，手順；手続き|접근 방식, 과정; 절차
-words.1|[la méthodologie]|methodology|die Methodik|方法论|方法論|방법론
-words.1|[le corpus]|corpus, body of texts or data|das Korpus, die Textsammlung|语料，（研究的）资料总汇|コーパス，研究対象の資料|코퍼스, 연구 자료 집합
-words.1|[la bibliographie]|bibliography, reading list|die Bibliografie, das Literaturverzeichnis|参考文献，书目|参考文献，文献目録|참고 문헌, 서지 목록
-words.1|[le colloque]|academic conference, symposium|das Kolloquium, die Fachtagung|学术研讨会|学術会議，シンポジウム|학술 대회, 심포지엄
-words.1|[la soutenance]|defence (of a thesis)|die Verteidigung (einer Abschlussarbeit), die Disputation|（论文）答辩|（論文の）口頭審査，ディフェンス|(논문) 심사, 디펜스
-words.1|[le mémoire]|dissertation (master's), long written paper|die Abschlussarbeit, die Masterarbeit|（硕士）学位论文|修士論文，卒業論文|(석사) 학위 논문
-words.1|[le doctorat]|doctorate, PhD|die Promotion, das Doktorat|博士学位|博士号，博士課程|박사 학위
-words.1|[le doctorant]|PhD student, doctoral candidate|der Doktorand|博士研究生|博士課程の学生|박사 과정생
-words.1|[l'enseignant-chercheur]|lecturer and researcher (m.)|der Hochschullehrer und Forscher (m.)|教学科研人员，大学教师（阳性）|大学教員（教育と研究を兼ねる）（男性名詞）|교수 겸 연구자 (남성 명사)
-words.1|[la thèse]|thesis; doctoral thesis|die These; die Doktorarbeit, die Dissertation|论点；博士论文|主張，テーゼ；博士論文|논지, 주장; 박사 논문
-words.1|[la notion]|notion, concept; basic knowledge|der Begriff; die Grundkenntnis|概念；基本知识|概念；初歩的な知識|개념; 기초 지식
-words.1|[le postulat]|premise, postulate|das Postulat, die Grundannahme|前提，公设|前提，公準|전제, 공준
-words.1|[la synthèse]|synthesis, summary|die Synthese, die Zusammenfassung|综合，总结|総合，まとめ|종합, 요약
-words.1|[l'enjeu]|what is at stake, issue (m.)|das, worum es geht; die Herausforderung (m.)|关键，利害（阳性）|争点，賭けられているもの（男性名詞）|관건, 쟁점 (남성 명사)
-words.1|[le cahier des charges]|specifications, requirements|das Lastenheft, die Anforderungen|任务书，技术规格说明|仕様書|사양서, 요구 사항 명세서
-words.1|[le livrable]|deliverable|das Arbeitsergebnis, der Liefergegenstand|交付成果|成果物|산출물
-words.1|[l'échéancier]|schedule, timetable of deadlines (m.)|der Zeitplan, der Terminplan (m.)|进度表，日程安排（阳性）|スケジュール表，期限一覧（男性名詞）|일정표 (남성 명사)
-words.1|[le tableau de bord]|dashboard; set of key figures|das Dashboard, die Kennzahlenübersicht|仪表板；（管理用的）数据看板|ダッシュボード，管理指標の一覧|대시보드, 주요 지표표
-words.1|[l'indicateur]|indicator, measure (m.)|der Indikator, die Kennzahl (m.)|指标（阳性）|指標（男性名詞）|지표 (남성 명사)
-words.1|[le retour d'expérience]|lessons learned, feedback from experience|die Erfahrungsauswertung, die gewonnenen Erkenntnisse|经验总结|経験から得た教訓，振り返り|경험에서 얻은 교훈, 사후 평가
-words.1|[la feuille de route]|roadmap, plan of action|der Fahrplan, die Roadmap|路线图，行动计划|ロードマップ，行程表|로드맵, 행동 계획
-words.1|[le pilotage]|steering, management (of a project)|die Steuerung (eines Projekts)|（项目的）主导，管理|（プロジェクトの）運営，舵取り|(프로젝트) 운영, 관리
-words.1|[la hiérarchie]|hierarchy; management, superiors|die Hierarchie; die Vorgesetzten|等级制度；上级|ヒエラルキー；上司たち|위계; 상부, 상사들
-words.1|[le supérieur hiérarchique]|line manager, superior|der direkte Vorgesetzte|直属上司|直属の上司|직속 상사
-words.1|[le collaborateur]|colleague, team member, staff member|der Mitarbeiter|同事，合作者|社員，協力者|동료 직원, 협력자
-words.1|[l'interlocuteur]|person you are talking to, contact person (m.)|der Gesprächspartner, der Ansprechpartner (m.)|对话者，联系人（阳性）|話し相手，窓口担当者（男性名詞）|대화 상대, 담당자 (남성 명사)
-words.1|[déléguer]|to delegate|delegieren|委派，授权|委任する，任せる|위임하다
-words.1|[l'arbitrage]|arbitration; deciding between options (m.)|die Schlichtung; die Abwägung, der Grundsatzentscheid (m.)|仲裁；（在不同选择之间的）取舍（阳性）|仲裁；（選択肢の間の）裁定，判断（男性名詞）|중재; (여러 선택지 사이의) 결정 (남성 명사)
-words.1|[la concertation]|consultation, joint discussion|die Abstimmung, die gemeinsame Beratung|协商，磋商|話し合い，協議|협의, 의견 조율
-words.1|[le consensus]|consensus|der Konsens|共识|合意，コンセンサス|합의, 공감대
-words.1|[le compromis]|compromise|der Kompromiss|妥协，折中|妥協，歩み寄り|타협
-words.1|[la note de synthèse]|briefing note, summary report|das Thesenpapier, die zusammenfassende Notiz|综述报告，内部简报|要約報告書，ブリーフィング資料|요약 보고서
-words.1|[le rapport d'activité]|annual report, activity report|der Tätigkeitsbericht, der Jahresbericht|工作报告，年度报告|活動報告書，年次報告書|활동 보고서, 연례 보고서
-words.1|[l'entretien annuel]|annual review, appraisal (m.)|das Jahresgespräch, das Mitarbeitergespräch (m.)|年度考核面谈（阳性）|年次面談，人事評価面談（男性名詞）|연례 면담, 인사 평가 면담 (남성 명사)
-words.1|[la fiche de poste]|job description|die Stellenbeschreibung|岗位说明书|職務記述書|직무 기술서
-words.1|[la mutation]|transfer (to another post or place); profound change|die Versetzung; der tiefgreifende Wandel|调动；深刻变化|異動，転勤；大きな変化|전근, 발령; 큰 변화
-words.1|[la démission]|resignation|die Kündigung (durch den Arbeitnehmer), der Rücktritt|辞职|辞職，辞任|사직, 사임
-words.1|[le préavis]|notice period, advance notice|die Kündigungsfrist, die Vorankündigung|预先通知期，提前通知|予告期間，事前通知|예고 기간, 사전 통보
-words.1|[la rupture conventionnelle]|termination by mutual agreement|die einvernehmliche Auflösung des Arbeitsvertrags|（劳动合同的）协商解除|合意による労働契約の解除|합의 퇴직, 근로 계약의 합의 해지
-words.1|[le savoir-être]|interpersonal skills, attitude|die Sozialkompetenz, das Auftreten|待人处事的能力，职业素养|人間性，対人スキル|태도, 대인 관계 역량
-words.1|[la polyvalence]|versatility, being multi-skilled|die Vielseitigkeit|多面手的能力，多功能性|多能性，多才さ|다재다능함, 다방면 능력
-words.1|[l'expertise]|expertise; expert assessment (f.)|die Fachkompetenz; das Gutachten (f.)|专业知识；专家鉴定（阴性）|専門知識；鑑定（女性名詞）|전문성; 감정, 전문가 평가 (여성 명사)
-words.1|[le référent]|go-to person, designated contact|die zuständige Ansprechperson|负责对接的人，专门联络人|担当者，相談窓口の人|담당자, 전담 연락 담당
-words.1|[le séminaire]|seminar; company retreat|das Seminar; die Klausurtagung|研讨课；（企业的）研讨会|ゼミ，セミナー；（会社の）研修合宿|세미나; (회사) 워크숍
-words.1|[la diapositive]|slide (of a presentation)|die Folie (einer Präsentation)|（演示文稿的）幻灯片|スライド|슬라이드
-words.1|[l'intervenant]|speaker, contributor (m.)|der Redner, der Referent (m.)|发言人，主讲人（阳性）|発表者，登壇者（男性名詞）|발표자, 연사 (남성 명사)
-words.1|[la plénière]|plenary session|die Plenarsitzung|全体会议|全体会議|전체 회의
-words.1|[l'état de l'art]|state of the art, literature review (m.)|der Forschungsstand (m.)|研究现状，文献综述（阳性）|研究の現状，先行研究（男性名詞）|연구 동향, 선행 연구 (남성 명사)
-words.2|[le PIB]|GDP (gross domestic product)|das BIP (Bruttoinlandsprodukt)|国内生产总值（GDP）|GDP，国内総生産|국내 총생산(GDP)
-words.2|[la récession]|recession|die Rezession|经济衰退|景気後退，不況|경기 침체
-words.2|[la conjoncture]|economic situation, current circumstances|die Konjunktur, die Wirtschaftslage|（经济）形势，局势|景気，情勢|경기, 정세
-words.2|[la relance]|stimulus, revival (of the economy); reminder|die Ankurbelung (der Wirtschaft); die Erinnerung, die Mahnung|（经济的）刺激，振兴；催促|景気刺激策，回復；催促|(경기) 부양; 독촉, 재촉
-words.2|[l'austérité]|austerity (f.)|die Sparpolitik, die Austerität (f.)|紧缩政策（阴性）|緊縮財政（女性名詞）|긴축 (여성 명사)
-words.2|[le déficit]|deficit|das Defizit|赤字，逆差|赤字|적자
-words.2|[l'excédent]|surplus (m.)|der Überschuss (m.)|盈余，顺差（阳性）|黒字，余剰（男性名詞）|흑자, 잉여 (남성 명사)
-words.2|[la dette publique]|public debt, national debt|die Staatsverschuldung|公共债务，国债|公的債務，国の借金|국가 부채
-words.2|[le créancier]|creditor|der Gläubiger|债权人|債権者|채권자
-words.2|[l'actionnaire]|shareholder (m. or f.)|der Aktionär, die Aktionärin|股东|株主|주주
-words.2|[le dividende]|dividend|die Dividende|股息，红利|配当|배당금
-words.2|[l'action]|share (in a company); action (f.)|die Aktie; die Handlung (f.)|股票；行动（阴性）|株式；行動（女性名詞）|주식; 행동 (여성 명사)
-words.2|[l'obligation]|bond (finance); obligation (f.)|die Anleihe; die Pflicht (f.)|债券；义务（阴性）|債券；義務（女性名詞）|채권(증권); 의무 (여성 명사)
-words.2|[le placement]|investment (of savings)|die Geldanlage|（资金的）投资，理财|投資，資産運用|투자, 자산 운용
-words.2|[l'épargne]|savings (f.)|die Ersparnisse, das Sparen (f.)|储蓄（阴性）|貯蓄（女性名詞）|저축 (여성 명사)
-words.2|[la spéculation]|speculation|die Spekulation|投机|投機|투기
-words.2|[la bulle]|bubble (financial); speech bubble|die Blase (Spekulationsblase); die Sprechblase|（经济）泡沫；（漫画的）对话框|（経済の）バブル；（漫画の）吹き出し|(경제) 거품; 말풍선
-words.2|[la devise]|currency; motto|die Währung, die Devise; das Motto|货币，外汇；座右铭|通貨，外貨；標語，モットー|통화, 외화; 표어
-words.2|[le taux de change]|exchange rate|der Wechselkurs|汇率|為替レート|환율
-words.2|[la banque centrale]|central bank|die Zentralbank|中央银行|中央銀行|중앙은행
-words.2|[le monopole]|monopoly|das Monopol|垄断|独占|독점
-words.2|[la fusion]|merger; fusion, melting|die Fusion; das Schmelzen|合并；熔化|合併；融合，溶解|합병; 융합, 용해
-words.2|[le rachat]|buyout, takeover|die Übernahme, der Aufkauf|收购|買収|인수
-words.2|[la cotation]|listing (on the stock exchange); quotation|die Börsennotierung; die Notierung|（股票的）上市，挂牌；报价|（株式の）上場；相場|(주식) 상장; 시세
-words.2|[le fisc]|the tax authorities|das Finanzamt, die Steuerbehörde|税务机关|税務当局|세무 당국
-words.2|[l'évasion fiscale]|tax avoidance, tax evasion (f.)|die Steuerflucht, die Steuerhinterziehung (f.)|逃税，避税（阴性）|脱税，租税回避（女性名詞）|탈세, 조세 회피 (여성 명사)
-words.2|[le blanchiment]|money laundering; whitening|die Geldwäsche; das Bleichen|洗钱；漂白|資金洗浄，マネーロンダリング；漂白|돈세탁; 표백
-words.2|[la TVA]|VAT (value added tax)|die Mehrwertsteuer (MwSt.)|增值税|付加価値税（日本の消費税に当たる）|부가가치세
-words.2|[le contribuable]|taxpayer|der Steuerzahler|纳税人|納税者|납세자
-words.2|[la clause]|clause (of a contract)|die Klausel|（合同的）条款|（契約の）条項|(계약) 조항
-words.2|[le litige]|dispute (legal)|der Rechtsstreit, die Streitigkeit|争议，纠纷|紛争，係争|분쟁
-words.2|[la jurisprudence]|case law, precedent|die Rechtsprechung|判例|判例|판례
-words.2|[le magistrat]|judge or prosecutor, magistrate|der Richter oder Staatsanwalt, der Magistrat|法官或检察官|司法官（裁判官・検察官）|법관, 사법관
-words.2|[le procureur]|public prosecutor|der Staatsanwalt|检察官|検察官|검사
-words.2|[le verdict]|verdict|das Urteil, der Urteilsspruch|裁决，判决|評決，判決|평결, 판결
-words.2|[l'acquittement]|acquittal (m.)|der Freispruch (m.)|无罪释放（阳性）|無罪判決（男性名詞）|무죄 판결 (남성 명사)
-words.2|[faire appel]|to appeal (against a ruling)|in Berufung gehen|上诉|控訴する|항소하다
-words.2|[la présomption d'innocence]|presumption of innocence|die Unschuldsvermutung|无罪推定|推定無罪|무죄 추정
-words.2|[le casier judiciaire]|criminal record|das Strafregister, das Vorstrafenregister|犯罪记录|前科記録|전과 기록
-words.2|[la garde à vue]|police custody|der Polizeigewahrsam|拘留（警方羁押）|警察での身柄拘束|경찰 구금
-words.2|[le préjudice]|harm, damage, loss|der Schaden, der Nachteil|损害，伤害|損害，不利益|손해, 피해
-words.2|[les dommages et intérêts]|damages, compensation|der Schadensersatz|损害赔偿金|損害賠償金|손해 배상금
-words.2|[la législation]|legislation, laws|die Gesetzgebung|立法，法律法规|法制，法律|법제, 법률
-words.2|[le décret]|decree|das Dekret, die Verordnung|法令|政令，命令|법령, 시행령
-words.2|[le vide juridique]|legal loophole, gap in the law|die Gesetzeslücke|法律空白|法の抜け穴，法の空白|법적 공백
-words.2|[l'infraction]|offence, breach (f.)|der Verstoß, die Straftat (f.)|违法行为（阴性）|違反，違法行為（女性名詞）|위반, 범법 행위 (여성 명사)
-words.2|[enfreindre]|to break, infringe (a rule)|verstoßen gegen, übertreten|违反|（規則を）破る，違反する|(규칙을) 어기다, 위반하다
-words.2|[la sanction]|sanction, penalty|die Sanktion, die Strafe|制裁，处罚|制裁，処分|제재, 처벌
-words.2|[le notaire]|notary|der Notar|公证人|公証人|공증인
-words.2|[le testament]|will (last will)|das Testament|遗嘱|遺言書|유언장
-words.3|[l'épidémie]|epidemic (f.)|die Epidemie (f.)|流行病，疫情（阴性）|流行病，伝染病の流行（女性名詞）|전염병 유행 (여성 명사)
-words.3|[la pandémie]|pandemic|die Pandemie|大流行病，全球疫情|パンデミック，世界的大流行|팬데믹, 세계적 대유행
-words.3|[l'agent pathogène]|pathogen (m.)|der Krankheitserreger (m.)|病原体（阳性）|病原体（男性名詞）|병원체 (남성 명사)
-words.3|[l'immunité]|immunity (f.)|die Immunität (f.)|免疫力（阴性）|免疫（女性名詞）|면역 (여성 명사)
-words.3|[l'anticorps]|antibody (m.)|der Antikörper (m.)|抗体（阳性）|抗体（男性名詞）|항체 (남성 명사)
-words.3|[l'essai clinique]|clinical trial (m.)|die klinische Studie (m.)|临床试验（阳性）|臨床試験（男性名詞）|임상 시험 (남성 명사)
-words.3|[le placebo]|placebo|das Placebo|安慰剂|偽薬，プラセボ|위약, 플라세보
-words.3|[le protocole]|protocol (medical or scientific)|das Protokoll, das Versuchsprotokoll|（医疗、科研的）方案，规程|プロトコル，実施計画|프로토콜, 실험 계획
-words.3|[la posologie]|dosage (instructions)|die Dosierung|用法用量|用法・用量|용법, 용량
-words.3|[la pathologie]|disease, pathology|die Krankheit, die Pathologie|疾病，病理|疾患，病理|질환, 병리
-words.3|[le pronostic]|prognosis; forecast|die Prognose|预后；预测|予後；予想|예후; 예측
-words.3|[la rémission]|remission|die Remission|（病情的）缓解|寛解|관해, 차도
-words.3|[la séquelle]|after-effect, lasting damage|die Folgeschäden, die Spätfolge|后遗症|後遺症|후유증
-words.3|[l'imagerie médicale]|medical imaging (f.)|die medizinische Bildgebung (f.)|医学影像（阴性）|医療画像診断（女性名詞）|의료 영상 (여성 명사)
-words.3|[la greffe]|transplant, graft|die Transplantation|移植|移植|이식
-words.3|[le don d'organes]|organ donation|die Organspende|器官捐献|臓器提供|장기 기증
-words.3|[le génome]|genome|das Genom|基因组|ゲノム|게놈, 유전체
-words.3|[l'ADN]|DNA (m.)|die DNA (m.)|DNA，脱氧核糖核酸（阳性）|DNA（男性名詞）|DNA, 디엔에이 (남성 명사)
-words.3|[la cellule souche]|stem cell|die Stammzelle|干细胞|幹細胞|줄기세포
-words.3|[le neurone]|neuron|das Neuron, die Nervenzelle|神经元|ニューロン，神経細胞|뉴런, 신경 세포
-words.3|[l'espèce invasive]|invasive species (f.)|die invasive Art (f.)|入侵物种（阴性）|侵略的外来種（女性名詞）|침입종 (여성 명사)
-words.3|[l'extinction]|extinction (f.)|das Aussterben (f.)|灭绝（阴性）|絶滅（女性名詞）|멸종 (여성 명사)
-words.3|[la neutralité carbone]|carbon neutrality, net zero|die Klimaneutralität|碳中和|カーボンニュートラル|탄소 중립
-words.3|[la décarbonation]|decarbonisation|die Dekarbonisierung|脱碳|脱炭素化|탈탄소화
-words.3|[les particules fines]|fine particles, particulate matter|der Feinstaub|细颗粒物，PM2.5|微小粒子状物質|미세 먼지
-words.3|[la nappe phréatique]|groundwater, water table|das Grundwasser|地下水层|地下水，帯水層|지하수층
-words.3|[l'érosion]|erosion (f.)|die Erosion (f.)|侵蚀（阴性）|浸食（女性名詞）|침식 (여성 명사)
-words.3|[la désertification]|desertification|die Wüstenbildung|荒漠化|砂漠化|사막화
-words.3|[le pergélisol]|permafrost|der Permafrost|永久冻土|永久凍土|영구 동토층
-words.3|[l'aléa climatique]|climate hazard (m.)|das Klimarisiko, das Extremwetterereignis (m.)|气候灾害风险（阳性）|気候災害（男性名詞）|기후 재해 위험 (남성 명사)
-words.3|[la résilience]|resilience|die Resilienz, die Widerstandsfähigkeit|韧性，复原力|レジリエンス，回復力|회복력
-words.3|[l'atténuation]|mitigation, reduction (f.)|die Minderung, die Abschwächung (f.)|减缓，减轻（阴性）|緩和，軽減（女性名詞）|완화 (여성 명사)
-words.3|[la géothermie]|geothermal energy|die Geothermie, die Erdwärme|地热能|地熱エネルギー|지열 에너지
-words.3|[l'hydrogène]|hydrogen (m.)|der Wasserstoff (m.)|氢（阳性）|水素（男性名詞）|수소 (남성 명사)
-words.3|[les combustibles fossiles]|fossil fuels|die fossilen Brennstoffe|化石燃料|化石燃料|화석 연료
-words.3|[la pollinisation]|pollination|die Bestäubung|授粉|受粉|수분, 꽃가루받이
-words.3|[le pesticide]|pesticide|das Pestizid|农药|農薬，殺虫剤|농약
-words.3|[l'OGM]|GMO (genetically modified organism) (m.)|der GVO (gentechnisch veränderter Organismus) (m.)|转基因生物（阳性）|遺伝子組み換え作物（男性名詞）|유전자 변형 생물 (남성 명사)
-words.3|[la sécurité alimentaire]|food security; food safety|die Ernährungssicherheit; die Lebensmittelsicherheit|粮食安全；食品安全|食料安全保障；食品の安全|식량 안보; 식품 안전
-words.3|[la modélisation]|modelling, computer model|die Modellierung|建模|モデル化|모델링
-words.3|[l'expérimentation]|experimentation, trial (f.)|der Versuch, die Erprobung (f.)|实验，试点（阴性）|実験，試行（女性名詞）|실험, 시범 실시 (여성 명사)
-words.3|[la variable]|variable|die Variable|变量|変数|변수
-words.3|[la corrélation]|correlation|die Korrelation|相关性|相関|상관관계
-words.3|[la causalité]|causality, causation|die Kausalität, der Ursachenzusammenhang|因果关系|因果関係|인과 관계
-words.3|[la marge d'erreur]|margin of error|die Fehlermarge|误差范围|誤差の範囲|오차 범위
-words.3|[la revue par les pairs]|peer review|das Peer-Review, die Begutachtung durch Fachkollegen|同行评审|査読|동료 평가, 피어 리뷰
-words.3|[la vulgarisation]|popularisation (of science)|die Popularisierung, die Wissensvermittlung für Laien|科普|（科学の）大衆化，わかりやすい解説|대중화, 과학 대중화
-words.3|[le paramètre]|parameter, factor|der Parameter, der Faktor|参数，因素|パラメーター，要因|매개변수, 요인
-words.3|[la toxicité]|toxicity|die Giftigkeit, die Toxizität|毒性|毒性|독성
-words.3|[le principe de précaution]|precautionary principle|das Vorsorgeprinzip|预防原则|予防原則|사전 예방 원칙
-words.4|[la souveraineté]|sovereignty|die Souveränität|主权|主権|주권
-words.4|[la gouvernance]|governance|die Steuerung, die Governance|治理|統治，ガバナンス|거버넌스, 통치 방식
-words.4|[le pouvoir exécutif]|the executive (branch)|die Exekutive, die vollziehende Gewalt|行政权|行政権|행정권
-words.4|[le pouvoir législatif]|the legislature, legislative power|die Legislative, die gesetzgebende Gewalt|立法权|立法権|입법권
-words.4|[la séparation des pouvoirs]|separation of powers|die Gewaltenteilung|三权分立|三権分立|삼권 분립
-words.4|[la Constitution]|constitution|die Verfassung|宪法|憲法|헌법
-words.4|[le suffrage universel]|universal suffrage|das allgemeine Wahlrecht|普选|普通選挙|보통 선거
-words.4|[l'abstention]|abstention, not voting (f.)|die Wahlenthaltung, die Nichtwahl (f.)|弃权，不投票（阴性）|棄権（女性名詞）|기권 (여성 명사)
-words.4|[le mandat]|term of office; mandate|die Amtszeit; das Mandat|任期；委托，授权|任期；委任|임기; 위임
-words.4|[la cohabitation]|cohabitation (president and government from opposing sides)|die Kohabitation (Präsident und Regierung aus verschiedenen Lagern)|左右共治（总统与政府分属对立阵营）|保革共存（大統領と政府が対立陣営）|동거 정부 (대통령과 정부가 서로 다른 진영)
-words.4|[la motion de censure]|motion of no confidence|das Misstrauensvotum|不信任动议|内閣不信任動議|불신임 동의
-words.4|[le remaniement]|reshuffle (of the government)|die Kabinettsumbildung|（内阁）改组|内閣改造|개각
-words.4|[la décentralisation]|decentralisation, devolution|die Dezentralisierung|权力下放，分权|地方分権|지방 분권
-words.4|[le clivage]|divide, split|die Spaltung, die Kluft|分歧，裂痕|分断，対立|대립, 분열
-words.4|[la polarisation]|polarisation|die Polarisierung|两极分化|分極化|양극화
-words.4|[le populisme]|populism|der Populismus|民粹主义|ポピュリズム|포퓰리즘
-words.4|[le groupe de pression]|lobby, pressure group|die Lobby, die Interessengruppe|游说团体，压力集团|圧力団体，ロビー団体|이익 단체, 압력 단체
-words.4|[la propagande]|propaganda|die Propaganda|宣传（政治宣传）|プロパガンダ|선전, 프로파간다
-words.4|[le totalitarisme]|totalitarianism|der Totalitarismus|极权主义|全体主義|전체주의
-words.4|[la dictature]|dictatorship|die Diktatur|独裁|独裁|독재
-words.4|[l'autoritarisme]|authoritarianism (m.)|der Autoritarismus (m.)|威权主义（阳性）|権威主義（男性名詞）|권위주의 (남성 명사)
-words.4|[la monarchie]|monarchy|die Monarchie|君主制|君主制|군주제
-words.4|[la colonisation]|colonisation|die Kolonisierung, die Kolonialisierung|殖民|植民地化|식민지화
-words.4|[la décolonisation]|decolonisation|die Entkolonialisierung|非殖民化|脱植民地化|탈식민지화
-words.4|[l'armistice]|armistice (m.)|der Waffenstillstand (m.)|停战协定（阳性）|休戦協定（男性名詞）|휴전 협정 (남성 명사)
-words.4|[la Résistance]|the (French) Resistance|die Résistance (der französische Widerstand)|（法国的）抵抗运动|レジスタンス（フランスの抵抗運動）|레지스탕스 (프랑스 저항 운동)
-words.4|[l'Occupation]|the Occupation (of France, 1940-1944) (f.)|die Besatzungszeit (Frankreich 1940-1944) (f.)|（1940—1944年的）德占时期（阴性）|（1940～1944年の）ドイツ占領期（女性名詞）|(1940~1944년의) 독일 점령기 (여성 명사)
-words.4|[la Libération]|the Liberation (of France, 1944) (f.)|die Befreiung (Frankreichs 1944)|（1944年法国的）解放|（1944年のフランスの）解放|(1944년 프랑스의) 해방
-words.4|[la mémoire collective]|collective memory|das kollektive Gedächtnis|集体记忆|集団的記憶|집단 기억
-words.4|[le devoir de mémoire]|duty to remember|die Pflicht zur Erinnerung, die Erinnerungskultur|铭记历史的责任|記憶の義務，歴史を語り継ぐ責任|기억의 의무, 역사를 기억할 책임
-words.4|[l'historien]|historian (m.)|der Historiker (m.)|历史学家（阳性）|歴史家（男性名詞）|역사학자 (남성 명사)
-words.4|[les archives]|archives, records|das Archiv, die Akten|档案|公文書，アーカイブ|기록 보관소, 기록 문서
-words.4|[l'Ancien Régime]|the Ancien Régime (France before 1789) (m.)|das Ancien Régime (Frankreich vor 1789) (m.)|旧制度（1789年前的法国）（阳性）|アンシャン・レジーム，旧体制（男性名詞）|앙시앵 레짐, 구체제 (남성 명사)
-words.4|[les Lumières]|the Enlightenment|die Aufklärung|启蒙运动|啓蒙思想，啓蒙時代|계몽주의
-words.4|[la cohésion sociale]|social cohesion|der gesellschaftliche Zusammenhalt|社会凝聚力|社会的結束|사회 통합, 사회적 결속
-words.4|[le communautarisme]|communitarianism, identity-group separatism|der Kommunitarismus, die Abschottung von Gruppen|社群主义（族群各自为营）|共同体主義（集団ごとに閉じること）|공동체주의 (집단별 분리 경향)
-words.4|[le vivre-ensemble]|living together, social harmony|das Zusammenleben|共同生活，和谐共处|共生，ともに生きること|함께 살기, 공존
-words.4|[la mixité sociale]|social mix|die soziale Durchmischung|社会混居，社会融合|社会的混合（多様な階層の共存）|사회적 혼합
-words.4|[l'exclusion]|exclusion, social exclusion (f.)|die Ausgrenzung (f.)|排斥，社会排斥（阴性）|排除，社会的疎外（女性名詞）|배제, 사회적 소외 (여성 명사)
-words.4|[le déclassement]|downward social mobility|der soziale Abstieg|社会地位下降|社会的地位の転落|계층 하락
-words.4|[l'ascenseur social]|social mobility, the social ladder (m.)|der soziale Aufstieg (m.)|社会上升通道（阳性）|社会的上昇の仕組み（男性名詞）|계층 이동 사다리 (남성 명사)
-words.4|[la méritocratie]|meritocracy|die Leistungsgesellschaft, die Meritokratie|精英治国，唯才是用|能力主義，メリトクラシー|능력주의
-words.4|[l'émancipation]|emancipation (f.)|die Emanzipation (f.)|解放，独立自主（阴性）|解放，自立（女性名詞）|해방, 자립 (여성 명사)
-words.4|[le militantisme]|activism|der Aktivismus, das politische Engagement|激进的社会活动，积极参与政治|（政治・社会）活動，運動|사회 운동, 활동가 정신
-words.4|[la désobéissance civile]|civil disobedience|der zivile Ungehorsam|公民不服从|市民的不服従|시민 불복종
-words.4|[la parité]|parity, equal representation (of men and women)|die Parität (gleiche Vertretung von Frauen und Männern)|男女同等比例|パリテ（男女同数）|남녀 동수, 성비 균형
-words.4|[la société civile]|civil society|die Zivilgesellschaft|公民社会|市民社会|시민 사회
-words.4|[le scrutin proportionnel]|proportional representation|das Verhältniswahlrecht|比例代表制|比例代表制|비례 대표제
-words.4|[la laïcisation]|secularisation (of the state)|die Säkularisierung, die Verweltlichung|世俗化（政教分离化）|世俗化，政教分離化|세속화
-words.4|[le soulèvement]|uprising|der Aufstand|起义|蜂起|봉기
-words.5|[le courant]|movement, school (in art or thought)|die Strömung, die Richtung|流派，思潮|潮流，流派|사조, 흐름
-words.5|[l'avant-garde]|avant-garde (f.)|die Avantgarde (f.)|先锋派（阴性）|前衛，アバンギャルド（女性名詞）|아방가르드, 전위 (여성 명사)
-words.5|[le surréalisme]|surrealism|der Surrealismus|超现实主义|シュルレアリスム|초현실주의
-words.5|[l'impressionnisme]|impressionism (m.)|der Impressionismus (m.)|印象派（阳性）|印象派（男性名詞）|인상주의 (남성 명사)
-words.5|[le romantisme]|Romanticism|die Romantik|浪漫主义|ロマン主義|낭만주의
-words.5|[l'esthétique]|aesthetics; look, style (f.)|die Ästhetik (f.)|美学；审美风格（阴性）|美学；美的スタイル（女性名詞）|미학; 미적 스타일 (여성 명사)
-words.5|[la toile]|canvas, painting; the web|die Leinwand, das Gemälde; das Netz|画布，油画；网络|カンバス，絵画；ネット|캔버스, 그림; 인터넷
-words.5|[l'esquisse]|sketch, outline (f.)|die Skizze, der Entwurf (f.)|草图，草稿（阴性）|素描，下書き（女性名詞）|스케치, 밑그림 (여성 명사)
-words.5|[la rétrospective]|retrospective (exhibition)|die Retrospektive|回顾展|回顧展|회고전
-words.5|[le mécène]|patron (of the arts), sponsor|der Mäzen|艺术赞助人|（芸術の）後援者，パトロン|(예술) 후원자
-words.5|[le mécénat]|sponsorship, patronage of the arts|das Mäzenatentum, das Kultursponsoring|赞助（艺术、文化事业）|メセナ，文化支援活動|메세나, 문화 예술 후원
-words.5|[le commissaire d'exposition]|exhibition curator|der Kurator|策展人|展覧会のキュレーター|큐레이터, 전시 기획자
-words.5|[le dramaturge]|playwright|der Dramatiker|剧作家|劇作家|극작가
-words.5|[la tragédie]|tragedy|die Tragödie|悲剧|悲劇|비극
-words.5|[le monologue]|monologue|der Monolog|独白|独白，モノローグ|독백
-words.5|[la tirade]|long speech (in a play), tirade|die lange Rede, der Monolog (im Theater)|（剧中）长篇台词|（芝居の）長ぜりふ|(연극의) 긴 대사
-words.5|[le protagoniste]|protagonist, main character|der Protagonist, die Hauptfigur|主人公|主人公|주인공
-words.5|[le narrateur]|narrator|der Erzähler|叙述者|語り手|화자, 서술자
-words.5|[la métaphore]|metaphor|die Metapher|隐喻|隠喩，メタファー|은유
-words.5|[l'allégorie]|allegory (f.)|die Allegorie (f.)|寓言，寓意（阴性）|寓意，アレゴリー（女性名詞）|우의, 알레고리 (여성 명사)
-words.5|[la satire]|satire|die Satire|讽刺作品|風刺|풍자
-words.5|[la parodie]|parody|die Parodie|戏仿，滑稽模仿|パロディー|패러디
-words.5|[l'ouvrage]|work, book (m.)|das Werk, das Buch (m.)|著作（阳性）|著作，作品（男性名詞）|저서, 작품 (남성 명사)
-words.5|[l'essai]|essay (book of reflection) (m.)|der Essay (m.)|随笔，论著（阳性）|評論，エッセー（男性名詞）|에세이, 논평서 (남성 명사)
-words.5|[le vers]|line (of poetry); verse|der Vers|诗句，诗行|（詩の）行，韻文|시구, 운문
-words.5|[la prose]|prose|die Prosa|散文|散文|산문
-words.5|[la strophe]|stanza, verse|die Strophe|诗节|（詩の）連，節|(시의) 연
-words.5|[le prix littéraire]|literary prize|der Literaturpreis|文学奖|文学賞|문학상
-words.5|[la rentrée littéraire]|autumn publishing season|die Herbstsaison der Neuerscheinungen|（法国秋季的）新书季|秋の新刊シーズン|(프랑스의) 가을 신간 시즌
-words.5|[le tirage]|print run, circulation; draw|die Auflage; die Ziehung|印数，发行量；抽签|発行部数；抽選|발행 부수; 추첨
-words.5|[le journalisme d'investigation]|investigative journalism|der investigative Journalismus|调查性新闻报道|調査報道|탐사 보도
-words.5|[la désinformation]|disinformation|die Desinformation|虚假信息|偽情報，誤情報の流布|허위 정보
-words.5|[la ligne éditoriale]|editorial line, editorial stance|die redaktionelle Linie, die Blattlinie|编辑方针|編集方針|편집 방침
-words.5|[le lectorat]|readership|die Leserschaft|读者群|読者層|독자층
-words.5|[l'audimat]|ratings, audience figures (m.)|die Einschaltquote (m.)|收视率（阳性）|視聴率（男性名詞）|시청률 (남성 명사)
-words.5|[la polémique]|controversy, row|die Polemik, die Kontroverse|论战，争议|論争，物議|논란, 논쟁
-words.5|[le décryptage]|analysis, explanation (of news); decoding|die Einordnung, die Analyse; die Entschlüsselung|解读，剖析；解码|（ニュースの）解説，読み解き；解読|해설, 분석; 해독
-words.5|[la tribune]|opinion piece, op-ed; stand|der Gastbeitrag, der Meinungsartikel; die Tribüne|评论文章，署名文章；看台|寄稿，オピニオン記事；観覧席|기고문, 칼럼; 관람석
-words.5|[la dépêche]|news agency report, dispatch|die Agenturmeldung, die Depesche|通讯社电讯，快讯|（通信社の）速報，至急報|(통신사) 속보, 급보
-words.5|[l'agence de presse]|news agency (f.)|die Nachrichtenagentur (f.)|通讯社（阴性）|通信社（女性名詞）|통신사 (여성 명사)
-words.5|[le pigiste]|freelance journalist|der freie Journalist|自由撰稿记者|フリーランスの記者|프리랜서 기자
-words.5|[le correspondant]|correspondent (reporter abroad); pen friend|der Korrespondent; der Brieffreund|驻外记者；笔友|特派員；文通相手|특파원; 펜팔 친구
-words.5|[l'envoyé spécial]|special correspondent, special envoy (m.)|der Sonderkorrespondent, der Sondergesandte (m.)|特派记者，特使（阳性）|特派員，特使（男性名詞）|특파원, 특사 (남성 명사)
-words.5|[la déontologie]|professional ethics, code of conduct|die Berufsethik, der Ehrenkodex|职业道德|職業倫理|직업윤리
-words.5|[le démenti]|denial (official)|das Dementi|（官方的）辟谣，否认|（公式の）否定，打ち消し|(공식) 부인, 반박
-words.5|[le droit de réponse]|right of reply|das Recht auf Gegendarstellung|答辩权（要求刊登回应的权利）|反論権|반론권
-words.5|[l'exemplaire]|copy (of a book or newspaper) (m.)|das Exemplar (m.)|（书、报的）一册，一份（阳性）|（本・新聞の）一部，一冊（男性名詞）|(책·신문의) 한 부 (남성 명사)
-words.5|[le pinceau]|paintbrush|der Pinsel|画笔|絵筆|붓
-words.5|[le chef de file]|leading figure, leader (of a movement)|die führende Figur, der Wortführer|领军人物，领袖|中心人物，旗手|선두 주자, 대표 인물
-words.5|[la mise en abyme]|story within a story, mise en abyme|die Spiegelung im Werk, die Mise en abyme|戏中戏，嵌套结构|入れ子構造，作中作|액자 구조, 작품 속 작품
-words.6|[appréhender]|to grasp, approach (a problem); to dread|erfassen, angehen; befürchten|理解，把握；担心，害怕|把握する，理解する；不安に思う|파악하다; 걱정하다
-words.6|[cerner]|to pin down, define precisely|genau erfassen, eingrenzen|弄清，界定|見極める，明確にする|정확히 파악하다, 규정하다
-words.6|[étayer]|to back up, support (an argument)|untermauern, stützen|支撑，论证|（論拠で）裏づける|뒷받침하다
-words.6|[corroborer]|to corroborate, confirm|bestätigen, erhärten|证实，印证|裏づける，確証する|확증하다, 뒷받침하다
-words.6|[infirmer]|to invalidate, disprove|entkräften, widerlegen|否定，推翻|否定する，無効にする|반증하다, 무효로 하다
-words.6|[réfuter]|to refute|widerlegen|反驳，驳斥|反駁する，論駁する|반박하다
-words.6|[nuancer]|to qualify, add nuance to|relativieren, differenzieren|使（说法）更有分寸，加以修正|ニュアンスを加える，和らげる|뉘앙스를 더하다, 보완하다
-words.6|[pallier]|to make up for, compensate for|ausgleichen, beheben|弥补，缓解|補う，埋め合わせる|보완하다, 메우다
-words.6|[entraver]|to hinder, hamper|behindern, hemmen|阻碍，妨碍|妨げる，阻む|방해하다, 저해하다
-words.6|[préconiser]|to recommend, advocate|empfehlen, befürworten|主张，提倡|推奨する，勧める|권장하다, 권고하다
-words.6|[prôner]|to advocate, extol|predigen, propagieren|鼓吹，提倡|唱える，提唱する|주창하다, 내세우다
-words.6|[déplorer]|to deplore, regret|beklagen, bedauern|痛惜，遗憾|嘆く，遺憾に思う|개탄하다, 유감스러워하다
-words.6|[relativiser]|to put into perspective|relativieren|客观看待，相对地看|相対化する，冷静に捉える|상대적으로 보다, 대수롭지 않게 보다
-words.6|[occulter]|to hide, overshadow, gloss over|verschleiern, ausblenden|掩盖，忽视|覆い隠す，見えなくする|가리다, 은폐하다
-words.6|[éluder]|to evade, sidestep (a question)|ausweichen, umgehen|回避，避而不谈|（質問を）かわす，はぐらかす|회피하다, 얼버무리다
-words.6|[découler de]|to follow from, result from|sich ergeben aus, folgen aus|由……产生，源于|〜から生じる，〜に由来する|~에서 비롯되다
-words.6|[relever de]|to be a matter of, fall within|gehören zu, Sache von … sein|属于，归……管|〜の範囲に属する，〜の管轄である|~에 속하다, ~의 소관이다
-words.6|[incomber à]|to be the responsibility of|obliegen, zufallen|由……负责，落在……身上|（責任・義務が）〜にかかる|(책임이) ~에게 있다
-words.6|[s'inscrire dans]|to be part of, fit into (a context)|sich einfügen in, Teil von … sein|属于，置于……的框架内|〜の一環である，〜に位置づけられる|~의 일환이다, ~에 속하다
-words.6|[remédier à]|to remedy, put right|beheben, Abhilfe schaffen|补救，纠正|改善する，是正する|개선하다, 바로잡다
-words.6|[endiguer]|to contain, curb, stem|eindämmen|遏制，控制|食い止める，抑え込む|막다, 억제하다
-words.6|[mettre en exergue]|to highlight, bring out|hervorheben|突出，强调|強調する，際立たせる|부각하다, 강조하다
-words.6|[pertinent]|relevant, apt|zutreffend, relevant, treffend|中肯的，恰当的|的確な，適切な|적절한, 타당한
-words.6|[judicieux]|wise, sensible, shrewd|klug, sinnvoll|明智的，恰当的|賢明な，適切な|현명한, 적절한
-words.6|[ambigu]|ambiguous|zweideutig, mehrdeutig|模棱两可的，含糊的|あいまいな|모호한, 애매한
-words.6|[inéluctable]|inevitable, unavoidable|unausweichlich|不可避免的|避けられない|피할 수 없는
-words.6|[indéniable]|undeniable|unbestreitbar|不可否认的|否定できない|부인할 수 없는
-words.6|[flagrant]|glaring, blatant|offenkundig, eklatant|明显的，明目张胆的|明白な，目に余る|명백한, 노골적인
-words.6|[ténu]|tenuous, slight, faint|schwach, dünn, hauchdünn|微弱的，细微的|かすかな，わずかな|미약한, 희미한
-words.6|[prépondérant]|predominant, leading|vorherrschend, ausschlaggebend|占主导地位的|支配的な，決定的な|지배적인, 결정적인
-words.6|[éphémère]|short-lived, fleeting|vergänglich, kurzlebig|短暂的|はかない，一時的な|덧없는, 일시적인
-words.6|[sous-jacent]|underlying|zugrunde liegend|潜在的，隐含的|根底にある，潜在する|근본적인, 내재된
-words.6|[fallacieux]|misleading, specious|irreführend, trügerisch|虚假的，似是而非的|誤解を招く，見せかけの|기만적인, 그럴듯하지만 틀린
-words.6|[exhaustif]|exhaustive, comprehensive|erschöpfend, vollständig|详尽的，全面的|網羅的な|철저한, 망라적인
-words.6|[rigoureux]|rigorous; harsh (climate)|streng, gründlich; rau (Klima)|严谨的；严酷的（气候）|厳密な；（気候が）厳しい|엄격한, 철저한; (기후가) 혹독한
-words.6|[controversé]|controversial, disputed|umstritten|有争议的|物議を醸す，賛否の分かれる|논란이 많은
-words.6|[à l'aune de]|by the yardstick of, in the light of|gemessen an|以……为衡量标准|〜を基準にして|~을 기준으로
-words.6|[au détriment de]|to the detriment of, at the expense of|zum Nachteil von, auf Kosten von|以……为代价，损害……|〜を犠牲にして，〜の損になるように|~을 희생하여, ~에 손해가 되게
-words.6|[en vertu de]|by virtue of, under (a law)|kraft, aufgrund (eines Gesetzes)|根据，依照|〜に基づいて，〜によって|~에 의거하여
-words.6|[eu égard à]|in view of, considering|in Anbetracht, mit Rücksicht auf|鉴于，考虑到|〜を考慮して|~을 고려하여
-words.6|[à l'instar de]|like, following the example of|nach dem Vorbild von, wie|仿效，如同|〜にならって，〜と同様に|~처럼, ~을 본받아
-words.6|[faire fi de]|to disregard, scorn|sich hinwegsetzen über|无视，不顾|〜を無視する，ものともしない|~을 무시하다, 아랑곳하지 않다
-words.6|[être de mise]|to be appropriate, be called for|angebracht sein|合时宜，恰当|ふさわしい，ふさわしいとされる|적절하다, 어울리다
-words.6|[aller de pair]|to go hand in hand|Hand in Hand gehen|相辅相成，并行|相伴う，切り離せない|함께 가다, 병행하다
-words.6|[il va de soi]|it goes without saying|es versteht sich von selbst|不言而喻|言うまでもない|말할 것도 없다
-words.6|[avoir gain de cause]|to win one's case, get one's way|recht bekommen, sich durchsetzen|胜诉，如愿以偿|勝訴する，言い分が通る|승소하다, 주장이 받아들여지다
-words.6|[prendre le contre-pied]|to take the opposite view|das Gegenteil vertreten|采取相反的立场|正反対の立場をとる|정반대 입장을 취하다
-words.6|[à bon escient]|wisely, advisedly|mit Bedacht, wohlüberlegt|恰当地，明智地|適切に，よく考えて|적절하게, 신중하게
-words.6|[de surcroît]|moreover, in addition|zudem, obendrein|而且，此外|その上，さらに|게다가, 더욱이
-words.6|[tirer son épingle du jeu]|to get out of a tricky situation well|sich geschickt aus der Affäre ziehen|巧妙脱身，从中获益|うまく切り抜ける|어려운 상황을 잘 빠져나오다
-@title grammar.2|Inversion, nominalisation, participles, register and discourse markers|Inversion, Nominalisierung, Partizipien, Register und Diskursmarker|倒装、名词化、分词结构、语域和话语标记|倒置・名詞化・分詞構文・文体・談話標識|도치, 명사화, 분사 구문, 문체, 담화 표지
-@title talk.2|Diplomacy, tact and formal and informal register|Diplomatie, Taktgefühl und förmliches und lockeres Register|外交辞令、分寸以及正式和非正式语体|外交的な言い方・気配り・改まった言葉とくだけた言葉|외교적 화법, 배려, 격식체와 비격식체
-@goal grammar.2|Peut-être a-t-il raison, après tout.|At C1 you write and speak in more than one register. After peut-être, sans doute, aussi, à peine and ainsi, written French inverts the subject; nouns replace whole clauses (la hausse des prix, dès réception); participles and absolute constructions compress a sentence (le travail terminé, n'ayant pas reçu). “{ex}” You also choose between je vous saurais gré de and j'en ai ras le bol, and link ideas with il n'empêche que, qui plus est, quitte à and d'autant plus que.|Auf C1 schreibst und sprichst du in mehr als einem Register. Nach peut-être, sans doute, aussi, à peine und ainsi stellt das geschriebene Französisch das Subjekt um; Nomen ersetzen ganze Sätze (la hausse des prix, dès réception); Partizipien und absolute Konstruktionen verdichten einen Satz (le travail terminé, n'ayant pas reçu). „{ex}“ Du wählst außerdem zwischen je vous saurais gré de und j'en ai ras le bol und verbindest Gedanken mit il n'empêche que, qui plus est, quitte à und d'autant plus que.|到了C1，你要能在不同的语域里说和写。在 peut-être、sans doute、aussi、à peine、ainsi 后面，书面法语要主谓倒装；名词可以代替整个从句（la hausse des prix、dès réception）；分词和独立分词结构能让句子更紧凑（le travail terminé、n'ayant pas reçu）。“{ex}”你还要会在 je vous saurais gré de 和 j'en ai ras le bol 之间做选择，并用 il n'empêche que、qui plus est、quitte à、d'autant plus que 连接观点。|C1では、複数の文体で書き、話します。peut-être、sans doute、aussi、à peine、ainsi のあとでは、書き言葉は主語を倒置します。名詞が節全体の代わりをし（la hausse des prix、dès réception）、分詞や絶対分詞構文が文を引き締めます（le travail terminé、n'ayant pas reçu）。「{ex}」 さらに je vous saurais gré de と j'en ai ras le bol を使い分け、il n'empêche que、qui plus est、quitte à、d'autant plus que で考えをつなぎます。|C1에서는 여러 문체로 쓰고 말해요. peut-être, sans doute, aussi, à peine, ainsi 뒤에서 문어 프랑스어는 주어를 도치해요. 명사가 절 전체를 대신하고(la hausse des prix, dès réception), 분사와 독립 분사 구문이 문장을 압축해요(le travail terminé, n'ayant pas reçu). “{ex}” 또 je vous saurais gré de와 j'en ai ras le bol 중에서 고르고, il n'empêche que, qui plus est, quitte à, d'autant plus que로 생각을 이어요.|Understand and type sentences with subject inversion after adverbs (peut-être, sans doute, aussi, à peine, ainsi, encore, du moins), in toujours est-il que, rares sont, tel est and after a quotation; nominal phrases (la hausse de, l'annonce de, dès réception, après vérification, sous réserve de); participial and absolute constructions; formal and informal register; and C1 connectors (il n'empêche que, qui plus est, au demeurant, à plus forte raison, somme toute, quitte à, loin de, d'autant plus que, sans compter que, non seulement).|Sätze verstehen und schreiben mit Inversion nach Adverbien (peut-être, sans doute, aussi, à peine, ainsi, encore, du moins), in toujours est-il que, rares sont, tel est und nach einem Zitat; mit Nominalgruppen (la hausse de, l'annonce de, dès réception, après vérification, sous réserve de); mit Partizipial- und absoluten Konstruktionen; im förmlichen und lockeren Register; und mit Konnektoren auf C1 (il n'empêche que, qui plus est, au demeurant, à plus forte raison, somme toute, quitte à, loin de, d'autant plus que, sans compter que, non seulement).|能理解并输入以下句子：副词后的主谓倒装（peut-être、sans doute、aussi、à peine、ainsi、encore、du moins）、toujours est-il que、rares sont、tel est 以及引语后的倒装；名词化结构（la hausse de、l'annonce de、dès réception、après vérification、sous réserve de）；分词和独立分词结构；正式和非正式语体；C1连接词（il n'empêche que、qui plus est、au demeurant、à plus forte raison、somme toute、quitte à、loin de、d'autant plus que、sans compter que、non seulement）。|副詞のあとの倒置（peut-être、sans doute、aussi、à peine、ainsi、encore、du moins）、toujours est-il que・rares sont・tel est・引用のあとの倒置、名詞化（la hausse de、l'annonce de、dès réception、après vérification、sous réserve de）、分詞構文と絶対分詞構文、改まった文体とくだけた文体、C1のつなぎの言葉（il n'empêche que、qui plus est、au demeurant、à plus forte raison、somme toute、quitte à、loin de、d'autant plus que、sans compter que、non seulement）を含む文を理解して入力できます。|부사 뒤의 도치(peut-être, sans doute, aussi, à peine, ainsi, encore, du moins), toujours est-il que·rares sont·tel est·인용문 뒤의 도치, 명사화(la hausse de, l'annonce de, dès réception, après vérification, sous réserve de), 분사 구문과 독립 분사 구문, 격식체와 비격식체, C1 연결어(il n'empêche que, qui plus est, au demeurant, à plus forte raison, somme toute, quitte à, loin de, d'autant plus que, sans compter que, non seulement)가 들어간 문장을 이해하고 입력할 수 있어요.
-@goal talk.2|Sauf votre respect, cette décision me semble précipitée.|At C1 you adjust your tone to the person and the moment: you disagree with a director without offending, refuse an invitation or a discount politely, calm a heated meeting, write a formal request, then relax with friends and read irony and understatement. “{ex}”|Auf C1 passt du deinen Ton an Person und Situation an: Du widersprichst einer Direktorin, ohne zu verletzen, lehnst eine Einladung oder einen Rabatt höflich ab, beruhigst eine hitzige Sitzung, schreibst eine förmliche Bitte und entspannst dich dann mit Freunden und verstehst Ironie und Untertreibung. „{ex}“|到了C1，你要能根据对象和场合调整语气：反对上司而不冒犯，礼貌地拒绝邀请或折扣，平息激烈的会议，写正式的请求，再和朋友轻松聊天，听懂反讽和含蓄的说法。“{ex}”|C1では、相手と場面に合わせて口調を変えます。上司に失礼にならずに反対し、招待や値引きを丁寧に断り、白熱した会議を落ち着かせ、改まった依頼を書き、友人とはくだけて話し、皮肉や控えめな言い方を読み取ります。「{ex}」|C1에서는 상대와 상황에 맞게 말투를 바꿔요. 상사에게 기분 상하지 않게 반대하고, 초대나 할인 요청을 정중하게 거절하고, 과열된 회의를 진정시키고, 격식 있는 요청을 쓰고, 친구들과는 편하게 이야기하며 반어와 완곡한 표현을 알아들어요. “{ex}”|Understand common lines and choose the right reply when you disagree diplomatically, turn down an invitation, an application or a request, give bad news, defuse a conflict, write formal requests and letters, speak casually with friends, use understatement and irony, and agree to switch from vous to tu.|Gängige Sätze verstehen und die passende Antwort auswählen, wenn du diplomatisch widersprichst, eine Einladung, eine Bewerbung oder eine Bitte ablehnst, schlechte Nachrichten überbringst, einen Konflikt entschärfst, förmliche Anfragen und Briefe schreibst, locker mit Freunden sprichst, Untertreibung und Ironie verwendest und vereinbarst, vom Sie zum Du überzugehen.|在委婉地表示反对、拒绝邀请、申请或请求、传达坏消息、化解冲突、写正式的请求和信件、和朋友随意聊天、使用含蓄和反讽的说法，以及同意从 vous 改成 tu 时，能听懂常用的话并选出合适的回答。|外交的に反対するとき、招待・応募・依頼を断るとき、悪い知らせを伝えるとき、対立を和らげるとき、改まった依頼や手紙を書くとき、友人とくだけて話すとき、控えめな言い方や皮肉を使うとき、vous から tu に切り替えることに同意するときに、よく使う言葉を理解し、合う返事を選べます。|외교적으로 반대할 때, 초대·지원·요청을 거절할 때, 나쁜 소식을 전할 때, 갈등을 누그러뜨릴 때, 격식 있는 요청과 편지를 쓸 때, 친구와 편하게 말할 때, 완곡한 표현과 반어를 쓸 때, vous에서 tu로 바꾸자는 데 동의할 때 자주 쓰는 말을 이해하고 알맞은 대답을 고를 수 있어요.
-grammar.2|[Peut-être a-t-il] raison, après tout.|Perhaps he's right, after all.|Vielleicht hat er ja doch recht.|说到底，也许他是对的。|結局、彼の言うとおりかもしれません。|어쩌면 결국 그의 말이 맞을지도 몰라요.
-grammar.2|[Sans doute est-ce] la meilleure solution.|It is probably the best solution.|Das ist wohl die beste Lösung.|这大概是最好的解决办法。|おそらくそれが最善の解決策でしょう。|아마 그게 가장 좋은 해결책일 거예요.
-grammar.2|Le projet coûtait trop cher ; [aussi l'a-t-on] abandonné.|The project cost too much, so it was dropped.|Das Projekt war zu teuer, daher hat man es aufgegeben.|这个项目花费太大，因此被放弃了。|その計画は費用がかかりすぎた。そこで中止された。|그 프로젝트는 비용이 너무 많이 들어서 결국 포기했어요.
-grammar.2|[À peine était-il] arrivé que le téléphone sonna.|No sooner had he arrived than the phone rang.|Kaum war er angekommen, da klingelte das Telefon.|他刚一到，电话就响了。|彼が着いたとたん、電話が鳴った。|그가 도착하자마자 전화가 울렸다.
-grammar.2|[Toujours est-il que] personne n'a rien vu.|The fact remains that nobody saw anything.|Fest steht jedenfalls, dass niemand etwas gesehen hat.|不管怎么说，事实是谁也没看见。|いずれにせよ、だれも何も見ていないのは事実です。|어쨌든 아무도 아무것도 못 봤다는 건 사실이에요.
-grammar.2|[Ainsi s'achève] notre visite du château.|This brings our tour of the castle to an end.|Damit endet unsere Führung durch das Schloss.|我们的城堡参观就到此结束。|これで城の見学は終わりです。|이것으로 성 견학을 마칩니다.
-grammar.2|[Rares sont ceux qui] connaissent la vérité.|Few people know the truth.|Nur wenige kennen die Wahrheit.|知道真相的人寥寥无几。|真実を知る者はほとんどいません。|진실을 아는 사람은 드물어요.
-grammar.2|[Tel est] le prix de la liberté.|Such is the price of freedom.|Das ist der Preis der Freiheit.|这就是自由的代价。|それが自由の代償です。|그것이 자유의 대가입니다.
-grammar.2|Il est trop tard, [répondit-elle] en souriant.|It's too late, she replied with a smile.|Es ist zu spät, antwortete sie lächelnd.|太晚了，她笑着回答。|もう遅いわ、と彼女はほほえみながら答えた。|너무 늦었어, 하고 그녀가 웃으며 대답했다.
-grammar.2|C'est une bonne idée ; [encore faut-il] avoir le temps.|It's a good idea; you still need to have the time, though.|Das ist eine gute Idee, man muss allerdings auch die Zeit dazu haben.|这是个好主意，可还得有时间才行。|いい考えです。ただし、時間があればの話ですが。|좋은 생각이에요. 다만 시간이 있어야겠죠.
-grammar.2|Il était pressé ; [du moins aurait-il pu] s'excuser.|He was in a hurry; he could at least have apologised.|Er hatte es eilig, aber er hätte sich wenigstens entschuldigen können.|他是赶时间，但至少可以道个歉吧。|急いでいたにせよ、せめて謝ることはできたはずです。|바빴다 해도 적어도 사과는 할 수 있었을 텐데요.
-grammar.2|[La hausse des prix] inquiète les ménages.|The rise in prices worries households.|Der Preisanstieg beunruhigt die Haushalte.|物价上涨让家庭感到担忧。|物価の上昇が家計を不安にさせています。|물가 상승이 가계를 불안하게 하고 있어요.
-grammar.2|[L'annonce de sa démission] a surpris tout le monde.|The announcement of his resignation surprised everyone.|Die Ankündigung seines Rücktritts hat alle überrascht.|他宣布辞职，让所有人都很意外。|彼の辞任の発表はみんなを驚かせました。|그의 사임 발표는 모두를 놀라게 했어요.
-grammar.2|[Le refus du ministre] de répondre a choqué l'opinion.|The minister's refusal to answer shocked the public.|Die Weigerung des Ministers, zu antworten, hat die Öffentlichkeit schockiert.|部长拒绝回答，引起了舆论的震惊。|大臣が答弁を拒んだことは世論に衝撃を与えました。|장관이 답변을 거부한 것이 여론에 충격을 주었어요.
-grammar.2|[Dès réception] de votre paiement, nous expédierons la commande.|As soon as we receive your payment, we will dispatch the order.|Sobald Ihre Zahlung eingegangen ist, versenden wir die Bestellung.|一收到您的付款，我们就发货。|ご入金を確認しだい、ご注文の品を発送いたします。|입금이 확인되는 대로 주문하신 상품을 발송하겠습니다.
-grammar.2|[Après vérification], le dossier a été validé.|After checking, the file was approved.|Nach Prüfung wurde die Akte genehmigt.|经过核实，材料已通过审核。|確認の結果、書類は承認されました。|확인 결과 서류가 승인되었습니다.
-grammar.2|[La mise en place] du nouveau système prendra deux ans.|Setting up the new system will take two years.|Die Einführung des neuen Systems wird zwei Jahre dauern.|新系统的建立需要两年时间。|新しいシステムの導入には2年かかります。|새 시스템을 도입하는 데 2년이 걸릴 거예요.
-grammar.2|[Sous réserve de] l'accord du directeur, la réunion aura lieu lundi.|Subject to the director's approval, the meeting will take place on Monday.|Vorbehaltlich der Zustimmung des Direktors findet die Sitzung am Montag statt.|如果主任同意，会议将在星期一举行。|部長の承認が得られれば、会議は月曜日に行われます。|부장님의 승인을 전제로 회의는 월요일에 열립니다.
-grammar.2|[Le travail terminé], ils sont rentrés chez eux.|With the work finished, they went home.|Als die Arbeit erledigt war, gingen sie nach Hause.|工作完成后，他们就回家了。|仕事が終わると、彼らは家に帰りました。|일이 끝나자 그들은 집으로 돌아갔어요.
-grammar.2|[Une fois la décision prise], il faudra s'y tenir.|Once the decision is made, we'll have to stick to it.|Ist die Entscheidung einmal gefallen, muss man dabei bleiben.|决定一旦做出，就必须坚持。|いったん決定が下されたら、それを守らなければなりません。|일단 결정이 내려지면 그대로 지켜야 해요.
-grammar.2|[Les enfants partis], la maison semblait vide.|With the children gone, the house seemed empty.|Nachdem die Kinder fort waren, wirkte das Haus leer.|孩子们走了以后，家里显得空荡荡的。|子どもたちが出ていくと、家はがらんとして見えました。|아이들이 떠나고 나니 집이 텅 빈 것 같았어요.
-grammar.2|[Compte tenu de] la situation, nous reportons le voyage.|Given the situation, we are postponing the trip.|Angesichts der Lage verschieben wir die Reise.|考虑到目前的情况，我们把旅行推迟了。|状況を考慮して、旅行を延期します。|상황을 고려해서 여행을 연기합니다.
-grammar.2|[N'ayant pas reçu] de réponse, je me permets de vous relancer.|Not having received a reply, I am taking the liberty of following up.|Da ich keine Antwort erhalten habe, erlaube ich mir, noch einmal nachzufragen.|由于尚未收到答复，冒昧再次与您联系。|ご返信をいただいておりませんので、改めてご連絡いたします。|아직 회신을 받지 못해 다시 연락드립니다.
-grammar.2|[Arrivée à la gare], elle s'aperçut qu'elle avait oublié son billet.|When she got to the station, she realised she had forgotten her ticket.|Am Bahnhof angekommen, merkte sie, dass sie ihre Fahrkarte vergessen hatte.|到了车站，她才发现自己忘了带车票。|駅に着いたところで、彼女は切符を忘れたことに気づいた。|역에 도착해서야 그녀는 표를 두고 왔다는 걸 알아차렸다.
-grammar.2|[Ceci étant dit], je comprends ton point de vue.|That being said, I understand your point of view.|Davon abgesehen verstehe ich deinen Standpunkt.|话虽如此，我理解你的观点。|とはいえ、君の考えもわかるよ。|그렇긴 해도 네 관점은 이해해.
-grammar.2|[Je vous saurais gré de] bien vouloir me répondre rapidement.|I would be grateful if you could reply promptly.|Ich wäre Ihnen dankbar, wenn Sie mir bald antworten würden.|如蒙尽快回复，不胜感激。|早急にご回答いただければ幸いです。|빠른 회신 주시면 감사하겠습니다.
-grammar.2|[Il convient de] souligner l'importance de ce point.|It is worth stressing the importance of this point.|Es ist angebracht, die Bedeutung dieses Punktes hervorzuheben.|有必要强调这一点的重要性。|この点の重要性を強調しておくべきでしょう。|이 점의 중요성을 강조할 필요가 있습니다.
-grammar.2|[Il va sans dire que] nous respecterons le contrat.|It goes without saying that we will honour the contract.|Es versteht sich von selbst, dass wir den Vertrag einhalten.|不用说，我们会遵守合同。|言うまでもなく、契約は守ります。|말할 것도 없이 계약은 지킬 겁니다.
-grammar.2|[J'en ai ras le bol] de ces réunions inutiles.|I'm fed up to the back teeth with these pointless meetings.|Ich habe die Nase voll von diesen sinnlosen Sitzungen.|这些没用的会我真是受够了。|こういう無駄な会議にはもううんざりだ。|이런 쓸데없는 회의는 이제 지긋지긋해.
-grammar.2|Franchement, [on s'est planté] sur toute la ligne.|Honestly, we got it wrong all along the line.|Ehrlich gesagt haben wir es komplett vermasselt.|说实话，我们彻头彻尾地搞砸了。|正直言って、完全にしくじったね。|솔직히 우리가 완전히 망쳤어.
-grammar.2|[Il n'empêche que] ce choix reste discutable.|All the same, this choice remains debatable.|Trotzdem bleibt diese Wahl fragwürdig.|尽管如此，这个选择仍然值得商榷。|それでもやはり、この選択には議論の余地があります。|그렇다 해도 이 선택은 여전히 논란의 여지가 있어요.
-grammar.2|[Qui plus est], le projet coûte trop cher.|What is more, the project is too expensive.|Hinzu kommt, dass das Projekt zu teuer ist.|而且，这个项目花费太大。|しかも、その計画は費用がかかりすぎます。|더구나 그 프로젝트는 비용이 너무 많이 들어요.
-grammar.2|[Au demeurant], la question reste ouverte.|In any case, the question remains open.|Im Übrigen bleibt die Frage offen.|况且，这个问题仍然悬而未决。|もっとも、その問題はまだ決着していません。|게다가 그 문제는 아직 해결되지 않았어요.
-grammar.2|Les adultes s'y perdent, [à plus forte raison] les enfants.|Adults get lost in it, let alone children.|Erwachsene finden sich darin nicht zurecht, Kinder erst recht nicht.|大人都会弄糊涂，孩子就更不用说了。|大人でも迷うのだから、子どもならなおさらです。|어른도 헷갈리는데 아이들은 더 말할 것도 없죠.
-grammar.2|[Somme toute], la soirée était réussie.|All in all, the evening was a success.|Alles in allem war der Abend gelungen.|总的来说，晚会很成功。|結局のところ、パーティーは成功でした。|결국 따져 보면 그날 저녁 모임은 성공적이었어요.
-grammar.2|[Quitte à perdre] un peu d'argent, je préfère vendre maintenant.|Even if it means losing a bit of money, I'd rather sell now.|Auch wenn ich dabei etwas Geld verliere, verkaufe ich lieber jetzt.|就算亏点钱，我也宁愿现在卖掉。|少し損をしてでも、今売るほうがいい。|돈을 좀 잃더라도 지금 파는 게 낫겠어요.
-grammar.2|[Loin de nous décourager], cet échec nous a motivés.|Far from discouraging us, this failure spurred us on.|Statt uns zu entmutigen, hat uns dieser Misserfolg angespornt.|这次失败不但没有让我们泄气，反而激励了我们。|この失敗は私たちを落胆させるどころか、やる気にさせました。|이 실패는 우리를 낙담시키기는커녕 오히려 의욕을 북돋웠어요.
-grammar.2|Je refuse, [d'autant plus que] rien n'est garanti.|I'm saying no, all the more so as nothing is guaranteed.|Ich lehne ab, zumal nichts garantiert ist.|我拒绝，更何况什么都没有保证。|お断りします。まして何の保証もないのですから。|저는 거절할게요. 더구나 아무것도 보장되지 않으니까요.
-grammar.2|C'est risqué, [sans compter que] les délais sont très courts.|It's risky, not to mention that the deadlines are very tight.|Es ist riskant, ganz abgesehen davon, dass die Fristen sehr knapp sind.|这有风险，更别提期限还非常紧。|リスクがあるうえに、期限もとても短いのです。|위험한 데다가 기한도 아주 촉박해요.
-grammar.2|[Non seulement il est] en retard, mais il n'a pas prévenu.|Not only is he late, but he didn't let anyone know.|Er kommt nicht nur zu spät, er hat auch nicht Bescheid gesagt.|他不但迟到了，而且也没打招呼。|彼は遅刻したうえに、連絡もしませんでした。|그는 늦었을 뿐만 아니라 연락도 하지 않았어요.
-talk.2|Nous proposons de fermer le site de Lille.|We are proposing to close the Lille site.|Wir schlagen vor, den Standort Lille zu schließen.|我们提议关闭里尔的厂区。|リール事業所の閉鎖を提案します。|릴 사업장을 폐쇄할 것을 제안합니다.|[Sauf votre respect], cette décision me semble précipitée.|With all due respect, this decision seems hasty to me.|Bei allem Respekt, diese Entscheidung scheint mir überstürzt.|恕我直言，这个决定在我看来有些仓促。|失礼ながら、その決定は性急に思えます。|외람되지만 그 결정은 성급해 보입니다.
-talk.2|Les chiffres parlent d'eux-mêmes, non ?|The figures speak for themselves, don't they?|Die Zahlen sprechen für sich, oder?|数字本身就说明问题了，不是吗？|数字がすべてを物語っているでしょう？|숫자가 다 말해 주잖아요, 안 그래요?|[Je me permettrai de nuancer] : ils ne disent pas tout.|I'd like to qualify that a little: they don't tell the whole story.|Ich erlaube mir, das etwas zu relativieren: Sie sagen nicht alles.|请允许我稍作补充：数字并不能说明一切。|少し補足させてください。数字がすべてではありません。|조금 보완하자면, 숫자가 전부를 말해 주지는 않습니다.
-talk.2|Vous n'êtes pas d'accord avec notre plan ?|You don't agree with our plan?|Sind Sie mit unserem Plan nicht einverstanden?|您不同意我们的计划吗？|私たちの案に反対ですか。|저희 계획에 동의하지 않으세요?|[Je comprends votre position], mais je vois les risques autrement.|I understand your position, but I see the risks differently.|Ich verstehe Ihre Position, aber ich schätze die Risiken anders ein.|我理解您的立场，但我对风险有不同的看法。|お立場は理解しますが、リスクの見方が違います。|입장은 이해하지만 위험은 다르게 봅니다.
-talk.2|Alors, vous trouvez notre proposition mauvaise ?|So you think our proposal is bad?|Sie finden unseren Vorschlag also schlecht?|那您是觉得我们的提议不好？|では、私たちの提案はだめだということですか。|그러니까 저희 제안이 나쁘다는 말씀인가요?|[Ce n'est pas ce que j'ai dit] : elle mérite simplement d'être retravaillée.|That's not what I said: it simply deserves some more work.|Das habe ich nicht gesagt: Er sollte einfach noch überarbeitet werden.|我不是这个意思：它只是还需要再修改一下。|そうは言っていません。もう少し練り直す価値があるということです。|그런 말이 아니에요. 조금 더 다듬을 필요가 있다는 거죠.
-talk.2|Vous avez une objection ?|Do you have an objection?|Haben Sie einen Einwand?|您有异议吗？|ご異論はありますか。|이의가 있으신가요?|[Si je puis me permettre], j'ajouterais un point sur le calendrier.|If I may, I'd add a point about the schedule.|Wenn ich mir erlauben darf, würde ich noch etwas zum Zeitplan ergänzen.|如果可以的话，我想就时间安排补充一点。|差し支えなければ、日程について一点付け加えたいのですが。|괜찮으시다면 일정에 관해 한 가지 덧붙이고 싶습니다.
-talk.2|Pouvez-vous participer à notre table ronde ?|Can you take part in our round table?|Können Sie an unserer Podiumsdiskussion teilnehmen?|您能来参加我们的圆桌会议吗？|私たちの座談会にご参加いただけますか。|저희 원탁회의에 참석해 주실 수 있나요?|[Je crains de devoir décliner] votre invitation, faute de temps.|I'm afraid I must decline your invitation, as I don't have the time.|Ich fürchte, ich muss Ihre Einladung aus Zeitgründen ablehnen.|恐怕我不得不谢绝您的邀请，实在抽不出时间。|あいにく時間がなく、お招きを辞退せざるをえません。|안타깝지만 시간이 없어 초대를 사양해야 할 것 같습니다.
-talk.2|Alors, ma candidature a été retenue ?|So, has my application been accepted?|Und, wurde meine Bewerbung angenommen?|那么，我的申请通过了吗？|それで、私の応募は通りましたか。|그래서 제 지원이 받아들여졌나요?|[À notre grand regret], nous ne pouvons pas y donner suite.|To our great regret, we are unable to take it further.|Zu unserem großen Bedauern können wir sie nicht weiter berücksichtigen.|非常遗憾，我们无法进一步考虑您的申请。|大変残念ながら、今回は見送らせていただきます。|대단히 유감스럽게도 이번에는 함께하지 못하게 되었습니다.
-talk.2|Pourriez-vous baisser le prix de dix pour cent ?|Could you lower the price by ten per cent?|Könnten Sie den Preis um zehn Prozent senken?|您能把价格降低百分之十吗？|価格を1割下げていただけますか。|가격을 10퍼센트 내려 주실 수 있나요?|[Nous ne sommes pas en mesure de] vous accorder une telle remise.|We are not in a position to give you such a discount.|Wir sind nicht in der Lage, Ihnen einen solchen Rabatt zu gewähren.|我们无法给您这么大的折扣。|それほどの値引きには応じかねます。|그 정도 할인은 해 드리기 어렵습니다.
-talk.2|Comment je lui annonce que son projet est refusé ?|How do I tell him his project has been turned down?|Wie sage ich ihm, dass sein Projekt abgelehnt wurde?|我该怎么告诉他，他的项目被否决了？|企画が却下されたことを、彼にどう伝えればいい？|그 사람한테 프로젝트가 거절됐다는 걸 어떻게 말하지?|[Commence par souligner] ce qui fonctionne, puis explique le reste.|Start by pointing out what works, then explain the rest.|Fang damit an, hervorzuheben, was gut läuft, und erklär dann den Rest.|先强调做得好的地方，再解释其他的。|まずうまくいっている点を挙げて、それから残りを説明しなよ。|먼저 잘된 점을 짚어 주고, 그다음에 나머지를 설명해.
-talk.2|Votre rapport contient des erreurs, vous savez.|Your report contains mistakes, you know.|Ihr Bericht enthält Fehler, wissen Sie.|您的报告里有错误，您知道吧。|報告書に誤りがありますよ。|보고서에 오류가 있어요, 아시죠?|[Je vous remercie de me l'avoir signalé], je vais corriger.|Thank you for pointing it out to me, I'll correct it.|Danke, dass Sie mich darauf hingewiesen haben, ich korrigiere das.|谢谢您指出来，我会改正的。|ご指摘ありがとうございます。修正します。|알려 주셔서 감사합니다. 수정하겠습니다.
-talk.2|C'est inadmissible, je ne travaillerai plus avec lui !|It's unacceptable, I won't work with him any more!|Das ist unerhört, ich arbeite nicht mehr mit ihm!|这太过分了，我再也不跟他共事了！|ひどすぎる。もう彼とは仕事をしない！|말도 안 돼요, 이제 그 사람이랑 일 안 할 거예요!|[Calmons le jeu] et regardons les faits ensemble.|Let's calm things down and look at the facts together.|Beruhigen wir uns erst einmal und schauen uns die Fakten gemeinsam an.|大家先冷静一下，一起看看事实吧。|まあ落ち着いて、いっしょに事実を確認しましょう。|일단 진정하고 같이 사실관계를 살펴봅시다.
-talk.2|On ne trouvera jamais d'accord avec eux.|We'll never reach an agreement with them.|Mit denen werden wir uns nie einigen.|我们永远不可能跟他们达成一致。|彼らとは絶対に合意できないよ。|그쪽이랑은 절대 합의 못 할 거예요.|[Essayons de trouver un terrain d'entente], même modeste.|Let's try to find some common ground, however modest.|Versuchen wir, eine gemeinsame Basis zu finden, auch wenn sie klein ist.|我们试着找到一个共同点吧，哪怕很小。|小さくてもいいから、歩み寄れる点を探してみましょう。|작더라도 접점을 찾아봅시다.
-talk.2|Ils nous accusent d'avoir menti !|They're accusing us of lying!|Sie werfen uns vor, gelogen zu haben!|他们指责我们撒谎！|彼らは私たちがうそをついたと非難しています！|그쪽이 우리가 거짓말했다고 비난해요!|[Il s'agit sans doute d'un malentendu] ; je vais les appeler.|It's probably a misunderstanding; I'll call them.|Das ist sicher ein Missverständnis, ich rufe sie an.|这多半是个误会，我来给他们打电话。|おそらく誤解でしょう。私から電話してみます。|아마 오해일 거예요. 제가 전화해 볼게요.
-talk.2|Le ton monte, on n'avance plus.|Tempers are rising, we're getting nowhere.|Der Ton wird schärfer, wir kommen nicht mehr weiter.|气氛越来越紧张，讨论没法推进了。|口調が激しくなって、話が進まなくなりました。|언성이 높아져서 진전이 없네요.|[Je propose qu'on fasse une pause] de dix minutes.|I suggest we take a ten-minute break.|Ich schlage vor, dass wir zehn Minuten Pause machen.|我建议大家休息十分钟。|10分休憩にしましょう。|10분 쉬었다 하는 게 좋겠습니다.
-talk.2|Chacun campe sur ses positions.|Everyone is digging their heels in.|Jeder beharrt auf seinem Standpunkt.|各方都坚持自己的立场。|みんな自分の立場を譲りません。|다들 자기 입장만 고수하고 있어요.|[Qu'est-ce qui vous permettrait] d'accepter un compromis ?|What would make it possible for you to accept a compromise?|Was würde es Ihnen ermöglichen, einen Kompromiss anzunehmen?|怎样才能让您接受折中方案呢？|どうすれば歩み寄っていただけますか。|어떻게 하면 타협안을 받아들이실 수 있을까요?
-talk.2|Que dois-je écrire à la mairie pour ma demande ?|What should I write to the town hall for my request?|Was soll ich dem Rathaus für meinen Antrag schreiben?|我该给市政府写些什么来提出申请？|市役所への申請には何と書けばいいでしょう。|시청에 신청서를 낼 때 뭐라고 써야 하죠?|Écrivez : [je me permets de solliciter] un rendez-vous.|Write: I am writing to request an appointment.|Schreiben Sie: Ich erlaube mir, um einen Termin zu bitten.|您就写：冒昧请求安排一次会面。|「面会をお願い申し上げます」と書いてください。|'면담을 요청드립니다'라고 쓰세요.
-talk.2|Il me faut ce document avant vendredi.|I need this document before Friday.|Ich brauche dieses Dokument vor Freitag.|我星期五之前需要这份文件。|金曜日までにこの書類が必要です。|금요일 전까지 이 서류가 필요해요.|Dans ce cas, écrivez : [auriez-vous l'obligeance de] me l'envoyer d'ici jeudi ?|In that case, write: would you be so kind as to send it to me by Thursday?|Dann schreiben Sie: Hätten Sie die Freundlichkeit, es mir bis Donnerstag zu schicken?|那您就写：能否劳驾您在星期四之前寄给我？|それなら「木曜日までにお送りいただけますでしょうか」と書いてください。|그럼 '목요일까지 보내 주실 수 있을까요'라고 쓰세요.
-talk.2|Madame la Directrice, vous vouliez me voir ?|Director, you wanted to see me?|Frau Direktorin, Sie wollten mich sprechen?|主任女士，您找我吗？|部長、お呼びでしょうか。|부장님, 저를 찾으셨어요?|Oui. [Je tenais à vous féliciter] personnellement pour ce dossier.|Yes. I wanted to congratulate you personally on this project.|Ja. Ich wollte Ihnen persönlich zu diesem Projekt gratulieren.|是的。我想亲自为这个项目向您表示祝贺。|ええ。この案件について直接お祝いを申し上げたかったのです。|네. 이번 건에 대해 직접 축하를 드리고 싶었어요.
-talk.2|Comment terminer ce courrier officiel ?|How should I end this official letter?|Wie beende ich diesen offiziellen Brief?|这封公函该怎么结尾？|この公式の手紙はどう締めくくればいいですか。|이 공문은 어떻게 끝맺어야 하죠?|[Dans l'attente de votre réponse], je vous prie d'agréer mes salutations distinguées.|Looking forward to your reply, yours faithfully.|In Erwartung Ihrer Antwort verbleibe ich mit freundlichen Grüßen.|静候您的回复，此致敬礼。|ご返事をお待ちしております。敬具。|회신을 기다리겠습니다. 이만 줄입니다.
-talk.2|La réunion a commencé il y a vingt minutes.|The meeting started twenty minutes ago.|Die Sitzung hat vor zwanzig Minuten angefangen.|会议二十分钟前就开始了。|会議は20分前に始まりました。|회의는 20분 전에 시작했어요.|[Je vous prie de bien vouloir excuser] mon retard.|Please accept my apologies for being late.|Ich bitte vielmals, meine Verspätung zu entschuldigen.|迟到了，敬请原谅。|遅れましたこと、どうかお許しください。|늦어서 대단히 죄송합니다.
-talk.2|Je suis désolé, j'ai complètement oublié ton anniversaire.|I'm sorry, I completely forgot your birthday.|Es tut mir leid, ich habe deinen Geburtstag total vergessen.|对不起，我完全忘了你的生日。|ごめん、君の誕生日をすっかり忘れてた。|미안해, 네 생일을 완전히 잊어버렸어.|[T'inquiète], ce n'est pas grave du tout.|Don't worry, it's no big deal at all.|Mach dir keinen Kopf, das ist überhaupt nicht schlimm.|别担心，一点儿都没关系。|気にしないで、全然大丈夫だよ。|걱정 마, 전혀 괜찮아.
-talk.2|Tu peux m'aider à déménager samedi ?|Can you help me move on Saturday?|Kannst du mir am Samstag beim Umzug helfen?|你星期六能帮我搬家吗？|土曜日、引っ越しを手伝ってくれる？|토요일에 이사 좀 도와줄 수 있어?|Bien sûr, [c'est pas la mer à boire].|Of course, it's hardly a huge job.|Klar, das ist doch kein Hexenwerk.|当然，这又不是什么难事。|もちろん、たいしたことじゃないよ。|물론이지, 그렇게 힘든 일도 아닌데.
-talk.2|Il a encore annulé au dernier moment.|He cancelled at the last minute again.|Er hat schon wieder in letzter Minute abgesagt.|他又在最后一刻取消了。|彼、また直前でキャンセルしたんだ。|그 사람 또 막판에 취소했어.|[Ça me gonfle], ce genre de comportement.|That kind of behaviour really gets on my nerves.|Solches Verhalten geht mir echt auf die Nerven.|这种做法真让我受不了。|ああいうの、本当にイラッとする。|그런 행동 진짜 짜증 나.
-talk.2|Il a eu son bac avec dix-neuf de moyenne !|He passed his baccalauréat with an average of nineteen!|Er hat sein Abitur mit einem Schnitt von neunzehn bestanden!|他高中毕业会考平均分拿了十九分！|彼、バカロレアで平均19点を取ったんだって！|그 친구 바칼로레아에서 평균 19점 받았대!|[J'hallucine] ! Il ne travaillait jamais.|I can't believe it! He never did any work.|Ich fass es nicht! Er hat nie was gemacht.|我简直不敢相信！他从来都不用功。|うそでしょ！全然勉強してなかったのに。|말도 안 돼! 공부도 하나도 안 했는데.
-talk.2|On essaie encore de le convaincre ?|Shall we try to convince him again?|Versuchen wir noch einmal, ihn zu überzeugen?|我们再试着说服他吗？|もう一度彼を説得してみる？|그 사람을 한 번 더 설득해 볼까?|Non, [laisse tomber], il ne changera pas d'avis.|No, forget it, he won't change his mind.|Nein, vergiss es, er ändert seine Meinung nicht.|算了吧，他不会改变主意的。|いや、やめとこう。彼は考えを変えないよ。|아니, 그냥 관둬. 그 사람은 생각 안 바꿀 거야.
-talk.2|Comment avez-vous trouvé ma présentation ?|What did you think of my presentation?|Wie fanden Sie meine Präsentation?|您觉得我的报告怎么样？|私の発表はいかがでしたか。|제 발표 어떠셨어요?|[Ce n'est pas mal du tout], vraiment.|It's really not bad at all.|Das ist wirklich gar nicht schlecht.|真的挺不错的。|なかなかよかったですよ、本当に。|정말 꽤 괜찮았어요.
-talk.2|Alors, ce nouveau logo, il te plaît ?|So, do you like this new logo?|Und, gefällt dir das neue Logo?|那这个新标志，你喜欢吗？|で、この新しいロゴ、気に入った？|그래서 이 새 로고 마음에 들어?|[Ce n'est pas tout à fait ce que j'avais en tête].|It's not quite what I had in mind.|Das ist nicht ganz das, was ich mir vorgestellt hatte.|这跟我想的不太一样。|私が思っていたのとはちょっと違うかな。|내가 생각했던 거랑은 좀 달라.
-talk.2|Le chantier a pris six mois de retard.|The building work is six months behind schedule.|Die Baustelle ist sechs Monate im Verzug.|工程已经拖了六个月了。|工事は半年遅れています。|공사가 6개월이나 늦어졌어요.|Bravo, [c'est du joli] !|Well done, that's just great!|Bravo, das ist ja reizend!|好啊，干得真“漂亮”！|お見事、たいしたもんだね！|잘했다, 아주 볼만하네!
-talk.2|Tu me parles comme à un client, là.|You're talking to me as if I were a customer.|Du redest mit mir wie mit einem Kunden.|你跟我说话像在跟客户说话似的。|まるで客に話すみたいな口調だね。|지금 나한테 손님 대하듯 말하네.|Pardon, [je suis resté en mode boulot].|Sorry, I'm still in work mode.|Entschuldige, ich bin noch im Arbeitsmodus.|抱歉，我还没从工作状态切换过来。|ごめん、まだ仕事モードのままだった。|미안, 아직 업무 모드에서 못 빠져나왔어.
-talk.2|Je peux vous tutoyer ?|May I call you tu?|Darf ich du zu Ihnen sagen?|我可以用“你”称呼您吗？|敬語なしで話してもいいですか。|말 편하게 해도 될까요?|[Volontiers, on peut se tutoyer].|Gladly, let's say tu to each other.|Gern, wir können uns duzen.|当然可以，我们就互相用“你”称呼吧。|ええ、喜んで。敬語はやめにしましょう。|좋아요, 우리 서로 말 놓아요.
+# shows its French gender in the meaning: (m.)/(f.). The part names are the same as in Spanish C1.
+@title words.1|Academic and professional language
+@title words.2|Economy, finance and law
+@title words.3|Science, health and the environment
+@title words.4|Politics, history and society
+@title words.5|Arts, culture and media
+@title words.6|Abstract verbs, nuanced adjectives and set phrases
+@goal words.1|la problématique, l'état de l'art|University and the office share a vocabulary at C1: {ex}, le colloque, la feuille de route, le compromis. With these 50 words you can follow a seminar, write a report and take part in a formal meeting about a project.|Understand and use the words of research and of professional life: the parts of a thesis and a conference, planning and steering a project, roles in a hierarchy, reaching a consensus, and the stages of a career from the annual review to resignation.
+@goal words.2|la conjoncture, la jurisprudence|Economic and legal news needs precise terms: {ex}, la dette publique, la présomption d'innocence. Learn them and you can read the business pages, understand a contract clause and follow a trial.|Understand and use the words of macroeconomics, public finance, markets and investment, tax, contracts and disputes, criminal justice and the courts, and inheritance.
+@goal words.3|l'essai clinique, la neutralité carbone|Science reporting at C1 goes into method and detail: {ex}, la corrélation, le principe de précaution. These words let you read a health or climate article critically and discuss what a study really shows.|Understand and use the words of epidemics and medical research, treatment and its after-effects, genetics, the climate and its risks, energy, agriculture and the scientific method.
+@goal words.4|la cohabitation, le devoir de mémoire|French public debate draws on institutions and history: {ex}, la Résistance, les Lumières, l'ascenseur social. With these words you can follow a political analysis, a history programme or a debate about French society.|Understand and use the words of the institutions and the separation of powers, elections and parliament, political currents and regimes, colonial and wartime history, memory, and social cohesion and mobility.
+@goal words.5|la mise en abyme, la ligne éditoriale|Talking about a work or a newspaper at C1 means naming how it is made: {ex}, le narrateur, la tribune, le démenti. These words let you analyse a novel, a painting or a play and read the media with a critical eye.|Understand and use the words of art movements and painting, patronage and exhibitions, theatre, narrative and figures of speech, poetry and publishing, and the newsroom: sources, ethics, ratings and controversy.
+@goal words.6|étayer, à l'aune de|What sets C1 apart is precision: {ex}, pallier, ténu, inéluctable. These verbs, adjectives and set phrases let you build an argument, qualify a claim and write in a register that sounds natural in an essay or a report.|Understand and use the verbs of argument (étayer, corroborer, infirmer, réfuter, nuancer, préconiser), of cause and responsibility (découler de, relever de, incomber à), adjectives that judge an idea (pertinent, fallacieux, sous-jacent) and set phrases of written French (à l'aune de, eu égard à, faire fi de).
+words.1|[la problématique]|central question, research question
+words.1|[la démarche]|approach, process; step taken
+words.1|[la méthodologie]|methodology
+words.1|[le corpus]|corpus, body of texts or data
+words.1|[la bibliographie]|bibliography, reading list
+words.1|[le colloque]|academic conference, symposium
+words.1|[la soutenance]|defence (of a thesis)
+words.1|[le mémoire]|dissertation (master's), long written paper
+words.1|[le doctorat]|doctorate, PhD
+words.1|[le doctorant]|PhD student, doctoral candidate
+words.1|[l'enseignant-chercheur]|lecturer and researcher (m.)
+words.1|[la thèse]|thesis; doctoral thesis
+words.1|[la notion]|notion, concept; basic knowledge
+words.1|[le postulat]|premise, postulate
+words.1|[la synthèse]|synthesis, summary
+words.1|[l'enjeu]|what is at stake, issue (m.)
+words.1|[le cahier des charges]|specifications, requirements
+words.1|[le livrable]|deliverable
+words.1|[l'échéancier]|schedule, timetable of deadlines (m.)
+words.1|[le tableau de bord]|dashboard; set of key figures
+words.1|[l'indicateur]|indicator, measure (m.)
+words.1|[le retour d'expérience]|lessons learned, feedback from experience
+words.1|[la feuille de route]|roadmap, plan of action
+words.1|[le pilotage]|steering, management (of a project)
+words.1|[la hiérarchie]|hierarchy; management, superiors
+words.1|[le supérieur hiérarchique]|line manager, superior
+words.1|[le collaborateur]|colleague, team member, staff member
+words.1|[l'interlocuteur]|person you are talking to, contact person (m.)
+words.1|[déléguer]|to delegate
+words.1|[l'arbitrage]|arbitration; deciding between options (m.)
+words.1|[la concertation]|consultation, joint discussion
+words.1|[le consensus]|consensus
+words.1|[le compromis]|compromise
+words.1|[la note de synthèse]|briefing note, summary report
+words.1|[le rapport d'activité]|annual report, activity report
+words.1|[l'entretien annuel]|annual review, appraisal (m.)
+words.1|[la fiche de poste]|job description
+words.1|[la mutation]|transfer (to another post or place); profound change
+words.1|[la démission]|resignation
+words.1|[le préavis]|notice period, advance notice
+words.1|[la rupture conventionnelle]|termination by mutual agreement
+words.1|[le savoir-être]|interpersonal skills, attitude
+words.1|[la polyvalence]|versatility, being multi-skilled
+words.1|[l'expertise]|expertise; expert assessment (f.)
+words.1|[le référent]|go-to person, designated contact
+words.1|[le séminaire]|seminar; company retreat
+words.1|[la diapositive]|slide (of a presentation)
+words.1|[l'intervenant]|speaker, contributor (m.)
+words.1|[la plénière]|plenary session
+words.1|[l'état de l'art]|state of the art, literature review (m.)
+words.2|[le PIB]|GDP (gross domestic product)
+words.2|[la récession]|recession
+words.2|[la conjoncture]|economic situation, current circumstances
+words.2|[la relance]|stimulus, revival (of the economy); reminder
+words.2|[l'austérité]|austerity (f.)
+words.2|[le déficit]|deficit
+words.2|[l'excédent]|surplus (m.)
+words.2|[la dette publique]|public debt, national debt
+words.2|[le créancier]|creditor
+words.2|[l'actionnaire]|shareholder (m. or f.)
+words.2|[le dividende]|dividend
+words.2|[l'action]|share (in a company); action (f.)
+words.2|[l'obligation]|bond (finance); obligation (f.)
+words.2|[le placement]|investment (of savings)
+words.2|[l'épargne]|savings (f.)
+words.2|[la spéculation]|speculation
+words.2|[la bulle]|bubble (financial); speech bubble
+words.2|[la devise]|currency; motto
+words.2|[le taux de change]|exchange rate
+words.2|[la banque centrale]|central bank
+words.2|[le monopole]|monopoly
+words.2|[la fusion]|merger; fusion, melting
+words.2|[le rachat]|buyout, takeover
+words.2|[la cotation]|listing (on the stock exchange); quotation
+words.2|[le fisc]|the tax authorities
+words.2|[l'évasion fiscale]|tax avoidance, tax evasion (f.)
+words.2|[le blanchiment]|money laundering; whitening
+words.2|[la TVA]|VAT (value added tax)
+words.2|[le contribuable]|taxpayer
+words.2|[la clause]|clause (of a contract)
+words.2|[le litige]|dispute (legal)
+words.2|[la jurisprudence]|case law, precedent
+words.2|[le magistrat]|judge or prosecutor, magistrate
+words.2|[le procureur]|public prosecutor
+words.2|[le verdict]|verdict
+words.2|[l'acquittement]|acquittal (m.)
+words.2|[faire appel]|to appeal (against a ruling)
+words.2|[la présomption d'innocence]|presumption of innocence
+words.2|[le casier judiciaire]|criminal record
+words.2|[la garde à vue]|police custody
+words.2|[le préjudice]|harm, damage, loss
+words.2|[les dommages et intérêts]|damages, compensation
+words.2|[la législation]|legislation, laws
+words.2|[le décret]|decree
+words.2|[le vide juridique]|legal loophole, gap in the law
+words.2|[l'infraction]|offence, breach (f.)
+words.2|[enfreindre]|to break, infringe (a rule)
+words.2|[la sanction]|sanction, penalty
+words.2|[le notaire]|notary
+words.2|[le testament]|will (last will)
+words.3|[l'épidémie]|epidemic (f.)
+words.3|[la pandémie]|pandemic
+words.3|[l'agent pathogène]|pathogen (m.)
+words.3|[l'immunité]|immunity (f.)
+words.3|[l'anticorps]|antibody (m.)
+words.3|[l'essai clinique]|clinical trial (m.)
+words.3|[le placebo]|placebo
+words.3|[le protocole]|protocol (medical or scientific)
+words.3|[la posologie]|dosage (instructions)
+words.3|[la pathologie]|disease, pathology
+words.3|[le pronostic]|prognosis; forecast
+words.3|[la rémission]|remission
+words.3|[la séquelle]|after-effect, lasting damage
+words.3|[l'imagerie médicale]|medical imaging (f.)
+words.3|[la greffe]|transplant, graft
+words.3|[le don d'organes]|organ donation
+words.3|[le génome]|genome
+words.3|[l'ADN]|DNA (m.)
+words.3|[la cellule souche]|stem cell
+words.3|[le neurone]|neuron
+words.3|[l'espèce invasive]|invasive species (f.)
+words.3|[l'extinction]|extinction (f.)
+words.3|[la neutralité carbone]|carbon neutrality, net zero
+words.3|[la décarbonation]|decarbonisation
+words.3|[les particules fines]|fine particles, particulate matter
+words.3|[la nappe phréatique]|groundwater, water table
+words.3|[l'érosion]|erosion (f.)
+words.3|[la désertification]|desertification
+words.3|[le pergélisol]|permafrost
+words.3|[l'aléa climatique]|climate hazard (m.)
+words.3|[la résilience]|resilience
+words.3|[l'atténuation]|mitigation, reduction (f.)
+words.3|[la géothermie]|geothermal energy
+words.3|[l'hydrogène]|hydrogen (m.)
+words.3|[les combustibles fossiles]|fossil fuels
+words.3|[la pollinisation]|pollination
+words.3|[le pesticide]|pesticide
+words.3|[l'OGM]|GMO (genetically modified organism) (m.)
+words.3|[la sécurité alimentaire]|food security; food safety
+words.3|[la modélisation]|modelling, computer model
+words.3|[l'expérimentation]|experimentation, trial (f.)
+words.3|[la variable]|variable
+words.3|[la corrélation]|correlation
+words.3|[la causalité]|causality, causation
+words.3|[la marge d'erreur]|margin of error
+words.3|[la revue par les pairs]|peer review
+words.3|[la vulgarisation]|popularisation (of science)
+words.3|[le paramètre]|parameter, factor
+words.3|[la toxicité]|toxicity
+words.3|[le principe de précaution]|precautionary principle
+words.4|[la souveraineté]|sovereignty
+words.4|[la gouvernance]|governance
+words.4|[le pouvoir exécutif]|the executive (branch)
+words.4|[le pouvoir législatif]|the legislature, legislative power
+words.4|[la séparation des pouvoirs]|separation of powers
+words.4|[la Constitution]|constitution
+words.4|[le suffrage universel]|universal suffrage
+words.4|[l'abstention]|abstention, not voting (f.)
+words.4|[le mandat]|term of office; mandate
+words.4|[la cohabitation]|cohabitation (president and government from opposing sides)
+words.4|[la motion de censure]|motion of no confidence
+words.4|[le remaniement]|reshuffle (of the government)
+words.4|[la décentralisation]|decentralisation, devolution
+words.4|[le clivage]|divide, split
+words.4|[la polarisation]|polarisation
+words.4|[le populisme]|populism
+words.4|[le groupe de pression]|lobby, pressure group
+words.4|[la propagande]|propaganda
+words.4|[le totalitarisme]|totalitarianism
+words.4|[la dictature]|dictatorship
+words.4|[l'autoritarisme]|authoritarianism (m.)
+words.4|[la monarchie]|monarchy
+words.4|[la colonisation]|colonisation
+words.4|[la décolonisation]|decolonisation
+words.4|[l'armistice]|armistice (m.)
+words.4|[la Résistance]|the (French) Resistance
+words.4|[l'Occupation]|the Occupation (of France, 1940-1944) (f.)
+words.4|[la Libération]|the Liberation (of France, 1944) (f.)
+words.4|[la mémoire collective]|collective memory
+words.4|[le devoir de mémoire]|duty to remember
+words.4|[l'historien]|historian (m.)
+words.4|[les archives]|archives, records
+words.4|[l'Ancien Régime]|the Ancien Régime (France before 1789) (m.)
+words.4|[les Lumières]|the Enlightenment
+words.4|[la cohésion sociale]|social cohesion
+words.4|[le communautarisme]|communitarianism, identity-group separatism
+words.4|[le vivre-ensemble]|living together, social harmony
+words.4|[la mixité sociale]|social mix
+words.4|[l'exclusion]|exclusion, social exclusion (f.)
+words.4|[le déclassement]|downward social mobility
+words.4|[l'ascenseur social]|social mobility, the social ladder (m.)
+words.4|[la méritocratie]|meritocracy
+words.4|[l'émancipation]|emancipation (f.)
+words.4|[le militantisme]|activism
+words.4|[la désobéissance civile]|civil disobedience
+words.4|[la parité]|parity, equal representation (of men and women)
+words.4|[la société civile]|civil society
+words.4|[le scrutin proportionnel]|proportional representation
+words.4|[la laïcisation]|secularisation (of the state)
+words.4|[le soulèvement]|uprising
+words.5|[le courant]|movement, school (in art or thought)
+words.5|[l'avant-garde]|avant-garde (f.)
+words.5|[le surréalisme]|surrealism
+words.5|[l'impressionnisme]|impressionism (m.)
+words.5|[le romantisme]|Romanticism
+words.5|[l'esthétique]|aesthetics; look, style (f.)
+words.5|[la toile]|canvas, painting; the web
+words.5|[l'esquisse]|sketch, outline (f.)
+words.5|[la rétrospective]|retrospective (exhibition)
+words.5|[le mécène]|patron (of the arts), sponsor
+words.5|[le mécénat]|sponsorship, patronage of the arts
+words.5|[le commissaire d'exposition]|exhibition curator
+words.5|[le dramaturge]|playwright
+words.5|[la tragédie]|tragedy
+words.5|[le monologue]|monologue
+words.5|[la tirade]|long speech (in a play), tirade
+words.5|[le protagoniste]|protagonist, main character
+words.5|[le narrateur]|narrator
+words.5|[la métaphore]|metaphor
+words.5|[l'allégorie]|allegory (f.)
+words.5|[la satire]|satire
+words.5|[la parodie]|parody
+words.5|[l'ouvrage]|work, book (m.)
+words.5|[l'essai]|essay (book of reflection) (m.)
+words.5|[le vers]|line (of poetry); verse
+words.5|[la prose]|prose
+words.5|[la strophe]|stanza, verse
+words.5|[le prix littéraire]|literary prize
+words.5|[la rentrée littéraire]|autumn publishing season
+words.5|[le tirage]|print run, circulation; draw
+words.5|[le journalisme d'investigation]|investigative journalism
+words.5|[la désinformation]|disinformation
+words.5|[la ligne éditoriale]|editorial line, editorial stance
+words.5|[le lectorat]|readership
+words.5|[l'audimat]|ratings, audience figures (m.)
+words.5|[la polémique]|controversy, row
+words.5|[le décryptage]|analysis, explanation (of news); decoding
+words.5|[la tribune]|opinion piece, op-ed; stand
+words.5|[la dépêche]|news agency report, dispatch
+words.5|[l'agence de presse]|news agency (f.)
+words.5|[le pigiste]|freelance journalist
+words.5|[le correspondant]|correspondent (reporter abroad); pen friend
+words.5|[l'envoyé spécial]|special correspondent, special envoy (m.)
+words.5|[la déontologie]|professional ethics, code of conduct
+words.5|[le démenti]|denial (official)
+words.5|[le droit de réponse]|right of reply
+words.5|[l'exemplaire]|copy (of a book or newspaper) (m.)
+words.5|[le pinceau]|paintbrush
+words.5|[le chef de file]|leading figure, leader (of a movement)
+words.5|[la mise en abyme]|story within a story, mise en abyme
+words.6|[appréhender]|to grasp, approach (a problem); to dread
+words.6|[cerner]|to pin down, define precisely
+words.6|[étayer]|to back up, support (an argument)
+words.6|[corroborer]|to corroborate, confirm
+words.6|[infirmer]|to invalidate, disprove
+words.6|[réfuter]|to refute
+words.6|[nuancer]|to qualify, add nuance to
+words.6|[pallier]|to make up for, compensate for
+words.6|[entraver]|to hinder, hamper
+words.6|[préconiser]|to recommend, advocate
+words.6|[prôner]|to advocate, extol
+words.6|[déplorer]|to deplore, regret
+words.6|[relativiser]|to put into perspective
+words.6|[occulter]|to hide, overshadow, gloss over
+words.6|[éluder]|to evade, sidestep (a question)
+words.6|[découler de]|to follow from, result from
+words.6|[relever de]|to be a matter of, fall within
+words.6|[incomber à]|to be the responsibility of
+words.6|[s'inscrire dans]|to be part of, fit into (a context)
+words.6|[remédier à]|to remedy, put right
+words.6|[endiguer]|to contain, curb, stem
+words.6|[mettre en exergue]|to highlight, bring out
+words.6|[pertinent]|relevant, apt
+words.6|[judicieux]|wise, sensible, shrewd
+words.6|[ambigu]|ambiguous
+words.6|[inéluctable]|inevitable, unavoidable
+words.6|[indéniable]|undeniable
+words.6|[flagrant]|glaring, blatant
+words.6|[ténu]|tenuous, slight, faint
+words.6|[prépondérant]|predominant, leading
+words.6|[éphémère]|short-lived, fleeting
+words.6|[sous-jacent]|underlying
+words.6|[fallacieux]|misleading, specious
+words.6|[exhaustif]|exhaustive, comprehensive
+words.6|[rigoureux]|rigorous; harsh (climate)
+words.6|[controversé]|controversial, disputed
+words.6|[à l'aune de]|by the yardstick of, in the light of
+words.6|[au détriment de]|to the detriment of, at the expense of
+words.6|[en vertu de]|by virtue of, under (a law)
+words.6|[eu égard à]|in view of, considering
+words.6|[à l'instar de]|like, following the example of
+words.6|[faire fi de]|to disregard, scorn
+words.6|[être de mise]|to be appropriate, be called for
+words.6|[aller de pair]|to go hand in hand
+words.6|[il va de soi]|it goes without saying
+words.6|[avoir gain de cause]|to win one's case, get one's way
+words.6|[prendre le contre-pied]|to take the opposite view
+words.6|[à bon escient]|wisely, advisedly
+words.6|[de surcroît]|moreover, in addition
+words.6|[tirer son épingle du jeu]|to get out of a tricky situation well
+@title grammar.2|Inversion, nominalisation, participles, register and discourse markers
+@title talk.2|Diplomacy, tact and formal and informal register
+@goal grammar.2|Peut-être a-t-il raison, après tout.|At C1 you write and speak in more than one register. After peut-être, sans doute, aussi, à peine and ainsi, written French inverts the subject; nouns replace whole clauses (la hausse des prix, dès réception); participles and absolute constructions compress a sentence (le travail terminé, n'ayant pas reçu). “{ex}” You also choose between je vous saurais gré de and j'en ai ras le bol, and link ideas with il n'empêche que, qui plus est, quitte à and d'autant plus que.|Understand and type sentences with subject inversion after adverbs (peut-être, sans doute, aussi, à peine, ainsi, encore, du moins), in toujours est-il que, rares sont, tel est and after a quotation; nominal phrases (la hausse de, l'annonce de, dès réception, après vérification, sous réserve de); participial and absolute constructions; formal and informal register; and C1 connectors (il n'empêche que, qui plus est, au demeurant, à plus forte raison, somme toute, quitte à, loin de, d'autant plus que, sans compter que, non seulement).
+@goal talk.2|Sauf votre respect, cette décision me semble précipitée.|At C1 you adjust your tone to the person and the moment: you disagree with a director without offending, refuse an invitation or a discount politely, calm a heated meeting, write a formal request, then relax with friends and read irony and understatement. “{ex}”|Understand common lines and choose the right reply when you disagree diplomatically, turn down an invitation, an application or a request, give bad news, defuse a conflict, write formal requests and letters, speak casually with friends, use understatement and irony, and agree to switch from vous to tu.
+grammar.2|[Peut-être a-t-il] raison, après tout.|Perhaps he's right, after all.
+grammar.2|[Sans doute est-ce] la meilleure solution.|It is probably the best solution.
+grammar.2|Le projet coûtait trop cher ; [aussi l'a-t-on] abandonné.|The project cost too much, so it was dropped.
+grammar.2|[À peine était-il] arrivé que le téléphone sonna.|No sooner had he arrived than the phone rang.
+grammar.2|[Toujours est-il que] personne n'a rien vu.|The fact remains that nobody saw anything.
+grammar.2|[Ainsi s'achève] notre visite du château.|This brings our tour of the castle to an end.
+grammar.2|[Rares sont ceux qui] connaissent la vérité.|Few people know the truth.
+grammar.2|[Tel est] le prix de la liberté.|Such is the price of freedom.
+grammar.2|Il est trop tard, [répondit-elle] en souriant.|It's too late, she replied with a smile.
+grammar.2|C'est une bonne idée ; [encore faut-il] avoir le temps.|It's a good idea; you still need to have the time, though.
+grammar.2|Il était pressé ; [du moins aurait-il pu] s'excuser.|He was in a hurry; he could at least have apologised.
+grammar.2|[La hausse des prix] inquiète les ménages.|The rise in prices worries households.
+grammar.2|[L'annonce de sa démission] a surpris tout le monde.|The announcement of his resignation surprised everyone.
+grammar.2|[Le refus du ministre] de répondre a choqué l'opinion.|The minister's refusal to answer shocked the public.
+grammar.2|[Dès réception] de votre paiement, nous expédierons la commande.|As soon as we receive your payment, we will dispatch the order.
+grammar.2|[Après vérification], le dossier a été validé.|After checking, the file was approved.
+grammar.2|[La mise en place] du nouveau système prendra deux ans.|Setting up the new system will take two years.
+grammar.2|[Sous réserve de] l'accord du directeur, la réunion aura lieu lundi.|Subject to the director's approval, the meeting will take place on Monday.
+grammar.2|[Le travail terminé], ils sont rentrés chez eux.|With the work finished, they went home.
+grammar.2|[Une fois la décision prise], il faudra s'y tenir.|Once the decision is made, we'll have to stick to it.
+grammar.2|[Les enfants partis], la maison semblait vide.|With the children gone, the house seemed empty.
+grammar.2|[Compte tenu de] la situation, nous reportons le voyage.|Given the situation, we are postponing the trip.
+grammar.2|[N'ayant pas reçu] de réponse, je me permets de vous relancer.|Not having received a reply, I am taking the liberty of following up.
+grammar.2|[Arrivée à la gare], elle s'aperçut qu'elle avait oublié son billet.|When she got to the station, she realised she had forgotten her ticket.
+grammar.2|[Ceci étant dit], je comprends ton point de vue.|That being said, I understand your point of view.
+grammar.2|[Je vous saurais gré de] bien vouloir me répondre rapidement.|I would be grateful if you could reply promptly.
+grammar.2|[Il convient de] souligner l'importance de ce point.|It is worth stressing the importance of this point.
+grammar.2|[Il va sans dire que] nous respecterons le contrat.|It goes without saying that we will honour the contract.
+grammar.2|[J'en ai ras le bol] de ces réunions inutiles.|I'm fed up to the back teeth with these pointless meetings.
+grammar.2|Franchement, [on s'est planté] sur toute la ligne.|Honestly, we got it wrong all along the line.
+grammar.2|[Il n'empêche que] ce choix reste discutable.|All the same, this choice remains debatable.
+grammar.2|[Qui plus est], le projet coûte trop cher.|What is more, the project is too expensive.
+grammar.2|[Au demeurant], la question reste ouverte.|In any case, the question remains open.
+grammar.2|Les adultes s'y perdent, [à plus forte raison] les enfants.|Adults get lost in it, let alone children.
+grammar.2|[Somme toute], la soirée était réussie.|All in all, the evening was a success.
+grammar.2|[Quitte à perdre] un peu d'argent, je préfère vendre maintenant.|Even if it means losing a bit of money, I'd rather sell now.
+grammar.2|[Loin de nous décourager], cet échec nous a motivés.|Far from discouraging us, this failure spurred us on.
+grammar.2|Je refuse, [d'autant plus que] rien n'est garanti.|I'm saying no, all the more so as nothing is guaranteed.
+grammar.2|C'est risqué, [sans compter que] les délais sont très courts.|It's risky, not to mention that the deadlines are very tight.
+grammar.2|[Non seulement il est] en retard, mais il n'a pas prévenu.|Not only is he late, but he didn't let anyone know.
+talk.2|Nous proposons de fermer le site de Lille.|We are proposing to close the Lille site.|[Sauf votre respect], cette décision me semble précipitée.|With all due respect, this decision seems hasty to me.
+talk.2|Les chiffres parlent d'eux-mêmes, non ?|The figures speak for themselves, don't they?|[Je me permettrai de nuancer] : ils ne disent pas tout.|I'd like to qualify that a little: they don't tell the whole story.
+talk.2|Vous n'êtes pas d'accord avec notre plan ?|You don't agree with our plan?|[Je comprends votre position], mais je vois les risques autrement.|I understand your position, but I see the risks differently.
+talk.2|Alors, vous trouvez notre proposition mauvaise ?|So you think our proposal is bad?|[Ce n'est pas ce que j'ai dit] : elle mérite simplement d'être retravaillée.|That's not what I said: it simply deserves some more work.
+talk.2|Vous avez une objection ?|Do you have an objection?|[Si je puis me permettre], j'ajouterais un point sur le calendrier.|If I may, I'd add a point about the schedule.
+talk.2|Pouvez-vous participer à notre table ronde ?|Can you take part in our round table?|[Je crains de devoir décliner] votre invitation, faute de temps.|I'm afraid I must decline your invitation, as I don't have the time.
+talk.2|Alors, ma candidature a été retenue ?|So, has my application been accepted?|[À notre grand regret], nous ne pouvons pas y donner suite.|To our great regret, we are unable to take it further.
+talk.2|Pourriez-vous baisser le prix de dix pour cent ?|Could you lower the price by ten per cent?|[Nous ne sommes pas en mesure de] vous accorder une telle remise.|We are not in a position to give you such a discount.
+talk.2|Comment je lui annonce que son projet est refusé ?|How do I tell him his project has been turned down?|[Commence par souligner] ce qui fonctionne, puis explique le reste.|Start by pointing out what works, then explain the rest.
+talk.2|Votre rapport contient des erreurs, vous savez.|Your report contains mistakes, you know.|[Je vous remercie de me l'avoir signalé], je vais corriger.|Thank you for pointing it out to me, I'll correct it.
+talk.2|C'est inadmissible, je ne travaillerai plus avec lui !|It's unacceptable, I won't work with him any more!|[Calmons le jeu] et regardons les faits ensemble.|Let's calm things down and look at the facts together.
+talk.2|On ne trouvera jamais d'accord avec eux.|We'll never reach an agreement with them.|[Essayons de trouver un terrain d'entente], même modeste.|Let's try to find some common ground, however modest.
+talk.2|Ils nous accusent d'avoir menti !|They're accusing us of lying!|[Il s'agit sans doute d'un malentendu] ; je vais les appeler.|It's probably a misunderstanding; I'll call them.
+talk.2|Le ton monte, on n'avance plus.|Tempers are rising, we're getting nowhere.|[Je propose qu'on fasse une pause] de dix minutes.|I suggest we take a ten-minute break.
+talk.2|Chacun campe sur ses positions.|Everyone is digging their heels in.|[Qu'est-ce qui vous permettrait] d'accepter un compromis ?|What would make it possible for you to accept a compromise?
+talk.2|Que dois-je écrire à la mairie pour ma demande ?|What should I write to the town hall for my request?|Écrivez : [je me permets de solliciter] un rendez-vous.|Write: I am writing to request an appointment.
+talk.2|Il me faut ce document avant vendredi.|I need this document before Friday.|Dans ce cas, écrivez : [auriez-vous l'obligeance de] me l'envoyer d'ici jeudi ?|In that case, write: would you be so kind as to send it to me by Thursday?
+talk.2|Madame la Directrice, vous vouliez me voir ?|Director, you wanted to see me?|Oui. [Je tenais à vous féliciter] personnellement pour ce dossier.|Yes. I wanted to congratulate you personally on this project.
+talk.2|Comment terminer ce courrier officiel ?|How should I end this official letter?|[Dans l'attente de votre réponse], je vous prie d'agréer mes salutations distinguées.|Looking forward to your reply, yours faithfully.
+talk.2|La réunion a commencé il y a vingt minutes.|The meeting started twenty minutes ago.|[Je vous prie de bien vouloir excuser] mon retard.|Please accept my apologies for being late.
+talk.2|Je suis désolé, j'ai complètement oublié ton anniversaire.|I'm sorry, I completely forgot your birthday.|[T'inquiète], ce n'est pas grave du tout.|Don't worry, it's no big deal at all.
+talk.2|Tu peux m'aider à déménager samedi ?|Can you help me move on Saturday?|Bien sûr, [c'est pas la mer à boire].|Of course, it's hardly a huge job.
+talk.2|Il a encore annulé au dernier moment.|He cancelled at the last minute again.|[Ça me gonfle], ce genre de comportement.|That kind of behaviour really gets on my nerves.
+talk.2|Il a eu son bac avec dix-neuf de moyenne !|He passed his baccalauréat with an average of nineteen!|[J'hallucine] ! Il ne travaillait jamais.|I can't believe it! He never did any work.
+talk.2|On essaie encore de le convaincre ?|Shall we try to convince him again?|Non, [laisse tomber], il ne changera pas d'avis.|No, forget it, he won't change his mind.
+talk.2|Comment avez-vous trouvé ma présentation ?|What did you think of my presentation?|[Ce n'est pas mal du tout], vraiment.|It's really not bad at all.
+talk.2|Alors, ce nouveau logo, il te plaît ?|So, do you like this new logo?|[Ce n'est pas tout à fait ce que j'avais en tête].|It's not quite what I had in mind.
+talk.2|Le chantier a pris six mois de retard.|The building work is six months behind schedule.|Bravo, [c'est du joli] !|Well done, that's just great!
+talk.2|Tu me parles comme à un client, là.|You're talking to me as if I were a customer.|Pardon, [je suis resté en mode boulot].|Sorry, I'm still in work mode.
+talk.2|Je peux vous tutoyer ?|May I call you tu?|[Volontiers, on peut se tutoyer].|Gladly, let's say tu to each other.

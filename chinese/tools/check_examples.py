@@ -3,7 +3,7 @@
 Usage (from the repo root): python3 chinese/tools/check_examples.py <N> <chunk file> <first> <last>
 <first> and <last> are word positions (from 1) in chinese/data/src/hsk<N>-words.txt, counting word lines only
 (not comments or "=== part" lines). The chunk must have one line per word in that range, in order:
-word|sentence|en|fr|ja|ko, the word exactly once in its sentence
+word|sentence|en, the word exactly once in its sentence
 (a paired word, 越…越… or 一边…一边…, twice: the first becomes the blank). Lines starting with # are ignored.
 Also lists words in each sentence that are not in HSK 1-N (a rough check by longest match on the word lists).
 Writes nothing.
@@ -24,8 +24,8 @@ if len(rows) != len(want):
     errors.append(f'{len(rows)} lines, expected {len(want)} (words {first}-{last})')
 for i, (r, w) in enumerate(zip(rows, want)):
     pos = first + i
-    if len(r) not in (6, 7) or not all(x.strip() for x in r):
-        errors.append(f'{pos}: needs 6 non-empty columns (7 with German): {"|".join(r)[:60]}')
+    if len(r) != 3 or not all(x.strip() for x in r):
+        errors.append(f'{pos}: needs 3 non-empty columns (word|sentence|en): {"|".join(r)[:60]}')
         continue
     if r[0] != w:
         errors.append(f'{pos}: word is {r[0]}, expected {w}')

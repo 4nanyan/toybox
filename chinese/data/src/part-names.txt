@@ -1,39 +1,39 @@
 # Hand-written part names; they replace the names build_level.py makes from themes and situations.
-# "<set> <kind> <part number>|en|fr|zh-Hans|ja|ko[|de]". Part numbers follow the "=== part" lines of the source.
-zh-hsk1 talk 1|Meeting, eating, shopping|Rencontres, repas, achats|认识、吃饭、买东西|出会い・食事・買い物|만남, 식사, 쇼핑|Kennenlernen, Essen, Einkaufen
-zh-hsk1 talk 2|Directions, weather and plans|Chemin, météo et projets|问路、天气和约会|道案内・天気・約束|길 찾기, 날씨, 약속|Wege, Wetter und Verabredungen
-zh-hsk2 words 1|Family, body and everyday things|Famille, corps et quotidien|家人、身体和日常|家族・体・日常|가족, 몸, 일상|Familie, Körper und Alltag
-zh-hsk2 words 2|Directions, travel and time|Directions, voyages et temps|方位、出行和时间|方向・移動・時間|방향, 이동, 시간|Richtungen, Reisen und Zeit
-zh-hsk2 words 3|Coming, going and colours|Aller, venir et couleurs|来去动作和颜色|行き来する動作と色|오가는 동작과 색깔|Kommen, Gehen und Farben
-zh-hsk2 talk 1|Getting around, doctors and birthdays|Transports, médecin et anniversaires|出行、看病和生日|移動・病院・誕生日|이동, 병원, 생일|Unterwegs, beim Arzt und Geburtstage
-zh-hsk2 talk 2|Home, work and days out|Maison, travail et sorties|家里、公司和休闲|家・会社・お出かけ|집, 회사, 나들이|Zuhause, Arbeit und Ausflüge
-zh-hsk3 words 1|People, body and health|Les gens, le corps et la santé|人、身体和健康|人・体・健康|사람, 몸, 건강|Menschen, Körper und Gesundheit
-zh-hsk3 words 2|Food, home and clothes|Cuisine, maison et vêtements|饮食、家居和衣服|食べ物・家・服|음식, 집, 옷|Essen, Wohnen und Kleidung
-zh-hsk3 words 3|Office and school|Bureau et école|办公室和学校|オフィスと学校|사무실과 학교|Büro und Schule
-zh-hsk3 words 5|Nature, seasons and time|Nature, saisons et temps|自然、季节和时间|自然・季節・時間|자연, 계절, 시간|Natur, Jahreszeiten und Zeit
-zh-hsk3 words 6|Festivals, hobbies and news|Fêtes, loisirs et actualités|节日、爱好和新闻|祝日・趣味・ニュース|명절, 취미, 뉴스|Feste, Hobbys und Nachrichten
-zh-hsk3 words 7|Choosing, meeting and doing|Choisir, rencontrer, agir|选择、见面和做事|選ぶ・会う・する|고르고 만나고 해내기|Wählen, Treffen und Erledigen
-zh-hsk3 words 8|Describing words and adverbs|Décrire et nuancer|描述与副词|形容と副詞|묘사하는 말과 부사|Beschreibende Wörter und Adverbien
-zh-hsk3 words 9|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
-zh-hsk3 talk 1|Banks, moving house and repairs|Banque, déménagement et réparations|银行、搬家和修理|銀行・引っ越し・修理|은행, 이사, 수리|Bank, Umzug und Reparaturen
-zh-hsk3 talk 2|Neighbours, health and phones|Voisins, santé et téléphones|邻居、健康和手机|近所・健康・スマホ|이웃, 건강, 휴대폰|Nachbarn, Gesundheit und Handys
-zh-hsk4 words 13|Society, arts and contests|Société, arts et compétitions|社会、艺术和比赛|社会・芸術・競争|사회, 예술, 경쟁|Gesellschaft, Kunst und Wettbewerbe
-zh-hsk4 words 14|Media, tech and talking things over|Médias, technologie et discussions|媒体、科技和交流|メディア・技術・話し合い|미디어, 기술, 의견 나누기|Medien, Technik und Besprechen
-zh-hsk4 words 15|Thinking and getting along|Penser et vivre avec les autres|思考与相处|考えることと人付き合い|생각과 어울리기|Denken und Miteinander
-zh-hsk4 words 17|Getting things done|Mener à bien|办事与完成|物事を進める|일을 해내기|Dinge erledigen
-zh-hsk4 words 18|Change, cause and effect|Changement, cause et effet|变化与因果|変化と因果|변화, 원인과 결과|Veränderung, Ursache und Wirkung
-zh-hsk4 words 19|Good, bad and how things are|Bon, mauvais et états|好坏与状态|良し悪しと様子|좋고 나쁨, 상태|Gut, schlecht und wie die Dinge sind
-zh-hsk4 words 20|Ways, aims and strengths|Méthodes, buts et points forts|方式、目标和优缺点|方法・目的・長所短所|방식, 목표, 장단점|Wege, Ziele und Stärken
-zh-hsk4 words 22|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
-zh-hsk4 talk 1|Interviews, flats and complaints|Entretiens, logement et réclamations|面试、租房和投诉|面接・部屋探し・苦情|면접, 집 구하기, 불만|Vorstellungsgespräche, Wohnungen und Beschwerden
-zh-hsk4 talk 2|Dating, tech and advice|Amour, technologie et conseils|恋爱、科技和建议|恋愛・テクノロジー・アドバイス|연애, 기술, 조언|Liebe, Technik und Ratschläge
-zh-hsk5 words 30|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질|Farbe, Form und Qualität
-zh-hsk5 words 33|Viewpoints, roles and facts|Points de vue, rôles et faits|观点、角色和事实|観点・役割・事実|관점, 역할, 사실|Standpunkte, Rollen und Tatsachen
-zh-hsk5 words 36|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
-zh-hsk5 talk 1|Deals, deadlines and careers|Négociations, échéances et carrière|谈判、截止日期和职业|商談・締め切り・キャリア|협상, 마감, 커리어|Verhandlungen, Fristen und Karriere
-zh-hsk5 talk 2|Kids, news and settling disputes|Enfants, actualité et conflits|孩子、新闻和化解矛盾|子育て・ニュース・もめごと|육아, 뉴스, 갈등 풀기|Kinder, Nachrichten und Streit schlichten
-zh-hsk6 words 29|Gaining, losing and turning points|Gagner, perdre et tournants|得失与转变|得るもの失うもの、転機|얻고 잃고 바뀌기|Gewinnen, verlieren und Wendepunkte
-zh-hsk6 words 32|Colour, shape and quality|Couleur, forme et qualité|颜色、形状和品质|色・形・品質|색, 모양, 품질|Farbe, Form und Qualität
-zh-hsk6 words 40|Linking words and prepositions|Liaisons et prépositions|关联词和介词|接続詞と前置詞|연결어와 전치사|Bindewörter und Präpositionen
-zh-hsk6 talk 1|Strategy, crises and tact|Stratégie, crises et diplomatie|战略、危机和委婉表达|戦略・危機・婉曲表現|전략, 위기, 돌려 말하기|Strategie, Krisen und Takt
-zh-hsk6 talk 2|Art, law and life choices|Art, droit et choix de vie|艺术、法律和人生选择|芸術・法律・人生の選択|예술, 법, 인생의 선택|Kunst, Recht und Lebensentscheidungen
+# "<set> <kind> <part number>|en". Part numbers follow the "=== part" lines of the source.
+zh-hsk1 talk 1|Meeting, eating, shopping
+zh-hsk1 talk 2|Directions, weather and plans
+zh-hsk2 words 1|Family, body and everyday things
+zh-hsk2 words 2|Directions, travel and time
+zh-hsk2 words 3|Coming, going and colours
+zh-hsk2 talk 1|Getting around, doctors and birthdays
+zh-hsk2 talk 2|Home, work and days out
+zh-hsk3 words 1|People, body and health
+zh-hsk3 words 2|Food, home and clothes
+zh-hsk3 words 3|Office and school
+zh-hsk3 words 5|Nature, seasons and time
+zh-hsk3 words 6|Festivals, hobbies and news
+zh-hsk3 words 7|Choosing, meeting and doing
+zh-hsk3 words 8|Describing words and adverbs
+zh-hsk3 words 9|Linking words and prepositions
+zh-hsk3 talk 1|Banks, moving house and repairs
+zh-hsk3 talk 2|Neighbours, health and phones
+zh-hsk4 words 13|Society, arts and contests
+zh-hsk4 words 14|Media, tech and talking things over
+zh-hsk4 words 15|Thinking and getting along
+zh-hsk4 words 17|Getting things done
+zh-hsk4 words 18|Change, cause and effect
+zh-hsk4 words 19|Good, bad and how things are
+zh-hsk4 words 20|Ways, aims and strengths
+zh-hsk4 words 22|Linking words and prepositions
+zh-hsk4 talk 1|Interviews, flats and complaints
+zh-hsk4 talk 2|Dating, tech and advice
+zh-hsk5 words 30|Colour, shape and quality
+zh-hsk5 words 33|Viewpoints, roles and facts
+zh-hsk5 words 36|Linking words and prepositions
+zh-hsk5 talk 1|Deals, deadlines and careers
+zh-hsk5 talk 2|Kids, news and settling disputes
+zh-hsk6 words 29|Gaining, losing and turning points
+zh-hsk6 words 32|Colour, shape and quality
+zh-hsk6 words 40|Linking words and prepositions
+zh-hsk6 talk 1|Strategy, crises and tact
+zh-hsk6 talk 2|Art, law and life choices

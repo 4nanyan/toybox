@@ -57,6 +57,18 @@ preparation (tones need not be dug that deep, business and the like are not need
   (1 of 4 due items asked, the 3 hidden ones kept), the arcade's packs and a link to a hidden pack.
 
 
+## UI language (2026-12-01, UTC): English only
+
+Owner: the site is for personal use, so English is the only UI language. Every other UI language (German, French,
+Chinese, Japanese, Korean) was deleted, not hidden: the pickers and language detection, the Traditional Chinese
+converter (`shared/hant.js`, its build tool and OpenCC's notice), every text table, catalogue label, part name and
+goal, the studios' readings in other spellings, the privacy page's translations, and the other meaning columns of the
+sentence and Chinese data. The build scripts write English only. The English course was deleted the same day
+(`english/`, its sentence data, its review, arcade and placement entries; a returning learner's English progress
+is cleared by `dropEnglish` in shared/toybox.js). Taught text stays. The sections below that describe other UI
+languages, German or zh-Hant are history.
+
+
 ## Status (2026-11-10, UTC)
 
 All six courses are open and every one has a complete first level on the same template (script and sounds,
@@ -82,12 +94,12 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 |---|---|---|
 | `/` | Today (home) | Streak chip, daily goal (ring and this week), Continue (the part opened last) or Start, review and arcade tiles, My courses; brand line and install hint only as described under App shell |
 | `learn/` | Learn tab | Course cards with the level now and progress, Edit (show or hide courses), the level test chooser (`learn/#level-test`) |
-| `me/` | Me tab | Streak, freezes and totals, daily goal, language, install (where the browser offers it), backup (code, link and file), how Toybox works, privacy, credits |
+| `me/` | Me tab | Streak, freezes and totals, daily goal, appearance, install (where the browser offers it), backup (code, link and file), how Toybox works, privacy, credits |
 | `review/` | Review tab | Without `?course=`: today's sets of every course shown and each course's boxes (drawn by shared/toybox.js); with `?course=`: the session, full screen |
 | `shared/app.js`, `shared/app.css` | App shell | Tab bar, daily goal and streak (`toybox-daily-v1`), part to continue (`toybox-last-v1`), goal moment, page transitions |
 | `japanese/` | Course page | Kana and JLPT N5-N1 live (`japanese/n5/`, `japanese/n4/`, `japanese/n3/`, `japanese/n2/`, `japanese/n1/`) |
 | `chinese/` | Course page | Pinyin, HSK 1-6 and Idioms and sayings, all live |
-| `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in every UI language |
+| `chinese/pinyin/` | Pinyin level page | Tones (45: 10 syllables x 4 tones + 5 neutral), initials (23), finals (38), each with hints in English |
 | `chinese/hsk1/` | HSK 1 level page | 6 word parts (294), 1 grammar part (48, the full official count), 2 conversation parts (60 exchanges); characters are practiced inside the words; data in `data.js` |
 | `chinese/hsk2/` | HSK 2 level page | 4 word parts (197), 2 grammar parts (81 = 32 + 49, the full official count), 2 conversation parts (60 exchanges) |
 | `chinese/hsk3/` | HSK 3 level page | 10 word parts (487), 2 grammar parts (83 = 33 + 50), 2 conversation parts (60 exchanges) |
@@ -96,12 +108,12 @@ TOPIK 4-6, N4-N1) and a placement check per course. Arcade word packs exist for 
 | `chinese/hsk6/` | HSK 6 level page | 34 word parts (1,684), 2 grammar parts (67 = 30 + 37), 2 conversation parts (60 exchanges), a lesson for every grammar part (11 + 12 sections) and conversation part (5 + 5), reading and listening (6 texts, 24 questions) |
 | `chinese/chengyu/` | Idioms and sayings | 3 parts of chengyu (150), 1 part of sayings and colloquial words (50); not in the HSK 1-6 lists |
 | `chinese/spoken/` | Everyday and screen | 1 part each of spoken expressions, forms of address and words for dramas and films (150); not in the HSK 1-6 lists or the idioms step |
-| `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI en/fr/ja/ko; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
+| `chinese/study/` | Shared study app | `?set=zh-hsk1-words-1` etc.; list + mastery practice; UI in English; grammar alternates fill-in and word order (tiles built by `build_level.py`); conversation (`zh-hsk<N>-talk-<n>`) mixes pick-the-reply, word order, meaning and listening; optional traditional characters |
 | `korean/` | Course page | Hangul (letters, syllables, batchim) and TOPIK 1-6 live |
-| `hiragana/` | Hiragana Studio | 55 cards, UI en/fr/zh-Hans/ko, readings in each UI language's own spelling |
-| `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI en/fr/zh-Hans/ja |
-| `english/`, `french/` | Course pages | Rebuilt like Chinese (Sounds, A1-C2, Idioms, Everyday and screen, At work). Live in English only: C2 words (6 parts of 50, `sentences/src/en-c2*.txt`, 2026-11-12). Live in French only: C2 words (6 parts of 50, `sentences/src/fr-c2*.txt`, 2026-11-12) and the French lessons and notes of the shared C2 grammar and conversation parts. Live in both: C2 grammar (2 parts of 40: Inversion and emphasis; Subjunctive, conditionals and nuance), C2 example sentences (40: Precise words in context), C2 conversation (2 parts of 30: Debate, persuasion and diplomacy; Irony, understatement and banter) and C2 reading and listening (24 questions on 6 texts: Ideas, cities and work) in the sentences app (`english/c2/`, `french/c2/`); everything else coming soon |
-| `sentences/` | Shared sentence app | `?set=en-a1-meet-1` or `fr-a1-meet-1`; data in `sentences/data/<level>.js` |
+| `hiragana/` | Hiragana Studio | 55 cards, UI in English |
+| `hangul/` | Hangul Studio | 54 cards (40 jamo + 14 syllables), UI in English |
+| `french/`, `spanish/` | Course pages | French and Spanish, Sounds and A1-C2 (the English course was deleted on 2026-12-01) |
+| `sentences/` | Shared sentence app | `?set=fr-a1-words-1`, `ja-n5-words-1` etc.; data in `sentences/data/<level>.js` |
 | `shared/` | Catalog, home/course rendering, shared CSS | Courses, steps and part sizes live in `shared/toybox.js`; part names in `shared/part-names.js` and the goals' can lines in `shared/part-goals.js` (generated; only the level pages load them); the web fonts in `shared/fonts/` with `shared/fonts.css` (see Fonts) |
 | `arcade/` | Arcade | A club rhythm game for every live track: each stage a composed track, each word a gate that lands on the beat; four difficulties, the 1-minute mix, tonight's set; level |
 

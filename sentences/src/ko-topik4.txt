@@ -2,469 +2,468 @@
 # 표준국어대사전); polite 해요 style in speech, 합니다 in meetings, at service desks and in announcements, and the plain
 # written style (-는다/-ㄴ다) where a line is meant as writing. [brackets] mark the key phrase in Korean.
 # No word of TOPIK levels 1 to 3 (ko-topik1.txt, ko-topik2.txt, ko-topik3.txt) is repeated here; the grammar builds on them.
-# German replaces French as a translation column (language plan): names, goals, notes and lessons are in en, de, zh-Hans, ja.
-# Word and grammar lines: part|Korean|English|German|Chinese (Simplified)|Japanese
-# Conversation lines: part|A in the five languages|B's reply in the five languages (the reply carries the brackets)
-@cols ko en de zh-Hans ja
+# Word and grammar lines: part|Korean|English
+# Conversation lines: part|A in both columns|B's reply in both columns (the reply carries the brackets)
+@cols ko en
 @taught ko
-@title words.1|Economy, business and work|Wirtschaft, Unternehmen und Arbeit|经济、企业和工作|経済・ビジネス・仕事
-@title words.2|Politics, law and administration|Politik, Recht und Verwaltung|政治、法律和行政|政治・法律・行政
-@title words.3|Science, technology and the environment|Wissenschaft, Technik und Umwelt|科学、技术和环境|科学・技術・環境
-@title words.4|Culture, history and traditions|Kultur, Geschichte und Traditionen|文化、历史和传统|文化・歴史・伝統
-@title words.5|Society, education and media|Gesellschaft, Bildung und Medien|社会、教育和媒体|社会・教育・メディア
-@title words.6|Abstract verbs, adjectives, adverbs and -적 words|Abstrakte Verben, Adjektive, Adverbien und Wörter auf -적|抽象动词、形容词、副词和 -적 词|抽象的な動詞・形容詞・副詞と -적 の語
-@title grammar.1|Contrast, conditions, extent and judgement|Gegensatz, Bedingungen, Ausmaß und Urteil|对比、条件、程度和判断|対比・条件・程度・判断
-@title grammar.2|What happened next, guesses and written links|Was daraus wurde, Vermutungen und Textverknüpfungen|事情的结果、推测和书面连接|その後の展開・推測・書き言葉のつなぎ
-@title talk.1|Meetings, negotiations, complaints and interviews|Besprechungen, Verhandlungen, Beschwerden und Vorstellungsgespräche|会议、谈判、投诉和面试|会議・交渉・苦情・面接
-@title talk.2|Announcements, news, advice and polite disagreement|Durchsagen, Nachrichten, Ratschläge und höflicher Widerspruch|广播通知、新闻、建议和委婉反对|案内放送・ニュース・助言・丁寧な反論
-# @goal part|example in Korean|why en|why de|why zh-Hans|why ja|can en|can de|can zh-Hans|can ja
-@goal words.1|금리가 오르면 대출 이자 부담이 커져요.|Level 4 news and job adverts talk about the economy in its own words: interest rates and loans, supply and demand, permanent and fixed-term jobs. With these words you can follow them. “{ex}”|Auf Stufe 4 sprechen Nachrichten und Stellenanzeigen in ihren eigenen Begriffen über die Wirtschaft: Zinsen und Kredite, Angebot und Nachfrage, feste und befristete Stellen. Mit diesen Wörtern kannst du ihnen folgen. „{ex}“|到了四级，新闻和招聘启事会用专门的词谈经济：利率和贷款、供给和需求、正式职位和合同工。有了这些词，你就能看懂。“{ex}”|4級になると、ニュースや求人広告は経済を専門の言葉で語ります。金利とローン、需要と供給、正社員と契約社員。この言葉があれば内容についていけます。「{ex}」|Recognise and type about 50 words for the economy, finance, companies and employment, and understand them in a business news item or a job advert.|Etwa 50 Wörter zu Wirtschaft, Finanzen, Unternehmen und Beschäftigung erkennen und tippen und sie in einer Wirtschaftsmeldung oder einer Stellenanzeige verstehen.|认识并能打出约50个关于经济、金融、企业和就业的词，并能在财经新闻或招聘启事中看懂。|経済・金融・企業・雇用を表す約50語を見分けて入力でき、経済ニュースや求人広告で理解できます。
-@goal words.2|모든 국민은 법 앞에 평등하다.|Elections, new laws, court cases and diplomacy are in the news every day, and the TOPIK II reading paper often turns to them. “{ex}”|Wahlen, neue Gesetze, Gerichtsverfahren und Diplomatie stehen jeden Tag in den Nachrichten, und die Leseprüfung des TOPIK II greift sie oft auf. „{ex}“|选举、新法律、审判和外交每天都出现在新闻里，也是TOPIK II阅读的常见话题。“{ex}”|選挙、新しい法律、裁判、外交は毎日ニュースに登場し、TOPIK IIの読解でもよく取り上げられます。「{ex}」|Recognise and type about 50 words for government, elections, rights, crime and the courts, and verbs such as 시행하다 and 규제하다, and understand them in the news and in official notices.|Etwa 50 Wörter zu Regierung, Wahlen, Rechten, Kriminalität und Gerichten sowie Verben wie 시행하다 und 규제하다 erkennen und tippen und sie in Nachrichten und amtlichen Mitteilungen verstehen.|认识并能打出约50个关于政府、选举、权利、犯罪和法院的词，以及 시행하다、규제하다 等动词，并能在新闻和官方通知中看懂。|政府・選挙・権利・犯罪・裁判を表す語と、시행하다・규제하다 などの動詞、約50語を見分けて入力でき、ニュースや公的なお知らせで理解できます。
-@goal words.3|태양광과 풍력으로 전기를 만들어요.|Science news, new devices and the climate debate all use this vocabulary, most of it Sino-Korean and close to its Chinese and Japanese cousins. “{ex}”|Wissenschaftsnachrichten, neue Geräte und die Klimadebatte verwenden alle diesen Wortschatz, meist sinokoreanisch und eng verwandt mit dem Chinesischen und Japanischen. „{ex}“|科学新闻、新设备和气候讨论都用到这些词，大多是汉字词，和汉语、日语的说法很接近。“{ex}”|科学ニュース、新しい機器、気候の議論はどれもこの語彙を使います。多くは漢字語で、日本語や中国語とよく似ています。「{ex}」|Recognise and type about 50 words for research, space, energy, the environment and biology, and verbs such as 측정하다 and 배출하다, and understand them in a science article.|Etwa 50 Wörter zu Forschung, Weltraum, Energie, Umwelt und Biologie sowie Verben wie 측정하다 und 배출하다 erkennen und tippen und sie in einem Wissenschaftsartikel verstehen.|认识并能打出约50个关于研究、宇宙、能源、环境和生物的词，以及 측정하다、배출하다 等动词，并能在科普文章中看懂。|研究・宇宙・エネルギー・環境・生物を表す語と、측정하다・배출하다 などの動詞、約50語を見分けて入力でき、科学記事で理解できます。
-@goal words.4|조상들의 지혜가 지금까지 전해지고 있어요.|Palaces, festivals, folk music and the history behind them: Korean culture is full of words you won't meet in a beginner's book, and TOPIK texts often explain them. “{ex}”|Paläste, Feste, Volksmusik und die Geschichte dahinter: Die koreanische Kultur steckt voller Wörter, die in keinem Anfängerbuch stehen, und TOPIK-Texte erklären sie oft. „{ex}“|宫殿、节日、民间音乐以及背后的历史：韩国文化里有很多入门书上没有的词，TOPIK的文章也常常介绍它们。“{ex}”|宮殿、祭り、民俗音楽、そしてその背景にある歴史。韓国の文化には入門書に出てこない言葉が多く、TOPIKの文章でもよく説明されます。「{ex}」|Recognise and type about 50 words for history, heritage, religion, literature and traditional arts, and verbs such as 보존하다 and 계승하다, and understand them in a text about Korean culture.|Etwa 50 Wörter zu Geschichte, Kulturerbe, Religion, Literatur und traditioneller Kunst sowie Verben wie 보존하다 und 계승하다 erkennen und tippen und sie in einem Text über die koreanische Kultur verstehen.|认识并能打出约50个关于历史、文化遗产、宗教、文学和传统艺术的词，以及 보존하다、계승하다 等动词，并能在介绍韩国文化的文章中看懂。|歴史・文化遺産・宗教・文学・伝統芸能を表す語と、보존하다・계승하다 などの動詞、約50語を見分けて入力でき、韓国文化を紹介する文章で理解できます。
-@goal words.5|맞벌이 부부가 늘면서 육아 문제가 커졌다.|Entrance exams, the gap between rich and poor, an ageing society and the media that report on it all: the big themes of Korean society and of TOPIK II texts. “{ex}”|Aufnahmeprüfungen, die Kluft zwischen Arm und Reich, eine alternde Gesellschaft und die Medien, die über all das berichten: die großen Themen der koreanischen Gesellschaft und der TOPIK-II-Texte. „{ex}“|升学考试、贫富差距、老龄化社会，以及报道这一切的媒体：这些是韩国社会的大话题，也是TOPIK II文章的大话题。“{ex}”|入試、貧富の格差、高齢化する社会、そしてそれを伝えるメディア。韓国社会の大きなテーマであり、TOPIK IIの文章のテーマでもあります。「{ex}」|Recognise and type about 50 words for education, social groups and inequality, family life and the media, and verbs such as 진학하다 and 취재하다, and understand them in an article or an editorial.|Etwa 50 Wörter zu Bildung, gesellschaftlichen Gruppen und Ungleichheit, Familienleben und Medien sowie Verben wie 진학하다 und 취재하다 erkennen und tippen und sie in einem Artikel oder Leitartikel verstehen.|认识并能打出约50个关于教育、社会群体与不平等、家庭生活和媒体的词，以及 진학하다、취재하다 等动词，并能在报道或社论中看懂。|教育・社会の層と不平等・家庭生活・メディアを表す語と、진학하다・취재하다 などの動詞、約50語を見分けて入力でき、記事や社説で理解できます。
-@goal words.6|문제를 근본적으로 해결해야 합니다.|These are the words that turn simple sentences into arguments: verbs like 초래하다 and 반영하다, adjectives like 시급하다, adverbs like 비로소, and the -적 words found in every editorial. “{ex}”|Mit diesen Wörtern werden aus einfachen Sätzen Argumente: Verben wie 초래하다 und 반영하다, Adjektive wie 시급하다, Adverbien wie 비로소 und die Wörter auf -적, die in jedem Leitartikel stehen. „{ex}“|这些词能把简单的句子变成论证：초래하다、반영하다 这样的动词，시급하다 这样的形容词，비로소 这样的副词，还有每篇社论都会出现的 -적 词。“{ex}”|簡単な文を論説の文に変える言葉です。초래하다・반영하다 のような動詞、시급하다 のような形容詞、비로소 のような副詞、そしてどの社説にも出てくる -적 の語。「{ex}」|Recognise and type about 50 abstract verbs, adjectives, adverbs and -적 words, and understand how they are used in arguments, reports and editorials.|Etwa 50 abstrakte Verben, Adjektive, Adverbien und Wörter auf -적 erkennen und tippen und verstehen, wie sie in Argumenten, Berichten und Leitartikeln verwendet werden.|认识并能打出约50个抽象动词、形容词、副词和 -적 词，并理解它们在论述、报告和社论中的用法。|抽象的な動詞・形容詞・副詞と -적 の語、約50語を見分けて入力でき、論説・報告・社説での使い方を理解できます。
-@goal grammar.1|이 동네는 교통이 편리한 반면에 집값이 비싸요.|At level 4 you weigh things up: on the other hand, as long as, not only but also, bound to, can't possibly, worth doing. These endings are how Korean argues and judges. “{ex}”|Auf Stufe 4 wägst du ab: dagegen, solange, nicht nur, sondern auch, zwangsläufig, unmöglich, lohnenswert. Mit diesen Endungen argumentiert und urteilt man auf Koreanisch. „{ex}“|到了四级，你要学会权衡：反之、只要、不仅……而且、必然、不可能、值得。韩语就是用这些语尾来论证和判断的。“{ex}”|4級では物事を比べて判断します。「〜する反面」「〜する限り」「〜だけでなく」「〜するものだ」「〜するはずがない」「〜する価値がある」。韓国語はこうした語尾で論じ、判断します。「{ex}」|Recognise -(으)ㄴ/는 반면에, -는 한, -(으)ㄹ 뿐만 아니라, -는 데다가, -(으)ㄴ/는 셈이다, -기 마련이다, -(으)ㄹ 리가 없다, -(으)ㄹ 만하다, -는 탓에 and -(으)ㄴ/는 김에, understand what each adds to a sentence, and choose and type the right form.|-(으)ㄴ/는 반면에, -는 한, -(으)ㄹ 뿐만 아니라, -는 데다가, -(으)ㄴ/는 셈이다, -기 마련이다, -(으)ㄹ 리가 없다, -(으)ㄹ 만하다, -는 탓에 und -(으)ㄴ/는 김에 erkennen, verstehen, was jede Form zum Satz beiträgt, und die richtige Form auswählen und tippen.|认识 -(으)ㄴ/는 반면에、-는 한、-(으)ㄹ 뿐만 아니라、-는 데다가、-(으)ㄴ/는 셈이다、-기 마련이다、-(으)ㄹ 리가 없다、-(으)ㄹ 만하다、-는 탓에 和 -(으)ㄴ/는 김에，理解每个语法给句子增加的意思，并能选出、打出正确的形式。|-(으)ㄴ/는 반면에・-는 한・-(으)ㄹ 뿐만 아니라・-는 데다가・-(으)ㄴ/는 셈이다・-기 마련이다・-(으)ㄹ 리가 없다・-(으)ㄹ 만하다・-는 탓에・-(으)ㄴ/는 김에 を見分け、それぞれが文に加える意味を理解し、正しい形を選んで入力できます。
-@goal grammar.2|매일 연습하다 보면 실력이 늘 거예요.|Saying what came of something (-더니, -았/었더니, -고 말다), guessing (-(으)ㄹ 텐데, -(으)ㄹ걸요), passing on what you saw (-던데), and linking a written text (따라서, 한편, 즉): the glue of upper-intermediate Korean. “{ex}”|Sagen, was aus etwas wurde (-더니, -았/었더니, -고 말다), Vermutungen äußern (-(으)ㄹ 텐데, -(으)ㄹ걸요), weitergeben, was man gesehen hat (-던데), und einen geschriebenen Text verknüpfen (따라서, 한편, 즉): der Klebstoff des Koreanischen der oberen Mittelstufe. „{ex}“|说出事情的结果（-더니、-았/었더니、-고 말다），表达推测（-(으)ㄹ 텐데、-(으)ㄹ걸요），转述亲眼所见（-던데），以及连接书面文章（따라서、한편、즉）：这些是中高级韩语的“黏合剂”。“{ex}”|あることの結果を言う（-더니・-았/었더니・-고 말다）、推測する（-(으)ㄹ 텐데・-(으)ㄹ걸요）、見たことを伝える（-던데）、文章をつなぐ（따라서・한편・즉）。中上級の韓国語をつなぐ要素です。「{ex}」|Recognise -다 보면, -더니, -았/었더니, -(으)ㄹ 텐데, -(으)ㄹ걸요, -던데, -도록 하다, -고 말다, -(으)ㄴ 채로, -에 따라, -(으)로 인해 and the written connectors, understand their meaning, and choose and type the right form.|-다 보면, -더니, -았/었더니, -(으)ㄹ 텐데, -(으)ㄹ걸요, -던데, -도록 하다, -고 말다, -(으)ㄴ 채로, -에 따라, -(으)로 인해 und die schriftsprachlichen Konnektoren erkennen, ihre Bedeutung verstehen und die richtige Form auswählen und tippen.|认识 -다 보면、-더니、-았/었더니、-(으)ㄹ 텐데、-(으)ㄹ걸요、-던데、-도록 하다、-고 말다、-(으)ㄴ 채로、-에 따라、-(으)로 인해 和书面连接词，理解它们的意思，并能选出、打出正确的形式。|-다 보면・-더니・-았/었더니・-(으)ㄹ 텐데・-(으)ㄹ걸요・-던데・-도록 하다・-고 말다・-(으)ㄴ 채로・-에 따라・-(으)로 인해 と書き言葉の接続詞を見分け、意味を理解し、正しい形を選んで入力できます。
-@goal talk.1|결론부터 말씀드리면 계획을 한 달 연기해야 합니다.|Meetings, negotiations, complaints and job interviews run on formal 합니다 Korean and its set phrases. Knowing them makes you sound competent instead of blunt. “{ex}”|Besprechungen, Verhandlungen, Beschwerden und Vorstellungsgespräche laufen im förmlichen 합니다-Koreanisch mit seinen festen Wendungen. Wer sie kennt, klingt kompetent statt schroff. „{ex}“|会议、谈判、投诉和面试都用正式的 합니다 体和固定说法。掌握了它们，你听起来就会专业得体，而不是生硬。“{ex}”|会議、交渉、苦情、面接は、改まった 합니다 体と決まった言い回しで進みます。それを知っていれば、ぶっきらぼうではなく有能に聞こえます。「{ex}」|Understand 30 formal exchanges at work and at service desks (reporting, persuading, apologising and answering interview questions), and choose and type the key phrase of each reply.|30 förmliche Wortwechsel im Beruf und am Schalter verstehen (berichten, überzeugen, sich entschuldigen, Fragen im Vorstellungsgespräch beantworten) und die Schlüsselwendung jeder Antwort auswählen und tippen.|理解职场和服务窗口的30组正式对话（汇报、说服、道歉、回答面试问题），并能选出、打出每个回答的关键表达。|職場や窓口での改まったやりとり30組（報告・説得・謝罪・面接の受け答え）を理解し、それぞれの答えの決め手となる表現を選んで入力できます。
-@goal talk.2|좋은 계획이긴 하지만 비용 문제가 좀 걱정돼요.|Announcements in stations and buildings, talking about the news, advice to a friend and disagreeing without offending anyone: Korean you use every day. “{ex}”|Durchsagen in Bahnhöfen und Gebäuden, Gespräche über die Nachrichten, Ratschläge für Freunde und Widerspruch, ohne jemanden zu verletzen: Koreanisch für jeden Tag. „{ex}“|车站和大楼里的广播、谈论新闻、给朋友建议、不伤人地表达反对意见：这些是每天都用得上的韩语。“{ex}”|駅や建物の案内放送、ニュースの話、友だちへの助言、相手を傷つけない反論。毎日使う韓国語です。「{ex}」|Understand 30 exchanges with public announcements, conversations about news and social issues, advice and polite disagreement, and choose and type the key phrase of each reply.|30 Wortwechsel mit Durchsagen, Gesprächen über Nachrichten und gesellschaftliche Themen, Ratschlägen und höflichem Widerspruch verstehen und die Schlüsselwendung jeder Antwort auswählen und tippen.|理解30组包含广播通知、谈论新闻和社会问题、提建议以及委婉反对的对话，并能选出、打出每个回答的关键表达。|案内放送、ニュースや社会問題の話、助言、丁寧な反論を含むやりとり30組を理解し、それぞれの答えの決め手となる表現を選んで入力できます。
-words.1|[경영]|management (running a business)|Unternehmensführung|经营|経営
-words.1|[경쟁]|competition|Wettbewerb|竞争|競争
-words.1|[경쟁력]|competitiveness|Wettbewerbsfähigkeit|竞争力|競争力
-words.1|[수요]|demand|Nachfrage|需求|需要
-words.1|[공급]|supply|Angebot (Versorgung)|供给|供給
-words.1|[자본]|capital|Kapital|资本|資本
-words.1|[주식]|shares (stocks)|Aktien|股票|株式
-words.1|[금리]|interest rate|Zinssatz|利率|金利
-words.1|[대출]|loan|Kredit (Darlehen)|贷款|融資（ローン）
-words.1|[부채]|debt|Schulden|负债|負債
-words.1|[적자]|deficit (in the red)|Defizit|赤字|赤字
-words.1|[흑자]|surplus (in the black)|Überschuss|盈余（顺差）|黒字
-words.1|[불황]|recession|Rezession (Flaute)|经济萧条|不況
-words.1|[호황]|boom|Hochkonjunktur (Boom)|经济繁荣|好況
-words.1|[소득]|income|Einkommen|收入（所得）|所得
-words.1|[임금]|wages|Lohn|工资|賃金
-words.1|[고용]|employment|Beschäftigung|雇用|雇用
-words.1|[정규직]|permanent position|Festanstellung|正式职位|正社員
-words.1|[계약직]|fixed-term job|befristete Stelle|合同工|契約社員
-words.1|[근무]|work (being on duty)|Dienst (Arbeit)|工作（上班）|勤務
-words.1|[야근]|working late (evening overtime)|Überstunden am Abend|加夜班|残業（夜遅くまでの勤務）
-words.1|[재택근무]|working from home|Homeoffice|居家办公|在宅勤務
-words.1|[경력]|work experience (career)|Berufserfahrung|工作经历|職歴（経歴）
-words.1|[이력서]|CV (résumé)|Lebenslauf|简历|履歴書
-words.1|[자기소개서]|personal statement (cover letter)|Bewerbungsschreiben|自我介绍信|自己紹介書
-words.1|[협상]|negotiation|Verhandlung|谈判|交渉
-words.1|[거래]|deal (transaction)|Geschäft (Transaktion)|交易|取引
-words.1|[수익]|earnings (returns)|Ertrag (Gewinn)|收益|収益
-words.1|[창업]|starting a business|Unternehmensgründung|创业|起業
-words.1|[임원]|executive|Führungskraft (Vorstandsmitglied)|高管|役員
-words.1|[주주]|shareholder|Aktionär|股东|株主
-words.1|[본사]|head office|Hauptsitz|总公司|本社
-words.1|[지점]|branch|Filiale|分店（分行）|支店
-words.1|[부서]|department|Abteilung|部门|部署
-words.1|[노동]|labour|Arbeit (Erwerbsarbeit)|劳动|労働
-words.1|[근로자]|worker (employee)|Arbeitnehmer|劳动者（职工）|労働者（勤労者）
-words.1|[파업]|strike|Streik|罢工|ストライキ
-words.1|[출시]|launch (of a product)|Markteinführung|上市（推出）|発売
-words.1|[유통]|distribution|Vertrieb|流通|流通
-words.1|[무역]|trade|Handel (Außenhandel)|贸易|貿易
-words.1|[수수료]|fee (commission)|Gebühr (Provision)|手续费|手数料
-words.1|[할부]|instalments|Ratenzahlung|分期付款|分割払い
-words.1|[이자]|interest (on money)|Zinsen|利息|利子
-words.1|[연금]|pension|Rente|养老金|年金
-words.1|[물류]|logistics|Logistik|物流|物流
-words.1|[해고하다]|to dismiss (fire)|entlassen|解雇|解雇する
-words.1|[운영하다]|to run (operate)|betreiben (leiten)|运营|運営する
-words.1|[납부하다]|to pay (a bill or tax)|bezahlen (entrichten)|缴纳|納付する
-words.1|[인상하다]|to raise (prices, wages)|erhöhen|上调|引き上げる
-words.1|[인하하다]|to cut (prices, rates)|senken|下调|引き下げる
-words.2|[정책]|policy|Politik (Maßnahmen)|政策|政策
-words.2|[정당]|political party|Partei|政党|政党
-words.2|[국회]|National Assembly (parliament)|Parlament (Nationalversammlung)|国会|国会
-words.2|[국회의원]|member of parliament|Abgeordneter|国会议员|国会議員
-words.2|[대통령]|president|Präsident|总统|大統領
-words.2|[장관]|minister|Minister|部长|長官（大臣）
-words.2|[민주주의]|democracy|Demokratie|民主主义|民主主義
-words.2|[권리]|right|Recht (Anspruch)|权利|権利
-words.2|[의무]|duty (obligation)|Pflicht|义务|義務
-words.2|[자유]|freedom|Freiheit|自由|自由
-words.2|[평등]|equality|Gleichheit|平等|平等
-words.2|[헌법]|constitution|Verfassung|宪法|憲法
-words.2|[법률]|law (legislation)|Gesetz|法律|法律
-words.2|[규정]|regulation (rule)|Vorschrift|规定|規定
-words.2|[범죄]|crime|Verbrechen|犯罪|犯罪
-words.2|[범인]|culprit (offender)|Täter|犯人|犯人
-words.2|[피해자]|victim|Opfer (Geschädigter)|受害者|被害者
-words.2|[재판]|trial|Gerichtsverfahren (Prozess)|审判|裁判
-words.2|[판사]|judge|Richter|法官|裁判官
-words.2|[변호사]|lawyer|Anwalt|律师|弁護士
-words.2|[증거]|evidence|Beweis|证据|証拠
-words.2|[소송]|lawsuit|Klage (Rechtsstreit)|诉讼|訴訟
-words.2|[벌금]|fine (penalty)|Geldstrafe (Bußgeld)|罚款|罰金
-words.2|[신고]|report (to the authorities)|Meldung (Anzeige)|申报（报案）|届け出（通報）
-words.2|[처벌]|punishment|Bestrafung|处罚|処罰
-words.2|[행정]|administration|Verwaltung|行政|行政
-words.2|[공무원]|civil servant|Beamter|公务员|公務員
-words.2|[기관]|institution (agency)|Einrichtung (Behörde)|机构（机关）|機関
-words.2|[복지]|welfare|Wohlfahrt (Sozialwesen)|福利|福祉
-words.2|[주민]|resident|Anwohner (Einwohner)|居民|住民
-words.2|[외교]|diplomacy|Diplomatie|外交|外交
-words.2|[국제]|international (affairs)|international (Internationales)|国际|国際
-words.2|[협력]|cooperation|Zusammenarbeit|合作|協力
-words.2|[협정]|agreement (treaty)|Abkommen|协定|協定
-words.2|[통일]|unification|Vereinigung (Wiedervereinigung)|统一|統一
-words.2|[안보]|national security|nationale Sicherheit|国家安全（安保）|安全保障
-words.2|[군대]|armed forces (army)|Militär (Armee)|军队|軍隊
-words.2|[전쟁]|war|Krieg|战争|戦争
-words.2|[평화]|peace|Frieden|和平|平和
-words.2|[시위]|demonstration (protest)|Demonstration|示威|デモ
-words.2|[개혁]|reform|Reform|改革|改革
-words.2|[후보]|candidate|Kandidat|候选人|候補
-words.2|[당선]|being elected|Wahl (Gewähltwerden)|当选|当選
-words.2|[공약]|campaign pledge|Wahlversprechen|竞选承诺|公約
-words.2|[지지]|support (backing)|Unterstützung|支持|支持
-words.2|[위반하다]|to violate|verstoßen (gegen)|违反|違反する
-words.2|[시행하다]|to put into effect|in Kraft setzen (umsetzen)|施行（实施）|施行する
-words.2|[규제하다]|to regulate (restrict)|regulieren (beschränken)|管制（限制）|規制する
-words.2|[보장하다]|to guarantee|garantieren|保障|保障する
-words.2|[선출하다]|to elect|wählen|选出|選出する
-words.3|[연구]|research|Forschung|研究|研究
-words.3|[실험]|experiment|Experiment|实验|実験
-words.3|[이론]|theory|Theorie|理论|理論
-words.3|[원리]|principle|Prinzip|原理|原理
-words.3|[현상]|phenomenon|Phänomen|现象|現象
-words.3|[분석]|analysis|Analyse|分析|分析
-words.3|[데이터]|data|Daten|数据|データ
-words.3|[우주]|space (the universe)|Weltraum (Universum)|宇宙|宇宙
-words.3|[행성]|planet|Planet|行星|惑星
-words.3|[위성]|satellite|Satellit|卫星|衛星
-words.3|[탐사]|exploration|Erkundung (Forschungsmission)|探测|探査
-words.3|[로봇]|robot|Roboter|机器人|ロボット
-words.3|[자동화]|automation|Automatisierung|自动化|自動化
-words.3|[반도체]|semiconductor|Halbleiter|半导体|半導体
-words.3|[배터리]|battery|Akku (Batterie)|电池|バッテリー
-words.3|[태양광]|solar power (sunlight)|Solarenergie|太阳能（光伏）|太陽光
-words.3|[풍력]|wind power|Windkraft|风力|風力
-words.3|[원자력]|nuclear power|Atomkraft|核能（原子能）|原子力
-words.3|[발전소]|power station|Kraftwerk|发电站|発電所
-words.3|[탄소]|carbon|Kohlenstoff|碳|炭素
-words.3|[생태계]|ecosystem|Ökosystem|生态系统|生態系
-words.3|[멸종]|extinction|Aussterben|灭绝|絶滅
-words.3|[생물]|living thing (organism)|Lebewesen|生物|生物
-words.3|[동식물]|animals and plants|Tiere und Pflanzen|动植物|動植物
-words.3|[해양]|the ocean (marine)|Meer (Ozean)|海洋|海洋
-words.3|[대기]|atmosphere (the air)|Atmosphäre (Luft)|大气|大気
-words.3|[수질]|water quality|Wasserqualität|水质|水質
-words.3|[산림]|forest|Wald (Forst)|森林（山林）|山林（森林）
-words.3|[친환경]|eco-friendly|umweltfreundlich|环保|環境に優しいこと（エコ）
-words.3|[유전자]|gene|Gen|基因|遺伝子
-words.3|[세포]|cell|Zelle|细胞|細胞
-words.3|[바이러스]|virus|Virus|病毒|ウイルス
-words.3|[백신]|vaccine|Impfstoff|疫苗|ワクチン
-words.3|[발명]|invention|Erfindung|发明|発明
-words.3|[특허]|patent|Patent|专利|特許
-words.3|[기능]|function (feature)|Funktion|功能|機能
-words.3|[장치]|device|Gerät (Vorrichtung)|装置|装置
-words.3|[장비]|equipment|Ausrüstung|设备（装备）|装備（機材）
-words.3|[성능]|performance (of a machine)|Leistung (Leistungsfähigkeit)|性能|性能
-words.3|[효율]|efficiency|Effizienz|效率|効率
-words.3|[원료]|raw material|Rohstoff|原料|原料
-words.3|[화학]|chemistry|Chemie|化学|化学
-words.3|[물리학]|physics|Physik|物理学|物理学
-words.3|[생명]|life|Leben|生命|生命
-words.3|[진화]|evolution|Evolution|进化|進化
-words.3|[측정하다]|to measure|messen|测量|測定する
-words.3|[관찰하다]|to observe|beobachten|观察|観察する
-words.3|[증명하다]|to prove|beweisen|证明|証明する
-words.3|[배출하다]|to emit (discharge)|ausstoßen|排放|排出する
-words.3|[응용하다]|to apply (put to use)|anwenden|应用|応用する
-words.4|[조상]|ancestors|Vorfahren|祖先|祖先
-words.4|[왕]|king|König|国王|王
-words.4|[왕조]|dynasty|Dynastie|王朝|王朝
-words.4|[궁궐]|royal palace|Königspalast|宫殿|王宮（宮殿）
-words.4|[문화재]|cultural property|Kulturgut|文物（文化遗产）|文化財
-words.4|[유적]|historic site (ruins)|historische Stätte|遗迹|遺跡
-words.4|[유물]|relic (artefact)|Fundstück (Relikt)|文物（遗物）|遺物
-words.4|[국보]|national treasure|Nationalschatz|国宝|国宝
-words.4|[유산]|heritage (legacy)|Erbe|遗产|遺産
-words.4|[민족]|people (ethnic nation)|Volk|民族|民族
-words.4|[풍습]|custom|Brauch|风俗|風習
-words.4|[관습]|convention (custom)|Gepflogenheit (Konvention)|惯例（习俗）|慣習
-words.4|[명절]|traditional holiday|traditioneller Feiertag|传统节日|伝統的な祝日（名節）
-words.4|[제사]|ancestral rite|Ahnenzeremonie|祭祀|祭祀（法事）
-words.4|[한옥]|traditional Korean house|traditionelles koreanisches Haus|韩屋（韩国传统房屋）|韓屋（韓国の伝統家屋）
-words.4|[한복]|traditional Korean dress|Hanbok (traditionelle koreanische Kleidung)|韩服|韓服（韓国の民族衣装）
-words.4|[종교]|religion|Religion|宗教|宗教
-words.4|[불교]|Buddhism|Buddhismus|佛教|仏教
-words.4|[유교]|Confucianism|Konfuzianismus|儒教|儒教
-words.4|[민속]|folk customs (folklore)|Volkskunde (Brauchtum)|民俗|民俗
-words.4|[신화]|myth|Mythos|神话|神話
-words.4|[전설]|legend|Legende|传说|伝説
-words.4|[문학]|literature|Literatur|文学|文学
-words.4|[시인]|poet|Dichter|诗人|詩人
-words.4|[고전]|classic|Klassiker|古典|古典
-words.4|[시대]|era (age)|Zeitalter (Epoche)|时代|時代
-words.4|[독립]|independence|Unabhängigkeit|独立|独立
-words.4|[식민지]|colony|Kolonie|殖民地|植民地
-words.4|[침략]|invasion|Invasion (Überfall)|侵略|侵略
-words.4|[혁명]|revolution|Revolution|革命|革命
-words.4|[기념일]|anniversary (day of remembrance)|Gedenktag (Jahrestag)|纪念日|記念日
-words.4|[기념관]|memorial hall|Gedenkstätte|纪念馆|記念館
-words.4|[서예]|calligraphy|Kalligrafie|书法|書道
-words.4|[도자기]|ceramics (pottery)|Keramik (Porzellan)|陶瓷|陶磁器
-words.4|[공예]|crafts|Kunsthandwerk|工艺|工芸
-words.4|[탈춤]|mask dance|Maskentanz|假面舞|仮面劇（タルチュム）
-words.4|[판소리]|pansori (sung storytelling)|Pansori (gesungene Erzählkunst)|盘索里（韩国说唱艺术）|パンソリ（語り物の歌）
-words.4|[국악]|traditional Korean music|traditionelle koreanische Musik|国乐（韩国传统音乐）|国楽（韓国の伝統音楽）
-words.4|[세대]|generation|Generation|一代（世代）|世代
-words.4|[정체성]|identity|Identität|认同（身份）|アイデンティティー
-words.4|[다문화]|multicultural (multiculturalism)|Multikulturalität (multikulturell)|多元文化|多文化
-words.4|[축제]|festival|Fest (Festival)|庆典（节日）|祭り（フェスティバル）
-words.4|[계승하다]|to carry on (inherit)|fortführen (weitertragen)|继承|継承する
-words.4|[보존하다]|to preserve|bewahren (erhalten)|保存|保存する
-words.4|[복원하다]|to restore|restaurieren (wiederherstellen)|复原|復元する
-words.4|[전해지다]|to be handed down|überliefert werden|流传|伝わる
-words.4|[기념하다]|to commemorate|gedenken (feiern)|纪念|記念する
-words.4|[기리다]|to honour (pay tribute to)|ehren|缅怀（颂扬）|たたえる
-words.4|[물려주다]|to pass down|vererben (weitergeben)|传给（留给）|譲り渡す（受け継がせる）
-words.4|[이어지다]|to continue (be carried on)|sich fortsetzen|延续|続く（受け継がれる）
-words.5|[입시]|entrance exams|Aufnahmeprüfung|升学考试|入試
-words.5|[사교육]|private tutoring (private education)|Nachhilfe (private Bildung)|课外辅导（私人教育）|私教育（塾など）
-words.5|[공교육]|public education|öffentliches Bildungswesen|公共教育|公教育
-words.5|[교사]|teacher|Lehrer|教师|教師
-words.5|[학부모]|parents of pupils|Eltern (von Schülern)|学生家长|保護者
-words.5|[학력]|educational background|Bildungsabschluss|学历|学歴
-words.5|[학위]|degree|akademischer Grad|学位|学位
-words.5|[석사]|master's degree|Master|硕士|修士
-words.5|[박사]|doctorate (PhD)|Doktor (Promotion)|博士|博士
-words.5|[논문]|thesis (paper)|wissenschaftliche Arbeit|论文|論文
-words.5|[교육비]|education costs|Bildungskosten|教育费|教育費
-words.5|[계층]|social class|Gesellschaftsschicht|阶层|階層
-words.5|[격차]|gap (disparity)|Kluft (Gefälle)|差距|格差
-words.5|[불평등]|inequality|Ungleichheit|不平等|不平等
-words.5|[차별]|discrimination|Diskriminierung|歧视|差別
-words.5|[편견]|prejudice|Vorurteil|偏见|偏見
-words.5|[인권]|human rights|Menschenrechte|人权|人権
-words.5|[노인]|elderly person|älterer Mensch (Senior)|老人|高齢者（老人）
-words.5|[청년]|young adult|junger Erwachsener|青年|青年（若者）
-words.5|[청소년]|teenager (youth)|Jugendlicher|青少年|青少年
-words.5|[맞벌이]|both partners working (double income)|Doppelverdiener|双职工|共働き
-words.5|[육아]|childcare (raising children)|Kindererziehung|育儿|育児
-words.5|[출산]|childbirth|Geburt|生育（分娩）|出産
-words.5|[이민]|emigration (immigration)|Auswanderung (Migration)|移民|移民
-words.5|[공동체]|community|Gemeinschaft|共同体（社区）|共同体
-words.5|[후원]|sponsorship (support)|Förderung (Unterstützung)|赞助（资助）|後援（支援）
-words.5|[기부]|donation|Spende|捐赠|寄付
-words.5|[기자]|journalist (reporter)|Journalist|记者|記者
-words.5|[매체]|medium (media outlet)|Medium|媒体|媒体
-words.5|[대중]|the public (the masses)|Öffentlichkeit (breite Masse)|大众|大衆
-words.5|[시청자]|viewer|Zuschauer|观众（收看者）|視聴者
-words.5|[시청률]|viewing figures (ratings)|Einschaltquote|收视率|視聴率
-words.5|[독자]|reader|Leser|读者|読者
-words.5|[칼럼]|column (opinion piece)|Kolumne|专栏|コラム
-words.5|[사설]|editorial|Leitartikel|社论|社説
-words.5|[홍보]|publicity (PR)|Öffentlichkeitsarbeit (Werbung)|宣传|広報（PR）
-words.5|[논란]|controversy|Kontroverse|争议|物議（論争）
-words.5|[비판]|criticism|Kritik|批评|批判
-words.5|[비난]|blame (condemnation)|Vorwurf (Tadel)|指责|非難
-words.5|[사생활]|private life (privacy)|Privatleben (Privatsphäre)|私生活（隐私）|私生活（プライバシー）
-words.5|[소외]|being left out (alienation)|Ausgrenzung|被边缘化（疏离）|疎外
-words.5|[빈곤]|poverty|Armut|贫困|貧困
-words.5|[진학하다]|to go on (to a higher school)|(auf eine höhere Schule) wechseln|升学|進学する
-words.5|[중퇴하다]|to drop out|(die Schule) abbrechen|中途退学|中退する
-words.5|[양성하다]|to train (people)|ausbilden|培养|養成する
-words.5|[보급하다]|to spread (make widely available)|verbreiten|普及|普及させる
-words.5|[확산되다]|to spread (become widespread)|sich ausbreiten|扩散|拡散する（広がる）
-words.5|[취재하다]|to cover (a story)|recherchieren (berichten)|采访|取材する
-words.5|[방영하다]|to broadcast (air)|ausstrahlen|播出|放映する
-words.5|[게재하다]|to publish (in a paper)|veröffentlichen (abdrucken)|刊登|掲載する
-words.6|[개선하다]|to improve|verbessern|改善|改善する
-words.6|[대체하다]|to replace (substitute)|ersetzen|替代|代替する（置き換える）
-words.6|[유발하다]|to cause (trigger)|auslösen|引发|誘発する
-words.6|[초래하다]|to bring about (result in)|herbeiführen (zur Folge haben)|导致（招致）|招く（もたらす）
-words.6|[확대하다]|to expand|ausweiten|扩大|拡大する
-words.6|[축소하다]|to scale down|verkleinern (reduzieren)|缩小|縮小する
-words.6|[강화하다]|to strengthen|verstärken|加强|強化する
-words.6|[완화하다]|to ease (relax)|lockern|缓和|緩和する
-words.6|[해소하다]|to resolve (relieve)|abbauen (lösen)|消除（缓解）|解消する
-words.6|[추진하다]|to push ahead with|vorantreiben|推进|推進する
-words.6|[촉진하다]|to promote (speed up)|fördern|促进|促進する
-words.6|[차지하다]|to take up (account for)|einnehmen (ausmachen)|占|占める
-words.6|[지적하다]|to point out|hinweisen (auf)|指出|指摘する
-words.6|[인정하다]|to acknowledge|anerkennen (zugeben)|承认|認める
-words.6|[반영하다]|to reflect|widerspiegeln (berücksichtigen)|反映|反映する
-words.6|[수용하다]|to accept (take in)|aufnehmen (akzeptieren)|接受（采纳）|受け入れる（受容する）
-words.6|[의존하다]|to depend (on)|abhängen (von)|依赖|依存する
-words.6|[기여하다]|to contribute|beitragen|贡献|寄与する
-words.6|[적응하다]|to adapt|sich anpassen|适应|適応する（慣れる）
-words.6|[고려하다]|to take into account|berücksichtigen|考虑|考慮する
-words.6|[검토하다]|to review (examine)|prüfen|审查（研究）|検討する
-words.6|[예측하다]|to predict|vorhersagen|预测|予測する
-words.6|[판단하다]|to judge|beurteilen|判断|判断する
-words.6|[막대하다]|enormous|enorm|巨大（庞大）|莫大だ
-words.6|[시급하다]|urgent|dringend|紧迫（刻不容缓）|急を要する
-words.6|[뚜렷하다]|clear (distinct)|deutlich|明显|はっきりしている
-words.6|[불가피하다]|unavoidable|unvermeidlich|不可避免|避けられない（不可避だ）
-words.6|[적절하다]|appropriate|angemessen|适当|適切だ
-words.6|[신중하다]|careful (prudent)|umsichtig (vorsichtig)|慎重|慎重だ
-words.6|[원활하다]|smooth|reibungslos|顺利（顺畅）|円滑だ
-words.6|[바람직하다]|desirable|wünschenswert|可取（理想）|望ましい
-words.6|[모호하다]|vague (ambiguous)|unklar (vage)|模糊|あいまいだ
-words.6|[엄격하다]|strict|streng|严格|厳格だ
-words.6|[점차]|gradually|allmählich|逐渐|次第に
-words.6|[대폭]|substantially (drastically)|drastisch (erheblich)|大幅|大幅に
-words.6|[상당히]|considerably|beträchtlich|相当|相当（かなり）
-words.6|[끊임없이]|constantly (without end)|unaufhörlich|不断地|絶え間なく
-words.6|[비로소]|only then (for the first time)|erst (dann)|才（方才）|ようやく（初めて）
-words.6|[마침내]|at last|schließlich (endlich)|终于|ついに
-words.6|[결코]|never (by no means)|keineswegs (niemals)|绝不|決して
-words.6|[도저히]|(not) possibly|beim besten Willen (nicht)|怎么也（不）|到底（〜ない）
-words.6|[오로지]|solely|einzig (ausschließlich)|只（唯独）|もっぱら（ひたすら）
-words.6|[효율적]|efficient|effizient|有效率的|効率的
-words.6|[객관적]|objective|objektiv|客观的|客観的
-words.6|[주관적]|subjective|subjektiv|主观的|主観的
-words.6|[구체적]|concrete (specific)|konkret|具体的|具体的
-words.6|[추상적]|abstract|abstrakt|抽象的|抽象的
-words.6|[일시적]|temporary|vorübergehend|暂时的|一時的
-words.6|[근본적]|fundamental|grundlegend|根本的|根本的
-words.6|[장기적]|long-term|langfristig|长期的|長期的
-grammar.1|이 동네는 교통이 [편리한 반면에] 집값이 비싸요.|This neighbourhood has good transport links, but on the other hand housing is expensive.|In diesem Viertel ist die Verkehrsanbindung gut, dafür sind die Wohnungen teuer.|这个街区交通方便，但另一方面房价很贵。|この町は交通が便利な反面、家の値段が高いです。
-grammar.1|형은 말이 [많은 반면에] 동생은 조용한 편이에요.|My older brother talks a lot, whereas my younger brother is rather quiet.|Mein älterer Bruder redet viel, mein jüngerer dagegen ist eher still.|哥哥话很多，而弟弟比较安静。|兄はおしゃべりな反面、弟は静かなほうです。
-grammar.1|수출은 [증가한 반면에] 수입은 크게 줄었다.|Exports rose, whereas imports fell sharply.|Die Exporte stiegen, die Importe dagegen gingen stark zurück.|出口增加了，而进口大幅减少。|輸出は増加した反面、輸入は大きく減った。
-grammar.1|이 일은 월급이 [적은 반면에] 시간 여유가 많아요.|This job pays little, but on the other hand it leaves plenty of free time.|Dieser Job ist schlecht bezahlt, lässt dafür aber viel freie Zeit.|这份工作工资少，但另一方面时间很充裕。|この仕事は給料が少ない反面、時間に余裕があります。
-grammar.1|포기하지 [않는 한] 기회는 반드시 와요.|As long as you don't give up, your chance will surely come.|Solange du nicht aufgibst, kommt deine Chance bestimmt.|只要不放弃，机会一定会来。|あきらめない限り、チャンスは必ず来ます。
-grammar.1|특별한 일이 [없는 한] 회의는 예정대로 진행됩니다.|Unless something unusual comes up, the meeting will go ahead as planned.|Sofern nichts Besonderes dazwischenkommt, findet die Sitzung wie geplant statt.|只要没有特殊情况，会议将按计划进行。|特別なことがない限り、会議は予定どおり行われます。
-grammar.1|내가 [아는 한] 그는 거짓말을 할 사람이 아니다.|As far as I know, he is not the kind of person who would lie.|Soweit ich weiß, ist er niemand, der lügt.|据我所知，他不是会说谎的人。|私が知る限り、彼はうそをつくような人ではない。
-grammar.1|규칙을 [지키는 한] 누구나 자유롭게 이용할 수 있어요.|As long as they follow the rules, anyone can use it freely.|Solange man sich an die Regeln hält, kann jeder es frei nutzen.|只要遵守规则，谁都可以自由使用。|ルールを守る限り、誰でも自由に利用できます。
-grammar.1|이 식당은 음식이 [맛있을 뿐만 아니라] 값도 싸요.|The food in this restaurant is not only tasty but also cheap.|In diesem Restaurant ist das Essen nicht nur lecker, sondern auch günstig.|这家餐厅的菜不仅好吃，而且便宜。|このレストランは料理がおいしいだけでなく、値段も安いです。
-grammar.1|그는 한국어를 [할 뿐만 아니라] 중국어도 잘한다.|He not only speaks Korean but also speaks Chinese well.|Er spricht nicht nur Koreanisch, sondern auch gut Chinesisch.|他不仅会说韩语，中文也说得很好。|彼は韓国語ができるだけでなく、中国語も上手だ。
-grammar.1|운동은 몸에 [좋을 뿐만 아니라] 스트레스 해소에도 도움이 돼요.|Exercise is not only good for the body; it also helps relieve stress.|Sport ist nicht nur gut für den Körper, sondern hilft auch beim Stressabbau.|运动不仅对身体好，还有助于缓解压力。|運動は体にいいだけでなく、ストレス解消にも役立ちます。
-grammar.1|그 영화는 국내에서 [성공했을 뿐만 아니라] 해외에서도 인기를 얻었다.|The film not only succeeded at home but also became popular abroad.|Der Film war nicht nur im Inland erfolgreich, sondern wurde auch im Ausland beliebt.|那部电影不仅在国内获得了成功，在海外也很受欢迎。|その映画は国内で成功しただけでなく、海外でも人気を得た。
-grammar.1|비가 [오는 데다가] 바람까지 불어서 너무 추워요.|It's raining, and on top of that the wind is blowing, so it's freezing.|Es regnet, und obendrein weht auch noch Wind, deshalb ist es eiskalt.|下着雨，再加上刮风，太冷了。|雨が降っているうえに風まで吹いていて、とても寒いです。
-grammar.1|그 가게는 물건이 [좋은 데다가] 직원들도 친절해요.|That shop has good products, and on top of that the staff are friendly.|Der Laden hat gute Ware, und obendrein sind die Angestellten freundlich.|那家店东西好，再加上店员也很亲切。|あの店は品物がいいうえに、店員も親切です。
-grammar.1|어젯밤에 잠을 [못 잔 데다가] 아침도 굶어서 힘이 없어요.|I didn't sleep last night, and on top of that I skipped breakfast, so I have no energy.|Ich habe letzte Nacht nicht geschlafen und dazu noch das Frühstück ausgelassen, deshalb habe ich keine Kraft.|昨晚没睡好，再加上没吃早饭，一点力气都没有。|昨夜は眠れなかったうえに朝ご飯も抜いたので、力が出ません。
-grammar.1|이 노트북은 [가벼운 데다가] 배터리도 오래가요.|This laptop is light, and on top of that the battery lasts a long time.|Dieser Laptop ist leicht, und obendrein hält der Akku lange.|这台笔记本电脑很轻，再加上电池也很耐用。|このノートパソコンは軽いうえに、バッテリーも長持ちします。
-grammar.1|일주일에 다섯 번 운동하니까 거의 매일 [하는 셈이에요].|I work out five times a week, so I practically do it every day.|Ich trainiere fünfmal pro Woche, also praktisch jeden Tag.|一周运动五次，差不多等于每天都运动。|週に5回運動しているから、ほとんど毎日しているようなものです。
-grammar.1|열 명 중에 아홉 명이 찬성했으니 거의 다 [찬성한 셈이다].|Nine out of ten agreed, so practically everyone was in favour.|Neun von zehn haben zugestimmt, also praktisch alle.|十个人中有九个人赞成，几乎等于全都赞成了。|10人中9人が賛成したから、ほとんど全員が賛成したことになる。
-grammar.1|서울에서 10년을 살았으니 서울이 [고향인 셈이에요].|I've lived in Seoul for ten years, so it's practically my hometown.|Ich lebe seit zehn Jahren in Seoul, also ist es praktisch meine Heimatstadt.|在首尔住了十年，首尔差不多算是我的故乡了。|ソウルに10年住んでいるから、ソウルが故郷のようなものです。
-grammar.1|숙제가 한 문제만 남았으니 다 [끝난 셈이네요].|Only one question of your homework is left, so you're as good as done.|Bei deinen Hausaufgaben fehlt nur noch eine Aufgabe, also bist du so gut wie fertig.|作业只剩一道题了，差不多算是做完了。|宿題があと一問だけだから、終わったも同然ですね。
-grammar.1|열심히 노력하면 좋은 결과가 [있기 마련이에요].|If you work hard, good results are bound to follow.|Wer sich anstrengt, wird zwangsläufig gute Ergebnisse sehen.|只要努力，自然会有好结果。|一生懸命努力すれば、いい結果が出るものです。
-grammar.1|처음에는 누구나 [실수하기 마련이에요].|Everyone makes mistakes at first; that's just how it is.|Am Anfang macht jeder Fehler, das ist ganz normal.|一开始谁都难免会出错。|最初は誰でも失敗するものです。
-grammar.1|시간이 지나면 기억은 [잊히기 마련이다].|As time passes, memories are bound to fade.|Mit der Zeit geraten Erinnerungen zwangsläufig in Vergessenheit.|随着时间流逝，记忆总会被遗忘。|時間がたてば、記憶は忘れられるものだ。
-grammar.1|좋은 약은 입에 [쓰기 마련이에요].|Good medicine always tastes bitter.|Gute Medizin schmeckt nun mal bitter.|良药总是苦口的。|良薬は口に苦いものです。
-grammar.1|그렇게 성실한 사람이 약속을 [잊어버렸을 리가 없어요].|Someone as conscientious as that can't possibly have forgotten the appointment.|Jemand so Gewissenhaftes kann die Verabredung unmöglich vergessen haben.|那么认真的人不可能忘了约好的事。|あんなにまじめな人が約束を忘れたはずがありません。
-grammar.1|이렇게 싼 가격에 품질이 [좋을 리가 없어요].|At such a low price, the quality can't possibly be good.|Bei so einem niedrigen Preis kann die Qualität unmöglich gut sein.|这么便宜，质量不可能好。|こんなに安い値段で、品質がいいはずがありません。
-grammar.1|아직 여섯 시인데 그 가게가 벌써 [문을 닫았을 리가 없어요].|It's only six o'clock; that shop can't have closed already.|Es ist erst sechs Uhr, der Laden kann unmöglich schon geschlossen haben.|才六点，那家店不可能已经关门了。|まだ6時なのに、あの店がもう閉まったはずがありません。
-grammar.1|그 사람이 그런 말을 [했을 리가 없다].|He can't possibly have said such a thing.|So etwas kann er unmöglich gesagt haben.|他不可能说过那种话。|あの人がそんなことを言ったはずがない。
-grammar.1|이 책은 한 번쯤 [읽을 만해요].|This book is worth reading at least once.|Dieses Buch sollte man zumindest einmal gelesen haben.|这本书值得读一读。|この本は一度は読む価値があります。
-grammar.1|경주에는 [가 볼 만한] 곳이 정말 많아요.|Gyeongju has lots of places worth visiting.|In Gyeongju gibt es wirklich viele sehenswerte Orte.|庆州值得一去的地方真的很多。|慶州には行ってみる価値のある所が本当にたくさんあります。
-grammar.1|그 식당 음식은 [먹을 만했어요].|The food at that restaurant was decent enough.|Das Essen in dem Restaurant war ganz ordentlich.|那家餐厅的菜还算可以。|あの店の料理はまあまあ食べられる味でした。
-grammar.1|그가 화를 낸 것도 [이해할 만하다].|It's understandable that he got angry.|Dass er wütend wurde, ist verständlich.|他发火也是可以理解的。|彼が怒ったのも理解できる。
-grammar.1|길이 [막히는 탓에] 약속 시간에 늦었어요.|Because the roads were jammed, I was late for the appointment.|Weil die Straßen verstopft waren, kam ich zu spät zur Verabredung.|因为堵车，约会迟到了。|道が混んでいたせいで、約束の時間に遅れました。
-grammar.1|경기가 [나빠진 탓에] 많은 가게가 문을 닫았다.|Because the economy got worse, many shops closed.|Weil sich die Konjunktur verschlechtert hatte, schlossen viele Läden.|由于经济变差，很多商店都关门了。|景気が悪くなったせいで、多くの店が閉店した。
-grammar.1|날씨가 [더운 탓에] 입맛이 없어요.|I have no appetite because of the heat.|Wegen der Hitze habe ich keinen Appetit.|因为天热，没有胃口。|暑いせいで食欲がありません。
-grammar.1|운동을 전혀 [안 하는 탓에] 체력이 많이 떨어졌어요.|Because I don't exercise at all, my stamina has dropped a lot.|Weil ich überhaupt keinen Sport mache, hat meine Kondition stark nachgelassen.|因为完全不运动，体力下降了很多。|まったく運動をしないせいで、体力がかなり落ちました。
-grammar.1|시장에 [가는 김에] 우유 좀 사다 주세요.|Since you're going to the market anyway, could you pick up some milk?|Wenn du sowieso zum Markt gehst, bring bitte Milch mit.|你去市场的时候，顺便帮我买点牛奶吧。|市場に行くついでに、牛乳を買ってきてください。
-grammar.1|서울에 [온 김에] 친구도 만났어요.|Since I was in Seoul anyway, I met up with a friend too.|Wo ich schon mal in Seoul war, habe ich auch einen Freund getroffen.|来首尔的时候，顺便见了朋友。|ソウルに来たついでに、友だちにも会いました。
-grammar.1|말이 [나온 김에] 다음 주 일정도 정해 봅시다.|While we're on the subject, let's also fix next week's schedule.|Wo wir gerade davon sprechen, legen wir doch gleich auch den Plan für nächste Woche fest.|既然说到这儿了，顺便把下周的日程也定一下吧。|話が出たついでに、来週の日程も決めましょう。
-grammar.1|[청소하는 김에] 안 쓰는 물건도 정리했어요.|While I was cleaning, I also sorted out things I don't use.|Beim Putzen habe ich gleich auch Sachen aussortiert, die ich nicht benutze.|打扫的时候，顺便把不用的东西也整理了。|掃除するついでに、使わない物も片付けました。
-grammar.2|매일 [연습하다 보면] 실력이 늘 거예요.|If you keep practising every day, your skills will improve.|Wenn du jeden Tag übst, wirst du mit der Zeit besser.|每天坚持练习的话，水平会提高的。|毎日練習していれば、実力が伸びるでしょう。
-grammar.2|한국에서 [살다 보면] 한국 문화에 익숙해질 거예요.|Once you've lived in Korea for a while, you'll get used to Korean culture.|Wenn du eine Weile in Korea lebst, gewöhnst du dich an die koreanische Kultur.|在韩国住久了，就会习惯韩国文化。|韓国で暮らしているうちに、韓国の文化に慣れるでしょう。
-grammar.2|바쁘게 [지내다 보면] 연락을 잊을 때도 있어요.|When you're busy all the time, you sometimes forget to get in touch.|Wenn man ständig beschäftigt ist, vergisst man manchmal, sich zu melden.|一忙起来，有时候会忘了联系。|忙しく過ごしていると、連絡を忘れることもあります。
-grammar.2|이 길로 쭉 [가다 보면] 오른쪽에 은행이 보일 거예요.|If you keep going along this road, you'll see a bank on your right.|Wenn du diese Straße immer weiter entlanggehst, siehst du rechts eine Bank.|沿着这条路一直走，就会看到右边有一家银行。|この道をまっすぐ行くと、右側に銀行が見えるでしょう。
-grammar.2|아침에는 [맑더니] 오후에 비가 오기 시작했어요.|It was clear in the morning, but in the afternoon it started to rain.|Am Morgen war es klar, aber am Nachmittag fing es an zu regnen.|早上还是晴天，下午就开始下雨了。|朝は晴れていたのに、午後から雨が降り始めました。
-grammar.2|남동생이 매일 밤늦게까지 [공부하더니] 결국 시험에 합격했어요.|My younger brother studied late every night and, in the end, passed the exam.|Mein jüngerer Bruder hat jeden Abend bis spät gelernt und am Ende die Prüfung bestanden.|弟弟每天学到深夜，最后考试合格了。|弟は毎晩遅くまで勉強していたと思ったら、とうとう試験に合格しました。
-grammar.2|민수 씨가 아까는 [웃더니] 지금은 화가 났어요.|Minsu was laughing a moment ago, and now he's angry.|Minsu hat eben noch gelacht, und jetzt ist er wütend.|民秀刚才还在笑，现在却生气了。|ミンスさんはさっきまで笑っていたのに、今は怒っています。
-grammar.2|아침을 [굶었더니] 배가 너무 고파요.|I skipped breakfast, and now I'm starving.|Ich habe das Frühstück ausgelassen, und jetzt habe ich riesigen Hunger.|没吃早饭，结果现在饿极了。|朝ご飯を抜いたら、おなかがすごくすきました。
-grammar.2|친구에게 [전화했더니] 벌써 집에 도착했다고 했어요.|When I called my friend, he said he'd already got home.|Als ich meinen Freund anrief, sagte er, er sei schon zu Hause.|我给朋友打电话，他说已经到家了。|友だちに電話したら、もう家に着いたと言っていました。
-grammar.2|오랜만에 [운동했더니] 온몸이 아파요.|I exercised for the first time in ages, and now my whole body aches.|Ich habe nach langer Zeit mal wieder Sport gemacht, und jetzt tut mir alles weh.|好久没运动，一运动浑身都疼。|久しぶりに運動したら、全身が痛いです。
-grammar.2|내일 비가 [올 텐데] 우산을 챙기세요.|It'll probably rain tomorrow, so take an umbrella.|Morgen regnet es wahrscheinlich, nimm also einen Schirm mit.|明天可能会下雨，带上伞吧。|明日は雨が降るでしょうから、傘を持っていってください。
-grammar.2|많이 [피곤할 텐데] 오늘은 일찍 쉬세요.|You must be really tired, so get some rest early today.|Du bist bestimmt sehr müde, ruh dich heute früh aus.|你一定很累了，今天早点休息吧。|とても疲れているでしょうから、今日は早く休んでください。
-grammar.2|시간이 있었으면 같이 [갔을 텐데] 아쉬워요.|If I'd had time, I would have gone with you. What a shame.|Wenn ich Zeit gehabt hätte, wäre ich mitgekommen. Schade.|要是有时间的话，我就一起去了，真可惜。|時間があったら一緒に行ったのに、残念です。
-grammar.2|지금 출발하면 [늦지 않을 텐데요].|If we leave now, we shouldn't be late.|Wenn wir jetzt losfahren, kommen wir wohl nicht zu spät.|现在出发的话，应该不会迟到。|今出発すれば、遅れないと思うんですが。
-grammar.2|지금 가도 문을 [닫았을걸요].|Even if you go now, they'll probably have closed.|Selbst wenn du jetzt gehst, haben sie wahrscheinlich schon zu.|现在去恐怕也已经关门了。|今行っても、もう閉まっていると思いますよ。
-grammar.2|그 사람은 아마 [모를걸요].|He probably doesn't know.|Er weiß es wahrscheinlich nicht.|他大概不知道吧。|あの人はたぶん知らないと思いますよ。
-grammar.2|주말이라서 사람이 [많을걸요].|It's the weekend, so it'll probably be crowded.|Es ist Wochenende, da ist es bestimmt voll.|因为是周末，人恐怕会很多。|週末だから、人が多いと思いますよ。
-grammar.2|그 영화 [재미있던데] 한번 보세요.|I found that film really good; give it a try.|Den Film fand ich richtig gut, schau ihn dir mal an.|那部电影挺有意思的，你看看吧。|あの映画、面白かったですよ。一度見てみてください。
-grammar.2|새로 생긴 식당이 [괜찮던데요].|The new restaurant was quite good, I found.|Das neue Restaurant war ziemlich gut, fand ich.|新开的那家餐厅还不错呢。|新しくできた店、なかなかよかったですよ。
-grammar.2|팀장님이 아까 [찾던데] 연락해 봤어요?|The team leader was looking for you earlier. Have you got in touch?|Der Teamleiter hat dich vorhin gesucht. Hast du dich schon bei ihm gemeldet?|组长刚才在找你，你联系他了吗？|チーム長がさっき探していましたけど、連絡してみましたか。
-grammar.2|회의에 [늦지 않도록 하세요].|Make sure you're not late for the meeting.|Achte darauf, dass du nicht zu spät zur Sitzung kommst.|开会请注意不要迟到。|会議に遅れないようにしてください。
-grammar.2|다음부터는 미리 [연락하도록 하겠습니다].|From now on I'll make sure to let you know in advance.|In Zukunft werde ich mich auf jeden Fall vorher melden.|下次我一定提前联系。|次からは前もって連絡するようにします。
-grammar.2|아이들이 채소를 [먹도록 했어요].|I got the children to eat their vegetables.|Ich habe dafür gesorgt, dass die Kinder Gemüse essen.|我让孩子们吃了蔬菜。|子どもたちが野菜を食べるようにしました。
-grammar.2|조심했는데 결국 컵을 [깨고 말았어요].|I was careful, but I ended up breaking the cup.|Ich war vorsichtig, aber am Ende habe ich die Tasse doch zerbrochen.|我很小心，结果还是把杯子打碎了。|気をつけていたのに、結局コップを割ってしまいました。
-grammar.2|기다리던 공연이 [취소되고 말았다].|The performance I'd been looking forward to ended up being cancelled.|Die Aufführung, auf die ich mich gefreut hatte, wurde am Ende abgesagt.|期待已久的演出最终还是取消了。|待っていた公演が中止になってしまった。
-grammar.2|이번에는 꼭 [합격하고 말겠어요].|This time I'm going to pass, whatever it takes.|Diesmal bestehe ich, koste es, was es wolle.|这次我一定要考上。|今度こそ必ず合格してみせます。
-grammar.2|너무 피곤해서 옷을 [입은 채로] 잠이 들었어요.|I was so tired that I fell asleep with my clothes on.|Ich war so müde, dass ich in meinen Kleidern eingeschlafen bin.|太累了，穿着衣服就睡着了。|疲れすぎて、服を着たまま眠ってしまいました。
-grammar.2|창문을 [연 채로] 외출하면 안 돼요.|You shouldn't go out with the window left open.|Du solltest nicht mit offenem Fenster aus dem Haus gehen.|不能开着窗户出门。|窓を開けたまま出かけてはいけません。
-grammar.2|신발을 [신은 채로] 방에 들어가지 마세요.|Don't go into the room with your shoes on.|Geh nicht mit Schuhen ins Zimmer.|不要穿着鞋进房间。|靴を履いたまま部屋に入らないでください。
-grammar.2|[지역에 따라] 음식 맛이 조금씩 달라요.|The taste of the food differs a little from region to region.|Je nach Region schmeckt das Essen ein bisschen anders.|不同地区，饭菜的味道也有些不同。|地域によって料理の味が少しずつ違います。
-grammar.2|회사 [규정에 따라] 처리하겠습니다.|We'll deal with it in accordance with company regulations.|Wir regeln das gemäß den Firmenvorschriften.|我们会按照公司规定处理。|会社の規定に従って処理いたします。
-grammar.2|나이가 [들어감에 따라] 건강에 더 신경을 쓰게 된다.|As we get older, we come to pay more attention to our health.|Mit zunehmendem Alter achtet man mehr auf seine Gesundheit.|随着年龄的增长，人会更加注意健康。|年を取るにつれて、健康にもっと気を遣うようになる。
-grammar.2|[태풍으로 인해] 모든 항공편이 취소되었습니다.|All flights have been cancelled due to the typhoon.|Wegen des Taifuns wurden alle Flüge gestrichen.|由于台风，所有航班都被取消了。|台風により、すべての便が欠航となりました。
-grammar.2|[스트레스로 인한] 질병이 늘고 있다.|Illnesses caused by stress are on the rise.|Stressbedingte Krankheiten nehmen zu.|因压力引起的疾病正在增加。|ストレスによる病気が増えている。
-grammar.2|공사 [소음으로 인해] 주민들이 불편을 겪고 있다.|Residents are being inconvenienced by construction noise.|Die Anwohner leiden unter dem Baulärm.|由于施工噪音，居民们的生活受到了影响。|工事の騒音により、住民が不便を強いられている。
-grammar.2|인구가 줄고 있다. [따라서] 대책이 필요하다.|The population is shrinking. Therefore, measures are needed.|Die Bevölkerung schrumpft. Daher sind Maßnahmen nötig.|人口正在减少。因此，需要采取对策。|人口が減っている。したがって、対策が必要だ。
-grammar.2|정부는 세금을 올리기로 했다. [한편] 시민들은 이에 반대하고 있다.|The government has decided to raise taxes. Citizens, meanwhile, are opposing it.|Die Regierung hat beschlossen, die Steuern zu erhöhen. Die Bürger wiederum lehnen das ab.|政府决定提高税收。另一方面，市民们对此表示反对。|政府は税金を上げることにした。一方、市民はこれに反対している。
-grammar.2|이 제품은 가볍다. [게다가] 가격도 저렴하다.|This product is light. What's more, it's inexpensive.|Dieses Produkt ist leicht. Außerdem ist es preiswert.|这个产品很轻。而且价格也很便宜。|この製品は軽い。そのうえ値段も安い。
-grammar.2|환경 문제는 개인의 문제가 아니다. [즉] 우리 모두의 문제이다.|Environmental problems are not an individual matter. In other words, they are everyone's problem.|Umweltprobleme sind keine Privatsache. Das heißt, sie gehen uns alle an.|环境问题不是个人的问题，也就是说，是我们所有人的问题。|環境問題は個人の問題ではない。つまり、私たち全員の問題である。
-grammar.2|그는 여러 번 실패했다. [그럼에도 불구하고] 포기하지 않았다.|He failed several times. Nevertheless, he did not give up.|Er ist mehrmals gescheitert. Trotzdem hat er nicht aufgegeben.|他失败了好几次。尽管如此，他也没有放弃。|彼は何度も失敗した。それにもかかわらず、あきらめなかった。
-talk.1|지난 분기 실적은 어떻게 나왔습니까?|How did last quarter's results turn out?|Wie sind die Ergebnisse des letzten Quartals ausgefallen?|上个季度的业绩怎么样？|前四半期の実績はどうでしたか。|매출이 [전년 대비] 10% 증가했습니다.|Sales were up 10% on the previous year.|Der Umsatz ist im Vergleich zum Vorjahr um 10 % gestiegen.|销售额比去年增长了10%。|売上が前年比で10%増加しました。
-talk.1|이번 안건에 대해 다른 의견 있으십니까?|Are there any other views on this item?|Gibt es zu diesem Punkt noch andere Meinungen?|关于这个议题，还有其他意见吗？|今回の案件について、ほかにご意見はありますか。|네, [한 가지 덧붙이자면] 예산을 다시 검토할 필요가 있습니다.|Yes, if I may add one thing: the budget needs to be reviewed again.|Ja, wenn ich noch etwas ergänzen darf: Das Budget muss noch einmal geprüft werden.|有，我补充一点：预算有必要重新审查。|はい、一つ付け加えますと、予算を見直す必要があります。
-talk.1|결론부터 말씀해 주시겠어요?|Could you start with the conclusion?|Könnten Sie mit dem Ergebnis anfangen?|能先说结论吗？|結論から話していただけますか。|[결론부터 말씀드리면] 계획을 한 달 연기해야 합니다.|To give you the conclusion first: we need to postpone the plan by a month.|Um mit dem Ergebnis zu beginnen: Wir müssen den Plan um einen Monat verschieben.|先说结论，计划需要推迟一个月。|結論から申し上げますと、計画を一か月延期しなければなりません。
-talk.1|이 자료의 근거는 무엇입니까?|What is the basis for these figures?|Worauf stützen sich diese Zahlen?|这份资料的依据是什么？|この資料の根拠は何ですか。|[최근 조사 결과에 따르면] 고객의 70%가 만족한다고 합니다.|According to a recent survey, 70% of customers are satisfied.|Laut einer aktuellen Umfrage sind 70 % der Kunden zufrieden.|根据最近的调查结果，70%的顾客表示满意。|最近の調査結果によりますと、顧客の70%が満足しているそうです。
-talk.1|다음 회의는 언제로 할까요?|When shall we hold the next meeting?|Wann sollen wir die nächste Sitzung ansetzen?|下次会议定在什么时候？|次の会議はいつにしましょうか。|각자 일정을 확인한 후에 [다시 정하도록 하죠].|Let's set a date once everyone has checked their schedule.|Legen wir den Termin fest, wenn alle ihren Kalender geprüft haben.|大家各自确认日程后再定吧。|それぞれ日程を確認してから、改めて決めることにしましょう。
-talk.1|오늘 회의 내용을 정리해 주시겠습니까?|Would you sum up today's meeting?|Würden Sie die heutige Sitzung zusammenfassen?|能总结一下今天会议的内容吗？|今日の会議の内容をまとめていただけますか。|네, [오늘 논의된 내용을] 세 가지로 정리하겠습니다.|Certainly. I'll sum up what we discussed today in three points.|Gern. Ich fasse das heute Besprochene in drei Punkten zusammen.|好的，我把今天讨论的内容归纳为三点。|はい、本日話し合われた内容を三つにまとめます。
-talk.1|프로젝트 진행 상황을 보고해 주세요.|Please report on how the project is going.|Bitte berichten Sie über den Stand des Projekts.|请汇报一下项目的进展情况。|プロジェクトの進捗状況を報告してください。|현재 거의 [마무리 단계에 있습니다].|We're now almost at the final stage.|Wir sind jetzt fast in der Schlussphase.|目前已经接近收尾阶段了。|現在、ほぼ最終段階に入っています。
-talk.1|이 문제는 누가 담당하고 있습니까?|Who is in charge of this issue?|Wer ist für dieses Problem zuständig?|这个问题由谁负责？|この問題は誰が担当していますか。|제가 [책임지고] 처리하겠습니다.|I'll take responsibility and deal with it.|Ich übernehme die Verantwortung und kümmere mich darum.|我来负责处理。|私が責任を持って処理します。
-talk.1|가격을 조금 낮춰 주실 수 있습니까?|Could you lower the price a little?|Könnten Sie mit dem Preis etwas heruntergehen?|价格能稍微降一点吗？|価格を少し下げていただけますか。|대량으로 주문하시면 [추가 할인을 해 드릴 수 있습니다].|If you order in bulk, we can give you an extra discount.|Bei einer Großbestellung können wir Ihnen einen zusätzlichen Rabatt geben.|如果大量订购，我们可以给您额外的折扣。|大量にご注文いただければ、追加の割引をいたします。
-talk.1|그 조건은 받아들이기 어렵습니다.|Those terms are hard for us to accept.|Diese Bedingungen können wir kaum akzeptieren.|这个条件我们很难接受。|その条件は受け入れがたいです。|그럼 납기를 일주일 [늦추는 건 어떨까요]?|Then how about pushing the delivery date back by a week?|Wie wäre es dann, wenn wir den Liefertermin um eine Woche verschieben?|那么把交货期推迟一周怎么样？|では、納期を一週間延ばすのはいかがでしょうか。
-talk.1|왜 이 방법이 더 낫다고 생각하십니까?|Why do you think this method is better?|Warum halten Sie diese Methode für besser?|您为什么认为这个方法更好？|どうしてこの方法のほうがいいとお考えですか。|비용은 조금 더 들지만 [장기적으로 보면] 훨씬 이익입니다.|It costs a little more, but in the long run it pays off far better.|Es kostet etwas mehr, aber auf lange Sicht lohnt es sich viel mehr.|虽然费用稍微高一点，但从长远来看要划算得多。|費用は少し多くかかりますが、長い目で見ればずっと得です。
-talk.1|저희 제안을 검토해 보셨습니까?|Have you looked at our proposal?|Haben Sie unseren Vorschlag geprüft?|您看过我们的提案了吗？|弊社のご提案をご検討いただけましたか。|네, [긍정적으로 검토하고 있습니다].|Yes, we're considering it favourably.|Ja, wir prüfen ihn wohlwollend.|看过了，我们正在积极考虑。|はい、前向きに検討しております。
-talk.1|계약 기간은 어떻게 하시겠습니까?|How long would you like the contract to run?|Welche Vertragslaufzeit möchten Sie?|合同期限您打算定多久？|契約期間はどうなさいますか。|우선 [일 년으로 하고] 결과를 보고 연장하는 게 좋겠습니다.|Let's make it one year to start with and extend it depending on the results.|Machen wir zunächst ein Jahr und verlängern je nach Ergebnis.|先定一年，然后看结果再延长比较好。|まずは一年にして、結果を見て延長するのがいいと思います。
-talk.1|한 번만 더 생각해 주시면 안 될까요?|Couldn't you think it over just once more?|Könnten Sie es sich nicht noch einmal überlegen?|能不能请您再考虑一下？|もう一度だけ考えていただけないでしょうか。|[말씀은 잘 알겠지만] 이번에는 어렵겠습니다.|I understand what you're saying, but it won't be possible this time.|Ich verstehe Ihr Anliegen, aber diesmal geht es leider nicht.|您的意思我明白，但这次恐怕不行。|おっしゃることはよくわかりますが、今回は難しいです。
-talk.1|서로 조금씩 양보하는 게 어떨까요?|How about we each give a little?|Wie wäre es, wenn jeder ein bisschen nachgibt?|我们各让一步怎么样？|お互いに少しずつ譲り合うのはどうでしょうか。|좋습니다. [절충안을 찾아보죠].|Agreed. Let's look for a compromise.|Einverstanden. Suchen wir einen Kompromiss.|好，我们找个折中方案吧。|いいでしょう。折衷案を探してみましょう。
-talk.1|이 조건이면 계약하시겠습니까?|Will you sign on these terms?|Unterschreiben Sie zu diesen Bedingungen?|这个条件的话，您愿意签合同吗？|この条件でしたら、ご契約いただけますか。|네, [그 조건이라면] 진행하겠습니다.|Yes, on those terms we'll go ahead.|Ja, zu diesen Bedingungen machen wir weiter.|好的，如果是这个条件，我们就推进。|はい、その条件でしたら進めます。
-talk.1|주문한 물건이 아직도 안 왔습니다.|The goods I ordered still haven't arrived.|Die bestellte Ware ist immer noch nicht angekommen.|我订的东西到现在还没到。|注文した品物がまだ届いていません。|[불편을 드려 죄송합니다]. 바로 확인해 드리겠습니다.|We apologise for the inconvenience. We'll check right away.|Entschuldigen Sie die Unannehmlichkeiten. Wir prüfen das sofort.|给您带来不便，非常抱歉。我们马上为您确认。|ご不便をおかけして申し訳ございません。すぐに確認いたします。
-talk.1|설명과 다른 제품이 왔는데요.|The product that came isn't the one described.|Das gelieferte Produkt entspricht nicht der Beschreibung.|收到的产品和说明的不一样。|説明と違う製品が届いたんですが。|저희 측 [실수로 인해] 잘못 발송되었습니다.|Due to an error on our side, the wrong item was sent.|Durch einen Fehler unsererseits wurde das falsche Produkt verschickt.|由于我方的失误，发错了货。|弊社のミスにより、誤って発送されました。
-talk.1|이런 일이 또 생기면 곤란합니다.|It would be a problem if this happened again.|Es wäre ein Problem, wenn das noch einmal passiert.|要是再发生这种事就麻烦了。|こういうことがまた起きると困ります。|앞으로 [이런 일이 없도록 하겠습니다].|We'll make sure nothing like this happens again.|Wir sorgen dafür, dass so etwas nicht wieder vorkommt.|今后我们一定会避免再发生这种事。|今後このようなことがないようにいたします。
-talk.1|담당자와 직접 이야기하고 싶습니다.|I'd like to speak to the person in charge directly.|Ich möchte direkt mit der zuständigen Person sprechen.|我想直接和负责人谈。|担当者と直接話したいです。|[잠시만 기다려 주시면] 바로 연결해 드리겠습니다.|If you'd wait a moment, I'll put you through right away.|Wenn Sie einen Moment warten, verbinde ich Sie sofort.|请您稍等片刻，我马上为您转接。|少々お待ちいただければ、すぐにおつなぎします。
-talk.1|보고서 제출이 왜 늦어졌습니까?|Why was the report handed in late?|Warum wurde der Bericht zu spät eingereicht?|报告为什么交晚了？|報告書の提出がなぜ遅れたのですか。|[변명의 여지가 없습니다]. 다시는 늦지 않겠습니다.|There's no excuse. It won't happen again.|Dafür gibt es keine Entschuldigung. Es kommt nicht wieder vor.|我没有任何借口。以后再也不会迟交了。|弁解の余地もありません。二度と遅れません。
-talk.1|환불은 언제 받을 수 있습니까?|When can I get the refund?|Wann bekomme ich die Erstattung?|什么时候能退款？|返金はいつ受けられますか。|[영업일 기준으로] 3일 이내에 처리됩니다.|It will be processed within three business days.|Sie wird innerhalb von drei Werktagen bearbeitet.|按工作日计算，三天之内处理。|営業日で3日以内に処理されます。
-talk.1|직원 태도가 너무 불친절했습니다.|The staff member was very rude.|Der Mitarbeiter war sehr unfreundlich.|店员的态度太不友好了。|店員の態度がとても不親切でした。|[기분을 상하게 해 드려] 정말 죄송합니다.|We're truly sorry for upsetting you.|Es tut uns wirklich leid, dass wir Sie verärgert haben.|让您不愉快了，真的非常抱歉。|ご不快な思いをおかけして、誠に申し訳ございません。
-talk.1|간단하게 자기소개를 해 주시겠습니까?|Could you briefly introduce yourself?|Könnten Sie sich kurz vorstellen?|请您简单地做一下自我介绍。|簡単に自己紹介をしていただけますか。|네, 저는 [마케팅 분야에서] 5년 동안 일했습니다.|Certainly. I've worked in marketing for five years.|Gern. Ich habe fünf Jahre im Marketing gearbeitet.|好的，我在市场营销领域工作了五年。|はい、私はマーケティング分野で5年間働いてきました。
-talk.1|우리 회사에 지원한 동기가 무엇입니까?|What made you apply to our company?|Was hat Sie bewogen, sich bei uns zu bewerben?|您应聘我们公司的动机是什么？|当社に応募した動機は何ですか。|귀사의 [성장 가능성을 보고] 지원하게 되었습니다.|I applied because I saw your company's potential for growth.|Ich habe mich beworben, weil ich das Wachstumspotenzial Ihres Unternehmens sehe.|我看到了贵公司的发展潜力，所以来应聘。|御社の成長の可能性を見て応募しました。
-talk.1|본인의 장점은 무엇이라고 생각하십니까?|What do you see as your strengths?|Was sind Ihrer Meinung nach Ihre Stärken?|您认为自己的优点是什么？|ご自身の長所は何だと思いますか。|[맡은 일은 끝까지] 책임지는 편입니다.|I tend to see whatever I'm given through to the end.|Was man mir überträgt, ziehe ich bis zum Ende durch.|交给我的工作，我总是负责到底。|任された仕事は最後まで責任を持つほうです。
-talk.1|단점이 있다면 말씀해 주십시오.|If you have any weaknesses, please tell us.|Wenn Sie Schwächen haben, nennen Sie sie bitte.|如果有缺点的话，请说一下。|短所があればお話しください。|일을 너무 꼼꼼하게 하는 편이라 [속도를 높이려고] 노력하고 있습니다.|I tend to be very meticulous, so I'm working on speeding up.|Ich arbeite sehr gründlich, deshalb bemühe ich mich, schneller zu werden.|我做事太细致了，所以正在努力提高速度。|仕事を丁寧にしすぎるほうなので、スピードを上げるよう努力しています。
-talk.1|입사 후에 어떤 일을 하고 싶습니까?|What would you like to do once you join us?|Was möchten Sie nach Ihrem Eintritt machen?|入职后您想做什么工作？|入社後、どんな仕事をしたいですか。|[해외 시장을 개척하는] 일을 해 보고 싶습니다.|I'd like to work on opening up overseas markets.|Ich möchte daran arbeiten, ausländische Märkte zu erschließen.|我想做开拓海外市场的工作。|海外市場を開拓する仕事をしてみたいです。
-talk.1|야근이 많은데 괜찮으시겠습니까?|There's a lot of overtime. Would that be all right for you?|Es gibt viele Überstunden. Wäre das für Sie in Ordnung?|加班很多，您没问题吗？|残業が多いですが、大丈夫ですか。|[필요하다면] 얼마든지 할 수 있습니다.|If it's needed, I'm happy to do as much as it takes.|Wenn es nötig ist, mache ich das jederzeit.|如果有需要，多少都可以。|必要であれば、いくらでもできます。
-talk.1|마지막으로 하고 싶은 말씀이 있습니까?|Is there anything you'd like to say in closing?|Möchten Sie zum Schluss noch etwas sagen?|最后您还有什么想说的吗？|最後に何か言いたいことはありますか。|[기회를 주신다면] 최선을 다하겠습니다.|If you give me the chance, I'll do my very best.|Wenn Sie mir die Chance geben, werde ich mein Bestes geben.|如果给我机会，我会全力以赴。|機会をいただけましたら、最善を尽くします。
-talk.2|비행기가 왜 출발을 안 해요?|Why isn't the plane leaving?|Warum startet das Flugzeug nicht?|飞机为什么还不起飞？|飛行機はどうして出発しないんですか。|[기상 악화로 인해] 출발이 지연되고 있습니다.|Departure is delayed because of bad weather.|Der Abflug verzögert sich wegen schlechten Wetters.|由于天气恶劣，起飞延误了。|悪天候のため、出発が遅れております。
-talk.2|이 엘리베이터 지금 못 써요?|Can't I use this lift right now?|Kann ich diesen Aufzug gerade nicht benutzen?|这部电梯现在不能用吗？|このエレベーター、今使えないんですか。|네, [점검 중이오니] 계단을 이용해 주시기 바랍니다.|No, it's being inspected, so please use the stairs.|Nein, er wird gerade gewartet, bitte benutzen Sie die Treppe.|对，正在检修，请走楼梯。|はい、点検中ですので、階段をご利用ください。
-talk.2|도서관 휴관일이 언제예요?|When is the library closed?|An welchen Tagen ist die Bibliothek geschlossen?|图书馆什么时候闭馆？|図書館の休館日はいつですか。|[매주 월요일은] 휴관이니 참고하시기 바랍니다.|It is closed every Monday; please bear that in mind.|Sie ist jeden Montag geschlossen; bitte beachten Sie das.|每周一闭馆，请您留意。|毎週月曜日は休館ですので、ご留意ください。
-talk.2|행사장에 주차할 수 있어요?|Can I park at the venue?|Kann ich am Veranstaltungsort parken?|活动现场可以停车吗？|会場に駐車できますか。|[주차 공간이 부족하므로] 대중교통을 이용해 주십시오.|Parking space is limited, so please use public transport.|Da es nur wenige Parkplätze gibt, nutzen Sie bitte öffentliche Verkehrsmittel.|由于停车位不足，请乘坐公共交通。|駐車スペースが不足しているため、公共交通機関をご利用ください。
-talk.2|공연 중에 사진 찍어도 돼요?|Can I take photos during the performance?|Darf ich während der Aufführung fotografieren?|演出期间可以拍照吗？|公演中に写真を撮ってもいいですか。|공연 중 사진 촬영은 [금지되어 있습니다].|Photography is not permitted during the performance.|Fotografieren ist während der Aufführung nicht gestattet.|演出期间禁止拍照。|公演中の写真撮影は禁止されております。
-talk.2|이 수영장 몇 시까지 해요?|Until what time is this pool open?|Bis wann hat dieses Schwimmbad geöffnet?|这个游泳池开到几点？|このプール、何時までですか。|운영 시간은 오후 9시까지이며 [입장 마감은] 8시입니다.|We're open until 9 p.m., and last entry is at 8.|Geöffnet ist bis 21 Uhr, letzter Einlass ist um 20 Uhr.|营业到晚上九点，最晚八点入场。|営業時間は午後9時までで、入場の締め切りは8時です。
-talk.2|지하철 운행이 중단됐어요?|Has the subway stopped running?|Ist der U-Bahn-Verkehr eingestellt?|地铁停运了吗？|地下鉄が止まったんですか。|네, [안전 점검을 위해] 운행이 잠시 중단되었습니다.|Yes, service has been suspended for a while for a safety inspection.|Ja, der Betrieb ist wegen einer Sicherheitsprüfung vorübergehend eingestellt.|是的，为了进行安全检查，暂时停运了。|はい、安全点検のため、運行を一時見合わせております。
-talk.2|요즘 집값 뉴스 봤어요?|Have you seen the news about house prices lately?|Hast du in letzter Zeit die Nachrichten über die Immobilienpreise gesehen?|你看最近房价的新闻了吗？|最近の住宅価格のニュース、見ましたか。|네, 젊은 사람들이 [집을 사기가] 점점 어려워지고 있대요.|Yes, apparently it's getting harder and harder for young people to buy a home.|Ja, für junge Leute wird es angeblich immer schwerer, eine Wohnung zu kaufen.|看了，据说年轻人买房越来越难了。|ええ、若い人が家を買うのがますます難しくなっているそうです。
-talk.2|저출산 문제가 정말 심각하네요.|The low birth rate is a really serious problem.|Die niedrige Geburtenrate ist wirklich ein ernstes Problem.|低生育率问题真的很严重啊。|少子化の問題は本当に深刻ですね。|[육아 부담을 줄이지 않는 한] 해결하기 어려울 거예요.|Unless the burden of childcare is reduced, it'll be hard to solve.|Solange die Belastung durch die Kindererziehung nicht sinkt, wird es schwer zu lösen sein.|只要不减轻育儿负担，这个问题就很难解决。|育児の負担を減らさない限り、解決は難しいでしょう。
-talk.2|인공지능 때문에 일자리가 줄어들까요?|Will AI mean fewer jobs?|Werden durch KI Arbeitsplätze wegfallen?|人工智能会让工作岗位减少吗？|AIのせいで仕事が減るでしょうか。|[사라지는 직업도 있겠지만] 새로 생기는 직업도 많을 거예요.|Some jobs will disappear, but many new ones will appear too.|Manche Berufe werden verschwinden, aber es werden auch viele neue entstehen.|有些职业会消失，但也会出现很多新职业。|なくなる職業もあるでしょうが、新しく生まれる職業も多いでしょう。
-talk.2|그 사건 기사 읽어 봤어요?|Have you read the article about that incident?|Hast du den Artikel über den Vorfall gelesen?|你读过那个事件的报道吗？|あの事件の記事、読みましたか。|네, [기사에 따르면] 아직 원인이 밝혀지지 않았대요.|Yes. According to the article, the cause still hasn't been established.|Ja, laut dem Artikel ist die Ursache noch nicht geklärt.|读了，据报道，原因还没查明。|はい、記事によると、まだ原因が明らかになっていないそうです。
-talk.2|이번 선거 결과를 어떻게 보세요?|What do you make of the election result?|Was halten Sie vom Wahlergebnis?|您怎么看这次的选举结果？|今回の選挙結果をどう見ますか。|[국민들이 변화를 원한다는] 뜻이라고 생각해요.|I think it means people want change.|Ich denke, es zeigt, dass die Bevölkerung Veränderung will.|我认为这说明国民希望改变。|国民が変化を望んでいるということだと思います。
-talk.2|온라인 악성 댓글 문제는 어떻게 해야 할까요?|What should be done about malicious comments online?|Was sollte man gegen Hasskommentare im Internet tun?|网上恶意评论的问题该怎么办？|ネットの悪質なコメントの問題はどうすればいいでしょうか。|표현의 자유도 중요하지만 [처벌을 강화해야 한다고] 봐요.|Freedom of expression matters, but I think the penalties should be tougher.|Meinungsfreiheit ist wichtig, aber ich finde, die Strafen sollten verschärft werden.|言论自由固然重要，但我认为应该加强处罚。|表現の自由も大事ですが、処罰を強化すべきだと思います。
-talk.2|노인 인구가 계속 늘고 있대요.|They say the elderly population keeps growing.|Die Zahl der älteren Menschen steigt angeblich weiter.|听说老年人口在持续增加。|高齢者の人口が増え続けているそうです。|[그에 따라] 복지 예산도 늘려야 할 거예요.|The welfare budget will have to grow accordingly.|Dementsprechend wird man auch den Sozialhaushalt erhöhen müssen.|相应地，福利预算也得增加。|それに伴って、福祉予算も増やさなければならないでしょう。
-talk.2|재택근무가 계속될까요?|Do you think working from home will continue?|Glauben Sie, dass es beim Homeoffice bleibt?|居家办公会继续下去吗？|在宅勤務は続くでしょうか。|업종에 따라 다르겠지만 [완전히 사라지지는 않을 거예요].|It'll depend on the industry, but it won't disappear completely.|Das hängt von der Branche ab, aber ganz verschwinden wird es nicht.|虽然因行业而异，但不会完全消失。|業種によって違うでしょうが、完全になくなりはしないでしょう。
-talk.2|요즘 일이 너무 많아서 지쳤어요.|I'm worn out; there's too much work these days.|Ich bin erschöpft, ich habe zurzeit zu viel Arbeit.|最近工作太多，累坏了。|最近仕事が多すぎて疲れました。|무리하지 말고 [쉬엄쉬엄 하세요].|Don't overdo it; take it easy.|Übernimm dich nicht, mach mal langsamer.|别太勉强，悠着点儿。|無理しないで、休み休みやってください。
-talk.2|이직을 할까 고민 중이에요.|I'm thinking about changing jobs.|Ich überlege, die Stelle zu wechseln.|我在考虑要不要换工作。|転職しようか悩んでいます。|[저라면] 경력을 조금 더 쌓고 옮기겠어요.|If I were you, I'd build up a bit more experience before moving.|An deiner Stelle würde ich erst noch etwas Erfahrung sammeln und dann wechseln.|如果是我，我会再积累一些经验再换。|私なら、もう少し経歴を積んでから移ります。
-talk.2|발표할 때 너무 떨려요.|I get so nervous when I give presentations.|Bei Präsentationen bin ich immer so nervös.|我做报告的时候特别紧张。|発表のとき、すごく緊張します。|[연습을 많이 하다 보면] 자신감이 생길 거예요.|If you practise a lot, the confidence will come.|Wenn du viel übst, kommt das Selbstvertrauen mit der Zeit.|多练习的话，就会有自信的。|たくさん練習しているうちに、自信がつきますよ。
-talk.2|돈을 어떻게 모아야 할지 모르겠어요.|I don't know how to save money.|Ich weiß nicht, wie ich Geld sparen soll.|不知道该怎么攒钱。|どうやってお金を貯めればいいかわかりません。|우선 [지출부터 기록해 보는 게] 어때요?|How about starting by writing down what you spend?|Wie wäre es, wenn du erst einmal deine Ausgaben aufschreibst?|先把支出记下来怎么样？|まずは支出を記録してみるのはどうですか。
-talk.2|상사와 자꾸 부딪쳐서 힘들어요.|I keep clashing with my boss, and it's hard.|Ich gerate ständig mit meinem Vorgesetzten aneinander, das ist anstrengend.|我老是和上司起冲突，好累。|上司と何度もぶつかって、つらいです。|감정적으로 대하지 말고 [솔직하게 이야기해 보세요].|Don't react emotionally; try talking to them honestly.|Reagier nicht emotional, sondern versuch, offen mit ihm zu reden.|别感情用事，试着坦诚地谈一谈吧。|感情的にならずに、率直に話してみてください。
-talk.2|한국어 실력이 늘지 않아서 답답해요.|I'm frustrated that my Korean isn't improving.|Es frustriert mich, dass mein Koreanisch nicht besser wird.|韩语水平一直没提高，好郁闷。|韓国語が上達しなくて、もどかしいです。|조급해하지 마세요. [꾸준히 하다 보면] 반드시 늘 거예요.|Don't be impatient. If you keep at it, you'll definitely improve.|Sei nicht ungeduldig. Wenn du dranbleibst, wirst du ganz sicher besser.|别着急，坚持下去一定会进步的。|焦らないでください。地道に続けていれば、必ず上達しますよ。
-talk.2|요즘 잠을 잘 못 자요.|I can't sleep well these days.|Ich schlafe in letzter Zeit schlecht.|最近睡不好觉。|最近よく眠れません。|자기 전에는 휴대폰을 [보지 않도록 하세요].|Try not to look at your phone before bed.|Versuch, vor dem Schlafen nicht aufs Handy zu schauen.|睡前尽量不要看手机。|寝る前は携帯を見ないようにしてください。
-talk.2|친구 때문에 서운한 일이 있었어요.|A friend did something that really let me down.|Ein Freund hat mich ziemlich enttäuscht.|朋友做了一件让我很失落的事。|友だちのことで寂しい思いをしました。|마음에 담아 두지 말고 [직접 말해 보는 게] 좋겠어요.|Rather than keep it to yourself, you'd better tell them directly.|Friss es nicht in dich hinein, sag es ihm lieber direkt.|别憋在心里，最好直接跟他说说。|胸にしまっておかずに、直接言ってみたほうがいいですね。
-talk.2|이 계획은 완벽한 것 같아요.|I think this plan is perfect.|Ich finde, dieser Plan ist perfekt.|我觉得这个计划很完美。|この計画は完璧だと思います。|[좋은 계획이긴 하지만] 비용 문제가 좀 걱정돼요.|It's a good plan, but I'm a bit worried about the cost.|Es ist ein guter Plan, aber die Kosten machen mir etwas Sorgen.|计划是不错，但我有点担心费用问题。|いい計画ではありますが、費用の問題が少し心配です。
-talk.2|회의는 짧을수록 좋지 않아요?|Aren't meetings better the shorter they are?|Sind Sitzungen nicht umso besser, je kürzer sie sind?|会议不是越短越好吗？|会議は短いほどいいんじゃないですか。|[꼭 그렇지만은 않아요]. 충분히 논의해야 할 때도 있으니까요.|Not necessarily. Sometimes things need to be discussed thoroughly.|Nicht unbedingt. Manchmal muss man Dinge ausführlich besprechen.|也不一定，有时候需要充分讨论。|必ずしもそうとは限りません。十分に話し合うべきときもありますから。
-talk.2|이 정책은 실패할 수밖에 없어요.|This policy is bound to fail.|Diese Politik muss zwangsläufig scheitern.|这项政策注定会失败。|この政策は失敗するしかありません。|[그렇게 단정하기는] 아직 이른 것 같아요.|I think it's too early to say that for certain.|Ich glaube, es ist noch zu früh, das so festzustellen.|我觉得现在下这样的结论还为时过早。|そう断定するのはまだ早いと思います。
-talk.2|신입 사원은 무조건 야근을 해야 해요.|New employees should work late, no matter what.|Neue Mitarbeiter müssen auf jeden Fall Überstunden machen.|新员工无论如何都应该加班。|新入社員は無条件で残業すべきです。|죄송하지만 [그 의견에는 동의하기 어렵습니다].|I'm sorry, but I find it hard to agree with that.|Entschuldigung, aber dem kann ich nicht zustimmen.|不好意思，我很难同意这个观点。|申し訳ありませんが、そのご意見には賛成しかねます。
-talk.2|이 디자인이 제일 낫지 않아요?|Isn't this design the best?|Ist dieses Design nicht das beste?|这个设计不是最好的吗？|このデザインが一番いいんじゃないですか。|[물론 그것도 좋지만] 사용자 입장에서 보면 너무 복잡해요.|Of course that one's good too, but from the user's point of view it's too complicated.|Natürlich ist das auch gut, aber aus Sicht der Nutzer ist es zu kompliziert.|当然那个也不错，但从用户的角度看太复杂了。|もちろんそれもいいですが、ユーザーの立場から見ると複雑すぎます。
-talk.2|그 방법밖에 없는 것 같아요.|That seems to be the only way.|Das scheint der einzige Weg zu sein.|好像只有那个办法了。|その方法しかないと思います。|다른 방법도 [있지 않을까요]?|Couldn't there be another way?|Gibt es nicht vielleicht noch einen anderen Weg?|会不会还有别的办法呢？|ほかの方法もあるんじゃないでしょうか。
-talk.2|제 말이 틀렸다는 거예요?|Are you saying I'm wrong?|Wollen Sie damit sagen, dass ich falschliege?|你是说我说错了吗？|私の言うことが間違っているということですか。|[그런 뜻이 아니라] 다른 시각도 있다는 거예요.|That's not what I mean; I'm saying there's another way of seeing it.|So meine ich das nicht. Ich sage nur, dass man es auch anders sehen kann.|我不是那个意思，我是说还有别的角度。|そういう意味ではなく、別の見方もあるということです。
+@title words.1|Economy, business and work
+@title words.2|Politics, law and administration
+@title words.3|Science, technology and the environment
+@title words.4|Culture, history and traditions
+@title words.5|Society, education and media
+@title words.6|Abstract verbs, adjectives, adverbs and -적 words
+@title grammar.1|Contrast, conditions, extent and judgement
+@title grammar.2|What happened next, guesses and written links
+@title talk.1|Meetings, negotiations, complaints and interviews
+@title talk.2|Announcements, news, advice and polite disagreement
+# @goal part|example in Korean|why|can (English)
+@goal words.1|금리가 오르면 대출 이자 부담이 커져요.|Level 4 news and job adverts talk about the economy in its own words: interest rates and loans, supply and demand, permanent and fixed-term jobs. With these words you can follow them. “{ex}”|Recognise and type about 50 words for the economy, finance, companies and employment, and understand them in a business news item or a job advert.
+@goal words.2|모든 국민은 법 앞에 평등하다.|Elections, new laws, court cases and diplomacy are in the news every day, and the TOPIK II reading paper often turns to them. “{ex}”|Recognise and type about 50 words for government, elections, rights, crime and the courts, and verbs such as 시행하다 and 규제하다, and understand them in the news and in official notices.
+@goal words.3|태양광과 풍력으로 전기를 만들어요.|Science news, new devices and the climate debate all use this vocabulary, most of it Sino-Korean and close to its Chinese and Japanese cousins. “{ex}”|Recognise and type about 50 words for research, space, energy, the environment and biology, and verbs such as 측정하다 and 배출하다, and understand them in a science article.
+@goal words.4|조상들의 지혜가 지금까지 전해지고 있어요.|Palaces, festivals, folk music and the history behind them: Korean culture is full of words you won't meet in a beginner's book, and TOPIK texts often explain them. “{ex}”|Recognise and type about 50 words for history, heritage, religion, literature and traditional arts, and verbs such as 보존하다 and 계승하다, and understand them in a text about Korean culture.
+@goal words.5|맞벌이 부부가 늘면서 육아 문제가 커졌다.|Entrance exams, the gap between rich and poor, an ageing society and the media that report on it all: the big themes of Korean society and of TOPIK II texts. “{ex}”|Recognise and type about 50 words for education, social groups and inequality, family life and the media, and verbs such as 진학하다 and 취재하다, and understand them in an article or an editorial.
+@goal words.6|문제를 근본적으로 해결해야 합니다.|These are the words that turn simple sentences into arguments: verbs like 초래하다 and 반영하다, adjectives like 시급하다, adverbs like 비로소, and the -적 words found in every editorial. “{ex}”|Recognise and type about 50 abstract verbs, adjectives, adverbs and -적 words, and understand how they are used in arguments, reports and editorials.
+@goal grammar.1|이 동네는 교통이 편리한 반면에 집값이 비싸요.|At level 4 you weigh things up: on the other hand, as long as, not only but also, bound to, can't possibly, worth doing. These endings are how Korean argues and judges. “{ex}”|Recognise -(으)ㄴ/는 반면에, -는 한, -(으)ㄹ 뿐만 아니라, -는 데다가, -(으)ㄴ/는 셈이다, -기 마련이다, -(으)ㄹ 리가 없다, -(으)ㄹ 만하다, -는 탓에 and -(으)ㄴ/는 김에, understand what each adds to a sentence, and choose and type the right form.
+@goal grammar.2|매일 연습하다 보면 실력이 늘 거예요.|Saying what came of something (-더니, -았/었더니, -고 말다), guessing (-(으)ㄹ 텐데, -(으)ㄹ걸요), passing on what you saw (-던데), and linking a written text (따라서, 한편, 즉): the glue of upper-intermediate Korean. “{ex}”|Recognise -다 보면, -더니, -았/었더니, -(으)ㄹ 텐데, -(으)ㄹ걸요, -던데, -도록 하다, -고 말다, -(으)ㄴ 채로, -에 따라, -(으)로 인해 and the written connectors, understand their meaning, and choose and type the right form.
+@goal talk.1|결론부터 말씀드리면 계획을 한 달 연기해야 합니다.|Meetings, negotiations, complaints and job interviews run on formal 합니다 Korean and its set phrases. Knowing them makes you sound competent instead of blunt. “{ex}”|Understand 30 formal exchanges at work and at service desks (reporting, persuading, apologising and answering interview questions), and choose and type the key phrase of each reply.
+@goal talk.2|좋은 계획이긴 하지만 비용 문제가 좀 걱정돼요.|Announcements in stations and buildings, talking about the news, advice to a friend and disagreeing without offending anyone: Korean you use every day. “{ex}”|Understand 30 exchanges with public announcements, conversations about news and social issues, advice and polite disagreement, and choose and type the key phrase of each reply.
+words.1|[경영]|management (running a business)
+words.1|[경쟁]|competition
+words.1|[경쟁력]|competitiveness
+words.1|[수요]|demand
+words.1|[공급]|supply
+words.1|[자본]|capital
+words.1|[주식]|shares (stocks)
+words.1|[금리]|interest rate
+words.1|[대출]|loan
+words.1|[부채]|debt
+words.1|[적자]|deficit (in the red)
+words.1|[흑자]|surplus (in the black)
+words.1|[불황]|recession
+words.1|[호황]|boom
+words.1|[소득]|income
+words.1|[임금]|wages
+words.1|[고용]|employment
+words.1|[정규직]|permanent position
+words.1|[계약직]|fixed-term job
+words.1|[근무]|work (being on duty)
+words.1|[야근]|working late (evening overtime)
+words.1|[재택근무]|working from home
+words.1|[경력]|work experience (career)
+words.1|[이력서]|CV (résumé)
+words.1|[자기소개서]|personal statement (cover letter)
+words.1|[협상]|negotiation
+words.1|[거래]|deal (transaction)
+words.1|[수익]|earnings (returns)
+words.1|[창업]|starting a business
+words.1|[임원]|executive
+words.1|[주주]|shareholder
+words.1|[본사]|head office
+words.1|[지점]|branch
+words.1|[부서]|department
+words.1|[노동]|labour
+words.1|[근로자]|worker (employee)
+words.1|[파업]|strike
+words.1|[출시]|launch (of a product)
+words.1|[유통]|distribution
+words.1|[무역]|trade
+words.1|[수수료]|fee (commission)
+words.1|[할부]|instalments
+words.1|[이자]|interest (on money)
+words.1|[연금]|pension
+words.1|[물류]|logistics
+words.1|[해고하다]|to dismiss (fire)
+words.1|[운영하다]|to run (operate)
+words.1|[납부하다]|to pay (a bill or tax)
+words.1|[인상하다]|to raise (prices, wages)
+words.1|[인하하다]|to cut (prices, rates)
+words.2|[정책]|policy
+words.2|[정당]|political party
+words.2|[국회]|National Assembly (parliament)
+words.2|[국회의원]|member of parliament
+words.2|[대통령]|president
+words.2|[장관]|minister
+words.2|[민주주의]|democracy
+words.2|[권리]|right
+words.2|[의무]|duty (obligation)
+words.2|[자유]|freedom
+words.2|[평등]|equality
+words.2|[헌법]|constitution
+words.2|[법률]|law (legislation)
+words.2|[규정]|regulation (rule)
+words.2|[범죄]|crime
+words.2|[범인]|culprit (offender)
+words.2|[피해자]|victim
+words.2|[재판]|trial
+words.2|[판사]|judge
+words.2|[변호사]|lawyer
+words.2|[증거]|evidence
+words.2|[소송]|lawsuit
+words.2|[벌금]|fine (penalty)
+words.2|[신고]|report (to the authorities)
+words.2|[처벌]|punishment
+words.2|[행정]|administration
+words.2|[공무원]|civil servant
+words.2|[기관]|institution (agency)
+words.2|[복지]|welfare
+words.2|[주민]|resident
+words.2|[외교]|diplomacy
+words.2|[국제]|international (affairs)
+words.2|[협력]|cooperation
+words.2|[협정]|agreement (treaty)
+words.2|[통일]|unification
+words.2|[안보]|national security
+words.2|[군대]|armed forces (army)
+words.2|[전쟁]|war
+words.2|[평화]|peace
+words.2|[시위]|demonstration (protest)
+words.2|[개혁]|reform
+words.2|[후보]|candidate
+words.2|[당선]|being elected
+words.2|[공약]|campaign pledge
+words.2|[지지]|support (backing)
+words.2|[위반하다]|to violate
+words.2|[시행하다]|to put into effect
+words.2|[규제하다]|to regulate (restrict)
+words.2|[보장하다]|to guarantee
+words.2|[선출하다]|to elect
+words.3|[연구]|research
+words.3|[실험]|experiment
+words.3|[이론]|theory
+words.3|[원리]|principle
+words.3|[현상]|phenomenon
+words.3|[분석]|analysis
+words.3|[데이터]|data
+words.3|[우주]|space (the universe)
+words.3|[행성]|planet
+words.3|[위성]|satellite
+words.3|[탐사]|exploration
+words.3|[로봇]|robot
+words.3|[자동화]|automation
+words.3|[반도체]|semiconductor
+words.3|[배터리]|battery
+words.3|[태양광]|solar power (sunlight)
+words.3|[풍력]|wind power
+words.3|[원자력]|nuclear power
+words.3|[발전소]|power station
+words.3|[탄소]|carbon
+words.3|[생태계]|ecosystem
+words.3|[멸종]|extinction
+words.3|[생물]|living thing (organism)
+words.3|[동식물]|animals and plants
+words.3|[해양]|the ocean (marine)
+words.3|[대기]|atmosphere (the air)
+words.3|[수질]|water quality
+words.3|[산림]|forest
+words.3|[친환경]|eco-friendly
+words.3|[유전자]|gene
+words.3|[세포]|cell
+words.3|[바이러스]|virus
+words.3|[백신]|vaccine
+words.3|[발명]|invention
+words.3|[특허]|patent
+words.3|[기능]|function (feature)
+words.3|[장치]|device
+words.3|[장비]|equipment
+words.3|[성능]|performance (of a machine)
+words.3|[효율]|efficiency
+words.3|[원료]|raw material
+words.3|[화학]|chemistry
+words.3|[물리학]|physics
+words.3|[생명]|life
+words.3|[진화]|evolution
+words.3|[측정하다]|to measure
+words.3|[관찰하다]|to observe
+words.3|[증명하다]|to prove
+words.3|[배출하다]|to emit (discharge)
+words.3|[응용하다]|to apply (put to use)
+words.4|[조상]|ancestors
+words.4|[왕]|king
+words.4|[왕조]|dynasty
+words.4|[궁궐]|royal palace
+words.4|[문화재]|cultural property
+words.4|[유적]|historic site (ruins)
+words.4|[유물]|relic (artefact)
+words.4|[국보]|national treasure
+words.4|[유산]|heritage (legacy)
+words.4|[민족]|people (ethnic nation)
+words.4|[풍습]|custom
+words.4|[관습]|convention (custom)
+words.4|[명절]|traditional holiday
+words.4|[제사]|ancestral rite
+words.4|[한옥]|traditional Korean house
+words.4|[한복]|traditional Korean dress
+words.4|[종교]|religion
+words.4|[불교]|Buddhism
+words.4|[유교]|Confucianism
+words.4|[민속]|folk customs (folklore)
+words.4|[신화]|myth
+words.4|[전설]|legend
+words.4|[문학]|literature
+words.4|[시인]|poet
+words.4|[고전]|classic
+words.4|[시대]|era (age)
+words.4|[독립]|independence
+words.4|[식민지]|colony
+words.4|[침략]|invasion
+words.4|[혁명]|revolution
+words.4|[기념일]|anniversary (day of remembrance)
+words.4|[기념관]|memorial hall
+words.4|[서예]|calligraphy
+words.4|[도자기]|ceramics (pottery)
+words.4|[공예]|crafts
+words.4|[탈춤]|mask dance
+words.4|[판소리]|pansori (sung storytelling)
+words.4|[국악]|traditional Korean music
+words.4|[세대]|generation
+words.4|[정체성]|identity
+words.4|[다문화]|multicultural (multiculturalism)
+words.4|[축제]|festival
+words.4|[계승하다]|to carry on (inherit)
+words.4|[보존하다]|to preserve
+words.4|[복원하다]|to restore
+words.4|[전해지다]|to be handed down
+words.4|[기념하다]|to commemorate
+words.4|[기리다]|to honour (pay tribute to)
+words.4|[물려주다]|to pass down
+words.4|[이어지다]|to continue (be carried on)
+words.5|[입시]|entrance exams
+words.5|[사교육]|private tutoring (private education)
+words.5|[공교육]|public education
+words.5|[교사]|teacher
+words.5|[학부모]|parents of pupils
+words.5|[학력]|educational background
+words.5|[학위]|degree
+words.5|[석사]|master's degree
+words.5|[박사]|doctorate (PhD)
+words.5|[논문]|thesis (paper)
+words.5|[교육비]|education costs
+words.5|[계층]|social class
+words.5|[격차]|gap (disparity)
+words.5|[불평등]|inequality
+words.5|[차별]|discrimination
+words.5|[편견]|prejudice
+words.5|[인권]|human rights
+words.5|[노인]|elderly person
+words.5|[청년]|young adult
+words.5|[청소년]|teenager (youth)
+words.5|[맞벌이]|both partners working (double income)
+words.5|[육아]|childcare (raising children)
+words.5|[출산]|childbirth
+words.5|[이민]|emigration (immigration)
+words.5|[공동체]|community
+words.5|[후원]|sponsorship (support)
+words.5|[기부]|donation
+words.5|[기자]|journalist (reporter)
+words.5|[매체]|medium (media outlet)
+words.5|[대중]|the public (the masses)
+words.5|[시청자]|viewer
+words.5|[시청률]|viewing figures (ratings)
+words.5|[독자]|reader
+words.5|[칼럼]|column (opinion piece)
+words.5|[사설]|editorial
+words.5|[홍보]|publicity (PR)
+words.5|[논란]|controversy
+words.5|[비판]|criticism
+words.5|[비난]|blame (condemnation)
+words.5|[사생활]|private life (privacy)
+words.5|[소외]|being left out (alienation)
+words.5|[빈곤]|poverty
+words.5|[진학하다]|to go on (to a higher school)
+words.5|[중퇴하다]|to drop out
+words.5|[양성하다]|to train (people)
+words.5|[보급하다]|to spread (make widely available)
+words.5|[확산되다]|to spread (become widespread)
+words.5|[취재하다]|to cover (a story)
+words.5|[방영하다]|to broadcast (air)
+words.5|[게재하다]|to publish (in a paper)
+words.6|[개선하다]|to improve
+words.6|[대체하다]|to replace (substitute)
+words.6|[유발하다]|to cause (trigger)
+words.6|[초래하다]|to bring about (result in)
+words.6|[확대하다]|to expand
+words.6|[축소하다]|to scale down
+words.6|[강화하다]|to strengthen
+words.6|[완화하다]|to ease (relax)
+words.6|[해소하다]|to resolve (relieve)
+words.6|[추진하다]|to push ahead with
+words.6|[촉진하다]|to promote (speed up)
+words.6|[차지하다]|to take up (account for)
+words.6|[지적하다]|to point out
+words.6|[인정하다]|to acknowledge
+words.6|[반영하다]|to reflect
+words.6|[수용하다]|to accept (take in)
+words.6|[의존하다]|to depend (on)
+words.6|[기여하다]|to contribute
+words.6|[적응하다]|to adapt
+words.6|[고려하다]|to take into account
+words.6|[검토하다]|to review (examine)
+words.6|[예측하다]|to predict
+words.6|[판단하다]|to judge
+words.6|[막대하다]|enormous
+words.6|[시급하다]|urgent
+words.6|[뚜렷하다]|clear (distinct)
+words.6|[불가피하다]|unavoidable
+words.6|[적절하다]|appropriate
+words.6|[신중하다]|careful (prudent)
+words.6|[원활하다]|smooth
+words.6|[바람직하다]|desirable
+words.6|[모호하다]|vague (ambiguous)
+words.6|[엄격하다]|strict
+words.6|[점차]|gradually
+words.6|[대폭]|substantially (drastically)
+words.6|[상당히]|considerably
+words.6|[끊임없이]|constantly (without end)
+words.6|[비로소]|only then (for the first time)
+words.6|[마침내]|at last
+words.6|[결코]|never (by no means)
+words.6|[도저히]|(not) possibly
+words.6|[오로지]|solely
+words.6|[효율적]|efficient
+words.6|[객관적]|objective
+words.6|[주관적]|subjective
+words.6|[구체적]|concrete (specific)
+words.6|[추상적]|abstract
+words.6|[일시적]|temporary
+words.6|[근본적]|fundamental
+words.6|[장기적]|long-term
+grammar.1|이 동네는 교통이 [편리한 반면에] 집값이 비싸요.|This neighbourhood has good transport links, but on the other hand housing is expensive.
+grammar.1|형은 말이 [많은 반면에] 동생은 조용한 편이에요.|My older brother talks a lot, whereas my younger brother is rather quiet.
+grammar.1|수출은 [증가한 반면에] 수입은 크게 줄었다.|Exports rose, whereas imports fell sharply.
+grammar.1|이 일은 월급이 [적은 반면에] 시간 여유가 많아요.|This job pays little, but on the other hand it leaves plenty of free time.
+grammar.1|포기하지 [않는 한] 기회는 반드시 와요.|As long as you don't give up, your chance will surely come.
+grammar.1|특별한 일이 [없는 한] 회의는 예정대로 진행됩니다.|Unless something unusual comes up, the meeting will go ahead as planned.
+grammar.1|내가 [아는 한] 그는 거짓말을 할 사람이 아니다.|As far as I know, he is not the kind of person who would lie.
+grammar.1|규칙을 [지키는 한] 누구나 자유롭게 이용할 수 있어요.|As long as they follow the rules, anyone can use it freely.
+grammar.1|이 식당은 음식이 [맛있을 뿐만 아니라] 값도 싸요.|The food in this restaurant is not only tasty but also cheap.
+grammar.1|그는 한국어를 [할 뿐만 아니라] 중국어도 잘한다.|He not only speaks Korean but also speaks Chinese well.
+grammar.1|운동은 몸에 [좋을 뿐만 아니라] 스트레스 해소에도 도움이 돼요.|Exercise is not only good for the body; it also helps relieve stress.
+grammar.1|그 영화는 국내에서 [성공했을 뿐만 아니라] 해외에서도 인기를 얻었다.|The film not only succeeded at home but also became popular abroad.
+grammar.1|비가 [오는 데다가] 바람까지 불어서 너무 추워요.|It's raining, and on top of that the wind is blowing, so it's freezing.
+grammar.1|그 가게는 물건이 [좋은 데다가] 직원들도 친절해요.|That shop has good products, and on top of that the staff are friendly.
+grammar.1|어젯밤에 잠을 [못 잔 데다가] 아침도 굶어서 힘이 없어요.|I didn't sleep last night, and on top of that I skipped breakfast, so I have no energy.
+grammar.1|이 노트북은 [가벼운 데다가] 배터리도 오래가요.|This laptop is light, and on top of that the battery lasts a long time.
+grammar.1|일주일에 다섯 번 운동하니까 거의 매일 [하는 셈이에요].|I work out five times a week, so I practically do it every day.
+grammar.1|열 명 중에 아홉 명이 찬성했으니 거의 다 [찬성한 셈이다].|Nine out of ten agreed, so practically everyone was in favour.
+grammar.1|서울에서 10년을 살았으니 서울이 [고향인 셈이에요].|I've lived in Seoul for ten years, so it's practically my hometown.
+grammar.1|숙제가 한 문제만 남았으니 다 [끝난 셈이네요].|Only one question of your homework is left, so you're as good as done.
+grammar.1|열심히 노력하면 좋은 결과가 [있기 마련이에요].|If you work hard, good results are bound to follow.
+grammar.1|처음에는 누구나 [실수하기 마련이에요].|Everyone makes mistakes at first; that's just how it is.
+grammar.1|시간이 지나면 기억은 [잊히기 마련이다].|As time passes, memories are bound to fade.
+grammar.1|좋은 약은 입에 [쓰기 마련이에요].|Good medicine always tastes bitter.
+grammar.1|그렇게 성실한 사람이 약속을 [잊어버렸을 리가 없어요].|Someone as conscientious as that can't possibly have forgotten the appointment.
+grammar.1|이렇게 싼 가격에 품질이 [좋을 리가 없어요].|At such a low price, the quality can't possibly be good.
+grammar.1|아직 여섯 시인데 그 가게가 벌써 [문을 닫았을 리가 없어요].|It's only six o'clock; that shop can't have closed already.
+grammar.1|그 사람이 그런 말을 [했을 리가 없다].|He can't possibly have said such a thing.
+grammar.1|이 책은 한 번쯤 [읽을 만해요].|This book is worth reading at least once.
+grammar.1|경주에는 [가 볼 만한] 곳이 정말 많아요.|Gyeongju has lots of places worth visiting.
+grammar.1|그 식당 음식은 [먹을 만했어요].|The food at that restaurant was decent enough.
+grammar.1|그가 화를 낸 것도 [이해할 만하다].|It's understandable that he got angry.
+grammar.1|길이 [막히는 탓에] 약속 시간에 늦었어요.|Because the roads were jammed, I was late for the appointment.
+grammar.1|경기가 [나빠진 탓에] 많은 가게가 문을 닫았다.|Because the economy got worse, many shops closed.
+grammar.1|날씨가 [더운 탓에] 입맛이 없어요.|I have no appetite because of the heat.
+grammar.1|운동을 전혀 [안 하는 탓에] 체력이 많이 떨어졌어요.|Because I don't exercise at all, my stamina has dropped a lot.
+grammar.1|시장에 [가는 김에] 우유 좀 사다 주세요.|Since you're going to the market anyway, could you pick up some milk?
+grammar.1|서울에 [온 김에] 친구도 만났어요.|Since I was in Seoul anyway, I met up with a friend too.
+grammar.1|말이 [나온 김에] 다음 주 일정도 정해 봅시다.|While we're on the subject, let's also fix next week's schedule.
+grammar.1|[청소하는 김에] 안 쓰는 물건도 정리했어요.|While I was cleaning, I also sorted out things I don't use.
+grammar.2|매일 [연습하다 보면] 실력이 늘 거예요.|If you keep practising every day, your skills will improve.
+grammar.2|한국에서 [살다 보면] 한국 문화에 익숙해질 거예요.|Once you've lived in Korea for a while, you'll get used to Korean culture.
+grammar.2|바쁘게 [지내다 보면] 연락을 잊을 때도 있어요.|When you're busy all the time, you sometimes forget to get in touch.
+grammar.2|이 길로 쭉 [가다 보면] 오른쪽에 은행이 보일 거예요.|If you keep going along this road, you'll see a bank on your right.
+grammar.2|아침에는 [맑더니] 오후에 비가 오기 시작했어요.|It was clear in the morning, but in the afternoon it started to rain.
+grammar.2|남동생이 매일 밤늦게까지 [공부하더니] 결국 시험에 합격했어요.|My younger brother studied late every night and, in the end, passed the exam.
+grammar.2|민수 씨가 아까는 [웃더니] 지금은 화가 났어요.|Minsu was laughing a moment ago, and now he's angry.
+grammar.2|아침을 [굶었더니] 배가 너무 고파요.|I skipped breakfast, and now I'm starving.
+grammar.2|친구에게 [전화했더니] 벌써 집에 도착했다고 했어요.|When I called my friend, he said he'd already got home.
+grammar.2|오랜만에 [운동했더니] 온몸이 아파요.|I exercised for the first time in ages, and now my whole body aches.
+grammar.2|내일 비가 [올 텐데] 우산을 챙기세요.|It'll probably rain tomorrow, so take an umbrella.
+grammar.2|많이 [피곤할 텐데] 오늘은 일찍 쉬세요.|You must be really tired, so get some rest early today.
+grammar.2|시간이 있었으면 같이 [갔을 텐데] 아쉬워요.|If I'd had time, I would have gone with you. What a shame.
+grammar.2|지금 출발하면 [늦지 않을 텐데요].|If we leave now, we shouldn't be late.
+grammar.2|지금 가도 문을 [닫았을걸요].|Even if you go now, they'll probably have closed.
+grammar.2|그 사람은 아마 [모를걸요].|He probably doesn't know.
+grammar.2|주말이라서 사람이 [많을걸요].|It's the weekend, so it'll probably be crowded.
+grammar.2|그 영화 [재미있던데] 한번 보세요.|I found that film really good; give it a try.
+grammar.2|새로 생긴 식당이 [괜찮던데요].|The new restaurant was quite good, I found.
+grammar.2|팀장님이 아까 [찾던데] 연락해 봤어요?|The team leader was looking for you earlier. Have you got in touch?
+grammar.2|회의에 [늦지 않도록 하세요].|Make sure you're not late for the meeting.
+grammar.2|다음부터는 미리 [연락하도록 하겠습니다].|From now on I'll make sure to let you know in advance.
+grammar.2|아이들이 채소를 [먹도록 했어요].|I got the children to eat their vegetables.
+grammar.2|조심했는데 결국 컵을 [깨고 말았어요].|I was careful, but I ended up breaking the cup.
+grammar.2|기다리던 공연이 [취소되고 말았다].|The performance I'd been looking forward to ended up being cancelled.
+grammar.2|이번에는 꼭 [합격하고 말겠어요].|This time I'm going to pass, whatever it takes.
+grammar.2|너무 피곤해서 옷을 [입은 채로] 잠이 들었어요.|I was so tired that I fell asleep with my clothes on.
+grammar.2|창문을 [연 채로] 외출하면 안 돼요.|You shouldn't go out with the window left open.
+grammar.2|신발을 [신은 채로] 방에 들어가지 마세요.|Don't go into the room with your shoes on.
+grammar.2|[지역에 따라] 음식 맛이 조금씩 달라요.|The taste of the food differs a little from region to region.
+grammar.2|회사 [규정에 따라] 처리하겠습니다.|We'll deal with it in accordance with company regulations.
+grammar.2|나이가 [들어감에 따라] 건강에 더 신경을 쓰게 된다.|As we get older, we come to pay more attention to our health.
+grammar.2|[태풍으로 인해] 모든 항공편이 취소되었습니다.|All flights have been cancelled due to the typhoon.
+grammar.2|[스트레스로 인한] 질병이 늘고 있다.|Illnesses caused by stress are on the rise.
+grammar.2|공사 [소음으로 인해] 주민들이 불편을 겪고 있다.|Residents are being inconvenienced by construction noise.
+grammar.2|인구가 줄고 있다. [따라서] 대책이 필요하다.|The population is shrinking. Therefore, measures are needed.
+grammar.2|정부는 세금을 올리기로 했다. [한편] 시민들은 이에 반대하고 있다.|The government has decided to raise taxes. Citizens, meanwhile, are opposing it.
+grammar.2|이 제품은 가볍다. [게다가] 가격도 저렴하다.|This product is light. What's more, it's inexpensive.
+grammar.2|환경 문제는 개인의 문제가 아니다. [즉] 우리 모두의 문제이다.|Environmental problems are not an individual matter. In other words, they are everyone's problem.
+grammar.2|그는 여러 번 실패했다. [그럼에도 불구하고] 포기하지 않았다.|He failed several times. Nevertheless, he did not give up.
+talk.1|지난 분기 실적은 어떻게 나왔습니까?|How did last quarter's results turn out?|매출이 [전년 대비] 10% 증가했습니다.|Sales were up 10% on the previous year.
+talk.1|이번 안건에 대해 다른 의견 있으십니까?|Are there any other views on this item?|네, [한 가지 덧붙이자면] 예산을 다시 검토할 필요가 있습니다.|Yes, if I may add one thing: the budget needs to be reviewed again.
+talk.1|결론부터 말씀해 주시겠어요?|Could you start with the conclusion?|[결론부터 말씀드리면] 계획을 한 달 연기해야 합니다.|To give you the conclusion first: we need to postpone the plan by a month.
+talk.1|이 자료의 근거는 무엇입니까?|What is the basis for these figures?|[최근 조사 결과에 따르면] 고객의 70%가 만족한다고 합니다.|According to a recent survey, 70% of customers are satisfied.
+talk.1|다음 회의는 언제로 할까요?|When shall we hold the next meeting?|각자 일정을 확인한 후에 [다시 정하도록 하죠].|Let's set a date once everyone has checked their schedule.
+talk.1|오늘 회의 내용을 정리해 주시겠습니까?|Would you sum up today's meeting?|네, [오늘 논의된 내용을] 세 가지로 정리하겠습니다.|Certainly. I'll sum up what we discussed today in three points.
+talk.1|프로젝트 진행 상황을 보고해 주세요.|Please report on how the project is going.|현재 거의 [마무리 단계에 있습니다].|We're now almost at the final stage.
+talk.1|이 문제는 누가 담당하고 있습니까?|Who is in charge of this issue?|제가 [책임지고] 처리하겠습니다.|I'll take responsibility and deal with it.
+talk.1|가격을 조금 낮춰 주실 수 있습니까?|Could you lower the price a little?|대량으로 주문하시면 [추가 할인을 해 드릴 수 있습니다].|If you order in bulk, we can give you an extra discount.
+talk.1|그 조건은 받아들이기 어렵습니다.|Those terms are hard for us to accept.|그럼 납기를 일주일 [늦추는 건 어떨까요]?|Then how about pushing the delivery date back by a week?
+talk.1|왜 이 방법이 더 낫다고 생각하십니까?|Why do you think this method is better?|비용은 조금 더 들지만 [장기적으로 보면] 훨씬 이익입니다.|It costs a little more, but in the long run it pays off far better.
+talk.1|저희 제안을 검토해 보셨습니까?|Have you looked at our proposal?|네, [긍정적으로 검토하고 있습니다].|Yes, we're considering it favourably.
+talk.1|계약 기간은 어떻게 하시겠습니까?|How long would you like the contract to run?|우선 [일 년으로 하고] 결과를 보고 연장하는 게 좋겠습니다.|Let's make it one year to start with and extend it depending on the results.
+talk.1|한 번만 더 생각해 주시면 안 될까요?|Couldn't you think it over just once more?|[말씀은 잘 알겠지만] 이번에는 어렵겠습니다.|I understand what you're saying, but it won't be possible this time.
+talk.1|서로 조금씩 양보하는 게 어떨까요?|How about we each give a little?|좋습니다. [절충안을 찾아보죠].|Agreed. Let's look for a compromise.
+talk.1|이 조건이면 계약하시겠습니까?|Will you sign on these terms?|네, [그 조건이라면] 진행하겠습니다.|Yes, on those terms we'll go ahead.
+talk.1|주문한 물건이 아직도 안 왔습니다.|The goods I ordered still haven't arrived.|[불편을 드려 죄송합니다]. 바로 확인해 드리겠습니다.|We apologise for the inconvenience. We'll check right away.
+talk.1|설명과 다른 제품이 왔는데요.|The product that came isn't the one described.|저희 측 [실수로 인해] 잘못 발송되었습니다.|Due to an error on our side, the wrong item was sent.
+talk.1|이런 일이 또 생기면 곤란합니다.|It would be a problem if this happened again.|앞으로 [이런 일이 없도록 하겠습니다].|We'll make sure nothing like this happens again.
+talk.1|담당자와 직접 이야기하고 싶습니다.|I'd like to speak to the person in charge directly.|[잠시만 기다려 주시면] 바로 연결해 드리겠습니다.|If you'd wait a moment, I'll put you through right away.
+talk.1|보고서 제출이 왜 늦어졌습니까?|Why was the report handed in late?|[변명의 여지가 없습니다]. 다시는 늦지 않겠습니다.|There's no excuse. It won't happen again.
+talk.1|환불은 언제 받을 수 있습니까?|When can I get the refund?|[영업일 기준으로] 3일 이내에 처리됩니다.|It will be processed within three business days.
+talk.1|직원 태도가 너무 불친절했습니다.|The staff member was very rude.|[기분을 상하게 해 드려] 정말 죄송합니다.|We're truly sorry for upsetting you.
+talk.1|간단하게 자기소개를 해 주시겠습니까?|Could you briefly introduce yourself?|네, 저는 [마케팅 분야에서] 5년 동안 일했습니다.|Certainly. I've worked in marketing for five years.
+talk.1|우리 회사에 지원한 동기가 무엇입니까?|What made you apply to our company?|귀사의 [성장 가능성을 보고] 지원하게 되었습니다.|I applied because I saw your company's potential for growth.
+talk.1|본인의 장점은 무엇이라고 생각하십니까?|What do you see as your strengths?|[맡은 일은 끝까지] 책임지는 편입니다.|I tend to see whatever I'm given through to the end.
+talk.1|단점이 있다면 말씀해 주십시오.|If you have any weaknesses, please tell us.|일을 너무 꼼꼼하게 하는 편이라 [속도를 높이려고] 노력하고 있습니다.|I tend to be very meticulous, so I'm working on speeding up.
+talk.1|입사 후에 어떤 일을 하고 싶습니까?|What would you like to do once you join us?|[해외 시장을 개척하는] 일을 해 보고 싶습니다.|I'd like to work on opening up overseas markets.
+talk.1|야근이 많은데 괜찮으시겠습니까?|There's a lot of overtime. Would that be all right for you?|[필요하다면] 얼마든지 할 수 있습니다.|If it's needed, I'm happy to do as much as it takes.
+talk.1|마지막으로 하고 싶은 말씀이 있습니까?|Is there anything you'd like to say in closing?|[기회를 주신다면] 최선을 다하겠습니다.|If you give me the chance, I'll do my very best.
+talk.2|비행기가 왜 출발을 안 해요?|Why isn't the plane leaving?|[기상 악화로 인해] 출발이 지연되고 있습니다.|Departure is delayed because of bad weather.
+talk.2|이 엘리베이터 지금 못 써요?|Can't I use this lift right now?|네, [점검 중이오니] 계단을 이용해 주시기 바랍니다.|No, it's being inspected, so please use the stairs.
+talk.2|도서관 휴관일이 언제예요?|When is the library closed?|[매주 월요일은] 휴관이니 참고하시기 바랍니다.|It is closed every Monday; please bear that in mind.
+talk.2|행사장에 주차할 수 있어요?|Can I park at the venue?|[주차 공간이 부족하므로] 대중교통을 이용해 주십시오.|Parking space is limited, so please use public transport.
+talk.2|공연 중에 사진 찍어도 돼요?|Can I take photos during the performance?|공연 중 사진 촬영은 [금지되어 있습니다].|Photography is not permitted during the performance.
+talk.2|이 수영장 몇 시까지 해요?|Until what time is this pool open?|운영 시간은 오후 9시까지이며 [입장 마감은] 8시입니다.|We're open until 9 p.m., and last entry is at 8.
+talk.2|지하철 운행이 중단됐어요?|Has the subway stopped running?|네, [안전 점검을 위해] 운행이 잠시 중단되었습니다.|Yes, service has been suspended for a while for a safety inspection.
+talk.2|요즘 집값 뉴스 봤어요?|Have you seen the news about house prices lately?|네, 젊은 사람들이 [집을 사기가] 점점 어려워지고 있대요.|Yes, apparently it's getting harder and harder for young people to buy a home.
+talk.2|저출산 문제가 정말 심각하네요.|The low birth rate is a really serious problem.|[육아 부담을 줄이지 않는 한] 해결하기 어려울 거예요.|Unless the burden of childcare is reduced, it'll be hard to solve.
+talk.2|인공지능 때문에 일자리가 줄어들까요?|Will AI mean fewer jobs?|[사라지는 직업도 있겠지만] 새로 생기는 직업도 많을 거예요.|Some jobs will disappear, but many new ones will appear too.
+talk.2|그 사건 기사 읽어 봤어요?|Have you read the article about that incident?|네, [기사에 따르면] 아직 원인이 밝혀지지 않았대요.|Yes. According to the article, the cause still hasn't been established.
+talk.2|이번 선거 결과를 어떻게 보세요?|What do you make of the election result?|[국민들이 변화를 원한다는] 뜻이라고 생각해요.|I think it means people want change.
+talk.2|온라인 악성 댓글 문제는 어떻게 해야 할까요?|What should be done about malicious comments online?|표현의 자유도 중요하지만 [처벌을 강화해야 한다고] 봐요.|Freedom of expression matters, but I think the penalties should be tougher.
+talk.2|노인 인구가 계속 늘고 있대요.|They say the elderly population keeps growing.|[그에 따라] 복지 예산도 늘려야 할 거예요.|The welfare budget will have to grow accordingly.
+talk.2|재택근무가 계속될까요?|Do you think working from home will continue?|업종에 따라 다르겠지만 [완전히 사라지지는 않을 거예요].|It'll depend on the industry, but it won't disappear completely.
+talk.2|요즘 일이 너무 많아서 지쳤어요.|I'm worn out; there's too much work these days.|무리하지 말고 [쉬엄쉬엄 하세요].|Don't overdo it; take it easy.
+talk.2|이직을 할까 고민 중이에요.|I'm thinking about changing jobs.|[저라면] 경력을 조금 더 쌓고 옮기겠어요.|If I were you, I'd build up a bit more experience before moving.
+talk.2|발표할 때 너무 떨려요.|I get so nervous when I give presentations.|[연습을 많이 하다 보면] 자신감이 생길 거예요.|If you practise a lot, the confidence will come.
+talk.2|돈을 어떻게 모아야 할지 모르겠어요.|I don't know how to save money.|우선 [지출부터 기록해 보는 게] 어때요?|How about starting by writing down what you spend?
+talk.2|상사와 자꾸 부딪쳐서 힘들어요.|I keep clashing with my boss, and it's hard.|감정적으로 대하지 말고 [솔직하게 이야기해 보세요].|Don't react emotionally; try talking to them honestly.
+talk.2|한국어 실력이 늘지 않아서 답답해요.|I'm frustrated that my Korean isn't improving.|조급해하지 마세요. [꾸준히 하다 보면] 반드시 늘 거예요.|Don't be impatient. If you keep at it, you'll definitely improve.
+talk.2|요즘 잠을 잘 못 자요.|I can't sleep well these days.|자기 전에는 휴대폰을 [보지 않도록 하세요].|Try not to look at your phone before bed.
+talk.2|친구 때문에 서운한 일이 있었어요.|A friend did something that really let me down.|마음에 담아 두지 말고 [직접 말해 보는 게] 좋겠어요.|Rather than keep it to yourself, you'd better tell them directly.
+talk.2|이 계획은 완벽한 것 같아요.|I think this plan is perfect.|[좋은 계획이긴 하지만] 비용 문제가 좀 걱정돼요.|It's a good plan, but I'm a bit worried about the cost.
+talk.2|회의는 짧을수록 좋지 않아요?|Aren't meetings better the shorter they are?|[꼭 그렇지만은 않아요]. 충분히 논의해야 할 때도 있으니까요.|Not necessarily. Sometimes things need to be discussed thoroughly.
+talk.2|이 정책은 실패할 수밖에 없어요.|This policy is bound to fail.|[그렇게 단정하기는] 아직 이른 것 같아요.|I think it's too early to say that for certain.
+talk.2|신입 사원은 무조건 야근을 해야 해요.|New employees should work late, no matter what.|죄송하지만 [그 의견에는 동의하기 어렵습니다].|I'm sorry, but I find it hard to agree with that.
+talk.2|이 디자인이 제일 낫지 않아요?|Isn't this design the best?|[물론 그것도 좋지만] 사용자 입장에서 보면 너무 복잡해요.|Of course that one's good too, but from the user's point of view it's too complicated.
+talk.2|그 방법밖에 없는 것 같아요.|That seems to be the only way.|다른 방법도 [있지 않을까요]?|Couldn't there be another way?
+talk.2|제 말이 틀렸다는 거예요?|Are you saying I'm wrong?|[그런 뜻이 아니라] 다른 시각도 있다는 거예요.|That's not what I mean; I'm saying there's another way of seeing it.

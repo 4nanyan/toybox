@@ -1,155 +1,153 @@
 # Everyday and screen Chinese: spoken expressions, forms of address and words from dramas, written for this repo.
-# Columns: part|hanzi|pinyin|en|fr|ja|ko|de. No punctuation in hanzi (the app blanks single characters).
-# None of these are in the HSK 1-6 lists or the idioms step. Where the Japanese word shares the same characters,
-# it comes first and the plain explanation follows a colon (quizzes show only the explanation).
-# Korean leaves out the hanja so the Chinese characters don't give the answer away.
-expressions|没事儿|méi shìr|it's nothing, no worries|ce n'est rien, pas de souci|大丈夫、気にしないで|괜찮아, 별일 아니야|ist nicht schlimm, keine Sorge
-expressions|不至于吧|bú zhìyú ba|surely it's not that bad|ça ne va quand même pas jusque-là|そこまでじゃないでしょ|설마 그 정도는 아니겠지|so schlimm ist es doch wohl nicht
-expressions|离谱|lípǔ|ridiculous, way off|n'importe quoi, complètement à côté|ありえない、めちゃくちゃだ|터무니없다, 어이없다|absurd, völlig daneben
-expressions|绝了|jué le|amazing, unbelievable|génial, incroyable|最高、すごすぎる|대박이다, 끝내준다|genial, unglaublich
-expressions|厉害了|lìhai le|impressive!|chapeau, impressionnant|すごいね|대단하다|beeindruckend!
-expressions|真行|zhēn xíng|you're really something (often ironic)|t'es vraiment fort (souvent ironique)|大したもんだ（皮肉にも）|참 잘났다 (비꼬는 말로도)|du bist ja wirklich einer (oft ironisch)
-expressions|拉倒吧|lādǎo ba|give it a rest, forget it|laisse tomber|もういいよ、やめとけ|됐어, 그만둬|lass gut sein, vergiss es
-expressions|得了吧|dé le ba|oh come on|oh, arrête|よく言うよ、もういいって|아이고 됐거든|ach, hör doch auf
-expressions|别逗了|bié dòu le|stop kidding|arrête de plaisanter|冗談はやめて|농담하지 마|mach keine Witze
-expressions|开什么玩笑|kāi shénme wánxiào|are you kidding me?|tu plaisantes ?|冗談でしょ|장난해?|soll das ein Witz sein?
-expressions|你说呢|nǐ shuō ne|what do you think? (it's obvious)|à ton avis ? (c'est évident)|どう思う？（分かるでしょ）|네 생각엔 어떤데? (뻔하잖아)|was meinst du denn? (ist doch klar)
-expressions|怎么回事|zěnme huí shì|what's going on?|qu'est-ce qui se passe ?|どういうこと？|무슨 일이야?|was ist los?
-expressions|有没有搞错|yǒu méiyǒu gǎocuò|you can't be serious|c'est une blague ?|何かの間違いでしょ|이게 말이 돼?|das kann doch nicht dein Ernst sein
-expressions|至于吗|zhìyú ma|is that really necessary?|c'est vraiment nécessaire ?|そこまでする？|그렇게까지 해야 돼?|muss das wirklich sein?
-expressions|想得美|xiǎng de měi|dream on|tu peux toujours rêver|甘いね、夢でも見てな|꿈 깨|das hättest du wohl gern
-expressions|看情况|kàn qíngkuàng|it depends|ça dépend|状況次第|상황 봐서|kommt drauf an
-expressions|差不多得了|chàbuduō dé le|that's enough already|ça suffit maintenant|いい加減にして|적당히 좀 해|jetzt reicht's aber
-expressions|别提了|bié tí le|don't even get me started|ne m'en parle pas|言わないで、最悪だった|말도 마|fang bloß nicht davon an
-expressions|说来话长|shuō lái huà cháng|it's a long story|c'est une longue histoire|話せば長くなる|말하자면 길어|das ist eine lange Geschichte
-expressions|可不是嘛|kěbushì ma|exactly, isn't it though|tu l'as dit|そうなんだよ|그러게 말이야|genau, so ist es
-expressions|那倒是|nà dào shì|that's true, fair point|c'est vrai, je te l'accorde|それはそうだね|그건 그렇네|das stimmt, guter Punkt
-expressions|行吧|xíng ba|fine then|bon, d'accord|まあ、いいよ|그래, 알았어|na gut
-expressions|好家伙|hǎo jiāhuo|wow, good grief|eh ben dis donc|うわ、すごい|와, 이게 웬일이야|wow, meine Güte
-expressions|我的天|wǒ de tiān|oh my god|mon Dieu|なんてこった|세상에|oh mein Gott
-expressions|吓死我了|xià sǐ wǒ le|you scared me to death|tu m'as fait une peur bleue|びっくりした|깜짝 놀랐잖아|du hast mich zu Tode erschreckt
-expressions|笑死我了|xiào sǐ wǒ le|I'm dying of laughter|je suis mort de rire|笑いすぎて死にそう|웃겨 죽겠다|ich lach mich tot
-expressions|气死我了|qì sǐ wǒ le|I'm so mad|ça me rend fou de rage|腹が立つ|열받아 죽겠어|ich könnte platzen vor Wut
-expressions|累死了|lèi sǐ le|I'm exhausted|je suis crevé|疲れて死にそう|피곤해 죽겠다|ich bin fix und fertig
-expressions|饿死了|è sǐ le|I'm starving|je meurs de faim|お腹すいて死にそう|배고파 죽겠다|ich verhungere
-expressions|太扯了|tài chě le|that's absurd|c'est n'importe quoi|ありえない話だ|말도 안 돼|das ist doch absurd
-expressions|别闹了|bié nào le|quit fooling around|arrête tes bêtises|ふざけないで|장난 그만해|hör auf mit dem Quatsch
-expressions|你行你上|nǐ xíng nǐ shàng|if you can do better, go ahead|si t'es si fort, vas-y toi|できるならやってみな|그럼 네가 해 봐|wenn du es besser kannst, mach doch
-expressions|没毛病|méi máobìng|nothing wrong with that, spot on|rien à redire|問題なし、完璧|문제없어, 딱 맞아|alles richtig, passt genau
-expressions|扎心了|zhāxīn le|ouch, that hit home|ça fait mal, touché|心に刺さる|가슴에 꽂힌다, 팩폭이네|autsch, das sitzt
-expressions|走心|zǒuxīn|heartfelt|sincère, qui vient du cœur|心がこもっている|진심이 담긴|von Herzen
-expressions|将就|jiāngjiu|make do with it|faire avec|我慢して間に合わせる|대충 참고 쓰다|sich damit behelfen
-expressions|别客气|bié kèqi|don't mention it, help yourself|je t'en prie, fais comme chez toi|遠慮しないで|사양하지 마|gern geschehen, bedien dich
-expressions|慢走|mànzǒu|take care (seeing someone off)|rentre bien|お気をつけて（見送り）|조심히 가세요|komm gut nach Hause (beim Verabschieden)
-expressions|回头见|huítóu jiàn|see you later|à plus tard|また後で|이따 봐|bis später
-expressions|改天吧|gǎitiān ba|another day, then|une autre fois|また今度ね|다음에 하자|dann an einem anderen Tag
-expressions|辛苦了|xīnkǔ le|thanks for your hard work|merci pour ta peine|お疲れさま|수고했어|danke für deine Mühe
-expressions|麻烦你了|máfan nǐ le|sorry to trouble you|désolé de te déranger|お手数かけます|번거롭게 해서 미안해|entschuldige die Umstände
-expressions|不好说|bù hǎo shuō|hard to say|difficile à dire|何とも言えない|글쎄, 말하기 어렵네|schwer zu sagen
-expressions|我请客|wǒ qǐngkè|it's my treat|c'est moi qui invite|おごるよ|내가 살게|ich lade dich ein
-expressions|得嘞|dé lei|got it, will do (Beijing)|ça marche (Pékin)|了解（北京の口語）|알겠습니다 (베이징 말투)|alles klar, wird gemacht (Peking)
-expressions|没辙|méizhé|nothing can be done|on n'y peut rien|お手上げだ|어쩔 수 없어|da ist nichts zu machen
-expressions|真有你的|zhēn yǒu nǐ de|you're something else|t'es vraiment incroyable|さすがだね（呆れも込めて）|너 진짜 대단하다|du bist echt unglaublich
-expressions|走着瞧|zǒuzhe qiáo|we'll see about that|on verra bien|今に見てろ|두고 보자|wir werden ja sehen
-expressions|有话好好说|yǒu huà hǎohǎo shuō|let's talk calmly|parlons calmement|落ち着いて話そう|좋게 말로 하자|lass uns in Ruhe reden
-expressions|我服了|wǒ fú le|I give up, unbelievable|je m'incline, j'hallucine|参った、呆れた|졌다 졌어, 어이가 없네|ich geb's auf, unfassbar
-address|帅哥|shuàigē|handsome (to a young man)|beau gosse (à un jeune homme)|お兄さん（若い男性への呼びかけ）|젊은 남자를 부르는 말|Hübscher (Anrede für einen jungen Mann)
-address|美女|měinǚ|miss (to a young woman)|mademoiselle (à une jeune femme)|お姉さん（若い女性への呼びかけ）|젊은 여성을 부르는 말|junge Frau (Anrede für eine junge Frau)
-address|小哥|xiǎogē|young man (couriers, waiters)|jeune homme (livreurs, serveurs)|お兄さん（配達員・店員などに）|젊은 남자 (배달원·점원 등에게)|junger Mann (für Kuriere, Kellner)
-address|小姐姐|xiǎojiějie|young lady (friendly, used by young people)|jeune fille (familier, chez les jeunes)|お姉さん（若者の親しい呼び方）|언니 (젊은 층이 젊은 여성을 친근하게)|junge Dame (freundlich, unter jungen Leuten)
-address|小哥哥|xiǎogēge|young guy (friendly, used by young people)|jeune homme (familier, chez les jeunes)|お兄さん（若者の親しい呼び方）|오빠 (젊은 층이 젊은 남성을 친근하게)|junger Mann (freundlich, unter jungen Leuten)
-address|大叔|dàshū|mister (a middle-aged man)|monsieur (homme d'âge mûr)|おじさん（中年男性）|아저씨|Onkel (Anrede für einen Mann mittleren Alters)
-address|大姐|dàjiě|big sister (a woman a bit older)|grande sœur (femme un peu plus âgée)|お姉さん（少し年上の女性）|큰언니, 누님 (조금 나이 많은 여성)|große Schwester (Anrede für eine etwas ältere Frau)
-address|大哥|dàgē|big brother (a man a bit older)|grand frère (homme un peu plus âgé)|兄さん（少し年上の男性）|형님 (조금 나이 많은 남성)|großer Bruder (Anrede für einen etwas älteren Mann)
-address|亲爱的|qīn'ài de|darling, dear|mon chéri, ma chérie|ねえ、ダーリン（恋人に）|자기야, 여보|Liebling, Schatz
-address|媳妇儿|xífur|wife (colloquial, northern)|ma femme (familier, nord)|嫁さん（北方の口語）|아내, 마누라 (북방 구어)|Frau, Ehefrau (umgangssprachlich, Norden)
-address|闺蜜|guīmì|best girlfriend|meilleure amie|親友（女性同士）|여자 절친|die beste Freundin
-address|哥们儿|gēmenr|buddy, mate|pote|相棒、ダチ|친구야, 형씨|Kumpel
-address|学长|xuézhǎng|senior (male student)|ancien (étudiant plus âgé)|（男性の）先輩|선배 (남자)|älterer Kommilitone
-address|学姐|xuéjiě|senior (female student)|ancienne (étudiante plus âgée)|（女性の）先輩|선배 (여자)|ältere Kommilitonin
-address|学弟|xuédì|junior (male student)|cadet (étudiant plus jeune)|（男性の）後輩|후배 (남자)|jüngerer Kommilitone
-address|学妹|xuémèi|junior (female student)|cadette (étudiante plus jeune)|（女性の）後輩|후배 (여자)|jüngere Kommilitonin
-address|前辈|qiánbèi|senior (at work or in a field)|aîné (dans le métier)|先輩、先達|선배님 (직장·분야의)|erfahrenere Person (bei der Arbeit oder im Fach)
-address|王总|Wáng zǒng|Mr Wang (to a company head)|M. Wang (au PDG)|王社長（社長への呼び方）|왕 대표님 (회사 대표를 부를 때)|Herr Wang (Anrede für einen Firmenchef)
-address|张经理|Zhāng jīnglǐ|Manager Zhang|monsieur le directeur Zhang|張マネージャー|장 매니저님|Manager Zhang
-address|李老师|Lǐ lǎoshī|Teacher Li (also to respected professionals)|Professeur Li (aussi aux professionnels respectés)|李先生（尊敬する専門家にも）|이 선생님 (존경하는 전문가에게도)|Lehrer Li (auch für angesehene Fachleute)
-address|小王|Xiǎo Wáng|young Wang (to someone younger)|le jeune Wang (à plus jeune que soi)|王くん（年下に）|샤오왕, 왕 군 (아랫사람에게)|der junge Wang (für Jüngere)
-address|老李|Lǎo Lǐ|old Li (to a peer or older friend)|le vieux Li (entre collègues)|李さん（同僚・年上の友人に）|라오리, 이 씨 (동료·나이 든 친구에게)|der alte Li (für Gleichaltrige oder ältere Freunde)
-address|老爸|lǎobà|dad (casual)|papa (familier)|親父、父さん|아빠 (친근하게)|Papa (locker)
-address|老妈|lǎomā|mom (casual)|maman (familier)|お袋、母さん|엄마 (친근하게)|Mama (locker)
-address|小姨|xiǎoyí|aunt (mother's younger sister)|tante (sœur cadette de la mère)|叔母（母の妹）|이모 (엄마의 여동생)|Tante (jüngere Schwester der Mutter)
-address|嫂子|sǎozi|sister-in-law (elder brother's wife)|belle-sœur (femme du frère aîné)|兄嫁|형수, 새언니|Schwägerin (Frau des älteren Bruders)
-address|姐夫|jiěfu|brother-in-law (elder sister's husband)|beau-frère (mari de la sœur aînée)|義兄（姉の夫）|매형, 형부|Schwager (Mann der älteren Schwester)
-address|公公|gōnggong|father-in-law (husband's father)|beau-père (père du mari)|舅（夫の父）|시아버지|Schwiegervater (Vater des Mannes)
-address|婆婆|pópo|mother-in-law (husband's mother)|belle-mère (mère du mari)|姑（夫の母）|시어머니|Schwiegermutter (Mutter des Mannes)
-address|岳父|yuèfù|father-in-law (wife's father)|beau-père (père de l'épouse)|岳父：妻の父|장인|Schwiegervater (Vater der Frau)
-address|丈母娘|zhàngmuniáng|mother-in-law (wife's mother)|belle-mère (mère de l'épouse)|義母（妻の母）|장모님|Schwiegermutter (Mutter der Frau)
-address|老丈人|lǎozhàngren|father-in-law (wife's father, colloquial)|beau-père (père de l'épouse, familier)|義父（妻の父・口語）|장인어른 (구어)|Schwiegervater (Vater der Frau, umgangssprachlich)
-address|亲家|qìngjia|in-laws (parents of your child's spouse)|les parents du conjoint de son enfant|子の配偶者の親|사돈|die Schwiegereltern des eigenen Kindes
-address|表哥|biǎogē|older cousin (mother's side or father's sister's son)|cousin aîné (côté mère ou tante paternelle)|年上のいとこ（母方・父の姉妹側）|외사촌·고종사촌 오빠(형)|älterer Cousin (mütterlicherseits oder Sohn der Schwester des Vaters)
-address|堂哥|tánggē|older cousin (father's brother's son)|cousin aîné (fils de l'oncle paternel)|年上のいとこ（父の兄弟の息子）|친사촌 오빠(형)|älterer Cousin (Sohn des Bruders des Vaters)
-address|侄子|zhízi|nephew (brother's son)|neveu (fils du frère)|甥（兄弟の息子）|조카 (형제의 아들)|Neffe (Sohn des Bruders)
-address|外甥|wàisheng|nephew (sister's son)|neveu (fils de la sœur)|甥（姉妹の息子）|조카 (자매의 아들)|Neffe (Sohn der Schwester)
-address|宝宝|bǎobao|baby, sweetie|bébé, mon cœur|赤ちゃん、（恋人に）ベイビー|아기, 자기 (애칭)|Baby, Schätzchen
-address|老板娘|lǎobǎnniáng|the boss's wife, female shop owner|la patronne|おかみさん（店の女主人）|여사장님, 사장님 사모님|die Frau des Chefs, die Ladeninhaberin
-address|姐们儿|jiěmenr|gal pal, girlfriend|copine|女友達（女性同士の呼び方）|친구 (여자끼리 부르는 말)|Freundin, Kumpeline
-address|老伴儿|lǎobànr|spouse (of an elderly couple)|mon vieux, ma vieille (couple âgé)|連れ合い（老夫婦）|영감, 할멈 (노부부의 배우자)|der Ehepartner (bei älteren Paaren)
-address|小两口|xiǎoliǎngkǒu|young couple|jeune couple|若夫婦|젊은 부부|junges Paar
-address|大婶|dàshěn|auntie (an older woman, northern)|tantine (femme âgée, nord)|おばさん（北方）|아주머니 (북방)|Tantchen (ältere Frau, Norden)
-address|老爷子|lǎoyézi|the old gentleman (respectful)|le vieux monsieur (respectueux)|ご老人、親父さん|어르신, 영감님|der alte Herr (respektvoll)
-address|伯母|bómǔ|auntie (a friend's mother)|madame (mère d'un ami)|おばさん（友人の母など）|어머님 (친구 어머니께)|Tante (Mutter eines Freundes)
-address|舅妈|jiùmā|aunt (mother's brother's wife)|tante (femme de l'oncle maternel)|叔母（母の兄弟の妻）|외숙모|Tante (Frau des Bruders der Mutter)
-address|儿媳妇|érxífu|daughter-in-law|belle-fille (femme du fils)|息子の妻、嫁|며느리|die Schwiegertochter
-address|女婿|nǚxu|son-in-law|gendre|娘の夫|사위|der Schwiegersohn
-address|妹夫|mèifu|brother-in-law (younger sister's husband)|beau-frère (mari de la sœur cadette)|義弟（妹の夫）|매제, 제부 (여동생의 남편)|Schwager (Mann der jüngeren Schwester)
-address|老乡|lǎoxiāng|someone from your hometown|compatriote, pays|同郷の人|고향 사람|jemand aus der eigenen Heimat
-screen|追剧|zhuījù|follow a series, binge-watch|suivre une série, enchaîner les épisodes|ドラマを追いかけて見る|드라마 정주행하다|eine Serie verfolgen, Binge-Watching
-screen|剧透|jùtòu|spoiler|spoiler, divulgâcher|ネタバレ|스포일러|der Spoiler
-screen|大结局|dà jiéjú|series finale|dernier épisode|最終回|마지막 회|das Serienfinale
-screen|番外|fānwài|extra episode, side story|épisode bonus, histoire annexe|番外編：本編以外のおまけの話|번외편|die Bonusfolge, die Nebengeschichte
-screen|弹幕|dànmù|bullet comments scrolling over the video|commentaires qui défilent sur la vidéo|弾幕：画面上を流れるコメント|탄막 (화면 위로 흐르는 댓글)|Kommentare, die über das Video laufen
-screen|男主|nánzhǔ|male lead|rôle principal masculin|男性主人公|남자 주인공|die männliche Hauptrolle
-screen|女主|nǚzhǔ|female lead|rôle principal féminin|女性主人公|여자 주인공|die weibliche Hauptrolle
-screen|男二|nán'èr|second male lead|second rôle masculin|二番手の男性キャラ|서브 남주|die zweite männliche Hauptrolle
-screen|配角|pèijué|supporting role|second rôle|脇役|조연|die Nebenrolle
-screen|反派|fǎnpài|villain|méchant|悪役|악역|der Bösewicht
-screen|杀青|shāqīng|filming wrapped|fin du tournage|クランクアップ|촬영 종료|die Dreharbeiten sind abgeschlossen
-screen|定档|dìngdàng|release date set|date de sortie fixée|放送日・公開日が決定|방영일 확정|der Starttermin steht fest
-screen|官宣|guānxuān|official announcement (also of a relationship)|annonce officielle (aussi d'un couple)|公式発表（交際発表にも）|공식 발표 (열애 공개에도)|die offizielle Bekanntgabe (auch einer Beziehung)
-screen|热搜|rèsōu|trending search|tendance du moment|トレンド入り|실시간 검색어|die Trendsuche
-screen|狗血|gǒuxuè|melodramatic, over the top|mélodramatique, cliché|ベタでドロドロな展開|막장, 뻔한 신파|kitschig, völlig übertrieben
-screen|甜宠|tiánchǒng|sweet romance (genre)|romance sucrée (genre)|胸キュン溺愛もの（ジャンル）|달달한 로맨스 (장르)|süße Romanze (Genre)
-screen|虐心|nüèxīn|heartbreaking|déchirant|切なくて胸が痛い|가슴 아픈, 애절한|herzzerreißend
-screen|高能|gāonéng|intense scene ahead|scène intense à venir|ここから見どころ（予告）|강한 장면 주의|gleich kommt eine heftige Szene
-screen|烂尾|lànwěi|botched ending|fin ratée|結末が雑で台無し|용두사미, 결말이 망한|ein verpatztes Ende
-screen|古装剧|gǔzhuāngjù|costume drama|série en costumes d'époque|時代劇|사극|die Kostümserie
-screen|宫斗|gōngdòu|palace intrigue (drama)|intrigues de palais|宮廷の権力争い（ドラマ）|궁중 암투 (드라마)|Palastintrigen (Serie)
-screen|穿越|chuānyuè|time-travel story|récit de voyage dans le temps|タイムスリップもの|타임슬립|Zeitreisegeschichte
-screen|仙侠|xiānxiá|immortal-hero fantasy|fantasy d'immortels et de héros|仙侠：仙人と剣のファンタジー|선협 (신선과 협객 판타지)|Fantasy mit Unsterblichen und Helden
-screen|武侠|wǔxiá|martial-arts hero story|récit de chevalerie martiale|武侠：武術の英雄もの|무협|Kampfkunst-Heldengeschichte
-screen|霸道总裁|bàdào zǒngcái|domineering CEO (romance stock character)|PDG autoritaire (cliché romantique)|俺様社長（ロマンスの定番キャラ）|오만한 재벌 사장님 (로맨스 단골)|der dominante Firmenchef (Romanzenfigur)
-screen|傲娇|àojiāo|tsundere: prickly outside, sweet inside|tsundere : piquant dehors, tendre dedans|ツンデレ|츤데레|außen kratzbürstig, innen lieb
-screen|腹黑|fùhēi|sweet-looking but scheming|faussement innocent, calculateur|腹黒い：見た目は優しいが計算高い|겉은 순하고 속은 음흉한|harmlos wirkend, aber durchtrieben
-screen|学霸|xuébà|top student|premier de la classe|優等生、ガリ勉|공부의 신, 우등생|der Musterschüler
-screen|渣男|zhānán|scumbag guy, player|salaud, coureur|クズ男|나쁜 남자|der Mistkerl, der Frauenheld
-screen|白月光|bái yuèguāng|the unforgettable first love|le premier amour inoubliable|忘れられない憧れの人|잊지 못할 첫사랑|die unvergessene erste Liebe
-screen|先婚后爱|xiān hūn hòu ài|marry first, fall in love later|mariés d'abord, amoureux ensuite|結婚から始まる恋|선결혼 후연애|erst heiraten, dann verlieben
-screen|失忆|shīyì|amnesia|amnésie|記憶喪失|기억상실|der Gedächtnisverlust
-screen|替身|tìshēn|stand-in, body double|doublure|身代わり、代役|대역|das Double, die Ersatzperson
-screen|名场面|míng chǎngmiàn|iconic scene|scène culte|名シーン|명장면|die Kultszene
-screen|台词|táicí|lines (in a script)|répliques|台詞：役者のせりふ|대사|der Text (im Drehbuch)
-screen|演技|yǎnjì|acting skills|jeu d'acteur|演技：役者の芝居の力|연기력|das schauspielerische Können
-screen|颜值|yánzhí|looks, how attractive someone is|beauté, physique|ルックスの良さ|외모, 비주얼|das Aussehen, wie attraktiv jemand ist
-screen|嗑糖|kētáng|enjoy a couple's sweet moments (fans)|savourer les moments mignons d'un couple|カップルの甘い場面に萌える|커플 케미에 설레다|die süßen Momente eines Paares genießen (Fans)
-screen|发糖|fātáng|serve up sweet moments|offrir des scènes mignonnes|甘い展開をくれる|달달한 장면을 주다|süße Momente liefern
-screen|上头|shàngtóu|hooked, can't stop|accro, impossible d'arrêter|ハマって止まらない|빠져들다, 중독되다|süchtig, kann nicht aufhören
-screen|网剧|wǎngjù|web series|série web|ネットドラマ|웹드라마|die Webserie
-screen|短剧|duǎnjù|short-form drama|mini-série courte|ショートドラマ|숏폼 드라마|die Kurzserie
-screen|翻拍|fānpāi|remake|remake|リメイク|리메이크|das Remake
-screen|原著|yuánzhù|the original novel|l'œuvre originale|原作|원작|die Romanvorlage
-screen|编剧|biānjù|screenwriter|scénariste|脚本家|드라마 작가, 각본가|der Drehbuchautor
-screen|片尾曲|piànwěiqǔ|ending theme song|générique de fin|エンディング曲|엔딩곡|der Abspannsong
-screen|彩蛋|cǎidàn|post-credits scene, Easter egg|scène post-générique, easter egg|おまけ映像、隠し要素|쿠키 영상, 이스터에그|die Szene nach dem Abspann, das Easter Egg
-screen|本宫|běngōng|I (an empress or consort speaking)|moi (impératrice ou concubine qui parle)|わらわ（皇后・妃の自称）|본궁 (황후·비가 자신을 이르는 말)|ich (Kaiserin oder Konkubine spricht)
-screen|皇上|huángshang|Your Majesty|Votre Majesté|陛下|폐하|Eure Majestät
-screen|放肆|fàngsì|How dare you!|Quelle insolence !|無礼者！|무엄하다!|Wie kannst du es wagen!
+# Columns: part|hanzi|pinyin|en. No punctuation in hanzi (the app blanks single characters).
+# None of these are in the HSK 1-6 lists or the idioms step.
+expressions|没事儿|méi shìr|it's nothing, no worries
+expressions|不至于吧|bú zhìyú ba|surely it's not that bad
+expressions|离谱|lípǔ|ridiculous, way off
+expressions|绝了|jué le|amazing, unbelievable
+expressions|厉害了|lìhai le|impressive!
+expressions|真行|zhēn xíng|you're really something (often ironic)
+expressions|拉倒吧|lādǎo ba|give it a rest, forget it
+expressions|得了吧|dé le ba|oh come on
+expressions|别逗了|bié dòu le|stop kidding
+expressions|开什么玩笑|kāi shénme wánxiào|are you kidding me?
+expressions|你说呢|nǐ shuō ne|what do you think? (it's obvious)
+expressions|怎么回事|zěnme huí shì|what's going on?
+expressions|有没有搞错|yǒu méiyǒu gǎocuò|you can't be serious
+expressions|至于吗|zhìyú ma|is that really necessary?
+expressions|想得美|xiǎng de měi|dream on
+expressions|看情况|kàn qíngkuàng|it depends
+expressions|差不多得了|chàbuduō dé le|that's enough already
+expressions|别提了|bié tí le|don't even get me started
+expressions|说来话长|shuō lái huà cháng|it's a long story
+expressions|可不是嘛|kěbushì ma|exactly, isn't it though
+expressions|那倒是|nà dào shì|that's true, fair point
+expressions|行吧|xíng ba|fine then
+expressions|好家伙|hǎo jiāhuo|wow, good grief
+expressions|我的天|wǒ de tiān|oh my god
+expressions|吓死我了|xià sǐ wǒ le|you scared me to death
+expressions|笑死我了|xiào sǐ wǒ le|I'm dying of laughter
+expressions|气死我了|qì sǐ wǒ le|I'm so mad
+expressions|累死了|lèi sǐ le|I'm exhausted
+expressions|饿死了|è sǐ le|I'm starving
+expressions|太扯了|tài chě le|that's absurd
+expressions|别闹了|bié nào le|quit fooling around
+expressions|你行你上|nǐ xíng nǐ shàng|if you can do better, go ahead
+expressions|没毛病|méi máobìng|nothing wrong with that, spot on
+expressions|扎心了|zhāxīn le|ouch, that hit home
+expressions|走心|zǒuxīn|heartfelt
+expressions|将就|jiāngjiu|make do with it
+expressions|别客气|bié kèqi|don't mention it, help yourself
+expressions|慢走|mànzǒu|take care (seeing someone off)
+expressions|回头见|huítóu jiàn|see you later
+expressions|改天吧|gǎitiān ba|another day, then
+expressions|辛苦了|xīnkǔ le|thanks for your hard work
+expressions|麻烦你了|máfan nǐ le|sorry to trouble you
+expressions|不好说|bù hǎo shuō|hard to say
+expressions|我请客|wǒ qǐngkè|it's my treat
+expressions|得嘞|dé lei|got it, will do (Beijing)
+expressions|没辙|méizhé|nothing can be done
+expressions|真有你的|zhēn yǒu nǐ de|you're something else
+expressions|走着瞧|zǒuzhe qiáo|we'll see about that
+expressions|有话好好说|yǒu huà hǎohǎo shuō|let's talk calmly
+expressions|我服了|wǒ fú le|I give up, unbelievable
+address|帅哥|shuàigē|handsome (to a young man)
+address|美女|měinǚ|miss (to a young woman)
+address|小哥|xiǎogē|young man (couriers, waiters)
+address|小姐姐|xiǎojiějie|young lady (friendly, used by young people)
+address|小哥哥|xiǎogēge|young guy (friendly, used by young people)
+address|大叔|dàshū|mister (a middle-aged man)
+address|大姐|dàjiě|big sister (a woman a bit older)
+address|大哥|dàgē|big brother (a man a bit older)
+address|亲爱的|qīn'ài de|darling, dear
+address|媳妇儿|xífur|wife (colloquial, northern)
+address|闺蜜|guīmì|best girlfriend
+address|哥们儿|gēmenr|buddy, mate
+address|学长|xuézhǎng|senior (male student)
+address|学姐|xuéjiě|senior (female student)
+address|学弟|xuédì|junior (male student)
+address|学妹|xuémèi|junior (female student)
+address|前辈|qiánbèi|senior (at work or in a field)
+address|王总|Wáng zǒng|Mr Wang (to a company head)
+address|张经理|Zhāng jīnglǐ|Manager Zhang
+address|李老师|Lǐ lǎoshī|Teacher Li (also to respected professionals)
+address|小王|Xiǎo Wáng|young Wang (to someone younger)
+address|老李|Lǎo Lǐ|old Li (to a peer or older friend)
+address|老爸|lǎobà|dad (casual)
+address|老妈|lǎomā|mom (casual)
+address|小姨|xiǎoyí|aunt (mother's younger sister)
+address|嫂子|sǎozi|sister-in-law (elder brother's wife)
+address|姐夫|jiěfu|brother-in-law (elder sister's husband)
+address|公公|gōnggong|father-in-law (husband's father)
+address|婆婆|pópo|mother-in-law (husband's mother)
+address|岳父|yuèfù|father-in-law (wife's father)
+address|丈母娘|zhàngmuniáng|mother-in-law (wife's mother)
+address|老丈人|lǎozhàngren|father-in-law (wife's father, colloquial)
+address|亲家|qìngjia|in-laws (parents of your child's spouse)
+address|表哥|biǎogē|older cousin (mother's side or father's sister's son)
+address|堂哥|tánggē|older cousin (father's brother's son)
+address|侄子|zhízi|nephew (brother's son)
+address|外甥|wàisheng|nephew (sister's son)
+address|宝宝|bǎobao|baby, sweetie
+address|老板娘|lǎobǎnniáng|the boss's wife, female shop owner
+address|姐们儿|jiěmenr|gal pal, girlfriend
+address|老伴儿|lǎobànr|spouse (of an elderly couple)
+address|小两口|xiǎoliǎngkǒu|young couple
+address|大婶|dàshěn|auntie (an older woman, northern)
+address|老爷子|lǎoyézi|the old gentleman (respectful)
+address|伯母|bómǔ|auntie (a friend's mother)
+address|舅妈|jiùmā|aunt (mother's brother's wife)
+address|儿媳妇|érxífu|daughter-in-law
+address|女婿|nǚxu|son-in-law
+address|妹夫|mèifu|brother-in-law (younger sister's husband)
+address|老乡|lǎoxiāng|someone from your hometown
+screen|追剧|zhuījù|follow a series, binge-watch
+screen|剧透|jùtòu|spoiler
+screen|大结局|dà jiéjú|series finale
+screen|番外|fānwài|extra episode, side story
+screen|弹幕|dànmù|bullet comments scrolling over the video
+screen|男主|nánzhǔ|male lead
+screen|女主|nǚzhǔ|female lead
+screen|男二|nán'èr|second male lead
+screen|配角|pèijué|supporting role
+screen|反派|fǎnpài|villain
+screen|杀青|shāqīng|filming wrapped
+screen|定档|dìngdàng|release date set
+screen|官宣|guānxuān|official announcement (also of a relationship)
+screen|热搜|rèsōu|trending search
+screen|狗血|gǒuxuè|melodramatic, over the top
+screen|甜宠|tiánchǒng|sweet romance (genre)
+screen|虐心|nüèxīn|heartbreaking
+screen|高能|gāonéng|intense scene ahead
+screen|烂尾|lànwěi|botched ending
+screen|古装剧|gǔzhuāngjù|costume drama
+screen|宫斗|gōngdòu|palace intrigue (drama)
+screen|穿越|chuānyuè|time-travel story
+screen|仙侠|xiānxiá|immortal-hero fantasy
+screen|武侠|wǔxiá|martial-arts hero story
+screen|霸道总裁|bàdào zǒngcái|domineering CEO (romance stock character)
+screen|傲娇|àojiāo|tsundere: prickly outside, sweet inside
+screen|腹黑|fùhēi|sweet-looking but scheming
+screen|学霸|xuébà|top student
+screen|渣男|zhānán|scumbag guy, player
+screen|白月光|bái yuèguāng|the unforgettable first love
+screen|先婚后爱|xiān hūn hòu ài|marry first, fall in love later
+screen|失忆|shīyì|amnesia
+screen|替身|tìshēn|stand-in, body double
+screen|名场面|míng chǎngmiàn|iconic scene
+screen|台词|táicí|lines (in a script)
+screen|演技|yǎnjì|acting skills
+screen|颜值|yánzhí|looks, how attractive someone is
+screen|嗑糖|kētáng|enjoy a couple's sweet moments (fans)
+screen|发糖|fātáng|serve up sweet moments
+screen|上头|shàngtóu|hooked, can't stop
+screen|网剧|wǎngjù|web series
+screen|短剧|duǎnjù|short-form drama
+screen|翻拍|fānpāi|remake
+screen|原著|yuánzhù|the original novel
+screen|编剧|biānjù|screenwriter
+screen|片尾曲|piànwěiqǔ|ending theme song
+screen|彩蛋|cǎidàn|post-credits scene, Easter egg
+screen|本宫|běngōng|I (an empress or consort speaking)
+screen|皇上|huángshang|Your Majesty
+screen|放肆|fàngsì|How dare you!

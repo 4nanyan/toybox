@@ -20,10 +20,10 @@
   <link rel="stylesheet" href="../shared/app.css?v=2026-11-28.3">
   <!-- The arcade's own files all carry one version: bump every ?v= on this page together when any of them changes
        (the service worker never fetches a versioned file again once it is kept) -->
-  <link rel="stylesheet" href="arcade.css?v=2026-11-30.2">
-  <link rel="stylesheet" href="lobby.css?v=2026-11-30.2">
-  <link rel="stylesheet" href="round.css?v=2026-11-30.2">
-  <link rel="stylesheet" href="result.css?v=2026-11-30.2">
+  <link rel="stylesheet" href="arcade.css?v=2026-11-30.3">
+  <link rel="stylesheet" href="lobby.css?v=2026-11-30.3">
+  <link rel="stylesheet" href="round.css?v=2026-11-30.3">
+  <link rel="stylesheet" href="result.css?v=2026-11-30.3">
   <!-- Dark from the first frame, before any stylesheet has arrived -->
   <style>html { background: #07060c; }</style>
 </head>
@@ -36,13 +36,13 @@
   <dialog class="sheet" id="sheet" aria-labelledby="sheet-title"></dialog>
   <noscript><p style="color: #f5f3ff; padding: 24px; font-family: system-ui, sans-serif;">The arcade needs JavaScript.</p></noscript>
 
-  <script src="i18n.js?v=2026-11-30.2"></script>
+  <script src="i18n.js?v=2026-11-30.3"></script>
   <script src="../shared/review.js?v=2026-11-30.1"></script>
-  <script src="../shared/app.js?v=2026-11-30.10"></script>
+  <script src="../shared/app.js?v=2026-11-30.11"></script>
   <script>
     // Kept in the page, not in a script file: the data versions change with every content update and the pack sizes
     // are written by arcade/tools/build_packs.js; packs.js reads both (top-level consts are shared between scripts)
-    const V_SENT = '2026-11-12.9', V_ZH = '2026-11-12.58';
+    const V_SENT = '2026-12-01.1', V_ZH = '2026-12-01.1';
     // PACK_SIZES:START (written by arcade/tools/build_packs.js; do not edit by hand)
     const PACK_SIZES = {
       'es-a1': [50, 53, 51, 50, 50, 50],
@@ -83,19 +83,19 @@
     };
     // PACK_SIZES:END
   </script>
-  <script src="core.js?v=2026-11-30.2"></script>
-  <script src="packs.js?v=2026-11-30.2"></script>
-  <script src="save.js?v=2026-11-30.2"></script>
-  <script src="song.js?v=2026-11-30.2"></script>
-  <script src="chart.js?v=2026-11-30.2"></script>
-  <script src="audio.js?v=2026-11-30.2"></script>
-  <script src="synth.js?v=2026-11-30.2"></script>
-  <script src="deck.js?v=2026-11-30.2"></script>
-  <script src="field.js?v=2026-11-30.2"></script>
-  <script src="game.js?v=2026-11-30.2"></script>
-  <script src="lobby.js?v=2026-11-30.2"></script>
-  <script src="result.js?v=2026-11-30.2"></script>
-  <script src="main.js?v=2026-11-30.2"></script>
+  <script src="core.js?v=2026-11-30.3"></script>
+  <script src="packs.js?v=2026-11-30.3"></script>
+  <script src="save.js?v=2026-11-30.3"></script>
+  <script src="song.js?v=2026-11-30.3"></script>
+  <script src="chart.js?v=2026-11-30.3"></script>
+  <script src="audio.js?v=2026-11-30.3"></script>
+  <script src="synth.js?v=2026-11-30.3"></script>
+  <script src="deck.js?v=2026-11-30.3"></script>
+  <script src="field.js?v=2026-11-30.3"></script>
+  <script src="game.js?v=2026-11-30.3"></script>
+  <script src="lobby.js?v=2026-11-30.3"></script>
+  <script src="result.js?v=2026-11-30.3"></script>
+  <script src="main.js?v=2026-11-30.3"></script>
   <script>
     // One request of the many above can fail on a weak connection. The page must then not stay black with no way
     // out: the tab bar and one line with a way to try again (English alone: the texts themselves may be missing)

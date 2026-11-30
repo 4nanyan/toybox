@@ -6,574 +6,573 @@
 # Japanese column: word tiles separated by single spaces (the app removes them), a reading after every kanji word
 # as 漢字{かんじ}, okurigana outside the braces, and one [key phrase] on tile boundaries. Compound particles
 # (にかかわらず, をめぐって, に基{もと}づいて) are kept as one tile.
-# Word and grammar lines: part|Japanese|English|German|Chinese (Simplified)|Korean
-# Conversation lines: part|A in the five languages|B's reply in the five languages (the reply carries the brackets)
-# German translations use Sie for polite Japanese and du between friends, as the Japanese does.
-# Floors are given as in Japan (二階 = floor 2; German erster Stock). Companies and people (緑商会, 林) are invented.
-@cols ja en de zh-Hans ko
+# Word and grammar lines: part|Japanese|English
+# Conversation lines: part|A in both columns|B's reply in both columns (the reply carries the brackets)
+# Floors are given as in Japan (二階 = floor 2). Companies and people (緑商会, 林) are invented.
+@cols ja en
 @taught ja
-@title words.1|Business and economics|Wirtschaft und Unternehmen|商务和经济|비즈니스와 경제
-@title words.2|Politics, law and society|Politik, Recht und Gesellschaft|政治、法律和社会|정치, 법, 사회
-@title words.3|Science, technology and the environment|Wissenschaft, Technik und Umwelt|科学、技术和环境|과학, 기술, 환경
-@title words.4|Health, medicine and welfare|Gesundheit, Medizin und Soziales|健康、医疗和福利|건강, 의료, 복지
-@title words.5|Education and culture|Bildung und Kultur|教育和文化|교육과 문화
-@title words.6|Media and communication|Medien und Kommunikation|媒体和交流|미디어와 소통
-@title words.7|Abstract nouns and Sino-Japanese words|Abstrakte Nomen und sinojapanische Wörter|抽象名词和汉字词|추상 명사와 한자어
-@title words.8|Verbs, adjectives, adverbs, sound words and set phrases|Verben, Adjektive, Adverbien, Lautwörter und feste Wendungen|动词、形容词、副词、拟声拟态词和固定说法|동사, 형용사, 부사, 의성어·의태어, 관용 표현
-@title grammar.1|Concession, contrast, cause and scope|Einräumung, Gegensatz, Ursache und Umfang|让步、对比、原因和范围|양보, 대비, 원인, 범위
-@title grammar.2|Advice, no choice, feelings, timing and business keigo|Rat, keine Wahl, Gefühle, Zeitpunkt und Keigo im Beruf|建议、不得不、情感、时机和商务敬语|조언, 어쩔 수 없음, 감정, 시점, 비즈니스 경어
-@title talk.1|Business: meetings, calls, emails, complaints and interviews|Beruf: Besprechungen, Anrufe, E-Mails, Beschwerden und Vorstellungsgespräche|商务：会议、电话、邮件、投诉和面试|비즈니스: 회의, 전화, 메일, 불만 응대, 면접
-@title talk.2|Presentations, offices, the news and polite disagreement|Präsentationen, Ämter, Nachrichten und höflicher Widerspruch|发表、窗口咨询、时事和委婉的反对|발표, 창구 상담, 뉴스, 정중한 반대
-# @goal part|example in Japanese|why en|why de|why zh-Hans|why ko|can en|can de|can zh-Hans|can ko
-@goal words.1|円高の影響で、輸出企業の利益が減少しました。|N2 is the level many Japanese companies ask for, and business news is full of these words: 利益 and 損失, 需要 and 供給, 赤字 and 黒字. “{ex}”|N2 ist die Stufe, die viele japanische Firmen verlangen, und Wirtschaftsnachrichten sind voll von diesen Wörtern: 利益 und 損失, 需要 und 供給, 赤字 und 黒字. „{ex}“|N2 是很多日本公司要求的水平，经济新闻里到处是这些词：利益 和 損失，需要 和 供給，赤字 和 黒字。“{ex}”|N2는 많은 일본 회사가 요구하는 수준이고, 경제 뉴스에는 利益와 損失, 需要와 供給, 赤字와 黒字 같은 말이 가득합니다. “{ex}”|Recognise and type about 50 words for business and the economy, and understand them in business news, company notices and a quote or an invoice.|Etwa 50 Wörter für Wirtschaft und Unternehmen erkennen und tippen, und sie in Wirtschaftsnachrichten, Firmenmitteilungen, einem Angebot oder einer Rechnung verstehen.|认识并能打出约50个关于商务和经济的词，并能在经济新闻、公司通知、报价单或账单中看懂。|비즈니스와 경제에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 경제 뉴스, 회사 공지, 견적서나 청구서에서 이해할 수 있습니다.
-@goal words.2|新しい法律をめぐって、国会で議論が続いています。|To follow Japanese news you need the words of the Diet, the courts and the big social questions: 少子化, 高齢化 and 格差. “{ex}”|Um japanische Nachrichten zu verfolgen, brauchst du die Wörter von Parlament, Gericht und den großen gesellschaftlichen Fragen: 少子化, 高齢化 und 格差. „{ex}“|想看懂日本的新闻，就需要国会、法院以及重大社会问题的词：少子化、高齢化、格差。“{ex}”|일본 뉴스를 따라가려면 국회, 법원, 그리고 少子化, 高齢化, 格差 같은 큰 사회 문제의 말이 필요합니다. “{ex}”|Recognise and type about 50 words for politics, law and society, and understand them in news headlines, reports on trials and debates about social issues.|Etwa 50 Wörter für Politik, Recht und Gesellschaft erkennen und tippen, und sie in Schlagzeilen, Gerichtsberichten und Debatten über gesellschaftliche Fragen verstehen.|认识并能打出约50个关于政治、法律和社会的词，并能在新闻标题、审判报道和社会问题的讨论中看懂。|정치, 법, 사회에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 뉴스 헤드라인, 재판 보도, 사회 문제 토론에서 이해할 수 있습니다.
-@goal words.3|二酸化炭素の排出を減らす技術が開発されました。|Science and the environment are a favourite topic of N2 reading texts: experiments, new technology, energy and the planet. “{ex}”|Wissenschaft und Umwelt sind ein Lieblingsthema der N2-Lesetexte: Experimente, neue Technik, Energie und der Planet. „{ex}“|科学和环境是 N2 阅读文章最常见的话题之一：实验、新技术、能源和地球。“{ex}”|과학과 환경은 N2 독해 지문에서 자주 나오는 주제입니다. 실험, 신기술, 에너지, 그리고 지구. “{ex}”|Recognise and type about 50 words for science, technology, energy and the environment, and understand them in an article or an explanatory text.|Etwa 50 Wörter für Wissenschaft, Technik, Energie und Umwelt erkennen und tippen, und sie in einem Artikel oder einem Sachtext verstehen.|认识并能打出约50个关于科学、技术、能源和环境的词，并能在文章或说明文中看懂。|과학, 기술, 에너지, 환경에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 기사나 설명문에서 이해할 수 있습니다.
-@goal words.4|この薬には副作用があるので、医師の指示に従ってください。|Japan has one of the oldest populations in the world, so care, pensions and medicine are in the news every day, and you need them yourself at the clinic and the pharmacy. “{ex}”|Japan hat eine der ältesten Bevölkerungen der Welt: Pflege, Renten und Medizin sind jeden Tag in den Nachrichten, und in Praxis und Apotheke brauchst du die Wörter selbst. „{ex}“|日本是世界上老龄化最严重的国家之一，护理、养老金和医疗每天都上新闻；在医院和药店，你自己也用得上这些词。“{ex}”|일본은 세계에서 가장 고령화된 나라 중 하나라서 간병, 연금, 의료가 매일 뉴스에 나오고, 병원과 약국에서도 직접 이 말들이 필요합니다. “{ex}”|Recognise and type about 50 words for medicine, care and welfare, and understand them on a prescription, at a clinic or in news about care for the elderly.|Etwa 50 Wörter für Medizin, Pflege und Soziales erkennen und tippen, und sie auf einem Rezept, in der Praxis oder in Nachrichten über die Pflege älterer Menschen verstehen.|认识并能打出约50个关于医疗、护理和福利的词，并能在处方上、医院里或关于老年人护理的新闻中看懂。|의료, 간병, 복지에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 처방전, 병원, 노인 돌봄에 관한 뉴스에서 이해할 수 있습니다.
-@goal words.5|大学で日本の古典文学を研究しています。|From entrance exams and cram schools to kabuki and haiku: these words let you talk about how Japan learns and what it keeps from its past. “{ex}”|Von Aufnahmeprüfungen und Nachhilfeschulen bis zu Kabuki und Haiku: Mit diesen Wörtern sprichst du darüber, wie Japan lernt und was es aus seiner Vergangenheit bewahrt. „{ex}“|从入学考试、补习班到歌舞伎和俳句：这些词能让你谈论日本人怎样学习，以及日本保留了哪些传统。“{ex}”|입시와 학원부터 가부키와 하이쿠까지. 이 말들로 일본이 어떻게 배우고 과거에서 무엇을 지켜 왔는지 이야기할 수 있습니다. “{ex}”|Recognise and type about 50 words for school, university, the arts and tradition, and understand them in a university notice, a museum guide or an essay on culture.|Etwa 50 Wörter für Schule, Universität, Kunst und Tradition erkennen und tippen, und sie in einem Aushang der Universität, einem Museumsführer oder einem Essay über Kultur verstehen.|认识并能打出约50个关于学校、大学、艺术和传统的词，并能在大学通知、博物馆介绍或关于文化的随笔中看懂。|학교, 대학, 예술, 전통에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 대학 공지, 박물관 안내, 문화에 관한 수필에서 이해할 수 있습니다.
-@goal words.6|その記事はネットで拡散され、大きな話題になりました。|News, ads, posts that go viral and the emails you write at work: N2 expects you to follow how information travels in Japan. “{ex}”|Nachrichten, Werbung, Posts, die viral gehen, und die E-Mails im Beruf: Auf N2 sollst du verfolgen können, wie Informationen in Japan unterwegs sind. „{ex}“|新闻、广告、在网上疯传的帖子和工作中写的邮件：到了 N2，要能看懂信息在日本是怎样传播的。“{ex}”|뉴스, 광고, 퍼져 나가는 게시물, 그리고 업무 메일. N2에서는 일본에서 정보가 어떻게 오가는지 따라갈 수 있어야 합니다. “{ex}”|Recognise and type about 50 words for the press, TV, the internet and email, and understand them in a news site, a forum post or a business email.|Etwa 50 Wörter für Presse, Fernsehen, Internet und E-Mail erkennen und tippen, und sie auf einer Nachrichtenseite, in einem Forenbeitrag oder einer geschäftlichen E-Mail verstehen.|认识并能打出约50个关于报纸、电视、网络和邮件的词，并能在新闻网站、论坛帖子或商务邮件中看懂。|언론, 텔레비전, 인터넷, 메일에 관한 약 50개의 단어를 알아보고 입력할 수 있으며, 뉴스 사이트, 게시판 글, 업무 메일에서 이해할 수 있습니다.
-@goal words.7|この問題を解決するには、さまざまな要因を考慮する必要があります。|N2 texts argue: they weigh 要因, set 条件, take a 立場 and look for the 本質. These two-kanji words carry the logic of every essay and report. “{ex}”|N2-Texte argumentieren: Sie wägen 要因 ab, stellen 条件, beziehen einen 立場 und suchen das 本質. Diese Wörter aus zwei Kanji tragen die Logik jedes Essays und Berichts. „{ex}“|N2 的文章重在论述：分析 要因，提出 条件，表明 立場，寻找 本質。这些两个汉字的词撑起了每一篇评论和报告的逻辑。“{ex}”|N2 지문은 논리를 펼칩니다. 要因을 따지고, 条件을 걸고, 立場을 밝히고, 本質을 찾습니다. 이 한자어들이 모든 논설문과 보고서의 뼈대입니다. “{ex}”|Recognise and type about 50 abstract nouns and Sino-Japanese verbs, and understand how they carry the argument in an essay, a report or a meeting.|Etwa 50 abstrakte Nomen und sinojapanische Verben erkennen und tippen, und verstehen, wie sie die Argumentation in einem Essay, einem Bericht oder einer Besprechung tragen.|认识并能打出约50个抽象名词和汉字词动词，并能看懂它们在评论、报告或会议中怎样承担论述。|추상 명사와 한자어 동사 약 50개를 알아보고 입력할 수 있으며, 논설문, 보고서, 회의에서 이 말들이 논리를 어떻게 이끄는지 이해할 수 있습니다.
-@goal words.8|締め切りが迫っているので、いらいらしています。|The words that make Japanese sound natural: verbs of written Japanese like 補う and 促す, sound words like ぐっすり and いらいら, and the set phrases of every business email. “{ex}”|Die Wörter, mit denen Japanisch natürlich klingt: Verben der Schriftsprache wie 補う und 促す, Lautwörter wie ぐっすり und いらいら und die festen Wendungen jeder geschäftlichen E-Mail. „{ex}“|让日语听起来地道的词：補う、促す 这样的书面动词，ぐっすり、いらいら 这样的拟声拟态词，以及每封商务邮件都会用的固定说法。“{ex}”|일본어를 자연스럽게 만드는 말들. 補う, 促す 같은 문어 동사, ぐっすり, いらいら 같은 의성어·의태어, 그리고 모든 업무 메일에 쓰는 관용 표현입니다. “{ex}”|Recognise and type about 50 verbs, adjectives, adverbs, sound words and set phrases, choose adverbs such as 必ずしも and 一向に that need a negative, and choose the right set phrase in a business email or call.|Etwa 50 Verben, Adjektive, Adverbien, Lautwörter und feste Wendungen erkennen und tippen, Adverbien wie 必ずしも und 一向に wählen, die eine Verneinung brauchen, und die richtige Wendung in einer geschäftlichen E-Mail oder einem Anruf wählen.|认识并能打出约50个动词、形容词、副词、拟声拟态词和固定说法，能选对 必ずしも、一向に 等需要否定的副词，并能在商务邮件或电话中选对固定说法。|동사, 형용사, 부사, 의성어·의태어, 관용 표현 약 50개를 알아보고 입력할 수 있으며, 必ずしも, 一向に처럼 부정과 함께 쓰는 부사를 고르고, 업무 메일이나 전화에서 알맞은 관용 표현을 고를 수 있습니다.
-@goal grammar.1|大雨にもかかわらず、大勢の人が集まりました。|N2 grammar is the grammar of reasoning: “despite” (にもかかわらず), “for a” (にしては), “now that” (以上, からには), “because of” (おかげで, せいで) and “based on” (に基づいて). Newspapers, reports and meetings are built from it. “{ex}”|Die N2-Grammatik ist die Grammatik des Argumentierens: „trotz“ (にもかかわらず), „dafür, dass“ (にしては), „da nun einmal“ (以上, からには), „wegen“ (おかげで, せいで) und „auf Grundlage von“ (に基づいて). Zeitungen, Berichte und Besprechungen bauen darauf auf. „{ex}“|N2 的语法是用来讲道理的：“尽管”（にもかかわらず）、“作为……来说”（にしては）、“既然”（以上、からには）、“多亏、都怪”（おかげで、せいで）和“根据”（に基づいて）。报纸、报告和会议都离不开它们。“{ex}”|N2 문법은 논리를 펼치는 문법입니다. ‘-에도 불구하고’(にもかかわらず), ‘-치고는’(にしては), ‘-한 이상’(以上, からには), ‘-덕분에, -탓에’(おかげで, せいで), ‘-에 근거해’(に基づいて). 신문, 보고서, 회의가 모두 이것으로 이루어집니다. “{ex}”|Recognise and choose between にかかわらず and にもかかわらず, にしては and わりに, ものの and にせよ, 上で, 以上 and からには, おかげで and せいで, and につれて and に伴って; recognise and type ばかりか, にわたって, をめぐって, に基づいて, に沿って and をきっかけに.|Zwischen にかかわらず und にもかかわらず, にしては und わりに, ものの und にせよ, 上で, 以上 und からには, おかげで und せいで sowie につれて und に伴って erkennen und wählen; ばかりか, にわたって, をめぐって, に基づいて, に沿って und をきっかけに erkennen und tippen.|能认出并区分 にかかわらず 和 にもかかわらず、にしては 和 わりに、ものの 和 にせよ、上で、以上 和 からには、おかげで 和 せいで、につれて 和 に伴って；认识并能打出 ばかりか、にわたって、をめぐって、に基づいて、に沿って 和 をきっかけに。|にかかわらず와 にもかかわらず, にしては와 わりに, ものの와 にせよ, 上で, 以上, からには, おかげで와 せいで, につれて와 に伴って를 알아보고 구별해 고를 수 있으며, ばかりか, にわたって, をめぐって, に基づいて, に沿って, をきっかけに를 알아보고 입력할 수 있습니다.
-@goal grammar.2|資料が届き次第、お送りいたします。|N2 grammar also says how you feel about what happens: there is no choice (ざるを得ない), it could go wrong (かねない), you cannot help it (ずにはいられない). And it gives you the keigo of the office: お持ちいたします, でございます, ていただけますか. “{ex}”|Die N2-Grammatik sagt auch, wie du zu dem stehst, was geschieht: Es gibt keine Wahl (ざるを得ない), es könnte schiefgehen (かねない), du kannst nicht anders (ずにはいられない). Und sie gibt dir das Keigo des Büros: お持ちいたします, でございます, ていただけますか. „{ex}“|N2 的语法还能表达你对事情的态度：不得不（ざるを得ない）、恐怕会出问题（かねない）、忍不住（ずにはいられない）。它还教你办公室里的敬语：お持ちいたします、でございます、ていただけますか。“{ex}”|N2 문법은 일어나는 일에 대한 마음도 표현합니다. 어쩔 수 없다(ざるを得ない), 잘못될 수도 있다(かねない), 참을 수 없다(ずにはいられない). 그리고 사무실의 경어 お持ちいたします, でございます, ていただけますか도 배웁니다. “{ex}”|Recognise and choose between ことだ and ものだ, わけにはいかない and ざるを得ない, かねない and かねる, and っこない, ようがない and がたい; understand ずにはいられない and てならない; choose between 次第, とたん and かと思うと; and understand and choose humble and polite forms such as お～いたす, でございます and ていただけますか.|Zwischen ことだ und ものだ, わけにはいかない und ざるを得ない, かねない und かねる sowie っこない, ようがない und がたい erkennen und wählen; ずにはいられない und てならない verstehen; zwischen 次第, とたん und かと思うと wählen; und bescheidene und höfliche Formen wie お～いたす, でございます und ていただけますか verstehen und wählen.|能认出并区分 ことだ 和 ものだ、わけにはいかない 和 ざるを得ない、かねない 和 かねる，以及 っこない、ようがない 和 がたい；看懂 ずにはいられない 和 てならない；能在 次第、とたん 和 かと思うと 之间选对；并能看懂、选对 お～いたす、でございます、ていただけますか 等自谦和礼貌的说法。|ことだ와 ものだ, わけにはいかない와 ざるを得ない, かねない와 かねる, っこない, ようがない, がたい를 알아보고 구별해 고를 수 있으며, ずにはいられない와 てならない를 이해하고, 次第, とたん, かと思うと 중에서 고르고, お～いたす, でございます, ていただけますか 같은 겸양·정중 표현을 이해하고 고를 수 있습니다.
-@goal talk.1|一度社に持ち帰って検討させていただけますか。|Business Japanese at N2: negotiating without saying no, taking calls for a colleague, reading a client's email aloud, calming an angry customer and answering the classic interview questions. “{ex}”|Japanisch im Beruf auf N2: verhandeln, ohne Nein zu sagen, Anrufe für Kollegen annehmen, die E-Mail eines Kunden vorlesen, einen verärgerten Kunden beruhigen und die klassischen Fragen im Vorstellungsgespräch beantworten. „{ex}“|N2 的商务日语：不直接说“不”地谈判、替同事接电话、读客户的邮件、安抚生气的客人，以及回答面试的经典问题。“{ex}”|N2의 비즈니스 일본어. ‘아니요’라고 하지 않고 협상하기, 동료 대신 전화 받기, 거래처 메일 읽기, 화난 손님 응대하기, 면접의 단골 질문에 답하기. “{ex}”|Understand and choose the right reply in meetings and negotiations, on calls with clients, when an email is read out, when handling complaints and in a job interview.|In Besprechungen und Verhandlungen, bei Anrufen von Kunden, beim Vorlesen einer E-Mail, bei Beschwerden und im Vorstellungsgespräch verstehen und die richtige Antwort wählen.|在会议和谈判中、和客户通电话时、有人读邮件时、处理投诉时以及面试时，能听懂并选出合适的回答。|회의와 협상, 거래처와의 전화, 메일을 읽어 줄 때, 불만 응대, 면접에서 상대의 말을 이해하고 알맞은 대답을 고를 수 있습니다.
-@goal talk.2|お言葉ですが、費用の面で少し心配があります。|At N2 you give a presentation, explain your case at an office counter, talk about the news, and disagree with your boss without offending anyone. “{ex}”|Auf N2 hältst du eine Präsentation, erklärst dein Anliegen am Schalter, sprichst über die Nachrichten und widersprichst deinem Chef, ohne jemanden zu verletzen. „{ex}“|到了 N2，你要能做发表、在窗口说明自己的情况、谈论时事，还要能在不得罪人的情况下反对上司的意见。“{ex}”|N2에서는 발표를 하고, 관공서 창구에서 사정을 설명하고, 뉴스에 대해 이야기하고, 아무도 기분 상하지 않게 상사의 의견에 반대할 수 있어야 합니다. “{ex}”|Understand and choose the right reply during a presentation, at the immigration office, the job centre, the city office and the bank, when talking about the news, and when disagreeing politely.|Bei einer Präsentation, bei der Einwanderungsbehörde, der Arbeitsagentur, dem Amt und der Bank, im Gespräch über die Nachrichten und beim höflichen Widersprechen verstehen und die richtige Antwort wählen.|在发表时，在入管局、职业介绍所、市政府和银行的窗口，在谈论时事以及委婉地表示反对时，能听懂并选出合适的回答。|발표할 때, 출입국 관리 사무소, 고용 센터, 구청, 은행 창구에서, 뉴스 이야기를 할 때, 정중하게 반대할 때 상대의 말을 이해하고 알맞은 대답을 고를 수 있습니다.
-words.1|[株式{かぶしき}]|shares (in a company)|Aktien|股份；股票|주식
-words.1|[株主{かぶぬし}]|shareholder|Aktionär; Aktionärin|股东|주주
-words.1|[株価{かぶか}]|share price|Aktienkurs|股价|주가
-words.1|[投資{とうし}する]|to invest|investieren|投资|투자하다
-words.1|[資本{しほん}]|capital|Kapital|资本|자본
-words.1|[利益{りえき}]|profit; benefit|Gewinn; Profit|利润；利益|이익
-words.1|[損失{そんしつ}]|loss|Verlust|损失|손실
-words.1|[赤字{あかじ}]|deficit; being in the red|Defizit; rote Zahlen|赤字；亏损|적자
-words.1|[黒字{くろじ}]|surplus; being in the black|Überschuss; schwarze Zahlen|盈余；盈利|흑자
-words.1|[需要{じゅよう}]|demand|Nachfrage|需求|수요
-words.1|[供給{きょうきゅう}]|supply|Angebot; Versorgung|供给；供应|공급
-words.1|[市場{しじょう}]|market (economy)|Markt (Wirtschaft)|市场|시장
-words.1|[価格{かかく}]|price (formal)|Preis (förmlich)|价格|가격
-words.1|[消費{しょうひ}する]|to consume; to spend|verbrauchen; konsumieren|消费；消耗|소비하다
-words.1|[生産{せいさん}する]|to produce; to manufacture|produzieren; herstellen|生产|생산하다
-words.1|[輸出{ゆしゅつ}する]|to export|exportieren|出口|수출하다
-words.1|[輸入{ゆにゅう}する]|to import|importieren|进口|수입하다
-words.1|[貿易{ぼうえき}]|(foreign) trade|Außenhandel|贸易|무역
-words.1|[為替{かわせ}]|currency exchange; exchange rate|Devisen; Wechselkurs|外汇；汇率|외환; 환율
-words.1|[円高{えんだか}]|strong yen|starker Yen|日元升值|엔고; 엔화 강세
-words.1|[物流{ぶつりゅう}]|logistics; distribution|Logistik|物流|물류
-words.1|[業界{ぎょうかい}]|industry; the trade|Branche|行业；业界|업계
-words.1|[業績{ぎょうせき}]|business results|Geschäftsergebnis|业绩|실적
-words.1|[決算{けっさん}]|financial results; closing of accounts|Jahresabschluss; Bilanz|决算；结算|결산
-words.1|[本社{ほんしゃ}]|head office|Hauptsitz; Zentrale|总公司；总部|본사
-words.1|[支店{してん}]|branch (office)|Filiale; Zweigstelle|分店；分公司|지점
-words.1|[部署{ぶしょ}]|department; section (in a company)|Abteilung|部门|부서
-words.1|[人事{じんじ}]|personnel; human resources|Personalwesen|人事|인사
-words.1|[昇進{しょうしん}する]|to be promoted|befördert werden|升职；晋升|승진하다
-words.1|[給与{きゅうよ}]|salary; pay (formal)|Gehalt; Vergütung|薪酬；工资（正式）|급여
-words.1|[年収{ねんしゅう}]|annual income|Jahreseinkommen|年收入|연 수입; 연봉
-words.1|[雇用{こよう}]|employment|Beschäftigung; Anstellung|雇用；就业|고용
-words.1|[正社員{せいしゃいん}]|permanent employee|Festangestellte(r)|正式员工|정규직 사원
-words.1|[派遣{はけん}]|dispatch; temporary staffing|Entsendung; Zeitarbeit|派遣|파견
-words.1|[顧客{こきゃく}]|customer (formal)|Kundschaft; Kunde|顾客|고객
-words.1|[見積{みつ}もり]|estimate; quote|Kostenvoranschlag|报价；估价|견적
-words.1|[請求書{せいきゅうしょ}]|invoice; bill|Rechnung|账单；请款单|청구서
-words.1|[領収書{りょうしゅうしょ}]|formal receipt|Quittung|收据|영수증
-words.1|[納期{のうき}]|delivery date|Liefertermin|交货期|납기
-words.1|[在庫{ざいこ}]|stock; inventory|Lagerbestand|库存|재고
-words.1|[企画{きかく}]|planning; project|Planung; Projekt|企划；策划|기획
-words.1|[戦略{せんりゃく}]|strategy|Strategie|战略；策略|전략
-words.1|[競争{きょうそう}する]|to compete|konkurrieren; wetteifern|竞争|경쟁하다
-words.1|[倒産{とうさん}する]|to go bankrupt|in Konkurs gehen|倒闭；破产|도산하다; 파산하다
-words.1|[削減{さくげん}する]|to cut; to reduce|kürzen; senken|削减|삭감하다; 줄이다
-words.1|[拡大{かくだい}する]|to expand; to enlarge|erweitern; ausweiten|扩大|확대하다
-words.1|[値上{ねあ}げ]|price rise|Preiserhöhung|涨价|가격 인상
-words.1|[支払{しはら}い]|payment|Zahlung|支付；付款|지불
-words.1|[経費{けいひ}]|business expenses|Betriebskosten; Spesen|经费；开支|경비
-words.1|[取引{とりひき}]|deal; transaction|Geschäft; Transaktion|交易|거래
-words.2|[国会{こっかい}]|the Diet; parliament|Parlament (in Japan)|国会|국회
-words.2|[議員{ぎいん}]|member of parliament|Abgeordnete(r)|议员|의원
-words.2|[首相{しゅしょう}]|prime minister|Premierminister(in)|首相|총리; 수상
-words.2|[大臣{だいじん}]|minister (of state)|Minister(in)|大臣；部长|장관
-words.2|[政党{せいとう}]|political party|Partei|政党|정당
-words.2|[与党{よとう}]|ruling party|Regierungspartei|执政党|여당
-words.2|[野党{やとう}]|opposition party|Oppositionspartei|在野党|야당
-words.2|[内閣{ないかく}]|cabinet|Kabinett|内阁|내각
-words.2|[政策{せいさく}]|policy (political)|politische Maßnahme; Politik|政策|정책
-words.2|[憲法{けんぽう}]|constitution|Verfassung|宪法|헌법
-words.2|[条約{じょうやく}]|treaty|Abkommen; Staatsvertrag|条约|조약
-words.2|[外交{がいこう}]|diplomacy; foreign relations|Diplomatie; Außenpolitik|外交|외교
-words.2|[投票{とうひょう}する]|to vote|abstimmen; wählen|投票|투표하다
-words.2|[候補者{こうほしゃ}]|candidate|Kandidat(in)|候选人|후보자
-words.2|[世論{よろん}]|public opinion|öffentliche Meinung|舆论|여론
-words.2|[議論{ぎろん}する]|to discuss; to debate|diskutieren; debattieren|讨论；争论|논의하다
-words.2|[改正{かいせい}する]|to amend; to revise (a law)|ändern; novellieren|修改；修订|개정하다
-words.2|[実施{じっし}する]|to carry out; to implement|durchführen|实施|실시하다
-words.2|[導入{どうにゅう}する]|to introduce (a system)|einführen|引进；导入|도입하다
-words.2|[廃止{はいし}する]|to abolish|abschaffen|废除；废止|폐지하다
-words.2|[規制{きせい}]|regulation; restriction|Regulierung; Beschränkung|限制；管制|규제
-words.2|[対策{たいさく}]|measures; countermeasure|Maßnahme; Gegenmaßnahme|对策；措施|대책
-words.2|[課題{かだい}]|issue to tackle; task|Aufgabe; Herausforderung|课题；有待解决的问题|과제
-words.2|[自治体{じちたい}]|local government|Kommune; Gemeinde|地方政府|지방 자치 단체
-words.2|[行政{ぎょうせい}]|public administration|öffentliche Verwaltung|行政|행정
-words.2|[公共{こうきょう}]|public|öffentlich|公共|공공
-words.2|[裁判{さいばん}]|trial; lawsuit|Gerichtsverfahren; Prozess|审判；诉讼|재판
-words.2|[裁判所{さいばんしょ}]|court (of law)|Gericht|法院|법원
-words.2|[判決{はんけつ}]|verdict; ruling|Urteil|判决|판결
-words.2|[弁護士{べんごし}]|lawyer|Anwalt; Anwältin|律师|변호사
-words.2|[犯罪{はんざい}]|crime|Verbrechen|犯罪|범죄
-words.2|[容疑者{ようぎしゃ}]|suspect|Verdächtige(r)|嫌疑人|용의자
-words.2|[被害者{ひがいしゃ}]|victim|Opfer; Geschädigte(r)|受害者|피해자
-words.2|[証拠{しょうこ}]|evidence; proof|Beweis|证据|증거
-words.2|[違反{いはん}する]|to violate; to break (a rule)|verstoßen gegen|违反|위반하다
-words.2|[罰金{ばっきん}]|fine (penalty)|Geldstrafe; Bußgeld|罚款|벌금
-words.2|[訴{うった}える]|to sue; to appeal (to)|verklagen; appellieren|起诉；诉说|고소하다; 호소하다
-words.2|[人権{じんけん}]|human rights|Menschenrechte|人权|인권
-words.2|[平等{びょうどう}]|equality|Gleichheit; gleichberechtigt|平等|평등
-words.2|[民主主義{みんしゅしゅぎ}]|democracy|Demokratie|民主主义|민주주의
-words.2|[少子化{しょうしか}]|falling birth rate|sinkende Geburtenrate|少子化；出生率下降|저출산
-words.2|[高齢化{こうれいか}]|ageing (of the population)|Überalterung|老龄化|고령화
-words.2|[格差{かくさ}]|gap; disparity|Gefälle; Ungleichheit|差距|격차
-words.2|[貧困{ひんこん}]|poverty|Armut|贫困|빈곤
-words.2|[移民{いみん}]|immigrant; immigration|Einwanderer; Einwanderung|移民|이민
-words.2|[治安{ちあん}]|public safety; law and order|öffentliche Sicherheit|治安|치안
-words.2|[抗議{こうぎ}する]|to protest|protestieren|抗议|항의하다
-words.2|[主張{しゅちょう}する]|to claim; to insist|behaupten; vertreten|主张|주장하다
-words.2|[支持{しじ}する]|to support (a party, an idea)|befürworten; unterstützen (eine Partei, eine Idee)|支持|지지하다
-words.2|[署名{しょめい}]|signature|Unterschrift|签名|서명
-words.3|[科学{かがく}]|science|Wissenschaft|科学|과학
-words.3|[技術{ぎじゅつ}]|technology; skill|Technik; Technologie|技术|기술
-words.3|[研究者{けんきゅうしゃ}]|researcher|Forscher(in)|研究人员|연구자
-words.3|[実験{じっけん}]|experiment|Experiment|实验|실험
-words.3|[理論{りろん}]|theory|Theorie|理论|이론
-words.3|[仮説{かせつ}]|hypothesis|Hypothese|假说；假设|가설
-words.3|[分析{ぶんせき}する]|to analyse|analysieren|分析|분석하다
-words.3|[開発{かいはつ}する]|to develop (a product, technology)|entwickeln|开发；研发|개발하다
-words.3|[発明{はつめい}する]|to invent|erfinden|发明|발명하다
-words.3|[発見{はっけん}する]|to discover|entdecken|发现|발견하다
-words.3|[装置{そうち}]|device; apparatus|Gerät; Anlage|装置；设备|장치
-words.3|[機能{きのう}]|function|Funktion|功能|기능
-words.3|[性能{せいのう}]|performance (of a machine)|Leistung (einer Maschine)|性能|성능
-words.3|[人工知能{じんこうちのう}]|artificial intelligence|künstliche Intelligenz|人工智能|인공지능
-words.3|[データ]|data|Daten|数据|데이터
-words.3|[自動{じどう}]|automatic|automatisch|自动|자동
-words.3|[効率{こうりつ}]|efficiency|Effizienz|效率|효율
-words.3|[精密{せいみつ}]|precision; finely made|präzise; Präzisions-|精密|정밀
-words.3|[素材{そざい}]|material (for making things)|Material; Werkstoff|素材；材料|소재
-words.3|[物質{ぶっしつ}]|substance; matter|Stoff; Substanz|物质|물질
-words.3|[細胞{さいぼう}]|cell (biology)|Zelle|细胞|세포
-words.3|[遺伝子{いでんし}]|gene|Gen|基因|유전자
-words.3|[惑星{わくせい}]|planet|Planet|行星|행성
-words.3|[衛星{えいせい}]|satellite|Satellit|卫星|위성
-words.3|[観測{かんそく}する]|to observe (scientifically)|beobachten (wissenschaftlich)|观测|관측하다
-words.3|[予測{よそく}する]|to predict; to forecast|vorhersagen|预测|예측하다
-words.3|[普及{ふきゅう}する]|to spread; to become widespread|sich verbreiten; sich durchsetzen|普及|보급되다
-words.3|[電力{でんりょく}]|electric power|Strom; elektrische Energie|电力|전력
-words.3|[原子力{げんしりょく}]|nuclear power|Kernkraft|核能；原子能|원자력
-words.3|[太陽光{たいようこう}]|sunlight; solar (power)|Sonnenlicht; Solar-|太阳光|태양광
-words.3|[燃料{ねんりょう}]|fuel|Brennstoff; Kraftstoff|燃料|연료
-words.3|[排出{はいしゅつ}する]|to emit; to discharge|ausstoßen|排放；排出|배출하다
-words.3|[二酸化炭素{にさんかたんそ}]|carbon dioxide|Kohlendioxid|二氧化碳|이산화탄소
-words.3|[酸素{さんそ}]|oxygen|Sauerstoff|氧气|산소
-words.3|[生態系{せいたいけい}]|ecosystem|Ökosystem|生态系统|생태계
-words.3|[絶滅{ぜつめつ}する]|to become extinct|aussterben|灭绝|멸종하다
-words.3|[保護{ほご}する]|to protect|schützen|保护|보호하다
-words.3|[森林{しんりん}]|forest (land); woodland|Wald; Waldgebiet|森林|삼림
-words.3|[砂漠{さばく}]|desert|Wüste|沙漠|사막
-words.3|[廃棄物{はいきぶつ}]|waste|Abfälle|废弃物|폐기물
-words.3|[持続可能{じぞくかのう}]|sustainable|nachhaltig|可持续|지속 가능
-words.3|[気象{きしょう}]|weather (science); meteorology|Wetter (Meteorologie)|气象|기상
-words.3|[防災{ぼうさい}]|disaster prevention|Katastrophenschutz|防灾|방재
-words.3|[原料{げんりょう}]|raw material|Rohstoff|原料|원료
-words.3|[数値{すうち}]|numerical value; figure|Zahlenwert; Messwert|数值|수치
-words.3|[測定{そくてい}する]|to measure|messen|测定；测量|측정하다
-words.3|[改良{かいりょう}する]|to improve (a product, a method)|verbessern|改良|개량하다
-words.3|[応用{おうよう}する]|to apply (in practice)|anwenden|运用；（在实践中）使用|응용하다
-words.3|[電子{でんし}]|electronic; electron|elektronisch; Elektron|电子|전자
-words.3|[半導体{はんどうたい}]|semiconductor|Halbleiter|半导体|반도체
-words.4|[医療{いりょう}]|medical care|medizinische Versorgung|医疗|의료
-words.4|[福祉{ふくし}]|welfare|Sozialwesen; Wohlfahrt|福利；社会福利|복지
-words.4|[介護{かいご}する]|to care for (the elderly, people with disabilities)|pflegen (alte Menschen, Menschen mit Behinderung)|照护（老人、残障人士）|돌보다; 간병하다 (노인, 장애인)
-words.4|[年金{ねんきん}]|pension|Rente|养老金|연금
-words.4|[保険{ほけん}]|insurance|Versicherung|保险|보험
-words.4|[感染{かんせん}する]|to be infected|sich anstecken; infiziert werden|感染|감염되다
-words.4|[予防接種{よぼうせっしゅ}]|vaccination|Impfung|预防接种|예방 접종
-words.4|[免疫{めんえき}]|immunity|Immunität; Abwehrkräfte|免疫|면역
-words.4|[診断{しんだん}する]|to diagnose|diagnostizieren|诊断|진단하다
-words.4|[処方箋{しょほうせん}]|prescription|Rezept (ärztlich)|处方|처방전
-words.4|[副作用{ふくさよう}]|side effect|Nebenwirkung|副作用|부작용
-words.4|[薬局{やっきょく}]|pharmacy|Apotheke|药店|약국
-words.4|[内科{ないか}]|internal medicine|innere Medizin|内科|내과
-words.4|[外科{げか}]|surgery (department)|Chirurgie|外科|외과
-words.4|[小児科{しょうにか}]|paediatrics|Kinderheilkunde|儿科|소아과
-words.4|[血圧{けつあつ}]|blood pressure|Blutdruck|血压|혈압
-words.4|[血液{けつえき}]|blood (medical)|Blut (medizinisch)|血液|혈액
-words.4|[脳{のう}]|brain|Gehirn|脑|뇌
-words.4|[肺{はい}]|lung|Lunge|肺|폐
-words.4|[神経{しんけい}]|nerve|Nerv|神经|신경
-words.4|[骨折{こっせつ}する]|to break a bone|sich einen Knochen brechen|骨折|골절되다
-words.4|[発熱{はつねつ}]|fever (formal)|Fieber (fachsprachlich)|发烧；发热|발열
-words.4|[下痢{げり}]|diarrhoea|Durchfall|腹泻|설사
-words.4|[めまい]|dizziness|Schwindel|头晕|현기증
-words.4|[疲労{ひろう}]|fatigue|Erschöpfung|疲劳|피로
-words.4|[慢性{まんせい}]|chronic|chronisch|慢性|만성
-words.4|[障害{しょうがい}]|disability; obstacle|Behinderung; Hindernis|障碍；残疾|장애
-words.4|[高齢者{こうれいしゃ}]|elderly person|ältere Menschen; Senior(in)|老年人|고령자
-words.4|[寿命{じゅみょう}]|lifespan|Lebenserwartung; Lebensdauer|寿命|수명
-words.4|[肥満{ひまん}]|obesity|Fettleibigkeit|肥胖|비만
-words.4|[禁煙{きんえん}]|no smoking; giving up smoking|Rauchverbot; Rauchstopp|禁烟；戒烟|금연
-words.4|[体力{たいりょく}]|physical strength; stamina|Kondition; Kraft|体力|체력
-words.4|[看病{かんびょう}する]|to nurse (a sick person)|einen Kranken versorgen|照顾病人|병간호하다
-words.4|[献血{けんけつ}]|blood donation|Blutspende|献血|헌혈
-words.4|[健康診断{けんこうしんだん}]|health check-up|Vorsorgeuntersuchung|体检|건강 검진
-words.4|[臓器{ぞうき}]|(internal) organ|Organ|内脏；器官|장기
-words.4|[精神{せいしん}]|mind; spirit|Geist; Psyche|精神|정신
-words.4|[心身{しんしん}]|mind and body|Körper und Geist|身心|심신
-words.4|[保育園{ほいくえん}]|nursery; day care|Kita; Kinderkrippe|托儿所；保育园|어린이집
-words.4|[支援{しえん}する]|to assist; to back up (in practice)|Hilfe leisten|支援；援助|지원하다
-words.4|[補助{ほじょ}]|subsidy; assistance|Zuschuss|补助|보조
-words.4|[看護{かんご}]|nursing (medical)|Krankenpflege|护理（医疗）|간호
-words.4|[衰{おとろ}える]|to weaken; to decline|nachlassen; schwächer werden|衰退；衰弱|쇠약해지다
-words.4|[診療{しんりょう}]|medical treatment; consultation|ärztliche Behandlung; Sprechstunde|诊疗|진료
-words.4|[救急{きゅうきゅう}]|emergency (medical)|Notfall; Rettungsdienst|急救|응급
-words.4|[処置{しょち}]|treatment; measures taken|Versorgung; Vorgehen|处置；处理|처치
-words.4|[リハビリ]|rehabilitation|Reha|康复训练|재활 치료
-words.4|[生活習慣病{せいかつしゅうかんびょう}]|lifestyle disease|Zivilisationskrankheit|生活习惯病|생활 습관병
-words.4|[消毒{しょうどく}する]|to disinfect|desinfizieren|消毒|소독하다
-words.4|[手当{てあ}て]|first aid; allowance|Erste Hilfe; Zulage|急救处理；津贴|응급 처치; 수당
-words.5|[教育{きょういく}]|education|Erziehung; Bildungswesen|教育|교육
-words.5|[義務教育{ぎむきょういく}]|compulsory education|Schulpflicht|义务教育|의무 교육
-words.5|[学歴{がくれき}]|educational background|Bildungsabschluss|学历|학력
-words.5|[学問{がくもん}]|learning; academic study|Gelehrsamkeit; Studium|学问|학문
-words.5|[知識{ちしき}]|knowledge|Wissen|知识|지식
-words.5|[教養{きょうよう}]|general culture; being well-read|Allgemeinbildung|教养；修养|교양
-words.5|[論文{ろんぶん}]|thesis; academic paper|wissenschaftliche Arbeit; Fachartikel|论文|논문
-words.5|[講演{こうえん}]|lecture; public talk|Vortrag|演讲；讲座|강연
-words.5|[奨学金{しょうがくきん}]|scholarship (money)|Stipendium|奖学金|장학금
-words.5|[入試{にゅうし}]|entrance exam|Aufnahmeprüfung|入学考试|입시
-words.5|[受験{じゅけん}する]|to sit an exam|eine Prüfung ablegen|参加考试|시험을 치르다; 응시하다
-words.5|[単位{たんい}]|credit (university); unit|Leistungspunkt; Einheit|学分；单位|학점; 단위
-words.5|[学期{がっき}]|term; semester|Semester; Trimester|学期|학기
-words.5|[学部{がくぶ}]|faculty (of a university)|Fakultät|院系；学院|학부
-words.5|[教授{きょうじゅ}]|professor|Professor(in)|教授|교수
-words.5|[塾{じゅく}]|cram school|Nachhilfeschule|补习班|학원
-words.5|[部活{ぶかつ}]|school club activities|Schul-AG; Klub|社团活动|동아리 활동
-words.5|[校則{こうそく}]|school rules|Schulordnung|校规|교칙
-words.5|[成績{せいせき}]|grades; results|Noten; Schulleistungen|成绩|성적
-words.5|[指導{しどう}する]|to guide; to coach|anleiten; betreuen|指导|지도하다
-words.5|[習得{しゅうとく}する]|to master; to acquire (a skill)|sich aneignen; erlernen|学会；习得|습득하다
-words.5|[暗記{あんき}する]|to memorise|auswendig lernen|背；记住|암기하다
-words.5|[理解{りかい}する]|to understand; to comprehend|begreifen; nachvollziehen|理解|이해하다
-words.5|[文学{ぶんがく}]|literature|Literatur|文学|문학
-words.5|[哲学{てつがく}]|philosophy|Philosophie|哲学|철학
-words.5|[宗教{しゅうきょう}]|religion|Religion|宗教|종교
-words.5|[思想{しそう}]|thought; ideology|Gedankengut; Denken|思想|사상
-words.5|[美術{びじゅつ}]|fine art|bildende Kunst|美术|미술
-words.5|[彫刻{ちょうこく}]|sculpture|Skulptur; Bildhauerei|雕刻|조각
-words.5|[陶芸{とうげい}]|pottery; ceramics|Töpferei; Keramik|陶艺|도예
-words.5|[古典{こてん}]|the classics|Klassiker|古典|고전
-words.5|[文化財{ぶんかざい}]|cultural property|Kulturgut|文物；文化遗产|문화재
-words.5|[遺産{いさん}]|heritage; inheritance|Erbe|遗产|유산
-words.5|[民族{みんぞく}]|ethnic group; people|Volk; Ethnie|民族|민족
-words.5|[風習{ふうしゅう}]|custom; practice|Brauch; Sitte|风俗；习俗|풍습
-words.5|[方言{ほうげん}]|dialect|Dialekt|方言|사투리; 방언
-words.5|[敬語{けいご}]|honorific language|Höflichkeitssprache|敬语|경어
-words.5|[翻訳{ほんやく}する]|to translate|übersetzen|翻译|번역하다
-words.5|[出版{しゅっぱん}する]|to publish|veröffentlichen; verlegen|出版|출판하다
-words.5|[作家{さっか}]|writer; author|Schriftsteller(in)|作家|작가
-words.5|[歌舞伎{かぶき}]|kabuki|Kabuki|歌舞伎|가부키
-words.5|[落語{らくご}]|rakugo (comic storytelling)|Rakugo (komisches Erzählen)|落语（日本单口相声）|라쿠고 (일본 만담)
-words.5|[俳句{はいく}]|haiku|Haiku|俳句|하이쿠
-words.5|[表現{ひょうげん}する]|to express; to put into words|ausdrücken; zum Ausdruck bringen|表现；表达|표현하다
-words.5|[価値観{かちかん}]|values; sense of values|Wertvorstellungen|价值观|가치관
-words.5|[多様性{たようせい}]|diversity|Vielfalt|多样性|다양성
-words.5|[創作{そうさく}]|creative work|kreatives Schaffen|创作|창작
-words.5|[伝統芸能{でんとうげいのう}]|traditional performing arts|traditionelle Bühnenkünste|传统表演艺术|전통 예능
-words.5|[生涯学習{しょうがいがくしゅう}]|lifelong learning|lebenslanges Lernen|终身学习|평생 학습
-words.5|[教材{きょうざい}]|teaching materials|Lehrmaterial|教材|교재
-words.6|[マスコミ]|mass media; the press|Massenmedien; Presse|大众传媒|매스컴
-words.6|[新聞社{しんぶんしゃ}]|newspaper company|Zeitungsverlag|报社|신문사
-words.6|[出版社{しゅっぱんしゃ}]|publisher|Verlag|出版社|출판사
-words.6|[見出{みだ}し]|headline|Schlagzeile|标题|표제; 헤드라인
-words.6|[社説{しゃせつ}]|editorial|Leitartikel|社论|사설
-words.6|[特集{とくしゅう}]|special feature|Sonderbeitrag; Themenschwerpunkt|特辑；专题|특집
-words.6|[取材{しゅざい}する]|to gather material; to report on|recherchieren; berichten über|采访|취재하다
-words.6|[速報{そくほう}]|breaking news|Eilmeldung|快讯|속보
-words.6|[視聴者{しちょうしゃ}]|viewer|Zuschauer(in)|观众|시청자
-words.6|[視聴率{しちょうりつ}]|(TV) ratings|Einschaltquote|收视率|시청률
-words.6|[広告{こうこく}]|advertisement|Werbung; Anzeige|广告|광고
-words.6|[宣伝{せんでん}する]|to advertise; to promote|werben für|宣传|선전하다; 홍보하다
-words.6|[評判{ひょうばん}]|reputation|Ruf|名声；口碑好坏|평판
-words.6|[口{くち}コミ]|word of mouth; user reviews|Mundpropaganda; Erfahrungsberichte|口碑；口头传播|입소문
-words.6|[投稿{とうこう}する]|to post (online); to send in|posten; einsenden|投稿；发帖|게시하다; 투고하다
-words.6|[発信{はっしん}する]|to send out (information)|senden; verbreiten (Informationen)|发出（信息）|발신하다
-words.6|[拡散{かくさん}する]|to go viral; to be shared widely|viral gehen; vielfach geteilt werden|扩散|확산되다
-words.6|[炎上{えんじょう}する]|to draw a storm of criticism (online)|einen Shitstorm auslösen|（网上）引起众怒|(인터넷에서) 논란이 되다
-words.6|[通信{つうしん}]|communication; telecommunication|Kommunikation; Datenverbindung|通信|통신
-words.6|[電波{でんぱ}]|radio waves; reception|Funkwellen; Empfang|电波；信号|전파
-words.6|[画面{がめん}]|screen|Bildschirm|画面；屏幕|화면
-words.6|[掲示板{けいじばん}]|notice board; online forum|Schwarzes Brett; Forum|公告栏；论坛|게시판
-words.6|[匿名{とくめい}]|anonymous; anonymity|anonym; Anonymität|匿名|익명
-words.6|[個人情報{こじんじょうほう}]|personal information|personenbezogene Daten|个人信息|개인 정보
-words.6|[著作権{ちょさくけん}]|copyright|Urheberrecht|著作权；版权|저작권
-words.6|[噂{うわさ}]|rumour|Gerücht|传闻；谣言|소문
-words.6|[誤解{ごかい}する]|to misunderstand|missverstehen|误会；误解|오해하다
-words.6|[伝達{でんたつ}する]|to convey; to pass on|übermitteln; weitergeben|传达|전달하다
-words.6|[返信{へんしん}する]|to reply (to a message)|antworten (auf eine Nachricht)|回复|답장하다
-words.6|[添付{てんぷ}する]|to attach (a file)|anhängen (eine Datei)|附上（文件）|첨부하다
-words.6|[転送{てんそう}する]|to forward|weiterleiten|转发|포워드하다; 전송하다
-words.6|[件名{けんめい}]|subject (of an email)|Betreff|（邮件）主题|메일 제목
-words.6|[宛先{あてさき}]|address; recipient|Empfänger; Adresse|收件人；收件地址|수신인; 받는 곳
-words.6|[対話{たいわ}する]|to have a dialogue|einen Dialog führen|对话|대화하다
-words.6|[交流{こうりゅう}する]|to interact; to exchange|sich austauschen|交流|교류하다
-words.6|[発言{はつげん}する]|to speak (in a meeting); to remark|sich äußern; das Wort ergreifen|发言|발언하다
-words.6|[記者会見{きしゃかいけん}]|press conference|Pressekonferenz|记者招待会|기자 회견
-words.6|[字幕{じまく}]|subtitles|Untertitel|字幕|자막
-words.6|[中継{ちゅうけい}]|relay (broadcast); live coverage from a location|Übertragung (vor Ort)|转播|중계
-words.6|[生放送{なまほうそう}]|live broadcast|Live-Sendung|直播|생방송
-words.6|[情報源{じょうほうげん}]|source (of information)|Informationsquelle|信息来源|정보원
-words.6|[書{か}き込{こ}み]|(online) post; comment|Beitrag; Kommentar|留言；帖子|댓글; 게시글
-words.6|[閲覧{えつらん}する]|to browse; to view|einsehen; aufrufen|浏览；阅览|열람하다
-words.6|[検索{けんさく}する]|to search (online)|suchen (online)|搜索|검색하다
-words.6|[アクセス]|access|Zugriff|访问；接入|접속; 액세스
-words.6|[動画{どうが}]|video (online)|Video|视频|동영상
-words.6|[配信{はいしん}する]|to stream; to distribute (online)|streamen; online bereitstellen|发布；推送|송출하다; 스트리밍하다
-words.6|[編集{へんしゅう}する]|to edit|bearbeiten; redigieren|编辑|편집하다
-words.6|[世間{せけん}]|the public; people in general|die Leute; die Öffentlichkeit|世人；社会上|세상; 세간
-words.6|[話題{わだい}]|topic (of conversation)|Gesprächsthema|话题|화제
-words.7|[概念{がいねん}]|concept|Begriff; Konzept|概念|개념
-words.7|[観点{かんてん}]|point of view; perspective|Gesichtspunkt|观点|관점
-words.7|[立場{たちば}]|position; standpoint|Standpunkt; Position|立场|입장
-words.7|[傾向{けいこう}]|tendency; trend|Tendenz|倾向|경향
-words.7|[状況{じょうきょう}]|situation; circumstances|Lage; Situation|情况；状况|상황
-words.7|[状態{じょうたい}]|state; condition|Zustand|状态|상태
-words.7|[要因{よういん}]|factor; main cause|Faktor; Hauptursache|主要原因；起因|요인
-words.7|[要素{ようそ}]|element; component|Element; Bestandteil|要素；组成部分|요소
-words.7|[条件{じょうけん}]|terms; requirement|Bedingung|条件|조건
-words.7|[前提{ぜんてい}]|premise; precondition|Voraussetzung|前提|전제
-words.7|[根拠{こんきょ}]|basis; grounds|Grundlage; Begründung|根据|근거
-words.7|[手段{しゅだん}]|means; way|Mittel|手段|수단
-words.7|[方針{ほうしん}]|course of action; principle|Linie; Grundsatz|方针|방침
-words.7|[基準{きじゅん}]|standard; criterion|Maßstab; Kriterium|标准；基准|기준
-words.7|[範囲{はんい}]|range; scope|Bereich; Umfang|范围|범위
-words.7|[程度{ていど}]|degree; extent|Grad; Ausmaß|程度|정도
-words.7|[割合{わりあい}]|proportion; ratio|Anteil; Verhältnis|比例|비율
-words.7|[現象{げんしょう}]|phenomenon|Phänomen|现象|현상
-words.7|[本質{ほんしつ}]|essence; core|Wesen; Kern|本质|본질
-words.7|[実態{じったい}]|actual situation (behind the surface)|tatsächliche Lage|实际情况；实况|실태
-words.7|[現実{げんじつ}]|reality|Wirklichkeit; Realität|现实|현실
-words.7|[理想{りそう}]|ideal|Ideal|理想|이상
-words.7|[矛盾{むじゅん}]|contradiction|Widerspruch|矛盾|모순
-words.7|[対象{たいしょう}]|target; object (of study, of a rule)|Zielgruppe; Gegenstand|对象|대상
-words.7|[特徴{とくちょう}]|distinctive feature; characteristic|Merkmal; Besonderheit|特征|특징
-words.7|[性質{せいしつ}]|nature; property|Eigenschaft; Natur|性质|성질
-words.7|[価値{かち}]|value; worth|Wert|价值|가치
-words.7|[意義{いぎ}]|significance; point|Bedeutung; Sinn|意义|의의
-words.7|[役割{やくわり}]|role|Rolle|作用；角色|역할
-words.7|[効果{こうか}]|effect|Wirkung|效果|효과
-words.7|[変化{へんか}する]|to change (formal)|sich verändern|变化|변화하다
-words.7|[発展{はってん}する]|to grow; to advance|sich entwickeln; wachsen|发展|발전하다
-words.7|[維持{いじ}する]|to maintain|aufrechterhalten|维持|유지하다
-words.7|[継続{けいぞく}する]|to continue|fortsetzen|继续|계속하다
-words.7|[解決{かいけつ}する]|to solve|lösen|解决|해결하다
-words.7|[判断{はんだん}する]|to judge; to make a judgement|beurteilen; entscheiden|判断|판단하다
-words.7|[検討{けんとう}する]|to consider; to examine|prüfen; erwägen|研究；探讨|검토하다
-words.7|[把握{はあく}する]|to grasp; to get a clear picture of|erfassen; sich einen Überblick verschaffen|把握；掌握|파악하다
-words.7|[考慮{こうりょ}する]|to take into account|berücksichtigen|考虑|고려하다
-words.7|[優先{ゆうせん}する]|to give priority (to)|Vorrang geben|优先|우선하다
-words.7|[重視{じゅうし}する]|to attach importance (to)|großen Wert legen auf|重视|중시하다
-words.7|[区別{くべつ}する]|to distinguish|unterscheiden|区别|구별하다
-words.7|[一致{いっち}する]|to match; to agree|übereinstimmen|一致|일치하다
-words.7|[共通{きょうつう}]|common; shared|gemeinsam|共同；共通|공통
-words.7|[相互{そうご}]|mutual|gegenseitig|相互|상호
-words.7|[具体的{ぐたいてき}]|concrete; specific|konkret|具体的|구체적
-words.7|[抽象的{ちゅうしょうてき}]|abstract|abstrakt|抽象的|추상적
-words.7|[客観的{きゃっかんてき}]|objective|objektiv|客观的|객관적
-words.7|[主観的{しゅかんてき}]|subjective|subjektiv|主观的|주관적
-words.7|[合理的{ごうりてき}]|rational; reasonable|rational; vernünftig|合理的|합리적
-words.8|[補{おぎな}う]|to make up for; to supplement|ausgleichen; ergänzen|弥补；补充|보충하다; 메우다
-words.8|[損{そこ}なう]|to harm; to damage|beeinträchtigen; schaden|损害|해치다; 손상하다
-words.8|[妨{さまた}げる]|to hinder; to obstruct|behindern|妨碍|방해하다
-words.8|[促{うなが}す]|to urge; to encourage|auffordern; anregen|促使；催促|재촉하다; 촉구하다
-words.8|[偏{かたよ}る]|to be biased; to be one-sided|einseitig sein|偏；偏向|치우치다
-words.8|[携{たずさ}わる]|to be involved in; to work in|beteiligt sein an; tätig sein in|参与；从事|종사하다; 관여하다
-words.8|[見直{みなお}す]|to review; to reconsider|überdenken; überarbeiten|重新审视|재검토하다
-words.8|[取{と}り組{く}む]|to tackle; to work on|angehen; sich widmen|致力于；着手|힘쓰다; 대처하다
-words.8|[乗{の}り越{こ}える]|to overcome|überwinden|克服；越过|극복하다
-words.8|[生{い}かす]|to make good use of|nutzen; zur Geltung bringen|发挥；利用|살리다
-words.8|[備{そな}える]|to prepare for; to be equipped with|vorsorgen für; ausgestattet sein mit|防备；具备|대비하다; 갖추다
-words.8|[異{こと}なる]|to differ|sich unterscheiden|不同|다르다
-words.8|[及{およ}ぶ]|to reach; to extend to|sich erstrecken auf; erreichen|涉及；达到|미치다; 이르다
-words.8|[占{し}める]|to occupy; to account for|einnehmen; ausmachen|占|차지하다
-words.8|[迫{せま}る]|to draw near; to press|näher rücken; drängen|逼近；迫近|다가오다; 닥치다
-words.8|[著{いちじる}しい]|remarkable; marked|auffallend; deutlich|显著|현저하다
-words.8|[乏{とぼ}しい]|scarce; lacking|knapp; arm an|缺乏；贫乏|부족하다; 모자라다
-words.8|[鋭{するど}い]|sharp|scharf|锐利；敏锐|날카롭다
-words.8|[望{のぞ}ましい]|desirable|wünschenswert|最好；理想的|바람직하다
-words.8|[等{ひと}しい]|equal (in amount or value)|gleich (an Menge oder Wert)|相等|같다; 동등하다
-words.8|[頼{たの}もしい]|reliable; dependable|verlässlich|可靠；靠得住|믿음직하다
-words.8|[曖昧{あいまい}]|vague; ambiguous|vage; zweideutig|含糊；暧昧|애매하다
-words.8|[妥当{だとう}]|appropriate; valid|angemessen; zutreffend|妥当|타당하다
-words.8|[明確{めいかく}]|clear; well-defined|eindeutig; klar|明确|명확하다
-words.8|[深刻{しんこく}]|serious; grave|ernst; gravierend|严重|심각하다
-words.8|[いずれ]|sooner or later; some day|früher oder später|迟早；早晚|언젠가; 머지않아
-words.8|[一斉{いっせい}に]|all at once; simultaneously|alle gleichzeitig|一齐；同时|일제히
-words.8|[再{ふたた}び]|again (formal)|erneut|再次|다시; 재차
-words.8|[直{ただ}ちに]|immediately (formal)|unverzüglich|立即|즉시; 곧바로
-words.8|[極{きわ}めて]|extremely|äußerst|极其|극히; 지극히
-words.8|[必{かなら}ずしも]|not necessarily (with a negative)|nicht unbedingt (mit Verneinung)|未必；不一定|반드시 (~인 것은 아니다)
-words.8|[一向{いっこう}に]|not in the least; showing no sign of (with a negative)|überhaupt nicht; keinerlei (mit Verneinung)|丝毫（不）；总是（不）|전혀; 조금도 (부정과 함께)
-words.8|[あらかじめ]|in advance; beforehand|im Voraus|预先；事先|미리; 사전에
-words.8|[とっくに]|long ago; long since|längst|早就|진작; 벌써
-words.8|[いよいよ]|at last (the time has come)|nun endlich; jetzt wirklich|终于（到了这一刻）|드디어; 마침내
-words.8|[いらいら]|irritated; on edge|gereizt; genervt|焦躁；烦躁|짜증이 나는 모양; 안달복달
-words.8|[わくわく]|excited (in anticipation)|aufgeregt; voller Vorfreude|兴奋；激动|두근두근; 설레는 모양
-words.8|[ぐっすり]|(sleep) soundly|tief und fest (schlafen)|（睡得）香甜；熟睡|푹 (자다)
-words.8|[うろうろ]|wandering about aimlessly|ziellos umherlaufend|徘徊；转来转去|어슬렁어슬렁; 서성서성
-words.8|[ぎっしり]|tightly packed|dicht gedrängt; randvoll|满满地|빽빽이; 가득
-words.8|[ふらふら]|unsteady; dizzy|wackelig; taumelnd|摇摇晃晃|비틀비틀
-words.8|[すっきり]|refreshed; neat|erfrischt; aufgeräumt|舒畅；整洁|상쾌하게; 깔끔하게
-words.8|[ぼんやり]|absent-minded; vaguely|geistesabwesend; verschwommen|发呆；模糊|멍하니; 어렴풋이
-words.8|[にこにこ]|smiling happily|strahlend lächelnd|笑眯眯|싱글벙글
-words.8|[お手数{てすう} を おかけ します]|sorry to put you to the trouble|entschuldigen Sie die Mühe|给您添麻烦了|번거롭게 해 드려 죄송합니다
-words.8|[恐縮{きょうしゅく} です]|I'm much obliged; I'm terribly sorry|ich bin Ihnen sehr verbunden; es ist mir sehr unangenehm|不胜感激；过意不去|황송합니다; 송구스럽습니다
-words.8|[差{さ}し支{つか}え なければ]|if it's no trouble; if you don't mind|wenn es Ihnen nichts ausmacht|如果方便的话|괜찮으시다면
-words.8|[承知{しょうち} いたしました]|understood; certainly (very polite)|verstanden; sehr wohl (sehr höflich)|我知道了；收到（恭敬）|잘 알겠습니다 (매우 정중)
-words.8|[ご無沙汰{ぶさた} して おります]|it's been a long time since I was in touch|ich habe lange nichts von mir hören lassen|好久没联系您了|오랫동안 연락드리지 못했습니다
-words.8|[よろしく お伝{つた}え ください]|please give my regards (to)|richten Sie bitte schöne Grüße aus|请代我问好|안부 전해 주세요
-grammar.1|[天候{てんこう} にかかわらず]、 試合{しあい} は 予定{よてい} どおり 行{おこな}われます。|The match will go ahead as planned, whatever the weather.|Das Spiel findet unabhängig vom Wetter wie geplant statt.|无论天气如何，比赛都将按计划进行。|날씨와 관계없이 경기는 예정대로 열립니다.
-grammar.1|この 講座{こうざ} は [年齢{ねんれい} にかかわらず]、 どなた でも 参加{さんか} できます。|Anyone can join this course, regardless of age.|An diesem Kurs kann jeder unabhängig vom Alter teilnehmen.|这个讲座不论年龄，谁都可以参加。|이 강좌는 나이에 관계없이 누구나 참가할 수 있습니다.
-grammar.1|[参加{さんか} する か どう か にかかわらず]、 必{かなら}ず 返事{へんじ} を ください。|Whether or not you will attend, please be sure to reply.|Ob Sie teilnehmen oder nicht, antworten Sie bitte auf jeden Fall.|不管参不参加，都请务必回复。|참가 여부와 관계없이 꼭 답장을 주세요.
-grammar.1|[大雨{おおあめ} にもかかわらず]、 大勢{おおぜい} の 人{ひと} が 集{あつ}まりました。|Despite the heavy rain, a great many people came.|Trotz des starken Regens kamen sehr viele Leute.|尽管下着大雨，还是来了很多人。|큰비에도 불구하고 많은 사람이 모였습니다.
-grammar.1|彼{かれ} は 熱{ねつ} が [ある にもかかわらず]、 会議{かいぎ} に 出席{しゅっせき} しました。|He attended the meeting even though he had a fever.|Obwohl er Fieber hatte, nahm er an der Besprechung teil.|尽管他发着烧，还是出席了会议。|그는 열이 있는데도 불구하고 회의에 참석했습니다.
-grammar.1|この 店{みせ} の 料理{りょうり} は [値段{ねだん} の わりに] おいしい です。|The food here is good for the price.|Für den Preis ist das Essen hier gut.|这家店的菜，就价格来说很好吃。|이 가게 음식은 가격에 비해 맛있어요.
-grammar.1|彼{かれ} は [よく 食{た}べる わりに] 太{ふと}りません。|He doesn't put on weight, considering how much he eats.|Dafür, dass er so viel isst, nimmt er nicht zu.|他吃得挺多，却不怎么胖。|그는 많이 먹는 것에 비해 살이 안 쪄요.
-grammar.1|[初{はじ}めて にしては]、 よく できました ね。|That was very good for a first try.|Für das erste Mal haben Sie das sehr gut gemacht.|作为第一次来说，做得很好啊。|처음치고는 잘하셨네요.
-grammar.1|[十月{じゅうがつ} にしては]、 暑{あつ}い 日{ひ} が 続{つづ}いて います。|It's been unusually hot for October.|Für Oktober ist es seit Tagen ungewöhnlich heiß.|作为十月来说，最近一直很热。|10월치고는 더운 날이 계속되고 있어요.
-grammar.1|[資格{しかく} は 取{と}った ものの]、 まだ 仕事{しごと} で 使{つか}った こと が ありません。|I got the qualification, but I haven't used it at work yet.|Die Qualifikation habe ich zwar, aber im Beruf habe ich sie noch nie gebraucht.|资格证虽然拿到了，但还没在工作中用过。|자격증은 땄지만 아직 일에서 써 본 적이 없어요.
-grammar.1|[やる と 言{い}った ものの]、 本当{ほんとう} に 間{ま}に合{あ}う か 不安{ふあん} です。|I said I'd do it, but I'm worried whether I'll really make it in time.|Ich habe zwar zugesagt, bin mir aber nicht sicher, ob ich es rechtzeitig schaffe.|虽然说了要做，但我担心是不是真能赶上。|하겠다고는 했지만 정말 제때 할 수 있을지 불안해요.
-grammar.1|[理由{りゆう} は 何{なん} にせよ]、 遅刻{ちこく} は よく ありません。|Whatever the reason, being late is not good.|Egal aus welchem Grund, zu spät kommen ist nicht in Ordnung.|不管理由是什么，迟到都不好。|이유가 무엇이든 지각은 좋지 않습니다.
-grammar.1|[行{い}く にしろ 行{い}かない にしろ]、 早{はや}めに 連絡{れんらく} して ください。|Whether you go or not, please let me know soon.|Ob Sie hingehen oder nicht, melden Sie sich bitte rechtzeitig.|不管去不去，都请早点联系我。|가든 안 가든 일찍 연락해 주세요.
-grammar.1|[忙{いそが}しかった にせよ]、 電話{でんわ} ぐらい できた はず です。|Even if you were busy, you could at least have called.|Auch wenn Sie beschäftigt waren, hätten Sie wenigstens anrufen können.|就算再忙，打个电话总可以吧。|바빴다 하더라도 전화 정도는 할 수 있었을 거예요.
-grammar.1|彼{かれ} は [英語{えいご} ばかりか] 中国語{ちゅうごくご} も 話{はな}せます。|Not only can he speak English, he can speak Chinese too.|Er spricht nicht nur Englisch, sondern auch Chinesisch.|他不仅会说英语，还会说中文。|그는 영어뿐만 아니라 중국어도 할 수 있어요.
-grammar.1|この 薬{くすり} は [効{き}かない ばかりか]、 副作用{ふくさよう} も ある そう です。|I hear this medicine not only doesn't work but has side effects too.|Dieses Medikament soll nicht nur nicht wirken, sondern auch Nebenwirkungen haben.|听说这种药不但没效果，还有副作用。|이 약은 효과가 없을 뿐만 아니라 부작용도 있대요.
-grammar.1|[子{こ}ども ばかりでなく]、 大人{おとな} も 楽{たの}しめる 映画{えいが} です。|It's a film that adults can enjoy as well as children.|Ein Film, an dem nicht nur Kinder, sondern auch Erwachsene Freude haben.|这是一部不仅孩子、大人也能看得开心的电影。|아이뿐만 아니라 어른도 즐길 수 있는 영화입니다.
-grammar.1|[よく 考{かんが}えた 上{うえ}で]、 お返事{へんじ} します。|I'll give you my answer once I've thought it over carefully.|Ich antworte Ihnen, nachdem ich es mir gut überlegt habe.|我仔细考虑之后再答复您。|잘 생각한 다음에 답변드리겠습니다.
-grammar.1|[契約{けいやく} する 上{うえ}で]、 注意{ちゅうい} すべき 点{てん} を 説明{せつめい} します。|I'll explain the points to watch out for when signing a contract.|Ich erkläre Ihnen, worauf man beim Vertragsabschluss achten muss.|我来说明签合同时需要注意的地方。|계약할 때 주의할 점을 설명하겠습니다.
-grammar.1|[引{ひ}き受{う}けた 上{うえ}は]、 最後{さいご} まで 責任{せきにん} を 持{も}ちます。|Now that I've taken it on, I'll take responsibility for it to the end.|Da ich es übernommen habe, trage ich die Verantwortung bis zum Schluss.|既然接下了，我就会负责到底。|맡은 이상 끝까지 책임지겠습니다.
-grammar.1|[約束{やくそく} した 以上{いじょう}]、 守{まも}らなければ なりません。|Once you've made a promise, you have to keep it.|Wenn man etwas versprochen hat, muss man es auch halten.|既然答应了，就必须遵守。|약속한 이상 지켜야 합니다.
-grammar.1|[プロ で ある 以上{いじょう}は]、 言{い}い訳{わけ} は できません。|As a professional, I can't make excuses.|Als Profi kann ich mir keine Ausreden erlauben.|既然是专业人士，就不能找借口。|프로인 이상 변명은 할 수 없습니다.
-grammar.1|[日本{にほん} に 来{き}た からには]、 日本語{にほんご} を しっかり 身{み} に つけたい です。|Now that I've come to Japan, I want to learn Japanese properly.|Wo ich nun schon in Japan bin, möchte ich richtig Japanisch lernen.|既然来了日本，我就想好好掌握日语。|일본에 온 이상 일본어를 제대로 익히고 싶어요.
-grammar.1|[試合{しあい} に 出{で}る からには]、 優勝{ゆうしょう} を 目指{めざ}します。|If we're going to compete, we're aiming to win.|Wenn wir schon antreten, wollen wir auch gewinnen.|既然参加比赛，就要以夺冠为目标。|시합에 나가는 이상 우승을 목표로 하겠습니다.
-grammar.1|先輩{せんぱい} の [アドバイス の おかげで]、 試験{しけん} に 合格{ごうかく} できました。|Thanks to advice from a senior student, I passed the exam.|Dank des Rats einer älteren Kommilitonin habe ich die Prüfung bestanden.|多亏了学长的建议，我才通过了考试。|선배의 조언 덕분에 시험에 합격할 수 있었어요.
-grammar.1|[電車{でんしゃ} が 遅{おく}れた せいで]、 大事{だいじ}な 会議{かいぎ} に 遅刻{ちこく} しました。|Because the train was late, I was late for an important meeting.|Weil der Zug Verspätung hatte, kam ich zu spät zu einer wichtigen Besprechung.|都怪电车晚点，我重要的会议迟到了。|전철이 늦은 탓에 중요한 회의에 지각했어요.
-grammar.1|[寝不足{ねぶそく} の せいか]、 今日{きょう} は 頭{あたま} が ぼんやり します。|Maybe because I didn't get enough sleep, my head feels foggy today.|Vielleicht weil ich zu wenig geschlafen habe, bin ich heute ganz benebelt.|可能是因为没睡够，今天脑子昏昏沉沉的。|잠이 부족한 탓인지 오늘은 머리가 멍해요.
-grammar.1|[年{とし} を 取{と}る につれて]、 時間{じかん} が 早{はや}く 過{す}ぎる よう に 感{かん}じます。|As I get older, time seems to pass more quickly.|Je älter ich werde, desto schneller scheint die Zeit zu vergehen.|随着年龄增长，我觉得时间过得越来越快。|나이를 먹을수록 시간이 빨리 가는 것처럼 느껴져요.
-grammar.1|[町{まち} が 発展{はってん} する につれて]、 人口{じんこう} も 増{ふ}えて いきました。|As the town developed, its population grew too.|Mit der Entwicklung der Stadt wuchs auch die Bevölkerung.|随着城镇的发展，人口也逐渐增加了。|도시가 발전함에 따라 인구도 늘어 갔습니다.
-grammar.1|人口{じんこう} の [高齢化{こうれいか} に伴{ともな}って]、 医療費{いりょうひ} が 増{ふ}えて います。|With the ageing of the population, medical costs are rising.|Mit der Überalterung der Bevölkerung steigen die Gesundheitskosten.|随着人口老龄化，医疗费用不断增加。|인구 고령화에 따라 의료비가 늘고 있습니다.
-grammar.1|工事{こうじ} は [三{さん}か月{げつ} にわたって] 行{おこな}われます。|The construction work will go on for three months.|Die Bauarbeiten werden sich über drei Monate erstrecken.|工程将持续三个月。|공사는 3개월에 걸쳐 진행됩니다.
-grammar.1|台風{たいふう} の 影響{えいきょう} で、 [広{ひろ}い 範囲{はんい} にわたって] 停電{ていでん} しました。|Because of the typhoon, the power went out over a wide area.|Wegen des Taifuns fiel in einem großen Gebiet der Strom aus.|受台风影响，大范围停电了。|태풍의 영향으로 넓은 범위에 걸쳐 정전되었습니다.
-grammar.1|新{あたら}しい 空港{くうこう} の [建設{けんせつ} をめぐって]、 住民{じゅうみん} の 意見{いけん} が 分{わ}かれて います。|Residents are divided over the building of the new airport.|Über den Bau des neuen Flughafens sind die Anwohner geteilter Meinung.|围绕新机场的建设，居民意见不一。|새 공항 건설을 둘러싸고 주민들의 의견이 갈리고 있습니다.
-grammar.1|[遺産{いさん} をめぐって]、 兄弟{きょうだい} が 争{あらそ}って います。|The siblings are fighting over the inheritance.|Die Geschwister streiten sich um das Erbe.|兄弟姐妹围绕遗产起了争执。|형제들이 유산을 둘러싸고 다투고 있습니다.
-grammar.1|この 映画{えいが} は [事実{じじつ} に基{もと}づいて] 作{つく}られました。|This film was made based on true events.|Dieser Film beruht auf wahren Begebenheiten.|这部电影是根据真实事件拍摄的。|이 영화는 사실에 근거해 만들어졌습니다.
-grammar.1|調査{ちょうさ} の [結果{けっか} に基{もと}づいて]、 計画{けいかく} を 見直{みなお}します。|We'll review the plan based on the results of the survey.|Auf Grundlage der Umfrageergebnisse überarbeiten wir den Plan.|我们将根据调查结果重新审视计划。|조사 결과에 근거하여 계획을 재검토하겠습니다.
-grammar.1|[川{かわ} に沿{そ}って]、 桜{さくら} の 木{き} が 並{なら}んで います。|Cherry trees line the river.|Am Fluss entlang stehen Kirschbäume.|沿着河边种着一排樱花树。|강을 따라 벚나무가 늘어서 있습니다.
-grammar.1|[マニュアル に沿{そ}って] 作業{さぎょう} を 進{すす}めて ください。|Please carry out the work following the manual.|Bitte führen Sie die Arbeit nach dem Handbuch durch.|请按照操作手册进行作业。|매뉴얼에 따라 작업을 진행해 주세요.
-grammar.1|[留学{りゅうがく} をきっかけに]、 国際{こくさい} 問題{もんだい} に 関心{かんしん} を 持{も}つ ように なりました。|Studying abroad got me interested in international issues.|Durch das Auslandsstudium habe ich angefangen, mich für internationale Fragen zu interessieren.|以留学为契机，我开始关注国际问题。|유학을 계기로 국제 문제에 관심을 갖게 되었습니다.
-grammar.1|[病気{びょうき} を した の をきっかけに]、 たばこ を やめました。|Falling ill was what made me give up smoking.|Meine Krankheit war der Anlass, mit dem Rauchen aufzuhören.|以生病为契机，我把烟戒了。|병을 앓은 것을 계기로 담배를 끊었습니다.
-grammar.2|日本語{にほんご} が 上手{じょうず} に なりたい なら、 [毎日{まいにち} 使{つか}う ことだ]。|If you want to get good at Japanese, the thing to do is use it every day.|Wenn du gut Japanisch können willst, musst du es jeden Tag benutzen.|想学好日语，就要每天用。|일본어를 잘하고 싶다면 매일 쓰는 게 최고다.
-grammar.2|熱{ねつ} が ある なら、 [無理{むり} を しない こと です]。|If you have a fever, the best thing is not to push yourself.|Wenn Sie Fieber haben, sollten Sie sich vor allem schonen.|发烧的话，最好别勉强。|열이 있으면 무리하지 않는 게 좋습니다.
-grammar.2|簡単{かんたん}な 手術{しゅじゅつ} です から、 [心配{しんぱい} する ことは ありません]。|It's a simple operation, so there's no need to worry.|Es ist eine einfache Operation, Sie brauchen sich keine Sorgen zu machen.|这是个简单的手术，用不着担心。|간단한 수술이니까 걱정할 필요 없어요.
-grammar.2|わざわざ [謝{あやま}り に 来{く}る ことは ない] よ。 メール で 十分{じゅうぶん} だ よ。|There's no need to come all the way here to apologise. An email is enough.|Du musst nicht extra herkommen, um dich zu entschuldigen. Eine Mail reicht.|用不着特地来道歉，发封邮件就够了。|일부러 사과하러 올 필요는 없어. 메일이면 충분해.
-grammar.2|子{こ}ども の 頃{ころ} は、 よく この 川{かわ} で [泳{およ}いだ もの です]。|When I was a child, I often used to swim in this river.|Als Kind bin ich oft in diesem Fluss geschwommen.|小时候，我常在这条河里游泳。|어릴 때는 이 강에서 자주 헤엄치곤 했어요.
-grammar.2|人{ひと} の 悪口{わるくち} は [言{い}う もの では ありません]。|You shouldn't speak ill of others.|Über andere lästert man nicht.|不应该说别人的坏话。|남의 험담은 하는 게 아니에요.
-grammar.2|時間{じかん} が 経{た}つ の は [早{はや}い もの です] ね。|Time really flies, doesn't it?|Wie schnell die Zeit doch vergeht!|时间过得真快啊。|시간이 참 빨리 가네요.
-grammar.2|明日{あした} は 大事{だいじ}な 会議{かいぎ} が ある ので、 [休{やす}む わけにはいきません]。|I have an important meeting tomorrow, so I can't take the day off.|Morgen habe ich eine wichtige Besprechung, da kann ich nicht einfach freinehmen.|明天有重要的会议，我不能请假。|내일은 중요한 회의가 있어서 쉴 수는 없어요.
-grammar.2|お客{きゃく}さま の 前{まえ} で、 [笑{わら}う わけにはいきません でした]。|I couldn't very well laugh in front of the customer.|Vor dem Kunden konnte ich ja nicht lachen.|在客人面前，我总不能笑出来。|손님 앞에서 웃을 수는 없었어요.
-grammar.2|電車{でんしゃ} が 止{と}まった ので、 [歩{ある}いて 帰{かえ}らざるを得{え}ません でした]。|The trains stopped, so I had no choice but to walk home.|Weil die Bahn nicht fuhr, musste ich wohl oder übel zu Fuß nach Hause gehen.|电车停运了，我只好走回家。|전철이 멈춰서 걸어서 집에 갈 수밖에 없었어요.
-grammar.2|社長{しゃちょう} の 決定{けってい} なら、 [従{したが}わざるを得{え}ません]。|If it's the president's decision, I have no choice but to go along with it.|Wenn es die Entscheidung des Firmenchefs ist, muss ich mich fügen.|如果是社长的决定，就不得不服从。|사장님의 결정이라면 따를 수밖에 없습니다.
-grammar.2|そんな 運転{うんてん} を して いたら、 [事故{じこ} を 起{お}こし かねません] よ。|If you drive like that, you could end up causing an accident.|Wenn Sie so fahren, bauen Sie womöglich noch einen Unfall.|那样开车的话，搞不好会出事故的。|그렇게 운전하다가는 사고를 낼 수도 있어요.
-grammar.2|この まま 赤字{あかじ} が 続{つづ}けば、 会社{かいしゃ} が [倒産{とうさん} し かねない]。|If the losses go on like this, the company could go under.|Wenn die Verluste so weitergehen, könnte die Firma pleitegehen.|如果一直这样亏损下去，公司说不定会倒闭。|이대로 적자가 계속되면 회사가 도산할 수도 있다.
-grammar.2|申{もう}し訳{わけ} ありません が、 その ご依頼{いらい} は [お受{う}け し かねます]。|I'm very sorry, but I'm afraid we're unable to accept that request.|Es tut mir leid, aber diesen Auftrag können wir leider nicht annehmen.|非常抱歉，您的委托我们恐怕无法接受。|죄송하지만 그 의뢰는 받아들이기 어렵습니다.
-grammar.2|その 件{けん} に ついて は、 私{わたくし} から は [お答{こた}え し かねます]。|I'm afraid I'm not in a position to answer about that matter.|Zu dieser Angelegenheit kann ich Ihnen leider keine Auskunft geben.|关于那件事，我不便回答。|그 건에 대해서는 제가 답변드리기 어렵습니다.
-grammar.2|こんな に たくさん の 仕事{しごと}、 一日{いちにち} で [終{お}わりっこない] よ。|There's no way this much work will get done in a day.|So viel Arbeit wird doch nie an einem Tag fertig.|这么多工作，一天根本做不完。|이렇게 많은 일을 하루 만에 끝낼 수 있을 리가 없어.
-grammar.2|宝{たから}くじ なんて [当{あ}たりっこない] よ。|The lottery? There's no way you'll win.|Im Lotto gewinnt man doch sowieso nie.|彩票什么的，根本不可能中。|복권 같은 건 당첨될 리가 없어.
-grammar.2|連絡先{れんらくさき} が 分{わ}からない ので、 [連絡{れんらく} の しよう が ありません]。|I don't have their contact details, so there's no way to reach them.|Ich habe keine Kontaktdaten, also kann ich mich gar nicht melden.|不知道联系方式，所以没办法联系。|연락처를 몰라서 연락할 방법이 없어요.
-grammar.2|ここ まで 壊{こわ}れて いる と、 [直{なお}しよう が ない] ね。|With it this badly broken, there's no way to fix it.|So kaputt, wie das ist, lässt es sich nicht mehr reparieren.|坏成这样，根本没法修了。|이렇게까지 망가지면 고칠 방법이 없네.
-grammar.2|彼{かれ} が 嘘{うそ} を ついた なんて、 [信{しん}じがたい] 話{はなし} です。|It's hard to believe that he lied.|Dass er gelogen haben soll, ist kaum zu glauben.|他居然撒了谎，真令人难以置信。|그가 거짓말을 했다니 믿기 어려운 이야기예요.
-grammar.2|彼女{かのじょ} の 意見{いけん} は、 私{わたし} に は [理解{りかい} しがたい] もの でした。|Her opinion was something I found hard to understand.|Ihre Meinung konnte ich kaum nachvollziehen.|她的意见让我难以理解。|그녀의 의견은 저로서는 이해하기 어려운 것이었습니다.
-grammar.2|その 映画{えいが} の 最後{さいご} の 場面{ばめん} では、 [泣{な}かずにはいられません でした]。|I couldn't help crying at the end of that film.|Am Ende des Films musste ich einfach weinen.|看到那部电影的结尾，我忍不住哭了。|그 영화의 마지막 장면에서는 울지 않을 수 없었어요.
-grammar.2|彼{かれ} の 話{はなし} が 面白{おもしろ}くて、 [笑{わら}わずにはいられなかった]。|His story was so funny that I couldn't help laughing.|Seine Geschichte war so lustig, dass ich einfach lachen musste.|他讲得太有意思了，我忍不住笑了。|그의 이야기가 재미있어서 웃지 않을 수 없었다.
-grammar.2|試験{しけん} の 結果{けっか} が [気{き} に なって なりません]。|I can't stop worrying about the exam results.|Das Prüfungsergebnis geht mir ständig im Kopf herum.|我非常在意考试结果。|시험 결과가 너무 신경 쓰여요.
-grammar.2|一人{ひとり} で 暮{く}らして いる 母{はは} の こと が [心配{しんぱい} で なりません]。|I can't help worrying about my mother, who lives on her own.|Ich mache mir große Sorgen um meine Mutter, die allein lebt.|我非常担心独自生活的母亲。|혼자 사시는 어머니가 너무 걱정돼요.
-grammar.2|[資料{しりょう} が 届{とど}き 次第{しだい}]、 お送{おく}り します。|I'll send them to you as soon as the documents arrive.|Sobald die Unterlagen da sind, schicke ich sie Ihnen.|资料一到，我就给您寄过去。|자료가 도착하는 대로 보내 드리겠습니다.
-grammar.2|[詳{くわ}しい こと が 決{き}まり 次第{しだい}]、 ご連絡{れんらく} いたします。|We'll contact you as soon as the details are decided.|Sobald die Einzelheiten feststehen, melden wir uns bei Ihnen.|具体情况一确定，我们就与您联系。|자세한 사항이 정해지는 대로 연락드리겠습니다.
-grammar.2|行{い}く か どう か は [天気{てんき} 次第{しだい}] です。|Whether we go depends on the weather.|Ob wir fahren, hängt vom Wetter ab.|去不去要看天气。|갈지 말지는 날씨에 달려 있어요.
-grammar.2|[家{いえ} を 出{で}た とたん]、 雨{あめ} が 降{ふ}り出{だ}しました。|The moment I left the house, it started to rain.|Kaum hatte ich das Haus verlassen, fing es an zu regnen.|我刚出家门，就下起雨来了。|집을 나서자마자 비가 내리기 시작했어요.
-grammar.2|[立{た}ち上{あ}がった とたん]、 めまい が しました。|As soon as I stood up, I felt dizzy.|Gleich als ich aufstand, wurde mir schwindelig.|我一站起来就头晕了。|일어선 순간 현기증이 났어요.
-grammar.2|赤{あか}ちゃん は [泣{な}いた かと思{おも}うと]、 もう 笑{わら}って います。|The baby was crying one moment and is laughing the next.|Eben hat das Baby noch geweint, und schon lacht es wieder.|宝宝刚才还在哭，这会儿已经笑了。|아기는 우는가 싶더니 벌써 웃고 있어요.
-grammar.2|空{そら} が [暗{くら}く なった かと思{おも}うと]、 激{はげ}しい 雨{あめ} が 降{ふ}って きました。|No sooner had the sky gone dark than heavy rain came pouring down.|Kaum war der Himmel dunkel geworden, prasselte schon heftiger Regen herunter.|天刚一暗下来，就下起了大雨。|하늘이 어두워졌나 싶더니 세찬 비가 쏟아졌어요.
-grammar.2|余計{よけい}な こと を [言{い}った ばかりに]、 彼女{かのじょ} を 怒{おこ}らせて しまいました。|Just because I said one thing too many, I made her angry.|Nur weil ich eine Bemerkung zu viel gemacht habe, ist sie wütend geworden.|就因为多说了一句话，惹她生气了。|쓸데없는 말을 한 탓에 그녀를 화나게 하고 말았어요.
-grammar.2|[お金{かね} が ない ばかりに]、 彼{かれ} は 進学{しんがく} を 諦{あきら}めました。|Simply because he had no money, he gave up on going to university.|Nur weil ihm das Geld fehlte, verzichtete er auf das Studium.|只因为没有钱，他放弃了升学。|돈이 없다는 이유 하나로 그는 진학을 포기했어요.
-grammar.2|[プロ の 料理人{りょうりにん} だけあって]、 味{あじ} が 違{ちが}います。|As you'd expect from a professional cook, the taste is in a different class.|Er ist eben ein Profikoch: Das schmeckt ganz anders.|不愧是专业厨师，味道就是不一样。|프로 요리사인 만큼 맛이 달라요.
-grammar.2|[十年{じゅうねん} 住{す}んで いた だけあって]、 彼{かれ} は この 町{まち} に 詳{くわ}しい です。|He lived here for ten years, so naturally he knows the town well.|Er hat zehn Jahre hier gewohnt, kein Wunder, dass er sich in der Stadt so gut auskennt.|不愧是在这里住了十年，他对这个城市很熟悉。|10년이나 살았던 만큼 그는 이 동네를 잘 알아요.
-grammar.2|お荷物{にもつ} は 私{わたくし} が [お持{も}ち いたします]。|Let me carry your bags for you.|Ich trage Ihr Gepäck.|您的行李由我来拿。|짐은 제가 들어 드리겠습니다.
-grammar.2|会議室{かいぎしつ} まで [ご案内{あんない} いたします]。|I'll show you to the meeting room.|Ich bringe Sie zum Besprechungsraum.|我带您去会议室。|회의실까지 안내해 드리겠습니다.
-grammar.2|こちら が 新製品{しんせいひん} の パンフレット [で ございます]。|This is the brochure for our new product.|Das hier ist die Broschüre zu unserem neuen Produkt.|这是新产品的宣传册。|이것이 신제품 팸플릿입니다.
-grammar.2|お手数{てすう} です が、 こちら に お名前{なまえ} を [書{か}いて いただけます か]。|Sorry to trouble you, but could you write your name here?|Entschuldigen Sie die Mühe, könnten Sie hier bitte Ihren Namen eintragen?|麻烦您在这里写一下名字，好吗？|번거로우시겠지만 여기에 성함을 써 주시겠어요?
-talk.1|今回{こんかい} の 価格{かかく} です が、 もう 少{すこ}し 下{さ}げて いただけない でしょう か。|About the price this time: could you possibly lower it a little more?|Zum Preis diesmal: Könnten Sie ihn vielleicht noch etwas senken?|这次的价格，能不能再降低一些？|이번 가격 말인데요, 조금 더 낮춰 주실 수 없을까요?|数量{すうりょう} を 増{ふ}やして いただける なら、 [検討{けんとう} いたします]。|If you can increase the quantity, we'll consider it.|Wenn Sie die Menge erhöhen können, prüfen wir das gern.|如果您能增加数量，我们会考虑的。|수량을 늘려 주신다면 검토하겠습니다.
-talk.1|納期{のうき} を 一週間{いっしゅうかん} 早{はや}める こと は 可能{かのう} です か。|Would it be possible to bring the delivery date forward by a week?|Wäre es möglich, den Liefertermin um eine Woche vorzuziehen?|交货期能提前一周吗？|납기를 일주일 앞당기는 것이 가능할까요?|申{もう}し訳{わけ} ありません が、 [それ は 難{むずか}しい か と 存{ぞん}じます]。|I'm very sorry, but I'm afraid that would be difficult.|Es tut mir sehr leid, aber das dürfte schwierig werden.|非常抱歉，这恐怕有困难。|죄송하지만 그건 어려울 것 같습니다.
-talk.1|では、 本日{ほんじつ} の 議題{ぎだい} に 入{はい}りましょう。|Right, let's move on to today's agenda.|Gut, kommen wir zur heutigen Tagesordnung.|那么，我们进入今天的议题吧。|그럼 오늘의 안건으로 들어가겠습니다.|その 前{まえ} に、 [前回{ぜんかい} の 議事録{ぎじろく} を 確認{かくにん} させて ください]。|Before that, let me go over the minutes of the last meeting.|Lassen Sie mich vorher noch das Protokoll der letzten Sitzung durchgehen.|在那之前，请让我确认一下上次的会议记录。|그 전에 지난번 회의록을 확인하게 해 주세요.
-talk.1|この 条件{じょうけん} で 契約{けいやく} して いただけます か。|Would you be willing to sign on these terms?|Würden Sie zu diesen Bedingungen unterschreiben?|您能按这个条件签约吗？|이 조건으로 계약해 주시겠습니까?|[一度{いちど} 社{しゃ} に 持{も}ち帰{かえ}って] 検討{けんとう} させて いただけます か。|Could I take it back to my company and consider it first?|Dürfte ich das zunächst mit in die Firma nehmen und prüfen?|能让我先带回公司研究一下吗？|일단 회사에 가져가서 검토해도 되겠습니까?
-talk.1|予算{よさん} の 件{けん}、 皆{みな}さん の ご意見{いけん} は いかが です か。|On the budget: what are everyone's views?|Zum Budget: Was meinen Sie alle?|关于预算，大家有什么意见？|예산 건에 대해 여러분 의견은 어떠세요?|[おおむね 賛成{さんせい} です が]、 広告費{こうこくひ} は もう 少{すこ}し 削{けず}れる と 思{おも}います。|I broadly agree, but I think we could cut the advertising budget a little more.|Im Großen und Ganzen bin ich einverstanden, aber bei den Werbekosten lässt sich wohl noch etwas sparen.|我大体上赞成，不过我觉得广告费还可以再减一些。|대체로 찬성하지만 광고비는 조금 더 줄일 수 있을 것 같습니다.
-talk.1|時間{じかん} に なりました ので、 本日{ほんじつ} は この 辺{へん} で。|We're out of time, so let's stop here for today.|Die Zeit ist um, belassen wir es für heute dabei.|时间到了，今天就到这里吧。|시간이 됐으니 오늘은 이쯤에서 마치겠습니다.|[次回{じかい} まで に] 修正案{しゅうせいあん} を まとめて おきます。|I'll have a revised proposal ready by next time.|Bis zum nächsten Mal arbeite ich einen überarbeiteten Vorschlag aus.|下次开会之前，我会把修改方案整理好。|다음 회의까지 수정안을 정리해 두겠습니다.
-talk.1|お電話{でんわ} ありがとう ございます。 山田{やまだ}商事{しょうじ} で ございます。|Thank you for calling. Yamada Trading.|Vielen Dank für Ihren Anruf, Yamada Handel, guten Tag.|感谢您的来电，这里是山田商事。|전화 감사합니다. 야마다 상사입니다.|[緑商会{みどりしょうかい} の 林{はやし} と 申{もう}します] が、 営業部{えいぎょうぶ} の 鈴木{すずき}さん を お願{ねが}い できます か。|This is Hayashi from Midori Shokai. Could I speak to Suzuki in sales, please?|Hier spricht Hayashi von Midori Shokai. Könnte ich bitte Suzuki aus dem Vertrieb sprechen?|我是绿商会的林，麻烦请销售部的铃木接一下电话。|저는 미도리 상회의 하야시라고 합니다만, 영업부 스즈키 씨 부탁드릴 수 있을까요?
-talk.1|あいにく 鈴木{すずき} は ただいま 席{せき} を 外{はず}して おります。|I'm afraid Suzuki is away from the desk at the moment.|Leider ist Suzuki gerade nicht am Platz.|不巧，铃木现在不在座位上。|공교롭게도 스즈키는 지금 자리를 비웠습니다.|では、 [折{お}り返{かえ}し お電話{でんわ} を いただけます か]。|Then could I ask for a call back?|Dann könnte ich um einen Rückruf bitten?|那么，能请对方给我回个电话吗？|그럼 다시 전화 주시겠어요?
-talk.1|恐{おそ}れ入{い}ります が、 お名前{なまえ} を もう 一度{いちど} お願{ねが}い できます か。|I'm sorry, could I have your name once more?|Verzeihung, könnten Sie Ihren Namen bitte noch einmal sagen?|不好意思，能再说一遍您的名字吗？|죄송하지만 성함을 한 번 더 말씀해 주시겠어요?|失礼{しつれい} しました。 [緑商会{みどりしょうかい} の 林{はやし}] です。|Sorry. It's Hayashi, from Midori Shokai.|Entschuldigung. Hayashi von Midori Shokai.|失礼了，我是绿商会的林。|실례했습니다. 미도리 상회의 하야시입니다.
-talk.1|先日{せんじつ} お願{ねが}い した 見積{みつ}もり の 件{けん} です が。|It's about the quote I asked you for the other day.|Es geht um das Angebot, um das ich neulich gebeten hatte.|关于前几天拜托您的报价……|일전에 부탁드린 견적 건인데요.|はい、 [本日中{ほんじつちゅう} に お送{おく}り いたします]。|Yes, we'll send it to you today.|Ja, wir schicken es Ihnen heute noch.|好的，今天之内给您发过去。|네, 오늘 중으로 보내 드리겠습니다.
-talk.1|来週{らいしゅう} の 打{う}ち合{あ}わせ、 日程{にってい} を 変更{へんこう} して いただく こと は できます か。|Would it be possible to change the date of next week's meeting?|Könnten wir den Termin für die Besprechung nächste Woche verschieben?|下周的碰头会，日程能改一下吗？|다음 주 미팅 일정을 변경해 주실 수 있을까요?|はい、 [ご都合{つごう} の よい 日{ひ} を いくつか] 教{おし}えて いただけます か。|Certainly. Could you give me a few dates that suit you?|Gern. Könnten Sie mir ein paar Termine nennen, die Ihnen passen?|可以，能告诉我几个您方便的日子吗？|네, 편하신 날짜를 몇 개 알려 주시겠어요?
-talk.1|お忙{いそが}しい ところ、 お電話{でんわ} して 申{もう}し訳{わけ} ありません。|I'm sorry to call you when you're busy.|Entschuldigen Sie den Anruf, Sie haben sicher viel zu tun.|百忙之中打扰您，真不好意思。|바쁘신데 전화드려 죄송합니다.|いえいえ、 [ちょうど ご連絡{れんらく} しよう と 思{おも}って いた ところ] です。|Not at all, I was just about to get in touch with you.|Aber nein, ich wollte mich gerade bei Ihnen melden.|哪里哪里，我正想跟您联系呢。|아닙니다, 마침 연락드리려던 참이었어요.
-talk.1|「下記{かき} の 日程{にってい} で ご都合{つごう} は いかが でしょう か」 と 書{か}いて あります。|It says, “Would any of the dates below suit you?”|Da steht: „Passt Ihnen einer der folgenden Termine?“|上面写着：“下列日程您是否方便？”|“아래 일정 중에 괜찮으신 날이 있으신지요”라고 쓰여 있어요.|では、 [第一{だいいち} 希望{きぼう} と 第二{だいに} 希望{きぼう} を] 書{か}いて 返信{へんしん} しましょう。|Then let's reply with our first and second choices.|Dann antworten wir mit unserem ersten und zweiten Wunschtermin.|那我们写上第一和第二希望的日期，回复过去吧。|그럼 1지망과 2지망을 써서 답장합시다.
-talk.1|「添付{てんぷ} ファイル を ご確認{かくにん} ください」 と あります が、 ファイル が 付{つ}いて いません。|It says, “Please see the attached file”, but there's no file attached.|Da steht „Bitte beachten Sie den Anhang“, aber es ist keine Datei dabei.|邮件里写着“请查看附件”，可是没有附件。|“첨부 파일을 확인해 주세요”라고 되어 있는데 파일이 없어요.|[先方{せんぽう} に 再送{さいそう} を お願{ねが}い しましょう]。|Let's ask them to send it again.|Bitten wir die Gegenseite, sie noch einmal zu schicken.|请对方再发一次吧。|상대방에게 다시 보내 달라고 부탁합시다.
-talk.1|「誠{まこと}に 勝手{かって} ながら、 年末年始{ねんまつねんし} は 休業{きゅうぎょう} いたします」 だ そう です。|It says, “We regret that we will be closed over the New Year holidays.”|Da heißt es: „Wir bitten um Verständnis, dass wir über den Jahreswechsel geschlossen haben.“|上面说：“非常抱歉，年末年初期间停业。”|“대단히 죄송하지만 연말연시에는 휴업합니다”라고 하네요.|じゃあ、 [注文{ちゅうもん} は 今週中{こんしゅうちゅう} に] 出{だ}して おいた ほう が いい ね。|Then we'd better get the order in this week.|Dann geben wir die Bestellung besser noch diese Woche auf.|那订单最好这周之内就发出去。|그럼 주문은 이번 주 안에 넣어 두는 게 좋겠네.
-talk.1|「ご査収{さしゅう} の ほど よろしく お願{ねが}い いたします」 って、 どういう 意味{いみ}？|What does “Kindly check and accept the enclosed” actually mean?|Was heißt eigentlich „Wir bitten um Prüfung und Annahme“?|“请查收”是什么意思？|‘확인 부탁드립니다’라는 그 말, 무슨 뜻이야?|[添付{てんぷ} した もの を よく 確認{かくにん} して] 受{う}け取{と}って ください、 と いう 意味{いみ} だ よ。|It means “please check what's attached carefully and accept it”.|Es heißt: „Bitte prüfen Sie den Anhang sorgfältig und nehmen Sie ihn an.“|意思是“请仔细确认附件并收下”。|첨부한 것을 잘 확인하고 받아 달라는 뜻이야.
-talk.1|部長{ぶちょう}、 取引先{とりひきさき} から 「納品{のうひん} が 遅{おく}れる」 と メール が 来{き}ました。|We've had an email from the supplier saying the delivery will be late.|Chef, vom Lieferanten kam eine Mail, dass sich die Lieferung verspätet.|部长，合作方发邮件来说交货要推迟。|부장님, 거래처에서 납품이 늦어진다고 메일이 왔습니다.|[いつ 届{とど}く のか] すぐ 確認{かくにん} して くれる？|Can you check right away when it will arrive?|Kannst du gleich nachfragen, wann sie kommt?|你马上确认一下什么时候能到，好吗？|언제 도착하는지 바로 확인해 줄래?
-talk.1|「今後{こんご} とも よろしく お願{ねが}い 申{もう}し上{あ}げます」 で 終{お}わって います ね。|It ends with “We look forward to our continued relationship.”|Sie endet mit „Wir freuen uns auf die weitere Zusammenarbeit.“|结尾写的是“今后也请多多关照”。|“앞으로도 잘 부탁드립니다”로 끝나네요.|[決{き}まり文句{もんく}] だ から、 返信{へんしん} に も 同{おな}じ よう に 書{か}けば いい よ。|It's a set phrase, so you can just write the same in your reply.|Das ist eine feste Formel, du kannst in deiner Antwort einfach dasselbe schreiben.|那是固定的客套话，回信里照样写就行了。|정해진 문구니까 답장에도 똑같이 쓰면 돼.
-talk.1|注文{ちゅうもん} した 商品{しょうひん} が、 まだ 届{とど}かない ん です けど。|The item I ordered still hasn't arrived.|Die Ware, die ich bestellt habe, ist immer noch nicht da.|我订的商品还没到。|주문한 상품이 아직 안 왔는데요.|[大変{たいへん} ご迷惑{めいわく} を おかけ して おります]。 すぐ に お調{しら}べ いたします。|We're very sorry for the inconvenience. We'll look into it right away.|Wir bitten vielmals um Entschuldigung für die Unannehmlichkeiten. Wir prüfen das sofort.|给您添了很大麻烦，非常抱歉。我们马上为您查询。|큰 불편을 드려 죄송합니다. 바로 알아보겠습니다.
-talk.1|届{とど}いた 箱{はこ} の 中{なか} で、 お皿{さら} が 一枚{いちまい} 割{わ}れて いました。|One of the plates in the box I received was broken.|In dem Paket, das ankam, war ein Teller zerbrochen.|收到的箱子里有一个盘子碎了。|받은 상자 안에 접시 한 장이 깨져 있었어요.|申{もう}し訳{わけ} ございません。 [至急{しきゅう} 新{あたら}しい もの と お取{と}り替{か}え いたします]。|We're terribly sorry. We'll exchange it for a new one straight away.|Das tut uns sehr leid. Wir tauschen ihn umgehend gegen einen neuen um.|非常抱歉。我们马上给您换新的。|정말 죄송합니다. 즉시 새것으로 교환해 드리겠습니다.
-talk.1|説明{せつめい} と 違{ちが}う じゃない です か。|This isn't what you told me!|Das ist doch nicht das, was Sie mir erklärt haben!|这和你们说明的不一样啊！|설명이랑 다르잖아요.|[ご説明{せつめい} が 不十分{ふじゅうぶん} で]、 誠{まこと}に 申{もう}し訳{わけ} ございません でした。|We sincerely apologise that our explanation was not sufficient.|Es tut uns aufrichtig leid, dass unsere Erklärung nicht ausreichend war.|是我们说明得不够充分，实在非常抱歉。|설명이 충분하지 못해서 정말 죄송합니다.
-talk.1|もう 三回{さんかい} も 電話{でんわ} して いる ん です よ。|I've called three times already, you know.|Ich habe schon dreimal angerufen!|我都已经打了三次电话了！|벌써 세 번이나 전화했다고요.|[何度{なんど} も お手数{てすう} を おかけ して]、 大変{たいへん} 失礼{しつれい} いたしました。|We're very sorry to have put you to the trouble of calling so many times.|Entschuldigen Sie vielmals, dass Sie sich so oft bemühen mussten.|让您多次费心，实在抱歉。|여러 번 번거롭게 해 드려 대단히 죄송합니다.
-talk.1|責任者{せきにんしゃ} と 話{はな}させて ください。|Let me speak to the person in charge.|Lassen Sie mich mit der verantwortlichen Person sprechen.|请让我和负责人谈。|책임자와 이야기하게 해 주세요.|かしこまりました。 [ただいま 上{うえ} の 者{もの} に 代{か}わります] ので、 少々{しょうしょう} お待{ま}ち ください。|Certainly. I'll put my supervisor on now, so please hold for a moment.|Sehr wohl. Ich verbinde Sie gleich mit meinem Vorgesetzten, einen Moment bitte.|好的，我这就请我的上级来接，请您稍等。|알겠습니다. 지금 윗사람으로 바꿔 드릴 테니 잠시만 기다려 주세요.
-talk.1|返金{へんきん} して もらえます か。|Can I get a refund?|Kann ich mein Geld zurückbekommen?|能退款吗？|환불받을 수 있을까요?|はい、 [レシート を お持{も}ち で あれば] 返金{へんきん} いたします。|Yes, if you have the receipt, we'll refund you.|Ja, wenn Sie den Kassenbon haben, erstatten wir Ihnen den Betrag.|可以，如果您有收据，我们就给您退款。|네, 영수증을 가지고 계시면 환불해 드립니다.
-talk.1|弊社{へいしゃ} を 志望{しぼう} した 理由{りゆう} を 教{おし}えて ください。|Please tell us why you applied to our company.|Bitte sagen Sie uns, warum Sie sich bei uns beworben haben.|请说说您应聘我们公司的理由。|저희 회사에 지원한 이유를 말씀해 주세요.|[御社{おんしゃ} の 海外{かいがい} 事業{じぎょう} に] 魅力{みりょく} を 感{かん}じた から です。|Because I was drawn to your company's overseas business.|Weil mich Ihr Auslandsgeschäft sehr anspricht.|因为我被贵公司的海外业务吸引了。|귀사의 해외 사업에 매력을 느꼈기 때문입니다.
-talk.1|ご自身{じしん} の 長所{ちょうしょ} は 何{なん} だ と 思{おも}います か。|What would you say your strengths are?|Was sind Ihrer Meinung nach Ihre Stärken?|您认为自己的长处是什么？|본인의 장점은 무엇이라고 생각하십니까?|[一度{いちど} 始{はじ}めた こと は] 最後{さいご} まで やり遂{と}げる ところ です。|That I always see through whatever I've started.|Dass ich alles, was ich anfange, auch zu Ende bringe.|我一旦开始做一件事，就会坚持到底。|한번 시작한 일은 끝까지 해내는 점입니다.
-talk.1|前{まえ} の 会社{かいしゃ} を 辞{や}めた 理由{りゆう} は 何{なん} です か。|Why did you leave your previous company?|Warum haben Sie Ihre vorige Firma verlassen?|您从上一家公司辞职的原因是什么？|전 회사를 그만둔 이유는 무엇입니까?|[より 専門性{せんもんせい} を 生{い}かせる 仕事{しごと} が] したい と 考{かんが}えた から です。|Because I wanted a job where I could make more use of my expertise.|Weil ich eine Stelle wollte, in der ich mein Fachwissen besser einsetzen kann.|因为我想做能更好地发挥专业能力的工作。|전문성을 더 살릴 수 있는 일을 하고 싶었기 때문입니다.
-talk.1|入社後{にゅうしゃご}、 どんな 仕事{しごと} に 挑戦{ちょうせん} したい です か。|What kind of work would you like to take on after joining us?|Welche Aufgaben möchten Sie bei uns angehen?|进公司后，您想挑战什么样的工作？|입사 후 어떤 일에 도전하고 싶으십니까?|[新{あたら}しい 商品{しょうひん} の 企画{きかく} に] 携{たずさ}わりたい と 思{おも}って います。|I'd like to be involved in planning new products.|Ich möchte gern an der Planung neuer Produkte mitarbeiten.|我希望能参与新产品的策划。|신상품 기획에 참여하고 싶습니다.
-talk.1|何{なに} か 質問{しつもん} は ございます か。|Do you have any questions for us?|Haben Sie noch Fragen an uns?|您有什么问题吗？|질문 있으십니까?|はい、 [入社{にゅうしゃ} まで に 勉強{べんきょう} して おく べき こと] が あれば 教{おし}えて ください。|Yes: if there's anything I should study before I start, please tell me.|Ja: Wenn es etwas gibt, das ich vor dem Eintritt lernen sollte, sagen Sie es mir bitte.|有的，如果有入职前应该学习的东西，请告诉我。|네, 입사 전까지 공부해 두어야 할 것이 있으면 알려 주세요.
-talk.1|結果{けっか} は 一週間{いっしゅうかん} 以内{いない} に ご連絡{れんらく} します。|We'll let you know the result within a week.|Das Ergebnis teilen wir Ihnen innerhalb einer Woche mit.|结果会在一周内通知您。|결과는 일주일 이내에 연락드리겠습니다.|[本日{ほんじつ} は 貴重{きちょう}な お時間{じかん} を いただき]、 ありがとう ございました。|Thank you for your valuable time today.|Vielen Dank, dass Sie sich heute Zeit für mich genommen haben.|感谢您今天抽出宝贵的时间。|오늘 귀중한 시간 내 주셔서 감사합니다.
-talk.2|では、 発表{はっぴょう} を 始{はじ}めて ください。|Please go ahead and begin your presentation.|Bitte beginnen Sie mit Ihrer Präsentation.|那么，请开始你的报告。|그럼 발표를 시작해 주세요.|[本日{ほんじつ} は 新{あたら}しい 販売{はんばい} 戦略{せんりゃく} に ついて] ご説明{せつめい} します。|Today I'll explain our new sales strategy.|Heute stelle ich Ihnen unsere neue Vertriebsstrategie vor.|今天我来介绍新的销售战略。|오늘은 새로운 판매 전략에 대해 설명드리겠습니다.
-talk.2|すみません、 後{うし}ろ の 席{せき} から 画面{がめん} が よく 見{み}えない ん です が。|Excuse me, we can't see the screen very well from the back.|Entschuldigung, von hinten sieht man den Bildschirm schlecht.|不好意思，后面的座位看不清屏幕。|죄송한데 뒷자리에서 화면이 잘 안 보여요.|失礼{しつれい} しました。 [文字{もじ} を 大{おお}きく します] ので、 少々{しょうしょう} お待{ま}ち ください。|I'm sorry. I'll make the text bigger, so please bear with me a moment.|Verzeihung, ich vergrößere die Schrift, einen Moment bitte.|抱歉，我把字放大，请稍等。|실례했습니다. 글자를 크게 할 테니 잠시만 기다려 주세요.
-talk.2|その グラフ は 何{なに} を 表{あらわ}して いる ん です か。|What does that graph show?|Was zeigt diese Grafik?|那张图表表示的是什么？|그 그래프는 무엇을 나타내는 건가요?|[過去{かこ} 五年間{ごねんかん} の 売{う}り上{あ}げ の 推移{すいい}] を 示{しめ}して います。|It shows how sales have changed over the past five years.|Sie zeigt die Umsatzentwicklung der letzten fünf Jahre.|它显示的是过去五年销售额的变化。|지난 5년간의 매출 추이를 보여 주고 있습니다.
-talk.2|今{いま} の 点{てん} に ついて、 もう 少{すこ}し 詳{くわ}しく 説明{せつめい} して いただけます か。|Could you explain that point in a little more detail?|Könnten Sie diesen Punkt etwas genauer erklären?|关于刚才这一点，能再详细说明一下吗？|방금 그 점에 대해 조금 더 자세히 설명해 주시겠어요?|はい、 [具体例{ぐたいれい} を 二{ふた}つ] ご紹介{しょうかい} します。|Certainly. Let me give you two concrete examples.|Gern, ich nenne Ihnen zwei konkrete Beispiele.|好的，我来介绍两个具体的例子。|네, 구체적인 예를 두 가지 소개하겠습니다.
-talk.2|時間{じかん} が 押{お}して いる ので、 手短{てみじか} に お願{ねが}い します。|We're running behind schedule, so please keep it brief.|Wir sind spät dran, bitte fassen Sie sich kurz.|时间有点紧，请简短一些。|시간이 빠듯하니 짧게 부탁드립니다.|承知{しょうち} しました。 [要点{ようてん} だけ] お話{はな}し します。|Understood. I'll just go through the main points.|Verstanden, ich nenne nur die wichtigsten Punkte.|好的，我只讲要点。|알겠습니다. 요점만 말씀드리겠습니다.
-talk.2|以上{いじょう} で 発表{はっぴょう} を 終{お}わります。 ご清聴{せいちょう} ありがとう ございました。|That concludes my presentation. Thank you for listening.|Damit bin ich am Ende meiner Präsentation. Vielen Dank für Ihre Aufmerksamkeit.|我的报告到此结束，谢谢各位聆听。|이상으로 발표를 마치겠습니다. 경청해 주셔서 감사합니다.|[分{わ}かりやすい ご説明{せつめい}]、 ありがとう ございました。|Thank you for such a clear explanation.|Vielen Dank für die verständliche Erklärung.|谢谢您清楚易懂的说明。|알기 쉽게 설명해 주셔서 감사합니다.
-talk.2|本日{ほんじつ} は どのような ご用件{ようけん} でしょう か。|What can I help you with today?|Was kann ich heute für Sie tun?|请问您今天要办什么事？|오늘은 어떤 용건이신가요?|[在留{ざいりゅう} カード の 更新{こうしん}] に ついて 伺{うかが}いたい の です が。|I'd like to ask about renewing my residence card.|Ich hätte eine Frage zur Verlängerung meiner Aufenthaltskarte.|我想咨询一下在留卡的更新。|체류 카드 갱신에 대해 여쭤보고 싶은데요.
-talk.2|申請{しんせい} に は、 どんな 書類{しょるい} が 必要{ひつよう} です か。|What documents do I need for the application?|Welche Unterlagen brauche ich für den Antrag?|申请需要哪些材料？|신청에는 어떤 서류가 필요한가요?|[パスポート と 写真一枚{しゃしんいちまい}]、 それから 申請書{しんせいしょ} です。|Your passport, one photo and the application form.|Ihren Reisepass, ein Foto und das Antragsformular.|护照、一张照片，还有申请表。|여권과 사진 한 장, 그리고 신청서입니다.
-talk.2|失業{しつぎょう} 保険{ほけん} は、 いつ から もらえます か。|When can I start receiving unemployment benefit?|Ab wann bekomme ich Arbeitslosengeld?|失业保险金什么时候开始可以领？|실업 급여는 언제부터 받을 수 있나요?|退職{たいしょく} の 理由{りゆう} に よって 異{こと}なります ので、 [離職票{りしょくひょう} を 拝見{はいけん} できます か]。|It depends on why you left your job, so may I see your separation notice?|Das hängt vom Grund der Kündigung ab. Dürfte ich Ihre Arbeitsbescheinigung sehen?|这要看离职原因，能让我看一下您的离职证明吗？|퇴직 사유에 따라 다르니 이직 확인서를 볼 수 있을까요?
-talk.2|子{こ}ども を 保育園{ほいくえん} に 入{い}れたい の です が、 空{あ}き は あります か。|I'd like to put my child into a nursery. Are there any places?|Ich würde mein Kind gern in eine Kita geben. Gibt es freie Plätze?|我想送孩子上托儿所，还有空位吗？|아이를 어린이집에 보내고 싶은데 자리가 있나요?|現在{げんざい} は 満員{まんいん} です が、 [キャンセル 待{ま}ち の 登録{とうろく}] が できます。|We're full at the moment, but you can put your name on the waiting list.|Zurzeit ist alles belegt, aber Sie können sich auf die Warteliste setzen lassen.|现在名额已满，不过可以登记候补。|지금은 자리가 다 찼지만 대기 등록은 할 수 있습니다.
-talk.2|確定{かくてい} 申告{しんこく} は、 自分{じぶん} で しなければ なりません か。|Do I have to file a tax return myself?|Muss ich die Steuererklärung selbst machen?|报税必须自己去办吗？|확정 신고는 직접 해야 하나요?|会社員{かいしゃいん} の 方{かた} は、 [副業{ふくぎょう} の 収入{しゅうにゅう} が なければ] 必要{ひつよう} ありません。|If you're a company employee, there's no need unless you have income from a side job.|Wenn Sie angestellt sind, brauchen Sie das nicht, solange Sie keine Nebeneinkünfte haben.|公司职员如果没有副业收入，就不需要。|회사원이시면 부업 수입이 없는 한 필요 없습니다.
-talk.2|口座{こうざ} を 開{ひら}きたい の です が、 印鑑{いんかん} を 忘{わす}れて しまいました。|I'd like to open an account, but I've forgotten my name seal.|Ich möchte ein Konto eröffnen, habe aber meinen Namensstempel vergessen.|我想开个账户，可是忘带印章了。|계좌를 만들고 싶은데 도장을 깜빡했어요.|[サイン でも お手続{てつづ}き いただけます] ので、 ご安心{あんしん} ください。|You can complete it with a signature instead, so don't worry.|Sie können das auch mit einer Unterschrift erledigen, keine Sorge.|签名也可以办理，请您放心。|서명으로도 처리하실 수 있으니 안심하세요.
-talk.2|引{ひ}っ越{こ}した ので、 住所{じゅうしょ} の 変更{へんこう} を したい の です が。|I've moved, so I'd like to change my address.|Ich bin umgezogen und möchte meine Adresse ändern lassen.|我搬家了，想办理地址变更。|이사해서 주소를 변경하고 싶은데요.|[こちら の 用紙{ようし} に ご記入{きにゅう} の 上{うえ}]、 三番{さんばん} の 窓口{まどぐち} へ どうぞ。|Please fill in this form and then go to counter 3.|Füllen Sie bitte dieses Formular aus und gehen Sie dann zu Schalter 3.|请填好这张表，然后去三号窗口。|이 용지에 기입하신 후 3번 창구로 가세요.
-talk.2|仕事{しごと} の こと で 悩{なや}んで いて、 相談{そうだん} に 乗{の}って いただけます か。|I've been having problems at work. Could you give me some advice?|Ich habe Probleme bei der Arbeit. Könnten Sie mich beraten?|我为工作上的事很苦恼，能请您给我出出主意吗？|일 때문에 고민이 있는데 상담해 주실 수 있나요?|もちろん です。 [まず は 今{いま} の 状況{じょうきょう} を] 詳{くわ}しく 聞{き}かせて ください。|Of course. First, tell me about your current situation in detail.|Natürlich. Erzählen Sie mir zuerst genau, wie Ihre Lage gerade ist.|当然可以。请先详细说说您现在的情况。|물론이죠. 우선 지금 상황을 자세히 들려주세요.
-talk.2|最近{さいきん}、 物価{ぶっか} が どんどん 上{あ}がって います ね。|Prices keep going up these days, don't they?|In letzter Zeit steigen die Preise ständig, nicht wahr?|最近物价不断上涨啊。|요즘 물가가 계속 오르네요.|ええ、 [給料{きゅうりょう} は 上{あ}がらない のに] 困{こま}ります よ ね。|Yes, and it's hard when wages aren't going up.|Ja, und die Löhne steigen nicht, das ist schon ein Problem.|是啊，工资又不涨，真让人头疼。|네, 월급은 안 오르는데 곤란하죠.
-talk.2|少子化{しょうしか} の ニュース、 見{み}ました か。|Did you see the news about the falling birth rate?|Haben Sie die Nachricht über die sinkende Geburtenrate gesehen?|你看到关于少子化的新闻了吗？|저출산 뉴스 보셨어요?|はい。 [子育{こそだ}て の 支援{しえん} を もっと 充実{じゅうじつ} させる べき] だ と 思{おも}います。|Yes. I think support for raising children should be expanded.|Ja. Ich finde, die Unterstützung für Familien mit Kindern sollte ausgebaut werden.|看了。我觉得应该进一步加强育儿支持。|네. 육아 지원을 더 충실하게 해야 한다고 생각해요.
-talk.2|選挙{せんきょ}、 行{い}きました か。|Did you go and vote?|Waren Sie wählen?|你去投票了吗？|선거하러 가셨어요?|はい、 [期日前{きじつぜん} 投票{とうひょう} を] 済{す}ませました。|Yes, I already voted early.|Ja, ich habe schon vorab gewählt.|去了，我已经提前投过票了。|네, 사전 투표를 했어요.
-talk.2|人工知能{じんこうちのう} が 人{ひと} の 仕事{しごと} を 奪{うば}う って、 本当{ほんとう} かな。|Is it true that AI will take people's jobs, I wonder?|Ob die KI den Menschen wirklich die Arbeit wegnimmt?|人工智能真的会抢走人的工作吗？|인공지능이 사람의 일자리를 빼앗는다는 게 사실일까?|[なくなる 仕事{しごと} も ある けど]、 新{あたら}しい 仕事{しごと} も 生{う}まれる と 思{おも}う。|Some jobs will disappear, but I think new ones will be created too.|Manche Jobs fallen weg, aber ich glaube, es entstehen auch neue.|有些工作会消失，但我觉得也会出现新的工作。|없어지는 일도 있겠지만 새로운 일도 생길 거라고 생각해.
-talk.2|空{あ}き家{や} が 増{ふ}えて いる らしい ね。|Apparently there are more and more empty houses.|Offenbar gibt es immer mehr leer stehende Häuser.|听说空房子越来越多了。|빈집이 늘고 있대.|うん、 [地方{ちほう} だけ じゃ なくて] 都会{とかい} でも 問題{もんだい} に なって いる みたい。|Yeah, and it seems it's becoming a problem in cities too, not just in the regions.|Ja, und anscheinend nicht nur auf dem Land, sondern auch in den Städten.|嗯，好像不只是地方，城市里也成了问题。|응, 지방뿐만 아니라 도시에서도 문제가 되고 있는 것 같아.
-talk.2|外国人{がいこくじん} 観光客{かんこうきゃく} が また 増{ふ}えて きました ね。|Foreign tourists are on the rise again, aren't they?|Es kommen wieder mehr ausländische Touristen, nicht wahr?|外国游客又多起来了啊。|외국인 관광객이 다시 늘었네요.|経済{けいざい} に は いい です が、 [地元{じもと} の 人{ひと} の 生活{せいかつ} とも] 両立{りょうりつ} させない と いけません ね。|It's good for the economy, but it has to be balanced with local people's lives.|Für die Wirtschaft ist das gut, aber es muss auch mit dem Alltag der Einheimischen vereinbar sein.|对经济是好事，但也得和当地人的生活兼顾才行。|경제에는 좋지만 현지 사람들의 생활과도 양립시켜야겠죠.
-talk.2|在宅{ざいたく} 勤務{きんむ} って、 これから も 続{つづ}く と 思{おも}います か。|Do you think working from home is here to stay?|Glauben Sie, dass Homeoffice bleiben wird?|你觉得居家办公今后还会继续吗？|재택근무가 앞으로도 계속될 거라고 생각하세요?|[業種{ぎょうしゅ} に よって 違{ちが}う] と 思{おも}います が、 なくなり は しない でしょう。|I think it depends on the industry, but it won't go away.|Ich denke, das hängt von der Branche ab, aber verschwinden wird es nicht.|我觉得因行业而异，不过不会消失吧。|업종에 따라 다르겠지만 없어지지는 않을 거예요.
-talk.2|年金{ねんきん} だけ で 生活{せいかつ} できる の か、 不安{ふあん} です。|I'm worried whether I'll be able to live on my pension alone.|Ich mache mir Sorgen, ob ich allein von der Rente leben kann.|我担心光靠养老金能不能过日子。|연금만으로 생활할 수 있을지 불안해요.|[今{いま} の うち から] 少{すこ}し ずつ 貯{た}めて おく しか ない です ね。|All we can do is start putting a little aside now.|Da bleibt nur, schon jetzt nach und nach etwas zurückzulegen.|只能趁现在一点点存钱了。|지금부터 조금씩 모아 두는 수밖에 없겠네요.
-talk.2|この 計画{けいかく} で 進{すす}めて も いい です よ ね。|We can go ahead with this plan, can't we?|Wir können mit diesem Plan weitermachen, oder?|就按这个计划推进，没问题吧？|이 계획으로 진행해도 되겠죠?|[お言葉{ことば} です が]、 費用{ひよう} の 面{めん} で 少{すこ}し 心配{しんぱい} が あります。|With respect, I have a few concerns about the cost.|Bei allem Respekt: Was die Kosten angeht, habe ich etwas Bedenken.|恕我直言，在费用方面我有点担心。|외람된 말씀이지만 비용 면에서 조금 걱정이 있습니다.
-talk.2|新人{しんじん} に は、 この 仕事{しごと} は 無理{むり} だ と 思{おも}う けど。|I don't think a newcomer can manage this job.|Ich glaube nicht, dass ein Neuling diese Aufgabe schafft.|我觉得新人做不了这个工作。|신입한테는 이 일이 무리일 것 같은데.|[おっしゃる こと も 分{わ}かります が]、 一度{いちど} 任{まか}せて みて は いかが でしょう か。|I see your point, but how about letting them try it once?|Ich verstehe, was Sie meinen, aber wie wäre es, es einmal zu versuchen?|您说的我也理解，不过让新人试一次怎么样？|말씀하시는 것도 이해하지만 한번 맡겨 보면 어떨까요?
-talk.2|会議{かいぎ} は、 毎日{まいにち} やった ほう が いい と 思{おも}います。|I think we should have a meeting every day.|Ich finde, wir sollten jeden Tag eine Besprechung haben.|我觉得最好每天都开会。|회의는 매일 하는 게 좋다고 생각해요.|[それ も 一理{いちり} あります が]、 週{しゅう} 二回{にかい} で 十分{じゅうぶん} では ないでしょうか。|There's something in that, but wouldn't twice a week be enough?|Da ist etwas dran, aber würde nicht zweimal pro Woche reichen?|这也有道理，不过一周两次不就够了吗？|그것도 일리가 있지만 일주일에 두 번이면 충분하지 않을까요?
-talk.2|やっぱり、 値段{ねだん} を 下{さ}げる しか ない ん じゃない？|In the end, isn't cutting the price the only option?|Bleibt uns am Ende nicht nur, den Preis zu senken?|说到底，不是只能降价了吗？|역시 가격을 내리는 수밖에 없지 않아?|[必{かなら}ずしも そう とは 限{かぎ}らない] と 思{おも}う よ。 品質{ひんしつ} で 勝負{しょうぶ} する 方法{ほうほう} も ある し。|I don't think that's necessarily so. We could also compete on quality.|Ich glaube, das muss nicht unbedingt so sein. Wir könnten auch mit Qualität punkten.|我觉得也不一定。还可以靠质量取胜嘛。|꼭 그렇다고는 할 수 없을 것 같아. 품질로 승부하는 방법도 있고.
-talk.2|この 案{あん}、 みんな 賛成{さんせい} です よ ね。|Everyone agrees with this proposal, right?|Alle sind mit diesem Vorschlag einverstanden, oder?|这个方案大家都赞成吧？|이 안, 다들 찬성이죠?|大筋{おおすじ} で は 賛成{さんせい} です が、 [一点{いってん} だけ 確認{かくにん} させて ください]。|I agree with the broad outline, but let me check just one point.|Im Großen und Ganzen ja, aber lassen Sie mich einen Punkt klären.|大体上赞成，不过请让我确认一点。|큰 틀에서는 찬성하지만 한 가지만 확인하게 해 주세요.
-talk.2|先方{せんぽう} の 要求{ようきゅう} を 全部{ぜんぶ} 受{う}け入{い}れましょう。|Let's accept all of their demands.|Nehmen wir alle Forderungen der Gegenseite an.|我们接受对方的全部要求吧。|상대방의 요구를 전부 받아들입시다.|[すべて と なる と]、 こちら の 負担{ふたん} が 大{おお}きすぎる か と 思{おも}います。|If it's all of them, I think the burden on our side would be too great.|Wenn es alle sein sollen, wäre die Belastung für uns wohl zu groß.|如果全部接受的话，我们这边的负担恐怕太大了。|전부라고 하면 저희 쪽 부담이 너무 클 것 같습니다.
-talk.2|来年度{らいねんど} から、 残業{ざんぎょう} を 完全{かんぜん} に なくす そう です。|Apparently overtime will be abolished completely from next year.|Ab dem nächsten Geschäftsjahr sollen Überstunden ganz abgeschafft werden.|听说从下一年度起要完全取消加班。|다음 연도부터 야근을 완전히 없앤대요.|方向性{ほうこうせい} は いい と 思{おも}います が、 [現実的{げんじつてき} に は 難{むずか}しい] の で は ない でしょう か。|I think the direction is right, but isn't it difficult in practice?|Die Richtung finde ich gut, aber ist das in der Praxis nicht schwierig?|我觉得方向是好的，但现实中是不是很难做到？|방향성은 좋다고 생각하지만 현실적으로는 어렵지 않을까요?
-talk.2|この デザイン、 ちょっと 地味{じみ} じゃない？|Isn't this design a bit plain?|Ist das Design nicht etwas schlicht?|这个设计是不是有点太朴素了？|이 디자인, 좀 수수하지 않아?|[そう かも しれない けど]、 落{お}ち着{つ}いた 感{かん}じ が 私{わたし} は 好{す}き だ な。|Maybe, but I like how calm it feels.|Kann sein, aber mir gefällt, wie ruhig es wirkt.|也许吧，不过我喜欢这种沉稳的感觉。|그럴지도 모르지만 나는 차분한 느낌이 좋아.
+@title words.1|Business and economics
+@title words.2|Politics, law and society
+@title words.3|Science, technology and the environment
+@title words.4|Health, medicine and welfare
+@title words.5|Education and culture
+@title words.6|Media and communication
+@title words.7|Abstract nouns and Sino-Japanese words
+@title words.8|Verbs, adjectives, adverbs, sound words and set phrases
+@title grammar.1|Concession, contrast, cause and scope
+@title grammar.2|Advice, no choice, feelings, timing and business keigo
+@title talk.1|Business: meetings, calls, emails, complaints and interviews
+@title talk.2|Presentations, offices, the news and polite disagreement
+# @goal part|example in Japanese|why|can (English)
+@goal words.1|円高の影響で、輸出企業の利益が減少しました。|N2 is the level many Japanese companies ask for, and business news is full of these words: 利益 and 損失, 需要 and 供給, 赤字 and 黒字. “{ex}”|Recognise and type about 50 words for business and the economy, and understand them in business news, company notices and a quote or an invoice.
+@goal words.2|新しい法律をめぐって、国会で議論が続いています。|To follow Japanese news you need the words of the Diet, the courts and the big social questions: 少子化, 高齢化 and 格差. “{ex}”|Recognise and type about 50 words for politics, law and society, and understand them in news headlines, reports on trials and debates about social issues.
+@goal words.3|二酸化炭素の排出を減らす技術が開発されました。|Science and the environment are a favourite topic of N2 reading texts: experiments, new technology, energy and the planet. “{ex}”|Recognise and type about 50 words for science, technology, energy and the environment, and understand them in an article or an explanatory text.
+@goal words.4|この薬には副作用があるので、医師の指示に従ってください。|Japan has one of the oldest populations in the world, so care, pensions and medicine are in the news every day, and you need them yourself at the clinic and the pharmacy. “{ex}”|Recognise and type about 50 words for medicine, care and welfare, and understand them on a prescription, at a clinic or in news about care for the elderly.
+@goal words.5|大学で日本の古典文学を研究しています。|From entrance exams and cram schools to kabuki and haiku: these words let you talk about how Japan learns and what it keeps from its past. “{ex}”|Recognise and type about 50 words for school, university, the arts and tradition, and understand them in a university notice, a museum guide or an essay on culture.
+@goal words.6|その記事はネットで拡散され、大きな話題になりました。|News, ads, posts that go viral and the emails you write at work: N2 expects you to follow how information travels in Japan. “{ex}”|Recognise and type about 50 words for the press, TV, the internet and email, and understand them in a news site, a forum post or a business email.
+@goal words.7|この問題を解決するには、さまざまな要因を考慮する必要があります。|N2 texts argue: they weigh 要因, set 条件, take a 立場 and look for the 本質. These two-kanji words carry the logic of every essay and report. “{ex}”|Recognise and type about 50 abstract nouns and Sino-Japanese verbs, and understand how they carry the argument in an essay, a report or a meeting.
+@goal words.8|締め切りが迫っているので、いらいらしています。|The words that make Japanese sound natural: verbs of written Japanese like 補う and 促す, sound words like ぐっすり and いらいら, and the set phrases of every business email. “{ex}”|Recognise and type about 50 verbs, adjectives, adverbs, sound words and set phrases, choose adverbs such as 必ずしも and 一向に that need a negative, and choose the right set phrase in a business email or call.
+@goal grammar.1|大雨にもかかわらず、大勢の人が集まりました。|N2 grammar is the grammar of reasoning: “despite” (にもかかわらず), “for a” (にしては), “now that” (以上, からには), “because of” (おかげで, せいで) and “based on” (に基づいて). Newspapers, reports and meetings are built from it. “{ex}”|Recognise and choose between にかかわらず and にもかかわらず, にしては and わりに, ものの and にせよ, 上で, 以上 and からには, おかげで and せいで, and につれて and に伴って; recognise and type ばかりか, にわたって, をめぐって, に基づいて, に沿って and をきっかけに.
+@goal grammar.2|資料が届き次第、お送りいたします。|N2 grammar also says how you feel about what happens: there is no choice (ざるを得ない), it could go wrong (かねない), you cannot help it (ずにはいられない). And it gives you the keigo of the office: お持ちいたします, でございます, ていただけますか. “{ex}”|Recognise and choose between ことだ and ものだ, わけにはいかない and ざるを得ない, かねない and かねる, and っこない, ようがない and がたい; understand ずにはいられない and てならない; choose between 次第, とたん and かと思うと; and understand and choose humble and polite forms such as お～いたす, でございます and ていただけますか.
+@goal talk.1|一度社に持ち帰って検討させていただけますか。|Business Japanese at N2: negotiating without saying no, taking calls for a colleague, reading a client's email aloud, calming an angry customer and answering the classic interview questions. “{ex}”|Understand and choose the right reply in meetings and negotiations, on calls with clients, when an email is read out, when handling complaints and in a job interview.
+@goal talk.2|お言葉ですが、費用の面で少し心配があります。|At N2 you give a presentation, explain your case at an office counter, talk about the news, and disagree with your boss without offending anyone. “{ex}”|Understand and choose the right reply during a presentation, at the immigration office, the job centre, the city office and the bank, when talking about the news, and when disagreeing politely.
+words.1|[株式{かぶしき}]|shares (in a company)
+words.1|[株主{かぶぬし}]|shareholder
+words.1|[株価{かぶか}]|share price
+words.1|[投資{とうし}する]|to invest
+words.1|[資本{しほん}]|capital
+words.1|[利益{りえき}]|profit; benefit
+words.1|[損失{そんしつ}]|loss
+words.1|[赤字{あかじ}]|deficit; being in the red
+words.1|[黒字{くろじ}]|surplus; being in the black
+words.1|[需要{じゅよう}]|demand
+words.1|[供給{きょうきゅう}]|supply
+words.1|[市場{しじょう}]|market (economy)
+words.1|[価格{かかく}]|price (formal)
+words.1|[消費{しょうひ}する]|to consume; to spend
+words.1|[生産{せいさん}する]|to produce; to manufacture
+words.1|[輸出{ゆしゅつ}する]|to export
+words.1|[輸入{ゆにゅう}する]|to import
+words.1|[貿易{ぼうえき}]|(foreign) trade
+words.1|[為替{かわせ}]|currency exchange; exchange rate
+words.1|[円高{えんだか}]|strong yen
+words.1|[物流{ぶつりゅう}]|logistics; distribution
+words.1|[業界{ぎょうかい}]|industry; the trade
+words.1|[業績{ぎょうせき}]|business results
+words.1|[決算{けっさん}]|financial results; closing of accounts
+words.1|[本社{ほんしゃ}]|head office
+words.1|[支店{してん}]|branch (office)
+words.1|[部署{ぶしょ}]|department; section (in a company)
+words.1|[人事{じんじ}]|personnel; human resources
+words.1|[昇進{しょうしん}する]|to be promoted
+words.1|[給与{きゅうよ}]|salary; pay (formal)
+words.1|[年収{ねんしゅう}]|annual income
+words.1|[雇用{こよう}]|employment
+words.1|[正社員{せいしゃいん}]|permanent employee
+words.1|[派遣{はけん}]|dispatch; temporary staffing
+words.1|[顧客{こきゃく}]|customer (formal)
+words.1|[見積{みつ}もり]|estimate; quote
+words.1|[請求書{せいきゅうしょ}]|invoice; bill
+words.1|[領収書{りょうしゅうしょ}]|formal receipt
+words.1|[納期{のうき}]|delivery date
+words.1|[在庫{ざいこ}]|stock; inventory
+words.1|[企画{きかく}]|planning; project
+words.1|[戦略{せんりゃく}]|strategy
+words.1|[競争{きょうそう}する]|to compete
+words.1|[倒産{とうさん}する]|to go bankrupt
+words.1|[削減{さくげん}する]|to cut; to reduce
+words.1|[拡大{かくだい}する]|to expand; to enlarge
+words.1|[値上{ねあ}げ]|price rise
+words.1|[支払{しはら}い]|payment
+words.1|[経費{けいひ}]|business expenses
+words.1|[取引{とりひき}]|deal; transaction
+words.2|[国会{こっかい}]|the Diet; parliament
+words.2|[議員{ぎいん}]|member of parliament
+words.2|[首相{しゅしょう}]|prime minister
+words.2|[大臣{だいじん}]|minister (of state)
+words.2|[政党{せいとう}]|political party
+words.2|[与党{よとう}]|ruling party
+words.2|[野党{やとう}]|opposition party
+words.2|[内閣{ないかく}]|cabinet
+words.2|[政策{せいさく}]|policy (political)
+words.2|[憲法{けんぽう}]|constitution
+words.2|[条約{じょうやく}]|treaty
+words.2|[外交{がいこう}]|diplomacy; foreign relations
+words.2|[投票{とうひょう}する]|to vote
+words.2|[候補者{こうほしゃ}]|candidate
+words.2|[世論{よろん}]|public opinion
+words.2|[議論{ぎろん}する]|to discuss; to debate
+words.2|[改正{かいせい}する]|to amend; to revise (a law)
+words.2|[実施{じっし}する]|to carry out; to implement
+words.2|[導入{どうにゅう}する]|to introduce (a system)
+words.2|[廃止{はいし}する]|to abolish
+words.2|[規制{きせい}]|regulation; restriction
+words.2|[対策{たいさく}]|measures; countermeasure
+words.2|[課題{かだい}]|issue to tackle; task
+words.2|[自治体{じちたい}]|local government
+words.2|[行政{ぎょうせい}]|public administration
+words.2|[公共{こうきょう}]|public
+words.2|[裁判{さいばん}]|trial; lawsuit
+words.2|[裁判所{さいばんしょ}]|court (of law)
+words.2|[判決{はんけつ}]|verdict; ruling
+words.2|[弁護士{べんごし}]|lawyer
+words.2|[犯罪{はんざい}]|crime
+words.2|[容疑者{ようぎしゃ}]|suspect
+words.2|[被害者{ひがいしゃ}]|victim
+words.2|[証拠{しょうこ}]|evidence; proof
+words.2|[違反{いはん}する]|to violate; to break (a rule)
+words.2|[罰金{ばっきん}]|fine (penalty)
+words.2|[訴{うった}える]|to sue; to appeal (to)
+words.2|[人権{じんけん}]|human rights
+words.2|[平等{びょうどう}]|equality
+words.2|[民主主義{みんしゅしゅぎ}]|democracy
+words.2|[少子化{しょうしか}]|falling birth rate
+words.2|[高齢化{こうれいか}]|ageing (of the population)
+words.2|[格差{かくさ}]|gap; disparity
+words.2|[貧困{ひんこん}]|poverty
+words.2|[移民{いみん}]|immigrant; immigration
+words.2|[治安{ちあん}]|public safety; law and order
+words.2|[抗議{こうぎ}する]|to protest
+words.2|[主張{しゅちょう}する]|to claim; to insist
+words.2|[支持{しじ}する]|to support (a party, an idea)
+words.2|[署名{しょめい}]|signature
+words.3|[科学{かがく}]|science
+words.3|[技術{ぎじゅつ}]|technology; skill
+words.3|[研究者{けんきゅうしゃ}]|researcher
+words.3|[実験{じっけん}]|experiment
+words.3|[理論{りろん}]|theory
+words.3|[仮説{かせつ}]|hypothesis
+words.3|[分析{ぶんせき}する]|to analyse
+words.3|[開発{かいはつ}する]|to develop (a product, technology)
+words.3|[発明{はつめい}する]|to invent
+words.3|[発見{はっけん}する]|to discover
+words.3|[装置{そうち}]|device; apparatus
+words.3|[機能{きのう}]|function
+words.3|[性能{せいのう}]|performance (of a machine)
+words.3|[人工知能{じんこうちのう}]|artificial intelligence
+words.3|[データ]|data
+words.3|[自動{じどう}]|automatic
+words.3|[効率{こうりつ}]|efficiency
+words.3|[精密{せいみつ}]|precision; finely made
+words.3|[素材{そざい}]|material (for making things)
+words.3|[物質{ぶっしつ}]|substance; matter
+words.3|[細胞{さいぼう}]|cell (biology)
+words.3|[遺伝子{いでんし}]|gene
+words.3|[惑星{わくせい}]|planet
+words.3|[衛星{えいせい}]|satellite
+words.3|[観測{かんそく}する]|to observe (scientifically)
+words.3|[予測{よそく}する]|to predict; to forecast
+words.3|[普及{ふきゅう}する]|to spread; to become widespread
+words.3|[電力{でんりょく}]|electric power
+words.3|[原子力{げんしりょく}]|nuclear power
+words.3|[太陽光{たいようこう}]|sunlight; solar (power)
+words.3|[燃料{ねんりょう}]|fuel
+words.3|[排出{はいしゅつ}する]|to emit; to discharge
+words.3|[二酸化炭素{にさんかたんそ}]|carbon dioxide
+words.3|[酸素{さんそ}]|oxygen
+words.3|[生態系{せいたいけい}]|ecosystem
+words.3|[絶滅{ぜつめつ}する]|to become extinct
+words.3|[保護{ほご}する]|to protect
+words.3|[森林{しんりん}]|forest (land); woodland
+words.3|[砂漠{さばく}]|desert
+words.3|[廃棄物{はいきぶつ}]|waste
+words.3|[持続可能{じぞくかのう}]|sustainable
+words.3|[気象{きしょう}]|weather (science); meteorology
+words.3|[防災{ぼうさい}]|disaster prevention
+words.3|[原料{げんりょう}]|raw material
+words.3|[数値{すうち}]|numerical value; figure
+words.3|[測定{そくてい}する]|to measure
+words.3|[改良{かいりょう}する]|to improve (a product, a method)
+words.3|[応用{おうよう}する]|to apply (in practice)
+words.3|[電子{でんし}]|electronic; electron
+words.3|[半導体{はんどうたい}]|semiconductor
+words.4|[医療{いりょう}]|medical care
+words.4|[福祉{ふくし}]|welfare
+words.4|[介護{かいご}する]|to care for (the elderly, people with disabilities)
+words.4|[年金{ねんきん}]|pension
+words.4|[保険{ほけん}]|insurance
+words.4|[感染{かんせん}する]|to be infected
+words.4|[予防接種{よぼうせっしゅ}]|vaccination
+words.4|[免疫{めんえき}]|immunity
+words.4|[診断{しんだん}する]|to diagnose
+words.4|[処方箋{しょほうせん}]|prescription
+words.4|[副作用{ふくさよう}]|side effect
+words.4|[薬局{やっきょく}]|pharmacy
+words.4|[内科{ないか}]|internal medicine
+words.4|[外科{げか}]|surgery (department)
+words.4|[小児科{しょうにか}]|paediatrics
+words.4|[血圧{けつあつ}]|blood pressure
+words.4|[血液{けつえき}]|blood (medical)
+words.4|[脳{のう}]|brain
+words.4|[肺{はい}]|lung
+words.4|[神経{しんけい}]|nerve
+words.4|[骨折{こっせつ}する]|to break a bone
+words.4|[発熱{はつねつ}]|fever (formal)
+words.4|[下痢{げり}]|diarrhoea
+words.4|[めまい]|dizziness
+words.4|[疲労{ひろう}]|fatigue
+words.4|[慢性{まんせい}]|chronic
+words.4|[障害{しょうがい}]|disability; obstacle
+words.4|[高齢者{こうれいしゃ}]|elderly person
+words.4|[寿命{じゅみょう}]|lifespan
+words.4|[肥満{ひまん}]|obesity
+words.4|[禁煙{きんえん}]|no smoking; giving up smoking
+words.4|[体力{たいりょく}]|physical strength; stamina
+words.4|[看病{かんびょう}する]|to nurse (a sick person)
+words.4|[献血{けんけつ}]|blood donation
+words.4|[健康診断{けんこうしんだん}]|health check-up
+words.4|[臓器{ぞうき}]|(internal) organ
+words.4|[精神{せいしん}]|mind; spirit
+words.4|[心身{しんしん}]|mind and body
+words.4|[保育園{ほいくえん}]|nursery; day care
+words.4|[支援{しえん}する]|to assist; to back up (in practice)
+words.4|[補助{ほじょ}]|subsidy; assistance
+words.4|[看護{かんご}]|nursing (medical)
+words.4|[衰{おとろ}える]|to weaken; to decline
+words.4|[診療{しんりょう}]|medical treatment; consultation
+words.4|[救急{きゅうきゅう}]|emergency (medical)
+words.4|[処置{しょち}]|treatment; measures taken
+words.4|[リハビリ]|rehabilitation
+words.4|[生活習慣病{せいかつしゅうかんびょう}]|lifestyle disease
+words.4|[消毒{しょうどく}する]|to disinfect
+words.4|[手当{てあ}て]|first aid; allowance
+words.5|[教育{きょういく}]|education
+words.5|[義務教育{ぎむきょういく}]|compulsory education
+words.5|[学歴{がくれき}]|educational background
+words.5|[学問{がくもん}]|learning; academic study
+words.5|[知識{ちしき}]|knowledge
+words.5|[教養{きょうよう}]|general culture; being well-read
+words.5|[論文{ろんぶん}]|thesis; academic paper
+words.5|[講演{こうえん}]|lecture; public talk
+words.5|[奨学金{しょうがくきん}]|scholarship (money)
+words.5|[入試{にゅうし}]|entrance exam
+words.5|[受験{じゅけん}する]|to sit an exam
+words.5|[単位{たんい}]|credit (university); unit
+words.5|[学期{がっき}]|term; semester
+words.5|[学部{がくぶ}]|faculty (of a university)
+words.5|[教授{きょうじゅ}]|professor
+words.5|[塾{じゅく}]|cram school
+words.5|[部活{ぶかつ}]|school club activities
+words.5|[校則{こうそく}]|school rules
+words.5|[成績{せいせき}]|grades; results
+words.5|[指導{しどう}する]|to guide; to coach
+words.5|[習得{しゅうとく}する]|to master; to acquire (a skill)
+words.5|[暗記{あんき}する]|to memorise
+words.5|[理解{りかい}する]|to understand; to comprehend
+words.5|[文学{ぶんがく}]|literature
+words.5|[哲学{てつがく}]|philosophy
+words.5|[宗教{しゅうきょう}]|religion
+words.5|[思想{しそう}]|thought; ideology
+words.5|[美術{びじゅつ}]|fine art
+words.5|[彫刻{ちょうこく}]|sculpture
+words.5|[陶芸{とうげい}]|pottery; ceramics
+words.5|[古典{こてん}]|the classics
+words.5|[文化財{ぶんかざい}]|cultural property
+words.5|[遺産{いさん}]|heritage; inheritance
+words.5|[民族{みんぞく}]|ethnic group; people
+words.5|[風習{ふうしゅう}]|custom; practice
+words.5|[方言{ほうげん}]|dialect
+words.5|[敬語{けいご}]|honorific language
+words.5|[翻訳{ほんやく}する]|to translate
+words.5|[出版{しゅっぱん}する]|to publish
+words.5|[作家{さっか}]|writer; author
+words.5|[歌舞伎{かぶき}]|kabuki
+words.5|[落語{らくご}]|rakugo (comic storytelling)
+words.5|[俳句{はいく}]|haiku
+words.5|[表現{ひょうげん}する]|to express; to put into words
+words.5|[価値観{かちかん}]|values; sense of values
+words.5|[多様性{たようせい}]|diversity
+words.5|[創作{そうさく}]|creative work
+words.5|[伝統芸能{でんとうげいのう}]|traditional performing arts
+words.5|[生涯学習{しょうがいがくしゅう}]|lifelong learning
+words.5|[教材{きょうざい}]|teaching materials
+words.6|[マスコミ]|mass media; the press
+words.6|[新聞社{しんぶんしゃ}]|newspaper company
+words.6|[出版社{しゅっぱんしゃ}]|publisher
+words.6|[見出{みだ}し]|headline
+words.6|[社説{しゃせつ}]|editorial
+words.6|[特集{とくしゅう}]|special feature
+words.6|[取材{しゅざい}する]|to gather material; to report on
+words.6|[速報{そくほう}]|breaking news
+words.6|[視聴者{しちょうしゃ}]|viewer
+words.6|[視聴率{しちょうりつ}]|(TV) ratings
+words.6|[広告{こうこく}]|advertisement
+words.6|[宣伝{せんでん}する]|to advertise; to promote
+words.6|[評判{ひょうばん}]|reputation
+words.6|[口{くち}コミ]|word of mouth; user reviews
+words.6|[投稿{とうこう}する]|to post (online); to send in
+words.6|[発信{はっしん}する]|to send out (information)
+words.6|[拡散{かくさん}する]|to go viral; to be shared widely
+words.6|[炎上{えんじょう}する]|to draw a storm of criticism (online)
+words.6|[通信{つうしん}]|communication; telecommunication
+words.6|[電波{でんぱ}]|radio waves; reception
+words.6|[画面{がめん}]|screen
+words.6|[掲示板{けいじばん}]|notice board; online forum
+words.6|[匿名{とくめい}]|anonymous; anonymity
+words.6|[個人情報{こじんじょうほう}]|personal information
+words.6|[著作権{ちょさくけん}]|copyright
+words.6|[噂{うわさ}]|rumour
+words.6|[誤解{ごかい}する]|to misunderstand
+words.6|[伝達{でんたつ}する]|to convey; to pass on
+words.6|[返信{へんしん}する]|to reply (to a message)
+words.6|[添付{てんぷ}する]|to attach (a file)
+words.6|[転送{てんそう}する]|to forward
+words.6|[件名{けんめい}]|subject (of an email)
+words.6|[宛先{あてさき}]|address; recipient
+words.6|[対話{たいわ}する]|to have a dialogue
+words.6|[交流{こうりゅう}する]|to interact; to exchange
+words.6|[発言{はつげん}する]|to speak (in a meeting); to remark
+words.6|[記者会見{きしゃかいけん}]|press conference
+words.6|[字幕{じまく}]|subtitles
+words.6|[中継{ちゅうけい}]|relay (broadcast); live coverage from a location
+words.6|[生放送{なまほうそう}]|live broadcast
+words.6|[情報源{じょうほうげん}]|source (of information)
+words.6|[書{か}き込{こ}み]|(online) post; comment
+words.6|[閲覧{えつらん}する]|to browse; to view
+words.6|[検索{けんさく}する]|to search (online)
+words.6|[アクセス]|access
+words.6|[動画{どうが}]|video (online)
+words.6|[配信{はいしん}する]|to stream; to distribute (online)
+words.6|[編集{へんしゅう}する]|to edit
+words.6|[世間{せけん}]|the public; people in general
+words.6|[話題{わだい}]|topic (of conversation)
+words.7|[概念{がいねん}]|concept
+words.7|[観点{かんてん}]|point of view; perspective
+words.7|[立場{たちば}]|position; standpoint
+words.7|[傾向{けいこう}]|tendency; trend
+words.7|[状況{じょうきょう}]|situation; circumstances
+words.7|[状態{じょうたい}]|state; condition
+words.7|[要因{よういん}]|factor; main cause
+words.7|[要素{ようそ}]|element; component
+words.7|[条件{じょうけん}]|terms; requirement
+words.7|[前提{ぜんてい}]|premise; precondition
+words.7|[根拠{こんきょ}]|basis; grounds
+words.7|[手段{しゅだん}]|means; way
+words.7|[方針{ほうしん}]|course of action; principle
+words.7|[基準{きじゅん}]|standard; criterion
+words.7|[範囲{はんい}]|range; scope
+words.7|[程度{ていど}]|degree; extent
+words.7|[割合{わりあい}]|proportion; ratio
+words.7|[現象{げんしょう}]|phenomenon
+words.7|[本質{ほんしつ}]|essence; core
+words.7|[実態{じったい}]|actual situation (behind the surface)
+words.7|[現実{げんじつ}]|reality
+words.7|[理想{りそう}]|ideal
+words.7|[矛盾{むじゅん}]|contradiction
+words.7|[対象{たいしょう}]|target; object (of study, of a rule)
+words.7|[特徴{とくちょう}]|distinctive feature; characteristic
+words.7|[性質{せいしつ}]|nature; property
+words.7|[価値{かち}]|value; worth
+words.7|[意義{いぎ}]|significance; point
+words.7|[役割{やくわり}]|role
+words.7|[効果{こうか}]|effect
+words.7|[変化{へんか}する]|to change (formal)
+words.7|[発展{はってん}する]|to grow; to advance
+words.7|[維持{いじ}する]|to maintain
+words.7|[継続{けいぞく}する]|to continue
+words.7|[解決{かいけつ}する]|to solve
+words.7|[判断{はんだん}する]|to judge; to make a judgement
+words.7|[検討{けんとう}する]|to consider; to examine
+words.7|[把握{はあく}する]|to grasp; to get a clear picture of
+words.7|[考慮{こうりょ}する]|to take into account
+words.7|[優先{ゆうせん}する]|to give priority (to)
+words.7|[重視{じゅうし}する]|to attach importance (to)
+words.7|[区別{くべつ}する]|to distinguish
+words.7|[一致{いっち}する]|to match; to agree
+words.7|[共通{きょうつう}]|common; shared
+words.7|[相互{そうご}]|mutual
+words.7|[具体的{ぐたいてき}]|concrete; specific
+words.7|[抽象的{ちゅうしょうてき}]|abstract
+words.7|[客観的{きゃっかんてき}]|objective
+words.7|[主観的{しゅかんてき}]|subjective
+words.7|[合理的{ごうりてき}]|rational; reasonable
+words.8|[補{おぎな}う]|to make up for; to supplement
+words.8|[損{そこ}なう]|to harm; to damage
+words.8|[妨{さまた}げる]|to hinder; to obstruct
+words.8|[促{うなが}す]|to urge; to encourage
+words.8|[偏{かたよ}る]|to be biased; to be one-sided
+words.8|[携{たずさ}わる]|to be involved in; to work in
+words.8|[見直{みなお}す]|to review; to reconsider
+words.8|[取{と}り組{く}む]|to tackle; to work on
+words.8|[乗{の}り越{こ}える]|to overcome
+words.8|[生{い}かす]|to make good use of
+words.8|[備{そな}える]|to prepare for; to be equipped with
+words.8|[異{こと}なる]|to differ
+words.8|[及{およ}ぶ]|to reach; to extend to
+words.8|[占{し}める]|to occupy; to account for
+words.8|[迫{せま}る]|to draw near; to press
+words.8|[著{いちじる}しい]|remarkable; marked
+words.8|[乏{とぼ}しい]|scarce; lacking
+words.8|[鋭{するど}い]|sharp
+words.8|[望{のぞ}ましい]|desirable
+words.8|[等{ひと}しい]|equal (in amount or value)
+words.8|[頼{たの}もしい]|reliable; dependable
+words.8|[曖昧{あいまい}]|vague; ambiguous
+words.8|[妥当{だとう}]|appropriate; valid
+words.8|[明確{めいかく}]|clear; well-defined
+words.8|[深刻{しんこく}]|serious; grave
+words.8|[いずれ]|sooner or later; some day
+words.8|[一斉{いっせい}に]|all at once; simultaneously
+words.8|[再{ふたた}び]|again (formal)
+words.8|[直{ただ}ちに]|immediately (formal)
+words.8|[極{きわ}めて]|extremely
+words.8|[必{かなら}ずしも]|not necessarily (with a negative)
+words.8|[一向{いっこう}に]|not in the least; showing no sign of (with a negative)
+words.8|[あらかじめ]|in advance; beforehand
+words.8|[とっくに]|long ago; long since
+words.8|[いよいよ]|at last (the time has come)
+words.8|[いらいら]|irritated; on edge
+words.8|[わくわく]|excited (in anticipation)
+words.8|[ぐっすり]|(sleep) soundly
+words.8|[うろうろ]|wandering about aimlessly
+words.8|[ぎっしり]|tightly packed
+words.8|[ふらふら]|unsteady; dizzy
+words.8|[すっきり]|refreshed; neat
+words.8|[ぼんやり]|absent-minded; vaguely
+words.8|[にこにこ]|smiling happily
+words.8|[お手数{てすう} を おかけ します]|sorry to put you to the trouble
+words.8|[恐縮{きょうしゅく} です]|I'm much obliged; I'm terribly sorry
+words.8|[差{さ}し支{つか}え なければ]|if it's no trouble; if you don't mind
+words.8|[承知{しょうち} いたしました]|understood; certainly (very polite)
+words.8|[ご無沙汰{ぶさた} して おります]|it's been a long time since I was in touch
+words.8|[よろしく お伝{つた}え ください]|please give my regards (to)
+grammar.1|[天候{てんこう} にかかわらず]、 試合{しあい} は 予定{よてい} どおり 行{おこな}われます。|The match will go ahead as planned, whatever the weather.
+grammar.1|この 講座{こうざ} は [年齢{ねんれい} にかかわらず]、 どなた でも 参加{さんか} できます。|Anyone can join this course, regardless of age.
+grammar.1|[参加{さんか} する か どう か にかかわらず]、 必{かなら}ず 返事{へんじ} を ください。|Whether or not you will attend, please be sure to reply.
+grammar.1|[大雨{おおあめ} にもかかわらず]、 大勢{おおぜい} の 人{ひと} が 集{あつ}まりました。|Despite the heavy rain, a great many people came.
+grammar.1|彼{かれ} は 熱{ねつ} が [ある にもかかわらず]、 会議{かいぎ} に 出席{しゅっせき} しました。|He attended the meeting even though he had a fever.
+grammar.1|この 店{みせ} の 料理{りょうり} は [値段{ねだん} の わりに] おいしい です。|The food here is good for the price.
+grammar.1|彼{かれ} は [よく 食{た}べる わりに] 太{ふと}りません。|He doesn't put on weight, considering how much he eats.
+grammar.1|[初{はじ}めて にしては]、 よく できました ね。|That was very good for a first try.
+grammar.1|[十月{じゅうがつ} にしては]、 暑{あつ}い 日{ひ} が 続{つづ}いて います。|It's been unusually hot for October.
+grammar.1|[資格{しかく} は 取{と}った ものの]、 まだ 仕事{しごと} で 使{つか}った こと が ありません。|I got the qualification, but I haven't used it at work yet.
+grammar.1|[やる と 言{い}った ものの]、 本当{ほんとう} に 間{ま}に合{あ}う か 不安{ふあん} です。|I said I'd do it, but I'm worried whether I'll really make it in time.
+grammar.1|[理由{りゆう} は 何{なん} にせよ]、 遅刻{ちこく} は よく ありません。|Whatever the reason, being late is not good.
+grammar.1|[行{い}く にしろ 行{い}かない にしろ]、 早{はや}めに 連絡{れんらく} して ください。|Whether you go or not, please let me know soon.
+grammar.1|[忙{いそが}しかった にせよ]、 電話{でんわ} ぐらい できた はず です。|Even if you were busy, you could at least have called.
+grammar.1|彼{かれ} は [英語{えいご} ばかりか] 中国語{ちゅうごくご} も 話{はな}せます。|Not only can he speak English, he can speak Chinese too.
+grammar.1|この 薬{くすり} は [効{き}かない ばかりか]、 副作用{ふくさよう} も ある そう です。|I hear this medicine not only doesn't work but has side effects too.
+grammar.1|[子{こ}ども ばかりでなく]、 大人{おとな} も 楽{たの}しめる 映画{えいが} です。|It's a film that adults can enjoy as well as children.
+grammar.1|[よく 考{かんが}えた 上{うえ}で]、 お返事{へんじ} します。|I'll give you my answer once I've thought it over carefully.
+grammar.1|[契約{けいやく} する 上{うえ}で]、 注意{ちゅうい} すべき 点{てん} を 説明{せつめい} します。|I'll explain the points to watch out for when signing a contract.
+grammar.1|[引{ひ}き受{う}けた 上{うえ}は]、 最後{さいご} まで 責任{せきにん} を 持{も}ちます。|Now that I've taken it on, I'll take responsibility for it to the end.
+grammar.1|[約束{やくそく} した 以上{いじょう}]、 守{まも}らなければ なりません。|Once you've made a promise, you have to keep it.
+grammar.1|[プロ で ある 以上{いじょう}は]、 言{い}い訳{わけ} は できません。|As a professional, I can't make excuses.
+grammar.1|[日本{にほん} に 来{き}た からには]、 日本語{にほんご} を しっかり 身{み} に つけたい です。|Now that I've come to Japan, I want to learn Japanese properly.
+grammar.1|[試合{しあい} に 出{で}る からには]、 優勝{ゆうしょう} を 目指{めざ}します。|If we're going to compete, we're aiming to win.
+grammar.1|先輩{せんぱい} の [アドバイス の おかげで]、 試験{しけん} に 合格{ごうかく} できました。|Thanks to advice from a senior student, I passed the exam.
+grammar.1|[電車{でんしゃ} が 遅{おく}れた せいで]、 大事{だいじ}な 会議{かいぎ} に 遅刻{ちこく} しました。|Because the train was late, I was late for an important meeting.
+grammar.1|[寝不足{ねぶそく} の せいか]、 今日{きょう} は 頭{あたま} が ぼんやり します。|Maybe because I didn't get enough sleep, my head feels foggy today.
+grammar.1|[年{とし} を 取{と}る につれて]、 時間{じかん} が 早{はや}く 過{す}ぎる よう に 感{かん}じます。|As I get older, time seems to pass more quickly.
+grammar.1|[町{まち} が 発展{はってん} する につれて]、 人口{じんこう} も 増{ふ}えて いきました。|As the town developed, its population grew too.
+grammar.1|人口{じんこう} の [高齢化{こうれいか} に伴{ともな}って]、 医療費{いりょうひ} が 増{ふ}えて います。|With the ageing of the population, medical costs are rising.
+grammar.1|工事{こうじ} は [三{さん}か月{げつ} にわたって] 行{おこな}われます。|The construction work will go on for three months.
+grammar.1|台風{たいふう} の 影響{えいきょう} で、 [広{ひろ}い 範囲{はんい} にわたって] 停電{ていでん} しました。|Because of the typhoon, the power went out over a wide area.
+grammar.1|新{あたら}しい 空港{くうこう} の [建設{けんせつ} をめぐって]、 住民{じゅうみん} の 意見{いけん} が 分{わ}かれて います。|Residents are divided over the building of the new airport.
+grammar.1|[遺産{いさん} をめぐって]、 兄弟{きょうだい} が 争{あらそ}って います。|The siblings are fighting over the inheritance.
+grammar.1|この 映画{えいが} は [事実{じじつ} に基{もと}づいて] 作{つく}られました。|This film was made based on true events.
+grammar.1|調査{ちょうさ} の [結果{けっか} に基{もと}づいて]、 計画{けいかく} を 見直{みなお}します。|We'll review the plan based on the results of the survey.
+grammar.1|[川{かわ} に沿{そ}って]、 桜{さくら} の 木{き} が 並{なら}んで います。|Cherry trees line the river.
+grammar.1|[マニュアル に沿{そ}って] 作業{さぎょう} を 進{すす}めて ください。|Please carry out the work following the manual.
+grammar.1|[留学{りゅうがく} をきっかけに]、 国際{こくさい} 問題{もんだい} に 関心{かんしん} を 持{も}つ ように なりました。|Studying abroad got me interested in international issues.
+grammar.1|[病気{びょうき} を した の をきっかけに]、 たばこ を やめました。|Falling ill was what made me give up smoking.
+grammar.2|日本語{にほんご} が 上手{じょうず} に なりたい なら、 [毎日{まいにち} 使{つか}う ことだ]。|If you want to get good at Japanese, the thing to do is use it every day.
+grammar.2|熱{ねつ} が ある なら、 [無理{むり} を しない こと です]。|If you have a fever, the best thing is not to push yourself.
+grammar.2|簡単{かんたん}な 手術{しゅじゅつ} です から、 [心配{しんぱい} する ことは ありません]。|It's a simple operation, so there's no need to worry.
+grammar.2|わざわざ [謝{あやま}り に 来{く}る ことは ない] よ。 メール で 十分{じゅうぶん} だ よ。|There's no need to come all the way here to apologise. An email is enough.
+grammar.2|子{こ}ども の 頃{ころ} は、 よく この 川{かわ} で [泳{およ}いだ もの です]。|When I was a child, I often used to swim in this river.
+grammar.2|人{ひと} の 悪口{わるくち} は [言{い}う もの では ありません]。|You shouldn't speak ill of others.
+grammar.2|時間{じかん} が 経{た}つ の は [早{はや}い もの です] ね。|Time really flies, doesn't it?
+grammar.2|明日{あした} は 大事{だいじ}な 会議{かいぎ} が ある ので、 [休{やす}む わけにはいきません]。|I have an important meeting tomorrow, so I can't take the day off.
+grammar.2|お客{きゃく}さま の 前{まえ} で、 [笑{わら}う わけにはいきません でした]。|I couldn't very well laugh in front of the customer.
+grammar.2|電車{でんしゃ} が 止{と}まった ので、 [歩{ある}いて 帰{かえ}らざるを得{え}ません でした]。|The trains stopped, so I had no choice but to walk home.
+grammar.2|社長{しゃちょう} の 決定{けってい} なら、 [従{したが}わざるを得{え}ません]。|If it's the president's decision, I have no choice but to go along with it.
+grammar.2|そんな 運転{うんてん} を して いたら、 [事故{じこ} を 起{お}こし かねません] よ。|If you drive like that, you could end up causing an accident.
+grammar.2|この まま 赤字{あかじ} が 続{つづ}けば、 会社{かいしゃ} が [倒産{とうさん} し かねない]。|If the losses go on like this, the company could go under.
+grammar.2|申{もう}し訳{わけ} ありません が、 その ご依頼{いらい} は [お受{う}け し かねます]。|I'm very sorry, but I'm afraid we're unable to accept that request.
+grammar.2|その 件{けん} に ついて は、 私{わたくし} から は [お答{こた}え し かねます]。|I'm afraid I'm not in a position to answer about that matter.
+grammar.2|こんな に たくさん の 仕事{しごと}、 一日{いちにち} で [終{お}わりっこない] よ。|There's no way this much work will get done in a day.
+grammar.2|宝{たから}くじ なんて [当{あ}たりっこない] よ。|The lottery? There's no way you'll win.
+grammar.2|連絡先{れんらくさき} が 分{わ}からない ので、 [連絡{れんらく} の しよう が ありません]。|I don't have their contact details, so there's no way to reach them.
+grammar.2|ここ まで 壊{こわ}れて いる と、 [直{なお}しよう が ない] ね。|With it this badly broken, there's no way to fix it.
+grammar.2|彼{かれ} が 嘘{うそ} を ついた なんて、 [信{しん}じがたい] 話{はなし} です。|It's hard to believe that he lied.
+grammar.2|彼女{かのじょ} の 意見{いけん} は、 私{わたし} に は [理解{りかい} しがたい] もの でした。|Her opinion was something I found hard to understand.
+grammar.2|その 映画{えいが} の 最後{さいご} の 場面{ばめん} では、 [泣{な}かずにはいられません でした]。|I couldn't help crying at the end of that film.
+grammar.2|彼{かれ} の 話{はなし} が 面白{おもしろ}くて、 [笑{わら}わずにはいられなかった]。|His story was so funny that I couldn't help laughing.
+grammar.2|試験{しけん} の 結果{けっか} が [気{き} に なって なりません]。|I can't stop worrying about the exam results.
+grammar.2|一人{ひとり} で 暮{く}らして いる 母{はは} の こと が [心配{しんぱい} で なりません]。|I can't help worrying about my mother, who lives on her own.
+grammar.2|[資料{しりょう} が 届{とど}き 次第{しだい}]、 お送{おく}り します。|I'll send them to you as soon as the documents arrive.
+grammar.2|[詳{くわ}しい こと が 決{き}まり 次第{しだい}]、 ご連絡{れんらく} いたします。|We'll contact you as soon as the details are decided.
+grammar.2|行{い}く か どう か は [天気{てんき} 次第{しだい}] です。|Whether we go depends on the weather.
+grammar.2|[家{いえ} を 出{で}た とたん]、 雨{あめ} が 降{ふ}り出{だ}しました。|The moment I left the house, it started to rain.
+grammar.2|[立{た}ち上{あ}がった とたん]、 めまい が しました。|As soon as I stood up, I felt dizzy.
+grammar.2|赤{あか}ちゃん は [泣{な}いた かと思{おも}うと]、 もう 笑{わら}って います。|The baby was crying one moment and is laughing the next.
+grammar.2|空{そら} が [暗{くら}く なった かと思{おも}うと]、 激{はげ}しい 雨{あめ} が 降{ふ}って きました。|No sooner had the sky gone dark than heavy rain came pouring down.
+grammar.2|余計{よけい}な こと を [言{い}った ばかりに]、 彼女{かのじょ} を 怒{おこ}らせて しまいました。|Just because I said one thing too many, I made her angry.
+grammar.2|[お金{かね} が ない ばかりに]、 彼{かれ} は 進学{しんがく} を 諦{あきら}めました。|Simply because he had no money, he gave up on going to university.
+grammar.2|[プロ の 料理人{りょうりにん} だけあって]、 味{あじ} が 違{ちが}います。|As you'd expect from a professional cook, the taste is in a different class.
+grammar.2|[十年{じゅうねん} 住{す}んで いた だけあって]、 彼{かれ} は この 町{まち} に 詳{くわ}しい です。|He lived here for ten years, so naturally he knows the town well.
+grammar.2|お荷物{にもつ} は 私{わたくし} が [お持{も}ち いたします]。|Let me carry your bags for you.
+grammar.2|会議室{かいぎしつ} まで [ご案内{あんない} いたします]。|I'll show you to the meeting room.
+grammar.2|こちら が 新製品{しんせいひん} の パンフレット [で ございます]。|This is the brochure for our new product.
+grammar.2|お手数{てすう} です が、 こちら に お名前{なまえ} を [書{か}いて いただけます か]。|Sorry to trouble you, but could you write your name here?
+talk.1|今回{こんかい} の 価格{かかく} です が、 もう 少{すこ}し 下{さ}げて いただけない でしょう か。|About the price this time: could you possibly lower it a little more?|数量{すうりょう} を 増{ふ}やして いただける なら、 [検討{けんとう} いたします]。|If you can increase the quantity, we'll consider it.
+talk.1|納期{のうき} を 一週間{いっしゅうかん} 早{はや}める こと は 可能{かのう} です か。|Would it be possible to bring the delivery date forward by a week?|申{もう}し訳{わけ} ありません が、 [それ は 難{むずか}しい か と 存{ぞん}じます]。|I'm very sorry, but I'm afraid that would be difficult.
+talk.1|では、 本日{ほんじつ} の 議題{ぎだい} に 入{はい}りましょう。|Right, let's move on to today's agenda.|その 前{まえ} に、 [前回{ぜんかい} の 議事録{ぎじろく} を 確認{かくにん} させて ください]。|Before that, let me go over the minutes of the last meeting.
+talk.1|この 条件{じょうけん} で 契約{けいやく} して いただけます か。|Would you be willing to sign on these terms?|[一度{いちど} 社{しゃ} に 持{も}ち帰{かえ}って] 検討{けんとう} させて いただけます か。|Could I take it back to my company and consider it first?
+talk.1|予算{よさん} の 件{けん}、 皆{みな}さん の ご意見{いけん} は いかが です か。|On the budget: what are everyone's views?|[おおむね 賛成{さんせい} です が]、 広告費{こうこくひ} は もう 少{すこ}し 削{けず}れる と 思{おも}います。|I broadly agree, but I think we could cut the advertising budget a little more.
+talk.1|時間{じかん} に なりました ので、 本日{ほんじつ} は この 辺{へん} で。|We're out of time, so let's stop here for today.|[次回{じかい} まで に] 修正案{しゅうせいあん} を まとめて おきます。|I'll have a revised proposal ready by next time.
+talk.1|お電話{でんわ} ありがとう ございます。 山田{やまだ}商事{しょうじ} で ございます。|Thank you for calling. Yamada Trading.|[緑商会{みどりしょうかい} の 林{はやし} と 申{もう}します] が、 営業部{えいぎょうぶ} の 鈴木{すずき}さん を お願{ねが}い できます か。|This is Hayashi from Midori Shokai. Could I speak to Suzuki in sales, please?
+talk.1|あいにく 鈴木{すずき} は ただいま 席{せき} を 外{はず}して おります。|I'm afraid Suzuki is away from the desk at the moment.|では、 [折{お}り返{かえ}し お電話{でんわ} を いただけます か]。|Then could I ask for a call back?
+talk.1|恐{おそ}れ入{い}ります が、 お名前{なまえ} を もう 一度{いちど} お願{ねが}い できます か。|I'm sorry, could I have your name once more?|失礼{しつれい} しました。 [緑商会{みどりしょうかい} の 林{はやし}] です。|Sorry. It's Hayashi, from Midori Shokai.
+talk.1|先日{せんじつ} お願{ねが}い した 見積{みつ}もり の 件{けん} です が。|It's about the quote I asked you for the other day.|はい、 [本日中{ほんじつちゅう} に お送{おく}り いたします]。|Yes, we'll send it to you today.
+talk.1|来週{らいしゅう} の 打{う}ち合{あ}わせ、 日程{にってい} を 変更{へんこう} して いただく こと は できます か。|Would it be possible to change the date of next week's meeting?|はい、 [ご都合{つごう} の よい 日{ひ} を いくつか] 教{おし}えて いただけます か。|Certainly. Could you give me a few dates that suit you?
+talk.1|お忙{いそが}しい ところ、 お電話{でんわ} して 申{もう}し訳{わけ} ありません。|I'm sorry to call you when you're busy.|いえいえ、 [ちょうど ご連絡{れんらく} しよう と 思{おも}って いた ところ] です。|Not at all, I was just about to get in touch with you.
+talk.1|「下記{かき} の 日程{にってい} で ご都合{つごう} は いかが でしょう か」 と 書{か}いて あります。|It says, “Would any of the dates below suit you?”|では、 [第一{だいいち} 希望{きぼう} と 第二{だいに} 希望{きぼう} を] 書{か}いて 返信{へんしん} しましょう。|Then let's reply with our first and second choices.
+talk.1|「添付{てんぷ} ファイル を ご確認{かくにん} ください」 と あります が、 ファイル が 付{つ}いて いません。|It says, “Please see the attached file”, but there's no file attached.|[先方{せんぽう} に 再送{さいそう} を お願{ねが}い しましょう]。|Let's ask them to send it again.
+talk.1|「誠{まこと}に 勝手{かって} ながら、 年末年始{ねんまつねんし} は 休業{きゅうぎょう} いたします」 だ そう です。|It says, “We regret that we will be closed over the New Year holidays.”|じゃあ、 [注文{ちゅうもん} は 今週中{こんしゅうちゅう} に] 出{だ}して おいた ほう が いい ね。|Then we'd better get the order in this week.
+talk.1|「ご査収{さしゅう} の ほど よろしく お願{ねが}い いたします」 って、 どういう 意味{いみ}？|What does “Kindly check and accept the enclosed” actually mean?|[添付{てんぷ} した もの を よく 確認{かくにん} して] 受{う}け取{と}って ください、 と いう 意味{いみ} だ よ。|It means “please check what's attached carefully and accept it”.
+talk.1|部長{ぶちょう}、 取引先{とりひきさき} から 「納品{のうひん} が 遅{おく}れる」 と メール が 来{き}ました。|We've had an email from the supplier saying the delivery will be late.|[いつ 届{とど}く のか] すぐ 確認{かくにん} して くれる？|Can you check right away when it will arrive?
+talk.1|「今後{こんご} とも よろしく お願{ねが}い 申{もう}し上{あ}げます」 で 終{お}わって います ね。|It ends with “We look forward to our continued relationship.”|[決{き}まり文句{もんく}] だ から、 返信{へんしん} に も 同{おな}じ よう に 書{か}けば いい よ。|It's a set phrase, so you can just write the same in your reply.
+talk.1|注文{ちゅうもん} した 商品{しょうひん} が、 まだ 届{とど}かない ん です けど。|The item I ordered still hasn't arrived.|[大変{たいへん} ご迷惑{めいわく} を おかけ して おります]。 すぐ に お調{しら}べ いたします。|We're very sorry for the inconvenience. We'll look into it right away.
+talk.1|届{とど}いた 箱{はこ} の 中{なか} で、 お皿{さら} が 一枚{いちまい} 割{わ}れて いました。|One of the plates in the box I received was broken.|申{もう}し訳{わけ} ございません。 [至急{しきゅう} 新{あたら}しい もの と お取{と}り替{か}え いたします]。|We're terribly sorry. We'll exchange it for a new one straight away.
+talk.1|説明{せつめい} と 違{ちが}う じゃない です か。|This isn't what you told me!|[ご説明{せつめい} が 不十分{ふじゅうぶん} で]、 誠{まこと}に 申{もう}し訳{わけ} ございません でした。|We sincerely apologise that our explanation was not sufficient.
+talk.1|もう 三回{さんかい} も 電話{でんわ} して いる ん です よ。|I've called three times already, you know.|[何度{なんど} も お手数{てすう} を おかけ して]、 大変{たいへん} 失礼{しつれい} いたしました。|We're very sorry to have put you to the trouble of calling so many times.
+talk.1|責任者{せきにんしゃ} と 話{はな}させて ください。|Let me speak to the person in charge.|かしこまりました。 [ただいま 上{うえ} の 者{もの} に 代{か}わります] ので、 少々{しょうしょう} お待{ま}ち ください。|Certainly. I'll put my supervisor on now, so please hold for a moment.
+talk.1|返金{へんきん} して もらえます か。|Can I get a refund?|はい、 [レシート を お持{も}ち で あれば] 返金{へんきん} いたします。|Yes, if you have the receipt, we'll refund you.
+talk.1|弊社{へいしゃ} を 志望{しぼう} した 理由{りゆう} を 教{おし}えて ください。|Please tell us why you applied to our company.|[御社{おんしゃ} の 海外{かいがい} 事業{じぎょう} に] 魅力{みりょく} を 感{かん}じた から です。|Because I was drawn to your company's overseas business.
+talk.1|ご自身{じしん} の 長所{ちょうしょ} は 何{なん} だ と 思{おも}います か。|What would you say your strengths are?|[一度{いちど} 始{はじ}めた こと は] 最後{さいご} まで やり遂{と}げる ところ です。|That I always see through whatever I've started.
+talk.1|前{まえ} の 会社{かいしゃ} を 辞{や}めた 理由{りゆう} は 何{なん} です か。|Why did you leave your previous company?|[より 専門性{せんもんせい} を 生{い}かせる 仕事{しごと} が] したい と 考{かんが}えた から です。|Because I wanted a job where I could make more use of my expertise.
+talk.1|入社後{にゅうしゃご}、 どんな 仕事{しごと} に 挑戦{ちょうせん} したい です か。|What kind of work would you like to take on after joining us?|[新{あたら}しい 商品{しょうひん} の 企画{きかく} に] 携{たずさ}わりたい と 思{おも}って います。|I'd like to be involved in planning new products.
+talk.1|何{なに} か 質問{しつもん} は ございます か。|Do you have any questions for us?|はい、 [入社{にゅうしゃ} まで に 勉強{べんきょう} して おく べき こと] が あれば 教{おし}えて ください。|Yes: if there's anything I should study before I start, please tell me.
+talk.1|結果{けっか} は 一週間{いっしゅうかん} 以内{いない} に ご連絡{れんらく} します。|We'll let you know the result within a week.|[本日{ほんじつ} は 貴重{きちょう}な お時間{じかん} を いただき]、 ありがとう ございました。|Thank you for your valuable time today.
+talk.2|では、 発表{はっぴょう} を 始{はじ}めて ください。|Please go ahead and begin your presentation.|[本日{ほんじつ} は 新{あたら}しい 販売{はんばい} 戦略{せんりゃく} に ついて] ご説明{せつめい} します。|Today I'll explain our new sales strategy.
+talk.2|すみません、 後{うし}ろ の 席{せき} から 画面{がめん} が よく 見{み}えない ん です が。|Excuse me, we can't see the screen very well from the back.|失礼{しつれい} しました。 [文字{もじ} を 大{おお}きく します] ので、 少々{しょうしょう} お待{ま}ち ください。|I'm sorry. I'll make the text bigger, so please bear with me a moment.
+talk.2|その グラフ は 何{なに} を 表{あらわ}して いる ん です か。|What does that graph show?|[過去{かこ} 五年間{ごねんかん} の 売{う}り上{あ}げ の 推移{すいい}] を 示{しめ}して います。|It shows how sales have changed over the past five years.
+talk.2|今{いま} の 点{てん} に ついて、 もう 少{すこ}し 詳{くわ}しく 説明{せつめい} して いただけます か。|Could you explain that point in a little more detail?|はい、 [具体例{ぐたいれい} を 二{ふた}つ] ご紹介{しょうかい} します。|Certainly. Let me give you two concrete examples.
+talk.2|時間{じかん} が 押{お}して いる ので、 手短{てみじか} に お願{ねが}い します。|We're running behind schedule, so please keep it brief.|承知{しょうち} しました。 [要点{ようてん} だけ] お話{はな}し します。|Understood. I'll just go through the main points.
+talk.2|以上{いじょう} で 発表{はっぴょう} を 終{お}わります。 ご清聴{せいちょう} ありがとう ございました。|That concludes my presentation. Thank you for listening.|[分{わ}かりやすい ご説明{せつめい}]、 ありがとう ございました。|Thank you for such a clear explanation.
+talk.2|本日{ほんじつ} は どのような ご用件{ようけん} でしょう か。|What can I help you with today?|[在留{ざいりゅう} カード の 更新{こうしん}] に ついて 伺{うかが}いたい の です が。|I'd like to ask about renewing my residence card.
+talk.2|申請{しんせい} に は、 どんな 書類{しょるい} が 必要{ひつよう} です か。|What documents do I need for the application?|[パスポート と 写真一枚{しゃしんいちまい}]、 それから 申請書{しんせいしょ} です。|Your passport, one photo and the application form.
+talk.2|失業{しつぎょう} 保険{ほけん} は、 いつ から もらえます か。|When can I start receiving unemployment benefit?|退職{たいしょく} の 理由{りゆう} に よって 異{こと}なります ので、 [離職票{りしょくひょう} を 拝見{はいけん} できます か]。|It depends on why you left your job, so may I see your separation notice?
+talk.2|子{こ}ども を 保育園{ほいくえん} に 入{い}れたい の です が、 空{あ}き は あります か。|I'd like to put my child into a nursery. Are there any places?|現在{げんざい} は 満員{まんいん} です が、 [キャンセル 待{ま}ち の 登録{とうろく}] が できます。|We're full at the moment, but you can put your name on the waiting list.
+talk.2|確定{かくてい} 申告{しんこく} は、 自分{じぶん} で しなければ なりません か。|Do I have to file a tax return myself?|会社員{かいしゃいん} の 方{かた} は、 [副業{ふくぎょう} の 収入{しゅうにゅう} が なければ] 必要{ひつよう} ありません。|If you're a company employee, there's no need unless you have income from a side job.
+talk.2|口座{こうざ} を 開{ひら}きたい の です が、 印鑑{いんかん} を 忘{わす}れて しまいました。|I'd like to open an account, but I've forgotten my name seal.|[サイン でも お手続{てつづ}き いただけます] ので、 ご安心{あんしん} ください。|You can complete it with a signature instead, so don't worry.
+talk.2|引{ひ}っ越{こ}した ので、 住所{じゅうしょ} の 変更{へんこう} を したい の です が。|I've moved, so I'd like to change my address.|[こちら の 用紙{ようし} に ご記入{きにゅう} の 上{うえ}]、 三番{さんばん} の 窓口{まどぐち} へ どうぞ。|Please fill in this form and then go to counter 3.
+talk.2|仕事{しごと} の こと で 悩{なや}んで いて、 相談{そうだん} に 乗{の}って いただけます か。|I've been having problems at work. Could you give me some advice?|もちろん です。 [まず は 今{いま} の 状況{じょうきょう} を] 詳{くわ}しく 聞{き}かせて ください。|Of course. First, tell me about your current situation in detail.
+talk.2|最近{さいきん}、 物価{ぶっか} が どんどん 上{あ}がって います ね。|Prices keep going up these days, don't they?|ええ、 [給料{きゅうりょう} は 上{あ}がらない のに] 困{こま}ります よ ね。|Yes, and it's hard when wages aren't going up.
+talk.2|少子化{しょうしか} の ニュース、 見{み}ました か。|Did you see the news about the falling birth rate?|はい。 [子育{こそだ}て の 支援{しえん} を もっと 充実{じゅうじつ} させる べき] だ と 思{おも}います。|Yes. I think support for raising children should be expanded.
+talk.2|選挙{せんきょ}、 行{い}きました か。|Did you go and vote?|はい、 [期日前{きじつぜん} 投票{とうひょう} を] 済{す}ませました。|Yes, I already voted early.
+talk.2|人工知能{じんこうちのう} が 人{ひと} の 仕事{しごと} を 奪{うば}う って、 本当{ほんとう} かな。|Is it true that AI will take people's jobs, I wonder?|[なくなる 仕事{しごと} も ある けど]、 新{あたら}しい 仕事{しごと} も 生{う}まれる と 思{おも}う。|Some jobs will disappear, but I think new ones will be created too.
+talk.2|空{あ}き家{や} が 増{ふ}えて いる らしい ね。|Apparently there are more and more empty houses.|うん、 [地方{ちほう} だけ じゃ なくて] 都会{とかい} でも 問題{もんだい} に なって いる みたい。|Yeah, and it seems it's becoming a problem in cities too, not just in the regions.
+talk.2|外国人{がいこくじん} 観光客{かんこうきゃく} が また 増{ふ}えて きました ね。|Foreign tourists are on the rise again, aren't they?|経済{けいざい} に は いい です が、 [地元{じもと} の 人{ひと} の 生活{せいかつ} とも] 両立{りょうりつ} させない と いけません ね。|It's good for the economy, but it has to be balanced with local people's lives.
+talk.2|在宅{ざいたく} 勤務{きんむ} って、 これから も 続{つづ}く と 思{おも}います か。|Do you think working from home is here to stay?|[業種{ぎょうしゅ} に よって 違{ちが}う] と 思{おも}います が、 なくなり は しない でしょう。|I think it depends on the industry, but it won't go away.
+talk.2|年金{ねんきん} だけ で 生活{せいかつ} できる の か、 不安{ふあん} です。|I'm worried whether I'll be able to live on my pension alone.|[今{いま} の うち から] 少{すこ}し ずつ 貯{た}めて おく しか ない です ね。|All we can do is start putting a little aside now.
+talk.2|この 計画{けいかく} で 進{すす}めて も いい です よ ね。|We can go ahead with this plan, can't we?|[お言葉{ことば} です が]、 費用{ひよう} の 面{めん} で 少{すこ}し 心配{しんぱい} が あります。|With respect, I have a few concerns about the cost.
+talk.2|新人{しんじん} に は、 この 仕事{しごと} は 無理{むり} だ と 思{おも}う けど。|I don't think a newcomer can manage this job.|[おっしゃる こと も 分{わ}かります が]、 一度{いちど} 任{まか}せて みて は いかが でしょう か。|I see your point, but how about letting them try it once?
+talk.2|会議{かいぎ} は、 毎日{まいにち} やった ほう が いい と 思{おも}います。|I think we should have a meeting every day.|[それ も 一理{いちり} あります が]、 週{しゅう} 二回{にかい} で 十分{じゅうぶん} では ないでしょうか。|There's something in that, but wouldn't twice a week be enough?
+talk.2|やっぱり、 値段{ねだん} を 下{さ}げる しか ない ん じゃない？|In the end, isn't cutting the price the only option?|[必{かなら}ずしも そう とは 限{かぎ}らない] と 思{おも}う よ。 品質{ひんしつ} で 勝負{しょうぶ} する 方法{ほうほう} も ある し。|I don't think that's necessarily so. We could also compete on quality.
+talk.2|この 案{あん}、 みんな 賛成{さんせい} です よ ね。|Everyone agrees with this proposal, right?|大筋{おおすじ} で は 賛成{さんせい} です が、 [一点{いってん} だけ 確認{かくにん} させて ください]。|I agree with the broad outline, but let me check just one point.
+talk.2|先方{せんぽう} の 要求{ようきゅう} を 全部{ぜんぶ} 受{う}け入{い}れましょう。|Let's accept all of their demands.|[すべて と なる と]、 こちら の 負担{ふたん} が 大{おお}きすぎる か と 思{おも}います。|If it's all of them, I think the burden on our side would be too great.
+talk.2|来年度{らいねんど} から、 残業{ざんぎょう} を 完全{かんぜん} に なくす そう です。|Apparently overtime will be abolished completely from next year.|方向性{ほうこうせい} は いい と 思{おも}います が、 [現実的{げんじつてき} に は 難{むずか}しい] の で は ない でしょう か。|I think the direction is right, but isn't it difficult in practice?
+talk.2|この デザイン、 ちょっと 地味{じみ} じゃない？|Isn't this design a bit plain?|[そう かも しれない けど]、 落{お}ち着{つ}いた 感{かん}じ が 私{わたし} は 好{す}き だ な。|Maybe, but I like how calm it feels.

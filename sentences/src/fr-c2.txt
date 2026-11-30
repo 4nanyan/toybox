@@ -1,326 +1,324 @@
 # French C2 (CEFR) word parts, written for this repo. Standard metropolitan French (fr-FR) is the base; Belgian and
 # Québec usage is labelled in part 6 and noted in the lessons.
-# The rest of French C2 (grammar, examples, talk, reading) is the set shared with the English course
-# (sentences/src/c2.txt); these words are French only, so they live in their own set (data/fr-c2.js), and the fr-c2
-# step lists both sets, as English C2 does with en-c2.
+# The rest of French C2 (grammar, examples, talk, reading) is the C2 set (sentences/src/c2.txt), once shared with
+# the English course; these words live in their own set (data/fr-c2.js), and the fr-c2 step lists both sets.
 # No word of the sounds, A1, A2, B1, B2 or C1 word parts repeats, nor a word of the C2 examples part.
-# [brackets] mark the word in French. Word lines: words.N|French|English|German|Chinese (Simplified)|Japanese|Korean
-# Part 6 labels every expression with its register in every column: formal, literary, neutral, informal, Belgium,
-# Quebec (German: gehoben, literarisch, neutral, ugs., Belgien, Québec).
-@cols fr en de zh-Hans ja ko
+# [brackets] mark the word in French. Word lines: words.N|French|English
+# Part 6 labels every expression with its register in English: formal, literary, neutral, informal, Belgium, Quebec.
+@cols fr en
 @taught fr
 # The lessons and notes also explain the shared C2 parts (grammar, talk) for the French course
 @shared c2
-@title words.1|Academic and formal register|Wissenschaftliche und gehobene Sprache|学术与正式语体|学術的・改まった言葉|학술·격식체 어휘
-@title words.2|Law, politics and institutions|Recht, Politik und Institutionen|法律、政治与机构|法律・政治・制度|법, 정치, 제도
-@title words.3|Economics, finance and business|Volkswirtschaft, Finanzen und Unternehmen|经济、金融与商业|経済・金融・ビジネス|경제, 금융, 비즈니스
-@title words.4|Science, medicine and technology|Wissenschaft, Medizin und Technik|科学、医学与技术|科学・医学・テクノロジー|과학, 의학, 기술
-@title words.5|Literature, arts and criticism|Literatur, Kunst und Kritik|文学、艺术与评论|文学・芸術・批評|문학, 예술, 비평
-@title words.6|Idioms, colloquial French and nuanced expressions|Redewendungen, Umgangssprache und feine Ausdrücke|习语、口语与微妙表达|慣用句・くだけた言葉・含みのある表現|관용구, 구어, 미묘한 표현
-# @goal part|example in French|why x5|can x5 ({ex} in "why" becomes the example)
-@goal words.1|l'aporie, nonobstant|At C2 you read an essay, a thesis or a ruling as easily as a newspaper: {ex}, le paradigme, a priori. These are the words French intellectual life is written in, and with them your own writing sounds exact rather than approximate.|Auf C2 liest du einen Essay, eine Doktorarbeit oder ein Urteil so leicht wie eine Zeitung: {ex}, le paradigme, a priori. In diesen Wörtern ist das französische Geistesleben geschrieben, und mit ihnen klingt dein eigener Text genau statt ungefähr.|到了C2，你读论文、学位论文或判决书就像读报纸一样轻松：{ex}、le paradigme、a priori。法国的思想界就是用这些词写成的，掌握它们，你自己写的东西也会精准而不含糊。|C2では、論文や判決文も新聞のように楽に読めます。{ex}、le paradigme、a priori。フランスの知的世界はこうした言葉で書かれていて、これを使えば自分の文章も「だいたい」ではなく正確に響きます。|C2에서는 논문이나 학위 논문, 판결문도 신문처럼 편하게 읽어요. {ex}, le paradigme, a priori. 프랑스 지성계는 이런 단어로 쓰여 있고, 이 말들을 쓰면 내 글도 어림짐작이 아니라 정확하게 들려요.|Recognise and spell 50 words of academic and formal French, from l'épistémologie and l'aporie to nonobstant and mutatis mutandis.|50 Wörter der wissenschaftlichen und gehobenen französischen Sprache erkennen und schreiben, von l'épistémologie und l'aporie bis nonobstant und mutatis mutandis.|认出并拼写50个学术和正式法语词汇，从 l'épistémologie、l'aporie 到 nonobstant、mutatis mutandis。|l'épistémologie や l'aporie から nonobstant や mutatis mutandis まで、学術的・改まったフランス語50語を見分け、入力できます。|l'épistémologie, l'aporie부터 nonobstant, mutatis mutandis까지 학술·격식 프랑스어 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.2|la mise en examen, le 49.3|French court reports and political news run on terms that have no exact equivalent abroad: {ex}, le non-lieu, la navette parlementaire. With them you can follow a trial from the investigating judge to the Cour de cassation, and a bill from the Assemblée to the Conseil constitutionnel.|Französische Gerichtsberichte und Politiknachrichten leben von Begriffen ohne genaue Entsprechung im Ausland: {ex}, le non-lieu, la navette parlementaire. Mit ihnen verfolgst du einen Prozess vom Untersuchungsrichter bis zur Cour de cassation und ein Gesetz von der Assemblée bis zum Conseil constitutionnel.|法国的法庭报道和政治新闻里有许多在别国找不到完全对应的术语：{ex}、le non-lieu、la navette parlementaire。掌握它们，你就能跟上一桩案件从预审法官到最高法院的全过程，也能看懂一项法案从国民议会到宪法委员会的历程。|フランスの裁判報道や政治ニュースには、外国にぴったりの訳語がない用語がたくさんあります。{ex}、le non-lieu、la navette parlementaire。これがわかれば、事件を予審判事から破毀院まで、法案を国民議会から憲法評議会まで追えるようになります。|프랑스의 법정 보도와 정치 뉴스에는 다른 나라에 딱 맞는 말이 없는 용어가 많아요. {ex}, le non-lieu, la navette parlementaire. 이 말들을 알면 사건을 예심 판사부터 파기원까지, 법안을 하원부터 헌법 위원회까지 따라갈 수 있어요.|Recognise and spell 50 words of French law, politics and institutions, from le juge d'instruction and la prescription to le préfet and la raison d'État.|50 Wörter aus Recht, Politik und Institutionen Frankreichs erkennen und schreiben, von le juge d'instruction und la prescription bis le préfet und la raison d'État.|认出并拼写50个法国法律、政治和机构词汇，从 le juge d'instruction、la prescription 到 le préfet、la raison d'État。|le juge d'instruction や la prescription から le préfet や la raison d'État まで、フランスの法律・政治・制度の言葉50語を見分け、入力できます。|le juge d'instruction, la prescription부터 le préfet, la raison d'État까지 프랑스의 법, 정치, 제도 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.3|le taux directeur, la niche fiscale|The business pages of Les Échos or Le Monde assume you know how money moves: {ex}, la plus-value, le redressement judiciaire. These words let you read a central bank decision, a balance sheet and the story of a company from its first funding round to its rescue.|Der Wirtschaftsteil von Les Échos oder Le Monde setzt voraus, dass du weißt, wie Geld fließt: {ex}, la plus-value, le redressement judiciaire. Mit diesen Wörtern liest du eine Zinsentscheidung, eine Bilanz und die Geschichte eines Unternehmens von der ersten Finanzierungsrunde bis zur Sanierung.|《回声报》或《世界报》的经济版默认你懂得钱是怎么流动的：{ex}、la plus-value、le redressement judiciaire。有了这些词，你就能读懂央行的决定、一份资产负债表，以及一家企业从第一轮融资到破产重整的故事。|Les Échos や Le Monde の経済面は、お金の動きを知っていることを前提にしています。{ex}、la plus-value、le redressement judiciaire。これらの言葉で、中央銀行の決定、貸借対照表、そして最初の資金調達から再建までの企業の物語が読めます。|Les Échos나 Le Monde의 경제면은 돈이 어떻게 움직이는지 안다고 전제해요. {ex}, la plus-value, le redressement judiciaire. 이 단어들로 중앙은행의 결정, 대차 대조표, 그리고 첫 투자 유치부터 회생 절차까지 한 기업의 이야기를 읽을 수 있어요.|Recognise and spell 50 words of economics, finance and business, from la stagflation and l'assouplissement quantitatif to l'OPA and le parachute doré.|50 Wörter aus Volkswirtschaft, Finanzen und Unternehmen erkennen und schreiben, von la stagflation und l'assouplissement quantitatif bis l'OPA und le parachute doré.|认出并拼写50个经济、金融和商业词汇，从 la stagflation、l'assouplissement quantitatif 到 l'OPA、le parachute doré。|la stagflation や l'assouplissement quantitatif から l'OPA や le parachute doré まで、経済・金融・ビジネスの言葉50語を見分け、入力できます。|la stagflation, l'assouplissement quantitatif부터 l'OPA, le parachute doré까지 경제, 금융, 비즈니스 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.4|la comorbidité, l'intervalle de confiance|At C2 you follow a medical debate or a physics lecture in French, method included: {ex}, l'étude en double aveugle, l'intrication. These words let you read a study critically, take part in the debate on the end of life and talk about AI in the words the Académie recommends.|Auf C2 folgst du einer medizinischen Debatte oder einer Physikvorlesung auf Französisch, samt Methodik: {ex}, l'étude en double aveugle, l'intrication. Mit diesen Wörtern liest du eine Studie kritisch, redest bei der Debatte über das Lebensende mit und sprichst über KI mit den Wörtern, die die Académie empfiehlt.|到了C2，你能用法语听懂一场医学辩论或一堂物理课，连研究方法也不在话下：{ex}、l'étude en double aveugle、l'intrication。有了这些词，你能批判性地阅读研究报告，参与关于生命末期的讨论，并用法兰西学院推荐的说法谈论人工智能。|C2では、医学の論争や物理学の講義を、方法論まで含めてフランス語で追えます。{ex}、l'étude en double aveugle、l'intrication。これらの言葉で、研究を批判的に読み、終末期をめぐる議論に加わり、アカデミー・フランセーズが勧める言葉でAIについて話せます。|C2에서는 의학 논쟁이나 물리학 강의를 연구 방법까지 포함해 프랑스어로 따라가요. {ex}, l'étude en double aveugle, l'intrication. 이 단어들로 연구를 비판적으로 읽고, 생애 말기 논쟁에 참여하고, 아카데미 프랑세즈가 권하는 말로 AI에 대해 이야기할 수 있어요.|Recognise and spell 50 words of science, medicine and technology, from l'étiologie and les soins palliatifs to l'entropie and la chaîne de blocs.|50 Wörter aus Wissenschaft, Medizin und Technik erkennen und schreiben, von l'étiologie und les soins palliatifs bis l'entropie und la chaîne de blocs.|认出并拼写50个科学、医学和技术词汇，从 l'étiologie、les soins palliatifs 到 l'entropie、la chaîne de blocs。|l'étiologie や les soins palliatifs から l'entropie や la chaîne de blocs まで、科学・医学・テクノロジーの言葉50語を見分け、入力できます。|l'étiologie, les soins palliatifs부터 l'entropie, la chaîne de blocs까지 과학, 의학, 기술 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.5|l'alexandrin, le discours indirect libre|French schools teach literature through its tools, and French critics write with them: {ex}, la litote, la catharsis. These words let you read a review or an explication de texte, and say why a page of Flaubert or a line of Racine works.|Französische Schulen lehren Literatur über ihr Handwerkszeug, und französische Kritiker schreiben damit: {ex}, la litote, la catharsis. Mit diesen Wörtern liest du eine Rezension oder eine explication de texte und sagst, warum eine Seite Flaubert oder ein Vers von Racine wirkt.|法国学校通过文学手法来教文学，法国评论家也用这些术语写作：{ex}、la litote、la catharsis。有了这些词，你能读懂书评或文本分析，也能说出福楼拜的一页或拉辛的一行诗为什么动人。|フランスの学校は文学をその技法から教え、批評家もその言葉で書きます。{ex}、la litote、la catharsis。これらの言葉で、書評や explication de texte（テキスト分析）が読め、フロベールの1ページやラシーヌの1行がなぜ効いているのかを説明できます。|프랑스 학교는 문학을 그 기법으로 가르치고, 비평가들도 그 용어로 글을 써요. {ex}, la litote, la catharsis. 이 단어들로 서평이나 explication de texte(텍스트 분석)를 읽고, 플로베르의 한 쪽이나 라신의 한 행이 왜 좋은지 말할 수 있어요.|Recognise and spell 50 words of literature, the arts and criticism, from l'incipit and l'oxymore to le clair-obscur and la quatrième de couverture.|50 Wörter aus Literatur, Kunst und Kritik erkennen und schreiben, von l'incipit und l'oxymore bis le clair-obscur und la quatrième de couverture.|认出并拼写50个文学、艺术和评论词汇，从 l'incipit、l'oxymore 到 le clair-obscur、la quatrième de couverture。|l'incipit や l'oxymore から le clair-obscur や la quatrième de couverture まで、文学・芸術・批評の言葉50語を見分け、入力できます。|l'incipit, l'oxymore부터 le clair-obscur, la quatrième de couverture까지 문학, 예술, 비평 단어 50개를 알아보고 입력할 수 있어요.
-@goal words.6|noyer le poisson, relou|At C2 you hear what is meant, not only what is said, and in the right register: {ex}, tant s'en faut, c'est la croix et la bannière. Every expression here is labelled formal, literary, neutral or informal, so you know when to use it and when to leave it alone.|Auf C2 hörst du, was gemeint ist, nicht nur, was gesagt wird, und das im richtigen Register: {ex}, tant s'en faut, c'est la croix et la bannière. Jede Wendung hier ist als gehoben, literarisch, neutral oder umgangssprachlich markiert, damit du weißt, wann du sie benutzt und wann besser nicht.|到了C2，你听得出言外之意，而且分得清语体：{ex}、tant s'en faut、c'est la croix et la bannière。这里的每个说法都标明了是正式、书面、通用还是口语，让你知道什么时候该用、什么时候别用。|C2では、言葉の表面だけでなく本当の意味を、ふさわしい文体で聞き取れます。{ex}、tant s'en faut、c'est la croix et la bannière。ここの表現にはすべて、改まった・文語的・一般・くだけたの区別をつけてあるので、使うべき場面と避けるべき場面がわかります。|C2에서는 말 그대로가 아니라 속뜻을, 그것도 알맞은 어투로 알아들어요. {ex}, tant s'en faut, c'est la croix et la bannière. 여기 나오는 표현에는 모두 격식, 문어, 일반, 구어 표시가 있어서 언제 쓰고 언제 피할지 알 수 있어요.|Recognise and spell 50 idioms and expressions with their register, from franchir le Rubicon and à son corps défendant to chelou, magasiner and le kot.|50 Redewendungen und Ausdrücke mit ihrem Register erkennen und schreiben, von franchir le Rubicon und à son corps défendant bis chelou, magasiner und le kot.|认出并拼写50个习语和表达，并知道它们的语体，从 franchir le Rubicon、à son corps défendant 到 chelou、magasiner、le kot。|franchir le Rubicon や à son corps défendant から chelou、magasiner、le kot まで、慣用句と表現50個を文体とともに見分け、入力できます。|franchir le Rubicon, à son corps défendant부터 chelou, magasiner, le kot까지 관용구와 표현 50개를 어투와 함께 알아보고 입력할 수 있어요.
-words.1|[l'épistémologie]|epistemology; philosophy of science|die Erkenntnistheorie; die Wissenschaftstheorie|认识论；科学哲学|認識論；科学哲学|인식론; 과학 철학
-words.1|[l'herméneutique]|hermeneutics, the art of interpretation|die Hermeneutik, die Kunst der Auslegung|诠释学，阐释学|解釈学|해석학
-words.1|[le paradigme]|paradigm|das Paradigma|范式|パラダイム，理論的枠組み|패러다임
-words.1|[l'heuristique]|heuristics, method of discovery|die Heuristik|启发法，探索法|ヒューリスティック，発見法|휴리스틱, 발견법
-words.1|[l'aporie]|aporia, insoluble contradiction|die Aporie, der unauflösbare Widerspruch|难题，无解的矛盾|アポリア，解決できない難問|아포리아, 해결할 수 없는 난제
-words.1|[le syllogisme]|syllogism|der Syllogismus|三段论|三段論法|삼단 논법
-words.1|[la dialectique]|dialectic(s)|die Dialektik|辩证法|弁証法|변증법
-words.1|[l'axiome]|axiom|das Axiom|公理|公理|공리
-words.1|[la tautologie]|tautology|die Tautologie|同义反复|同語反復，トートロジー|동어 반복
-words.1|[le truisme]|truism|die Binsenweisheit|老生常谈，不言自明的道理|自明の理，わかりきったこと|자명한 이치, 뻔한 말
-words.1|[le sophisme]|sophism, fallacious argument|der Trugschluss|诡辩，谬论|詭弁|궤변
-words.1|[l'acception]|sense, meaning (of a word)|die Bedeutung (eines Wortes), die Lesart|（词的）含义，义项|（語の）意味，語義|(단어의) 뜻, 의미
-words.1|[la prémisse]|premise|die Prämisse, die Voraussetzung|前提|前提|전제
-words.1|[l'antinomie]|antinomy, contradiction between two principles|die Antinomie, der Widerspruch zweier Prinzipien|二律背反|二律背反|이율배반
-words.1|[l'apanage]|preserve, prerogative (être l'apanage de)|das Vorrecht, das Privileg|专利，专有特权|特権，専有物|전유물, 특권
-words.1|[l'assertion]|assertion, claim|die Behauptung|断言，论断|主張，断言|주장, 단언
-words.1|[la gageure]|challenge, near-impossible feat|das Wagnis, ein fast unmögliches Unterfangen|几乎不可能完成的事|無謀な挑戦，至難の業|무모한 도전, 거의 불가능한 일
-words.1|[l'exégèse]|exegesis, close interpretation (of a text)|die Exegese, die Auslegung|注释，（文本的）诠释|注釈，（テキストの）解釈|주해, (텍스트의) 해석
-words.1|[le corollaire]|corollary, natural consequence|die Folgerung, die logische Folge|推论，必然结果|必然的な帰結，系|필연적 결과, 따름정리
-words.1|[la digression]|digression|der Exkurs, die Abschweifung|离题，题外话|脱線，余談|여담, 탈선
-words.1|[subsumer]|to subsume|subsumieren, unterordnen|归入，统摄|包摂する|포섭하다
-words.1|[expliciter]|to make explicit, spell out|ausdrücklich darlegen, verdeutlichen|阐明，明确说明|明示する，はっきり述べる|명시하다, 분명히 밝히다
-words.1|[circonscrire]|to delimit, contain (a problem, a fire)|eingrenzen, eindämmen|限定，划定范围；控制住（火势）|範囲を限定する；（火事を）食い止める|범위를 한정하다; (불을) 잡다
-words.1|[récuser]|to reject, challenge (a witness, an argument)|ablehnen, zurückweisen|拒绝接受，（对证人、论据）提出异议|退ける，忌避する|거부하다, 기피하다
-words.1|[conjecturer]|to conjecture, surmise|mutmaßen, vermuten|推测，猜想|推測する|추측하다
-words.1|[inférer]|to infer|folgern, schließen|推断，推论|推論する|추론하다
-words.1|[objecter]|to object, raise as an objection|einwenden|提出异议，反驳|反論する，異議を唱える|반론하다, 이의를 제기하다
-words.1|[alléguer]|to put forward, plead (as an excuse)|anführen, vorschützen|援引，借口说|（口実として）持ち出す，申し立てる|(구실로) 내세우다, 주장하다
-words.1|[concéder]|to concede, grant|einräumen, zugestehen|承认，让步|認める，譲歩する|인정하다, 양보하다
-words.1|[se prévaloir de]|to invoke, take advantage of (a right, a title)|sich berufen auf, geltend machen|援引，凭借（权利、头衔）|（権利・肩書きを）盾にとる，持ち出す|(권리·직함을) 내세우다
-words.1|[souscrire à]|to subscribe to, endorse (an idea)|sich anschließen, zustimmen|赞同，认同（观点）|（意見に）賛同する|(의견에) 찬동하다
-words.1|[obvier à]|to obviate, forestall|vorbeugen, abhelfen|防止，预防|未然に防ぐ|미연에 방지하다
-words.1|[étoffer]|to flesh out, expand (a text, a team)|ausbauen, anreichern|充实，丰富（内容、团队）|肉付けする，充実させる|보강하다, 살을 붙이다
-words.1|[spécieux]|specious, plausible but false|scheinbar richtig, trügerisch|似是而非的|もっともらしいが誤った|그럴듯하지만 틀린
-words.1|[caduc]|obsolete, lapsed, null and void|hinfällig, überholt|过时的，失效的|時代遅れの，失効した|낡은, 효력을 잃은
-words.1|[idoine]|appropriate, suitable (formal, often ironic)|geeignet, passend|合适的，恰当的|ふさわしい，適切な|알맞은, 적합한
-words.1|[liminaire]|introductory, preliminary|einleitend, vorangestellt|开头的，引言的|冒頭の，序の|서두의, 서론의
-words.1|[sibyllin]|cryptic, enigmatic|rätselhaft, orakelhaft|晦涩的，令人费解的|謎めいた|수수께끼 같은, 알쏭달쏭한
-words.1|[abscons]|abstruse, obscure|abstrus, schwer verständlich|艰涩难懂的|難解な，わかりにくい|난해한
-words.1|[péremptoire]|peremptory, categorical|kategorisch, keinen Widerspruch duldend|不容置辩的，武断的|有無を言わせぬ，断定的な|단호한, 반박을 허용하지 않는
-words.1|[consubstantiel]|inherent, inseparable (à)|wesenseigen, untrennbar verbunden|与生俱来的，不可分割的|本質的に切り離せない|본질적으로 떼려야 뗄 수 없는
-words.1|[tributaire de]|dependent on|abhängig von|依赖于，受制于|〜に依存した，左右される|~에 의존하는, 좌우되는
-words.1|[afférent]|relating to, pertaining to (à)|zugehörig, betreffend|相关的，附属的|関連する，付随する|관련된, 딸린
-words.1|[nonobstant]|notwithstanding, despite|ungeachtet, trotz|尽管（书面）|〜にもかかわらず（文語）|~에도 불구하고 (문어)
-words.1|[a fortiori]|all the more so, a fortiori|erst recht|更不用说，尤其是|ましてや，なおさら|하물며, 더욱이
-words.1|[a priori]|in principle, on the face of it; a priori|im Prinzip, von vornherein|原则上，乍看之下；先验地|一見したところ，原則として；先験的に|원칙적으로, 언뜻 보기에; 선험적으로
-words.1|[stricto sensu]|in the strict sense|im engeren Sinne|严格意义上|厳密な意味で|엄밀한 의미에서
-words.1|[in fine]|in the end, ultimately|letztendlich, am Ende|最终，归根结底|最終的に，結局|결국, 궁극적으로
-words.1|[mutatis mutandis]|with the necessary changes, mutatis mutandis|mit den nötigen Abänderungen, sinngemäß|在做必要的变通后|必要な変更を加えて|필요한 변경을 가하여
-words.1|[l'épiphénomène]|side issue, minor by-product|die Begleiterscheinung, die Nebensache|附带现象，次要现象|副次的な現象，付随現象|부수 현상, 지엽적인 현상
-words.2|[la Cour de cassation]|Court of Cassation (France's highest court for civil and criminal cases)|der Kassationshof (das oberste französische Gericht für Zivil- und Strafsachen)|最高法院（法国民事和刑事案件的终审法院）|破毀院（フランスの民事・刑事の最高裁判所）|파기원 (프랑스 민사·형사 최고 법원)
-words.2|[le Conseil d'État]|Council of State (highest administrative court and adviser to the government)|der Staatsrat (oberstes Verwaltungsgericht und Berater der Regierung)|最高行政法院（兼政府咨询机构）|コンセイユ・デタ（最高行政裁判所，政府の諮問機関）|국사원 (최고 행정 법원이자 정부 자문 기관)
-words.2|[le Conseil constitutionnel]|Constitutional Council|der Verfassungsrat|宪法委员会|憲法評議会|헌법 위원회
-words.2|[la saisine]|referral (of a case to a court or body)|die Anrufung (eines Gerichts), die Befassung|（向法院或机构）提请审理|（裁判所・機関への）付託，提訴|(법원·기관에) 제소, 회부
-words.2|[le pourvoi en cassation]|appeal to the Court of Cassation (on a point of law)|die Revision (beim Kassationshof)|向最高法院上诉|破毀院への上告|파기원 상고
-words.2|[la mise en examen]|formal investigation of a suspect, being charged (by an investigating judge)|die förmliche Beschuldigung (durch den Untersuchungsrichter)|（预审法官的）正式立案审查|（予審判事による）予審開始，正式な被疑者扱い|(예심 판사의) 정식 피의자 입건
-words.2|[le juge d'instruction]|investigating judge, examining magistrate|der Untersuchungsrichter|预审法官|予審判事|예심 판사
-words.2|[le non-lieu]|dismissal of the case (no grounds to prosecute)|die Einstellung des Verfahrens|不予起诉|免訴，不起訴|면소, 불기소 결정
-words.2|[la relaxe]|acquittal (for a lesser offence)|der Freispruch (bei einem Vergehen)|（轻罪案件的）无罪释放|（軽罪の）無罪判決|(경범죄) 무죄 판결
-words.2|[le sursis]|suspended sentence; reprieve|die Bewährung (Strafe zur Bewährung); der Aufschub|缓刑；延期|執行猶予；猶予|집행 유예; 유예
-words.2|[la détention provisoire]|pre-trial detention, custody on remand|die Untersuchungshaft|审前羁押|未決勾留|미결 구금
-words.2|[la prescription]|statute of limitations; (medical) prescription|die Verjährung; (ärztliche) Verordnung|诉讼时效；（医生的）处方|時効；（医師の）処方|공소 시효, 시효; (의사의) 처방
-words.2|[le recel]|handling stolen goods; concealment|die Hehlerei|窝藏赃物罪|盗品の隠匿，故買|장물 취득, 은닉
-words.2|[l'abus de biens sociaux]|misuse of company assets|die Veruntreuung von Gesellschaftsvermögen|滥用公司财产罪|会社財産の濫用|회사 재산 남용죄
-words.2|[la diffamation]|defamation, libel, slander|die Verleumdung, die üble Nachrede|诽谤|名誉毀損|명예 훼손
-words.2|[la partie civile]|civil party (a victim who joins a criminal case to claim damages)|der Nebenkläger, die Nebenklage (Opfer, das im Strafprozess Schadenersatz verlangt)|附带民事诉讼的原告|私訴原告（刑事裁判で賠償を求める被害者）|사소 당사자 (형사 재판에서 배상을 청구하는 피해자)
-words.2|[le greffier]|court clerk, registrar|der Urkundsbeamte, der Gerichtsschreiber|书记员|書記官|법원 서기
-words.2|[la plaidoirie]|(defence lawyer's) closing speech|das Plädoyer (der Verteidigung)|（律师的）辩护词|（弁護人の）弁論|(변호인의) 변론
-words.2|[le réquisitoire]|prosecutor's closing speech; (figurative) scathing indictment|das Plädoyer der Anklage; (übertragen) die Anklageschrift, die Abrechnung|公诉词；（比喻）猛烈抨击|論告；（比喩的に）痛烈な非難|논고; (비유) 신랄한 비판
-words.2|[le délibéré]|deliberation (of the judges); reserved judgement|die Urteilsberatung|（法官的）合议，评议|（裁判官の）評議|(판사의) 평의, 합의
-words.2|[l'abrogation]|repeal (of a law)|die Aufhebung (eines Gesetzes)|（法律的）废除|（法律の）廃止|(법률의) 폐지
-words.2|[la promulgation]|promulgation, signing into law|die Verkündung (eines Gesetzes), die Ausfertigung|（法律的）颁布|（法律の）公布|(법률의) 공포
-words.2|[la loi organique]|organic law (a law that fills in the Constitution)|das Organgesetz (ergänzt die Verfassung)|组织法（补充宪法的法律）|組織法（憲法を補う法律）|조직법 (헌법을 보완하는 법률)
-words.2|[le 49.3]|Article 49.3 (passing a bill without a vote, at the risk of a no-confidence motion)|der Artikel 49.3 (ein Gesetz ohne Abstimmung durchbringen, mit dem Risiko eines Misstrauensantrags)|宪法第49条第3款（不经表决通过法案，但可能引发不信任动议）|憲法49条3項（採決なしで法案を通す手続き。不信任動議を招くことがある）|헌법 제49조 3항 (표결 없이 법안을 통과시키는 절차, 불신임 동의를 부를 수 있음)
-words.2|[la navette parlementaire]|shuttle (a bill going back and forth between the two chambers)|das Hin und Her eines Gesetzentwurfs zwischen den beiden Kammern|（法案在两院之间的）往返审议|（法案の）両院間の往復審議|(법안의) 양원 간 왕복 심의
-words.2|[l'amendement]|amendment (to a bill)|der Änderungsantrag|修正案|修正案|수정안
-words.2|[le quorum]|quorum|das Quorum, die Beschlussfähigkeit|法定人数|定足数|정족수
-words.2|[le ballottage]|runoff situation (no outright winner in the first round)|die Stichwahlsituation (kein Sieger im ersten Wahlgang)|（首轮无人胜出时）需进行第二轮投票的局面|（第1回投票で決まらず）決選投票にもつれ込むこと|(1차 투표에서 당선자가 없어) 결선 투표로 가는 상황
-words.2|[le désistement]|withdrawal (of a candidate, in favour of another)|der Rückzug (einer Kandidatur zugunsten eines anderen)|（候选人为他人）退出竞选|（他候補のための）立候補の辞退|(다른 후보를 위한) 후보 사퇴
-words.2|[le front républicain]|republican front (parties uniting against the far right)|die republikanische Front (Bündnis gegen die extreme Rechte)|共和阵线（各党联合阻止极右翼）|共和戦線（極右を阻むための政党の結束）|공화 전선 (극우를 막기 위한 정당 연대)
-words.2|[la dissolution]|dissolution (of parliament)|die Auflösung (des Parlaments)|（议会的）解散|（議会の）解散|(의회) 해산
-words.2|[le cumul des mandats]|holding several elected offices at once|die Ämterhäufung|兼任多个民选职务|複数の公選職の兼任|여러 선출직 겸직
-words.2|[l'inéligibilité]|ineligibility (a ban from standing for election)|die Nichtwählbarkeit, der Verlust des passiven Wahlrechts|被剥夺被选举资格|被選挙権の停止|피선거권 박탈
-words.2|[le préfet]|prefect (the State's representative in a département)|der Präfekt (Vertreter des Staates in einem Département)|省长（国家派驻省的代表）|県知事（国が任命する県の代表）|도지사 (국가가 임명하는 도의 대표)
-words.2|[l'intercommunalité]|grouping of municipalities, inter-municipal body|der Gemeindeverbund|市镇联合体|広域行政組織（市町村連合）|기초 자치 단체 연합
-words.2|[le jacobinisme]|Jacobinism (belief in a strong central state)|der Jakobinismus (Glaube an einen starken Zentralstaat)|雅各宾主义（主张强大的中央集权）|ジャコバン主義（強い中央集権を支持する考え）|자코뱅주의 (강력한 중앙 집권 지지)
-words.2|[la fonction publique]|the civil service|der öffentliche Dienst|公务员体系，公职|公務員制度，公職|공무원 조직, 공직
-words.2|[le haut fonctionnaire]|senior civil servant|der hohe Beamte|高级公务员|高級官僚|고위 공무원
-words.2|[l'énarque]|graduate of the ENA (now INSP), elite civil servant|der Absolvent der ENA (heute INSP), der Elitebeamte|法国国家行政学院（今INSP）毕业生，精英官员|ENA（現INSP）出身のエリート官僚|ENA(현 INSP) 출신 엘리트 관료
-words.2|[le directeur de cabinet]|chief of staff (of a minister)|der Kabinettschef, der Büroleiter (eines Ministers)|（部长的）办公厅主任|（大臣の）官房長|(장관의) 비서실장
-words.2|[le pantouflage]|leaving the civil service for a private-sector job|der Wechsel aus dem Staatsdienst in die Privatwirtschaft|高级公务员转入私营企业任职|官僚の民間企業への転身|공무원의 민간 기업 이직
-words.2|[le conflit d'intérêts]|conflict of interest|der Interessenkonflikt|利益冲突|利益相反|이해 충돌
-words.2|[le trafic d'influence]|influence peddling|die unerlaubte Einflussnahme gegen Vorteile|利用影响力交易|斡旋収賄|알선 수재, 영향력 거래
-words.2|[l'ingérence]|interference (in another country's affairs)|die Einmischung|干涉（他国内政）|干渉，内政干渉|(내정) 간섭
-words.2|[la raison d'État]|reason of state|die Staatsräson|国家理由，以国家利益为名|国家理性，国益の名目|국가 이성, 국익을 내세운 명분
-words.2|[le multilatéralisme]|multilateralism|der Multilateralismus|多边主义|多国間主義|다자주의
-words.2|[l'embargo]|embargo|das Embargo|禁运|禁輸，通商停止|금수 조치
-words.2|[la ratification]|ratification|die Ratifizierung|批准|批准|비준
-words.2|[l'état d'urgence]|state of emergency|der Ausnahmezustand|紧急状态|非常事態，緊急事態|비상사태
-words.2|[le droit d'asile]|right of asylum|das Asylrecht|庇护权|庇護権|망명권, 비호권
-words.3|[la stagflation]|stagflation|die Stagflation|滞胀|スタグフレーション|스태그플레이션
-words.3|[la déflation]|deflation|die Deflation|通货紧缩|デフレ|디플레이션
-words.3|[la désinflation]|disinflation (inflation slowing down)|die Disinflation (sinkende Inflationsrate)|通胀放缓|ディスインフレ（物価上昇率の低下）|디스인플레이션 (물가 상승률 둔화)
-words.3|[l'assouplissement quantitatif]|quantitative easing|die quantitative Lockerung|量化宽松|量的緩和|양적 완화
-words.3|[le taux directeur]|key interest rate, policy rate|der Leitzins|基准利率|政策金利|기준 금리
-words.3|[la politique monétaire]|monetary policy|die Geldpolitik|货币政策|金融政策|통화 정책
-words.3|[la masse salariale]|wage bill, total payroll|die Lohnsumme, die Personalkosten|工资总额|人件費総額|인건비 총액
-words.3|[les cotisations sociales]|social security contributions|die Sozialabgaben, die Sozialversicherungsbeiträge|社会保险缴费|社会保険料|사회 보험료
-words.3|[le prélèvement à la source]|tax withheld at source, pay-as-you-earn|der Quellenabzug, der Lohnsteuerabzug|源头扣税，代扣代缴|源泉徴収|원천 징수
-words.3|[la niche fiscale]|tax break, tax loophole|die Steuervergünstigung, das Steuerschlupfloch|税收优惠（漏洞）|税制上の優遇措置，抜け穴|조세 감면 혜택, 세금 구멍
-words.3|[le bouclier fiscal]|tax shield (a cap on a person's total tax)|der Steuerschild (Obergrenze der Gesamtsteuerlast)|税负上限制度|税負担上限制度|조세 상한제
-words.3|[le paradis fiscal]|tax haven|die Steueroase|避税天堂|タックスヘイブン，租税回避地|조세 피난처
-words.3|[l'optimisation fiscale]|tax avoidance, tax planning|die Steuergestaltung, die Steuervermeidung|税务筹划，合法避税|節税，租税回避|절세, 조세 회피
-words.3|[la plus-value]|capital gain|der Kapitalgewinn, der Wertzuwachs|资本利得，增值|譲渡益，値上がり益|자본 이득, 시세 차익
-words.3|[la moins-value]|capital loss|der Kapitalverlust, die Wertminderung|资本损失，贬值|譲渡損，値下がり損|자본 손실
-words.3|[l'actif]|assets (on a balance sheet)|die Aktiva|资产|資産|자산
-words.3|[le passif]|liabilities|die Passiva|负债|負債|부채
-words.3|[la trésorerie]|cash, cash position|die Liquidität, die flüssigen Mittel|现金，资金周转|手元資金，資金繰り|현금, 자금 사정
-words.3|[le fonds de roulement]|working capital|das Betriebskapital|营运资金|運転資金|운전 자본
-words.3|[l'amortissement]|depreciation; repayment (of a loan)|die Abschreibung; die Tilgung|折旧；（贷款的）分期偿还|減価償却；（借金の）返済|감가상각; (대출) 상환
-words.3|[le ratio d'endettement]|debt ratio|die Verschuldungsquote|负债率|負債比率|부채 비율
-words.3|[la marge brute]|gross margin|die Bruttomarge|毛利|粗利益|매출 총이익
-words.3|[le résultat net]|net income, bottom line|das Nettoergebnis, der Reingewinn|净利润|当期純利益|순이익
-words.3|[le seuil de rentabilité]|break-even point|die Gewinnschwelle|盈亏平衡点|損益分岐点|손익 분기점
-words.3|[l'introduction en Bourse]|stock market flotation, IPO|der Börsengang|首次公开募股，上市|株式上場，IPO|상장, 기업 공개
-words.3|[l'OPA]|takeover bid (offre publique d'achat)|das Übernahmeangebot|公开收购要约|株式公開買い付け，TOB|공개 매수
-words.3|[la capitalisation boursière]|market capitalisation|der Börsenwert, die Marktkapitalisierung|市值|時価総額|시가 총액
-words.3|[le krach]|crash (on the stock market)|der Börsenkrach|（股市）崩盘|（相場の）大暴落|(주식 시장의) 대폭락
-words.3|[la titrisation]|securitisation|die Verbriefung|资产证券化|証券化|증권화
-words.3|[le produit dérivé]|derivative (financial)|das Derivat|金融衍生品|デリバティブ，金融派生商品|파생 상품
-words.3|[l'effet de levier]|leverage|die Hebelwirkung|杠杆效应|レバレッジ効果，てこの効果|레버리지 효과
-words.3|[le fonds spéculatif]|hedge fund|der Hedgefonds|对冲基金|ヘッジファンド|헤지 펀드
-words.3|[le capital-risque]|venture capital|das Risikokapital, das Wagniskapital|风险投资|ベンチャーキャピタル|벤처 캐피털
-words.3|[la levée de fonds]|fundraising, funding round|die Finanzierungsrunde, die Kapitalbeschaffung|融资|資金調達|투자 유치, 자금 조달
-words.3|[la jeune pousse]|start-up (the official French term)|das Start-up (das offizielle französische Wort)|初创企业（法语官方用词）|スタートアップ（フランス語の公式用語）|스타트업 (프랑스어 공식 용어)
-words.3|[la licorne]|unicorn (a start-up valued at over a billion dollars)|das Einhorn (Start-up mit über einer Milliarde Dollar Bewertung)|独角兽企业|ユニコーン企業|유니콘 기업
-words.3|[le redressement judiciaire]|court-supervised recovery, receivership|das gerichtliche Sanierungsverfahren|司法重整|会社更生手続き|법정 관리, 회생 절차
-words.3|[la liquidation judiciaire]|compulsory liquidation|die gerichtliche Liquidation, die Zwangsliquidation|司法清算|裁判上の清算|법원 청산, 파산 절차
-words.3|[le dépôt de bilan]|filing for bankruptcy|der Insolvenzantrag|申请破产|破産申請|파산 신청
-words.3|[le plan social]|redundancy plan, mass layoffs|der Sozialplan, der Stellenabbau|裁员计划|人員削減計画|구조 조정 계획, 대량 해고
-words.3|[le chômage partiel]|short-time working, furlough|die Kurzarbeit|部分失业（缩短工时）|一時帰休，操業短縮|단축 근무, 일시 휴직
-words.3|[le dumping social]|social dumping|das Sozialdumping|社会倾销|ソーシャル・ダンピング|사회적 덤핑
-words.3|[la concurrence déloyale]|unfair competition|der unlautere Wettbewerb|不正当竞争|不正競争|불공정 경쟁
-words.3|[l'entente]|cartel, price-fixing agreement; understanding|das Kartell, die Preisabsprache; das Einvernehmen|卡特尔，价格同盟；默契|カルテル，談合；協調|담합, 카르텔; 화합
-words.3|[l'abus de position dominante]|abuse of a dominant position|der Missbrauch einer marktbeherrschenden Stellung|滥用市场支配地位|支配的地位の濫用|시장 지배적 지위 남용
-words.3|[la sous-traitance]|subcontracting|die Vergabe an Subunternehmer|分包|下請け|하도급
-words.3|[la chaîne de valeur]|value chain|die Wertschöpfungskette|价值链|バリューチェーン|가치 사슬
-words.3|[l'externalisation]|outsourcing|das Outsourcing, die Auslagerung|外包|アウトソーシング，外部委託|아웃소싱, 외부 위탁
-words.3|[le conseil d'administration]|board of directors|der Verwaltungsrat|董事会|取締役会|이사회
-words.3|[le parachute doré]|golden parachute|der goldene Fallschirm|金色降落伞（高管巨额离职补偿）|ゴールデンパラシュート（経営者の高額退職金）|황금 낙하산 (경영진의 거액 퇴직금)
-words.4|[l'étiologie]|aetiology, the causes of a disease|die Ätiologie, die Krankheitsursachen|病因学；病因|病因論；病因|병인학; 병인
-words.4|[la comorbidité]|comorbidity|die Komorbidität, die Begleiterkrankung|合并症，共病|併存疾患|동반 질환
-words.4|[l'iatrogénie]|iatrogenesis, harm caused by treatment|die Iatrogenität (durch Behandlung verursachter Schaden)|医源性损害|医原病，治療による害|의원성 질환, 치료로 생긴 해
-words.4|[la prophylaxie]|prophylaxis, preventive treatment|die Prophylaxe|预防（措施）|予防（法）|예방(법)
-words.4|[asymptomatique]|asymptomatic|asymptomatisch, beschwerdefrei|无症状的|無症状の|무증상의
-words.4|[la morbidité]|morbidity (rate of disease)|die Morbidität, die Krankheitshäufigkeit|发病率|罹患率|이환율
-words.4|[la létalité]|lethality, case fatality rate|die Letalität|致死率|致死率|치명률
-words.4|[endémique]|endemic|endemisch|地方性的，长期流行的|風土病の，地域に定着した|풍토성의, 고질적인
-words.4|[la zoonose]|zoonosis, a disease passed from animals to humans|die Zoonose|人畜共患病|人獣共通感染症|인수 공통 감염병
-words.4|[l'antibiorésistance]|antibiotic resistance|die Antibiotikaresistenz|抗生素耐药性|抗菌薬耐性|항생제 내성
-words.4|[les soins palliatifs]|palliative care|die Palliativversorgung|姑息治疗，临终关怀|緩和ケア|완화 의료
-words.4|[l'acharnement thérapeutique]|aggressive over-treatment (keeping alive at all costs)|die Übertherapie (lebensverlängernde Maßnahmen um jeden Preis)|过度治疗（不惜一切延长生命）|過剰な延命治療|과잉 연명 치료
-words.4|[la fin de vie]|end of life|das Lebensende|生命末期，临终|人生の最終段階，終末期|생애 말기, 임종기
-words.4|[l'euthanasie]|euthanasia|die aktive Sterbehilfe|安乐死|安楽死|안락사
-words.4|[le consentement éclairé]|informed consent|die informierte Einwilligung|知情同意|インフォームド・コンセント|충분한 설명에 근거한 동의
-words.4|[la cohorte]|cohort|die Kohorte|队列，群组|コホート|코호트
-words.4|[l'étude en double aveugle]|double-blind study|die Doppelblindstudie|双盲研究|二重盲検試験|이중맹검 연구
-words.4|[la méta-analyse]|meta-analysis|die Metaanalyse|荟萃分析|メタ分析|메타 분석
-words.4|[la reproductibilité]|reproducibility|die Reproduzierbarkeit|可重复性|再現性|재현성
-words.4|[l'écart type]|standard deviation|die Standardabweichung|标准差|標準偏差|표준 편차
-words.4|[l'intervalle de confiance]|confidence interval|das Konfidenzintervall|置信区间|信頼区間|신뢰 구간
-words.4|[la falsifiabilité]|falsifiability|die Falsifizierbarkeit|可证伪性|反証可能性|반증 가능성
-words.4|[l'entropie]|entropy|die Entropie|熵|エントロピー|엔트로피
-words.4|[la thermodynamique]|thermodynamics|die Thermodynamik|热力学|熱力学|열역학
-words.4|[la mécanique quantique]|quantum mechanics|die Quantenmechanik|量子力学|量子力学|양자 역학
-words.4|[l'intrication]|entanglement (quantum)|die Verschränkung|（量子）纠缠|（量子の）もつれ|(양자) 얽힘
-words.4|[le boson]|boson|das Boson|玻色子|ボソン|보손
-words.4|[l'accélérateur de particules]|particle accelerator|der Teilchenbeschleuniger|粒子加速器|粒子加速器|입자 가속기
-words.4|[la fission]|fission|die Kernspaltung|核裂变|核分裂|핵분열
-words.4|[la radioactivité]|radioactivity|die Radioaktivität|放射性|放射能|방사능
-words.4|[l'isotope]|isotope|das Isotop|同位素|同位体|동위 원소
-words.4|[le catalyseur]|catalyst|der Katalysator|催化剂|触媒|촉매
-words.4|[l'enzyme]|enzyme|das Enzym|酶|酵素|효소
-words.4|[le séquençage]|sequencing|die Sequenzierung|测序|シーケンシング，配列解読|염기 서열 분석
-words.4|[l'épigénétique]|epigenetics|die Epigenetik|表观遗传学|エピジェネティクス|후성 유전학
-words.4|[l'eugénisme]|eugenics|die Eugenik|优生学|優生学|우생학
-words.4|[l'apprentissage automatique]|machine learning|das maschinelle Lernen|机器学习|機械学習|기계 학습
-words.4|[l'IA générative]|generative AI|die generative KI|生成式人工智能|生成AI|생성형 AI
-words.4|[le réseau neuronal]|neural network|das neuronale Netz|神经网络|ニューラルネットワーク|신경망
-words.4|[l'informatique quantique]|quantum computing|das Quantencomputing|量子计算|量子コンピューティング|양자 컴퓨팅
-words.4|[le chiffrement]|encryption|die Verschlüsselung|加密|暗号化|암호화
-words.4|[la cryptomonnaie]|cryptocurrency|die Kryptowährung|加密货币|暗号資産|암호 화폐
-words.4|[la chaîne de blocs]|blockchain (the official French term)|die Blockchain (das offizielle französische Wort)|区块链（法语官方用词）|ブロックチェーン（フランス語の公式用語）|블록체인 (프랑스어 공식 용어)
-words.4|[les mégadonnées]|big data (the official French term)|Big Data (das offizielle französische Wort)|大数据（法语官方用词）|ビッグデータ（フランス語の公式用語）|빅데이터 (프랑스어 공식 용어)
-words.4|[l'informatique en nuage]|cloud computing|das Cloud-Computing|云计算|クラウドコンピューティング|클라우드 컴퓨팅
-words.4|[l'obsolescence programmée]|planned obsolescence|die geplante Obsoleszenz|计划性报废|計画的陳腐化|계획적 진부화
-words.4|[la nanotechnologie]|nanotechnology|die Nanotechnologie|纳米技术|ナノテクノロジー|나노 기술
-words.4|[la cybersécurité]|cybersecurity|die Cybersicherheit|网络安全|サイバーセキュリティ|사이버 보안
-words.4|[le transhumanisme]|transhumanism|der Transhumanismus|超人类主义|トランスヒューマニズム|트랜스휴머니즘
-words.4|[l'empreinte génétique]|DNA profile, genetic fingerprint|der genetische Fingerabdruck|DNA指纹|DNA型，遺伝子指紋|유전자 지문
-words.5|[l'incipit]|opening lines (of a novel)|der Romananfang, der erste Satz|（小说的）开篇，首句|（小説の）書き出し|(소설의) 첫머리, 첫 문장
-words.5|[l'épilogue]|epilogue|der Epilog|尾声|エピローグ，結末|에필로그, 결말
-words.5|[le paratexte]|paratext (title, preface, notes around a text)|der Paratext (Titel, Vorwort, Anmerkungen)|副文本（标题、序言、注释等）|パラテクスト（題名・序文・注など）|곁텍스트 (제목·서문·주석 등)
-words.5|[l'intertextualité]|intertextuality|die Intertextualität|互文性|間テクスト性|상호 텍스트성
-words.5|[le pastiche]|pastiche|der Pastiche, die Stilnachahmung|仿作|パスティーシュ，文体模写|혼성 모방, 문체 모사
-words.5|[la réécriture]|rewriting, retelling|die Neufassung, das Umschreiben|改写，重写|書き直し，翻案|다시 쓰기, 개작
-words.5|[l'oxymore]|oxymoron|das Oxymoron|矛盾修饰法|撞着語法，オクシモロン|모순 어법
-words.5|[la litote]|litotes, understatement|die Litotes, die Untertreibung|曲言法（以否定表达肯定）|緩叙法|완서법
-words.5|[l'euphémisme]|euphemism|der Euphemismus, die Beschönigung|委婉语|婉曲語法|완곡어법
-words.5|[l'hyperbole]|hyperbole|die Hyperbel, die Übertreibung|夸张（修辞）|誇張法|과장법
-words.5|[l'anaphore]|anaphora (repeating words at the start of lines)|die Anapher|首语重复法|首句反復|첫머리 반복
-words.5|[la métonymie]|metonymy|die Metonymie|借代，转喻|換喩|환유
-words.5|[l'allitération]|alliteration|die Alliteration|头韵|頭韻|두운
-words.5|[l'antithèse]|antithesis|die Antithese|对照（修辞）|対照法|대조법
-words.5|[le chiasme]|chiasmus|der Chiasmus|交错配列法|交差配列法|교차 배열법
-words.5|[la prosopopée]|prosopopoeia (making the dead, the absent or things speak)|die Prosopopöie (Tote, Abwesende oder Dinge sprechen lassen)|拟人法（让死者、不在场者或物说话）|活喩法（死者や物に語らせる）|활유법 (죽은 이나 사물이 말하게 함)
-words.5|[l'alexandrin]|alexandrine (twelve-syllable line)|der Alexandriner (zwölfsilbiger Vers)|亚历山大体（十二音节诗行）|アレクサンドラン（12音節の詩句）|알렉상드랭 (12음절 시행)
-words.5|[l'hémistiche]|hemistich (half of a line of verse)|der Halbvers|半句（诗行的一半）|半句（詩句の半分）|반행 (시행의 절반)
-words.5|[la césure]|caesura|die Zäsur|行中停顿|句切れ，中間休止|중간 휴지
-words.5|[le sonnet]|sonnet|das Sonett|十四行诗|ソネット|소네트
-words.5|[l'élégie]|elegy|die Elegie|哀歌，挽歌|哀歌，エレジー|비가, 애가
-words.5|[l'épopée]|epic|das Epos|史诗|叙事詩|서사시
-words.5|[le conte philosophique]|philosophical tale (Voltaire's Candide)|die philosophische Erzählung (Voltaires Candide)|哲理小说（如伏尔泰的《老实人》）|哲学的コント（ヴォルテールの『カンディード』など）|철학 콩트 (볼테르의 《캉디드》 등)
-words.5|[le roman épistolaire]|epistolary novel|der Briefroman|书信体小说|書簡体小説|서간체 소설
-words.5|[le roman d'apprentissage]|coming-of-age novel, Bildungsroman|der Bildungsroman, der Entwicklungsroman|成长小说|教養小説|성장 소설
-words.5|[le nouveau roman]|the nouveau roman (the experimental novel of the 1950s)|der Nouveau Roman (experimenteller Roman der 1950er-Jahre)|新小说（20世纪50年代的实验小说）|ヌーヴォー・ロマン（1950年代の実験的小説）|누보로망 (1950년대의 실험 소설)
-words.5|[l'autofiction]|autofiction|die Autofiktion|自我虚构，自传体小说|オートフィクション|오토픽션, 자전적 소설
-words.5|[le flux de conscience]|stream of consciousness|der Bewusstseinsstrom|意识流|意識の流れ|의식의 흐름
-words.5|[la focalisation]|focalisation, narrative point of view|die Fokalisierung, die Erzählperspektive|叙事视角|焦点化，語りの視点|초점화, 서술 시점
-words.5|[le discours indirect libre]|free indirect speech|die erlebte Rede|自由间接引语|自由間接話法|자유 간접 화법
-words.5|[la catharsis]|catharsis|die Katharsis|净化，宣泄|カタルシス|카타르시스
-words.5|[la bienséance]|propriety, decorum (in classical theatre)|der Anstand, die Schicklichkeit|合宜，得体（古典戏剧的规范）|礼節，作法（古典劇の規範）|예의범절, 품위 (고전극의 규범)
-words.5|[la vraisemblance]|plausibility, verisimilitude|die Wahrscheinlichkeit, die Glaubwürdigkeit|逼真，可信性|真実らしさ|개연성, 그럴듯함
-words.5|[la règle des trois unités]|the rule of the three unities|die Regel der drei Einheiten|三一律|三一致の法則|삼일치 법칙
-words.5|[le classicisme]|classicism|die Klassik, der Klassizismus|古典主义|古典主義|고전주의
-words.5|[le baroque]|the baroque|der Barock|巴洛克|バロック|바로크
-words.5|[le naturalisme]|naturalism|der Naturalismus|自然主义|自然主義|자연주의
-words.5|[le symbolisme]|symbolism|der Symbolismus|象征主义|象徴主義|상징주의
-words.5|[l'existentialisme]|existentialism|der Existenzialismus|存在主义|実存主義|실존주의
-words.5|[le clair-obscur]|chiaroscuro|das Helldunkel|明暗对照法|明暗法，キアロスクーロ|명암법
-words.5|[la nature morte]|still life|das Stillleben|静物画|静物画|정물화
-words.5|[le trompe-l'œil]|trompe-l'œil|die Augentäuschung, das Trompe-l'Œil|错视画|だまし絵|트롱프뢰유, 눈속임 그림
-words.5|[l'enluminure]|illumination (in a manuscript)|die Buchmalerei, die Illumination|（手抄本的）彩饰插画|（写本の）彩飾|(필사본의) 채식
-words.5|[le palimpseste]|palimpsest|das Palimpsest|重写本|パリンプセスト|팔림프세스트
-words.5|[le pamphlet]|lampoon, satirical tract|die Streitschrift, das Pamphlet|抨击性小册子|風刺文書，攻撃文書|풍자문, 비방문
-words.5|[le contre-emploi]|casting against type|die Besetzung gegen den Typ|反差选角，打破戏路的角色|イメージと逆の配役|이미지와 반대되는 배역
-words.5|[la postérité]|posterity|die Nachwelt|后世|後世|후세
-words.5|[le canon]|the (literary) canon|der Kanon|经典书目|正典，カノン|정전 (문학의 고전 목록)
-words.5|[la quatrième de couverture]|back cover, blurb|der Klappentext auf der Rückseite|封底（简介）|裏表紙（の紹介文）|뒤표지 (소개 글)
-words.5|[la préciosité]|preciosity, affected refinement (17th-century salons)|die Preziosität, die gezierte Sprache (Salons des 17. Jahrhunderts)|矫饰，雕琢（17世纪沙龙风气）|プレシオジテ，気取った洗練（17世紀のサロン）|지나친 꾸밈, 프레시오지테 (17세기 살롱)
-words.6|[avoir maille à partir avec]|(formal) to be at odds with, have a run-in with|(gehoben) Ärger haben mit, im Clinch liegen mit|（正式）与……发生纠纷|（改まった）〜ともめる，いざこざを起こす|(격식) ~와 다툼이 있다, 갈등을 빚다
-words.6|[tirer les marrons du feu]|(neutral) to reap the benefit of others' efforts; (originally) to take the risks for someone else|(neutral) den Nutzen aus der Arbeit anderer ziehen; (ursprünglich) für andere die Kastanien aus dem Feuer holen|（通用）坐收渔利；（原义）火中取栗，替人冒险|（一般）他人の苦労で得をする；（元の意味）他人のために火中の栗を拾う|(일반) 남의 수고로 이득을 보다; (원래 뜻) 남을 위해 위험을 무릅쓰다
-words.6|[passer sous les fourches caudines]|(formal) to be forced to accept humiliating terms|(gehoben) sich demütigenden Bedingungen beugen müssen|（正式）被迫接受屈辱的条件|（改まった）屈辱的な条件をのまされる|(격식) 굴욕적인 조건을 받아들이다
-words.6|[une victoire à la Pyrrhus]|(neutral) a Pyrrhic victory|(neutral) ein Pyrrhussieg|（通用）惨胜，得不偿失的胜利|（一般）ピュロスの勝利，割に合わない勝利|(일반) 피로스의 승리, 상처뿐인 승리
-words.6|[le tonneau des Danaïdes]|(neutral) a bottomless pit, an endless task|(neutral) ein Fass ohne Boden|（通用）无底洞|（一般）底なしの樽，きりのない仕事|(일반) 밑 빠진 독
-words.6|[la boîte de Pandore]|(neutral) Pandora's box|(neutral) die Büchse der Pandora|（通用）潘多拉魔盒|（一般）パンドラの箱|(일반) 판도라의 상자
-words.6|[le talon d'Achille]|(neutral) Achilles' heel|(neutral) die Achillesferse|（通用）阿喀琉斯之踵，致命弱点|（一般）アキレス腱，弱点|(일반) 아킬레스건, 치명적 약점
-words.6|[franchir le Rubicon]|(formal) to cross the Rubicon, make an irreversible decision|(gehoben) den Rubikon überschreiten|（正式）破釜沉舟，做出不可挽回的决定|（改まった）ルビコン川を渡る，後戻りできない決断をする|(격식) 루비콘강을 건너다, 돌이킬 수 없는 결정을 하다
-words.6|[un travail de Romain]|(neutral) a huge, painstaking task|(neutral) eine Herkulesarbeit, eine Riesenarbeit|（通用）浩大艰巨的工程|（一般）大変な骨折り仕事|(일반) 엄청난 일, 대공사
-words.6|[une querelle de clocher]|(neutral) a petty local quarrel|(neutral) ein kleinlicher Streit vor Ort, Kirchturmpolitik|（通用）地方上鸡毛蒜皮的争执|（一般）地元の内輪もめ，つまらない縄張り争い|(일반) 지역 간 사소한 다툼, 집안싸움
-words.6|[ménager la chèvre et le chou]|(neutral) to try to keep both sides happy|(neutral) es beiden Seiten recht machen wollen|（通用）两边都不得罪|（一般）双方の顔を立てる|(일반) 양쪽 다 비위를 맞추다
-words.6|[noyer le poisson]|(neutral) to muddy the waters, evade the question|(neutral) die Sache vernebeln, vom Thema ablenken|（通用）故意把水搅浑，回避问题|（一般）論点をぼかす，はぐらかす|(일반) 문제를 흐리다, 말을 돌리다
-words.6|[botter en touche]|(neutral) to dodge the question (a rugby image)|(neutral) einer Frage ausweichen (ein Bild aus dem Rugby)|（通用）把球踢出界，回避问题（橄榄球的比喻）|（一般）質問をかわす（ラグビーから）|(일반) 질문을 피하다 (럭비에서 온 말)
-words.6|[se faire rouler dans la farine]|(informal) to be conned, taken for a ride|(ugs.) sich übers Ohr hauen lassen|（口语）被骗，上当|（くだけた）まんまとだまされる|(구어) 감쪽같이 속다
-words.6|[jeter le bébé avec l'eau du bain]|(neutral) to throw the baby out with the bathwater|(neutral) das Kind mit dem Bade ausschütten|（通用）把好的和坏的一起扔掉，因噎废食|（一般）角を矯めて牛を殺す|(일반) 빈대 잡으려다 초가삼간 태운다
-words.6|[découvrir le pot aux roses]|(neutral) to find out the secret, uncover what was going on|(neutral) hinter das Geheimnis kommen|（通用）发现秘密，揭穿内幕|（一般）秘密をかぎつける，真相を見破る|(일반) 비밀을 알아내다, 진상을 밝혀내다
-words.6|[être sur la sellette]|(neutral) to be in the hot seat, one's job under threat|(neutral) auf dem Prüfstand stehen, zur Disposition stehen|（通用）处境岌岌可危，可能被撤换|（一般）厳しく追及されている，去就が問われている|(일반) 도마 위에 오르다, 입지가 흔들리다
-words.6|[faire amende honorable]|(formal) to admit one's fault publicly and apologise|(gehoben) öffentlich Abbitte leisten|（正式）公开认错道歉|（改まった）非を認めて公に謝罪する|(격식) 공개적으로 잘못을 인정하고 사과하다
-words.6|[battre sa coulpe]|(formal) to beat one's breast, confess one's guilt|(gehoben) sich an die Brust schlagen, sein Unrecht bekennen|（正式）捶胸认错，痛悔|（改まった）（胸をたたいて）自分の罪を悔いる|(격식) 가슴을 치며 잘못을 뉘우치다
-words.6|[faire florès]|(literary) to be all the rage, enjoy great success|(literarisch) Furore machen, großen Erfolg haben|（书面）风靡一时，大获成功|（文語的）大流行する，大成功を収める|(문어) 크게 유행하다, 크게 성공하다
-words.6|[à son corps défendant]|(formal) reluctantly, against one's will|(gehoben) widerwillig, notgedrungen|（正式）不得已，违心地|（改まった）しぶしぶ，不本意ながら|(격식) 마지못해, 본의 아니게
-words.6|[de guerre lasse]|(formal) worn down, giving in at last|(gehoben) des Streitens müde, schließlich nachgebend|（正式）因厌倦而终于（让步）|（改まった）根負けして|(격식) 지쳐서 결국 (양보하며)
-words.6|[peu ou prou]|(formal) more or less|(gehoben) mehr oder weniger|（正式）或多或少，大致|（改まった）多かれ少なかれ|(격식) 많든 적든, 대체로
-words.6|[un tant soit peu]|(formal) ever so slightly, the least bit|(gehoben) auch nur ein wenig|（正式）哪怕一点点|（改まった）ほんの少しでも|(격식) 조금이라도
-words.6|[tant s'en faut]|(formal) far from it|(gehoben) weit gefehlt, bei Weitem nicht|（正式）远非如此，差得远|（改まった）それどころではない|(격식) 어림도 없다, 전혀 그렇지 않다
-words.6|[sans coup férir]|(formal) without meeting any resistance, effortlessly|(gehoben) ohne Schwertstreich, mühelos|（正式）不费吹灰之力|（改まった）難なく，戦わずして|(격식) 힘들이지 않고, 싸우지 않고
-words.6|[de prime abord]|(formal) at first sight|(gehoben) auf den ersten Blick|（正式）乍一看|（改まった）一見したところ|(격식) 언뜻 보기에
-words.6|[à brûle-pourpoint]|(neutral) point-blank, out of the blue|(neutral) unvermittelt, ohne Umschweife|（通用）冷不防地，劈头就（问）|（一般）だしぬけに，単刀直入に|(일반) 느닷없이, 단도직입적으로
-words.6|[derechef]|(literary) once again|(literarisch) abermals, erneut|（书面）再次|（文語的）再び|(문어) 다시, 재차
-words.6|[d'aucuns]|(literary) some (people)|(literarisch) manche, einige|（书面）有些人|（文語的）ある人々，一部の人|(문어) 어떤 이들, 일부 사람들
-words.6|[avoir voix au chapitre]|(neutral) to have a say|(neutral) ein Wörtchen mitzureden haben|（通用）有发言权|（一般）発言権がある|(일반) 발언권이 있다
-words.6|[prêcher pour sa paroisse]|(neutral) to argue for one's own interests|(neutral) in eigener Sache sprechen|（通用）为自己的利益说话|（一般）我田引水|(일반) 제 논에 물 대기
-words.6|[enfoncer des portes ouvertes]|(neutral) to state the obvious|(neutral) offene Türen einrennen|（通用）说人人都知道的事|（一般）わかりきったことを言う|(일반) 뻔한 소리를 하다
-words.6|[chercher midi à quatorze heures]|(neutral) to make things more complicated than they are|(neutral) die Dinge unnötig verkomplizieren|（通用）把简单的事情复杂化|（一般）簡単なことをわざわざ難しく考える|(일반) 쉬운 일을 괜히 어렵게 만들다
-words.6|[couper les cheveux en quatre]|(neutral) to split hairs|(neutral) Haarspalterei betreiben|（通用）吹毛求疵，过分较真|（一般）重箱の隅をつつく|(일반) 지나치게 따지다
-words.6|[se tirer une balle dans le pied]|(informal) to shoot oneself in the foot|(ugs.) sich ins eigene Knie schießen|（口语）搬起石头砸自己的脚|（くだけた）墓穴を掘る|(구어) 제 발등을 찍다
-words.6|[avoir le melon]|(informal) to be big-headed|(ugs.) eingebildet sein, abheben|（口语）自高自大|（くだけた）天狗になっている|(구어) 거만하다, 우쭐대다
-words.6|[être à côté de la plaque]|(informal) to be completely off the mark|(ugs.) völlig danebenliegen|（口语）完全没搞对，离题万里|（くだけた）まるで的外れだ|(구어) 완전히 헛다리 짚다
-words.6|[c'est la croix et la bannière]|(informal) it's a real ordeal, a nightmare (to get it done)|(ugs.) es ist ein Riesenaufwand, eine Tortur|（口语）真是费了九牛二虎之力|（くだけた）ひと苦労だ|(구어) 여간 힘든 게 아니다
-words.6|[ça ne casse pas trois pattes à un canard]|(informal) it's nothing special, nothing to write home about|(ugs.) das haut einen nicht vom Hocker|（口语）没什么了不起的|（くだけた）大したことない，ぱっとしない|(구어) 별것 아니다, 그저 그렇다
-words.6|[avoir un poil dans la main]|(informal) to be bone idle|(ugs.) stinkfaul sein|（口语）懒得要命|（くだけた）ひどい怠け者だ|(구어) 손 하나 까딱 안 하다
-words.6|[se mettre le doigt dans l'œil]|(informal) to be badly mistaken|(ugs.) sich gewaltig irren, sich schneiden|（口语）大错特错|（くだけた）大間違いをする|(구어) 크게 착각하다
-words.6|[faire chou blanc]|(informal) to draw a blank, come away with nothing|(ugs.) leer ausgehen|（口语）一无所获，白忙一场|（くだけた）空振りに終わる|(구어) 허탕을 치다
-words.6|[payer rubis sur l'ongle]|(neutral) to pay in full, down to the last penny|(neutral) auf Heller und Pfennig bezahlen|（通用）一分不少地付清|（一般）耳をそろえて払う|(일반) 한 푼도 빠짐없이 갚다
-words.6|[un pétard mouillé]|(informal) a damp squib, a let-down|(ugs.) ein Schuss in den Ofen, eine große Enttäuschung|（口语）哑炮，雷声大雨点小|（くだけた）不発に終わったもの，期待外れ|(구어) 불발탄, 용두사미
-words.6|[relou]|(informal, verlan of lourd) annoying, tiresome|(ugs., Verlan von lourd) nervig, lästig|（口语，lourd 的倒读）烦人的|（くだけた，lourd の逆さ言葉）うざい，しつこい|(구어, lourd를 뒤집은 말) 짜증 나는, 귀찮은
-words.6|[chelou]|(informal, verlan of louche) weird, shady|(ugs., Verlan von louche) komisch, zwielichtig|（口语，louche 的倒读）奇怪的，可疑的|（くだけた，louche の逆さ言葉）怪しい，変な|(구어, louche를 뒤집은 말) 수상한, 이상한
-words.6|[magasiner]|(Quebec) to go shopping|(Québec) einkaufen gehen, shoppen|（魁北克）逛街购物|（ケベック）ショッピングをする|(퀘벡) 쇼핑하다
-words.6|[le kot]|(Belgium) student room, student digs|(Belgien) die Studentenbude|（比利时）学生出租房间|（ベルギー）学生の下宿部屋|(벨기에) 학생 자취방
-words.6|[l'esprit de l'escalier]|(neutral) thinking of the perfect reply too late|(neutral) die schlagfertige Antwort, die einem zu spät einfällt|（通用）事后才想到的妙语|（一般）後になって思いつく気の利いた返答|(일반) 뒤늦게 떠오르는 멋진 대꾸
+@title words.1|Academic and formal register
+@title words.2|Law, politics and institutions
+@title words.3|Economics, finance and business
+@title words.4|Science, medicine and technology
+@title words.5|Literature, arts and criticism
+@title words.6|Idioms, colloquial French and nuanced expressions
+# @goal part|example in French|why|can (English) ({ex} in "why" becomes the example)
+@goal words.1|l'aporie, nonobstant|At C2 you read an essay, a thesis or a ruling as easily as a newspaper: {ex}, le paradigme, a priori. These are the words French intellectual life is written in, and with them your own writing sounds exact rather than approximate.|Recognise and spell 50 words of academic and formal French, from l'épistémologie and l'aporie to nonobstant and mutatis mutandis.
+@goal words.2|la mise en examen, le 49.3|French court reports and political news run on terms that have no exact equivalent abroad: {ex}, le non-lieu, la navette parlementaire. With them you can follow a trial from the investigating judge to the Cour de cassation, and a bill from the Assemblée to the Conseil constitutionnel.|Recognise and spell 50 words of French law, politics and institutions, from le juge d'instruction and la prescription to le préfet and la raison d'État.
+@goal words.3|le taux directeur, la niche fiscale|The business pages of Les Échos or Le Monde assume you know how money moves: {ex}, la plus-value, le redressement judiciaire. These words let you read a central bank decision, a balance sheet and the story of a company from its first funding round to its rescue.|Recognise and spell 50 words of economics, finance and business, from la stagflation and l'assouplissement quantitatif to l'OPA and le parachute doré.
+@goal words.4|la comorbidité, l'intervalle de confiance|At C2 you follow a medical debate or a physics lecture in French, method included: {ex}, l'étude en double aveugle, l'intrication. These words let you read a study critically, take part in the debate on the end of life and talk about AI in the words the Académie recommends.|Recognise and spell 50 words of science, medicine and technology, from l'étiologie and les soins palliatifs to l'entropie and la chaîne de blocs.
+@goal words.5|l'alexandrin, le discours indirect libre|French schools teach literature through its tools, and French critics write with them: {ex}, la litote, la catharsis. These words let you read a review or an explication de texte, and say why a page of Flaubert or a line of Racine works.|Recognise and spell 50 words of literature, the arts and criticism, from l'incipit and l'oxymore to le clair-obscur and la quatrième de couverture.
+@goal words.6|noyer le poisson, relou|At C2 you hear what is meant, not only what is said, and in the right register: {ex}, tant s'en faut, c'est la croix et la bannière. Every expression here is labelled formal, literary, neutral or informal, so you know when to use it and when to leave it alone.|Recognise and spell 50 idioms and expressions with their register, from franchir le Rubicon and à son corps défendant to chelou, magasiner and le kot.
+words.1|[l'épistémologie]|epistemology; philosophy of science
+words.1|[l'herméneutique]|hermeneutics, the art of interpretation
+words.1|[le paradigme]|paradigm
+words.1|[l'heuristique]|heuristics, method of discovery
+words.1|[l'aporie]|aporia, insoluble contradiction
+words.1|[le syllogisme]|syllogism
+words.1|[la dialectique]|dialectic(s)
+words.1|[l'axiome]|axiom
+words.1|[la tautologie]|tautology
+words.1|[le truisme]|truism
+words.1|[le sophisme]|sophism, fallacious argument
+words.1|[l'acception]|sense, meaning (of a word)
+words.1|[la prémisse]|premise
+words.1|[l'antinomie]|antinomy, contradiction between two principles
+words.1|[l'apanage]|preserve, prerogative (être l'apanage de)
+words.1|[l'assertion]|assertion, claim
+words.1|[la gageure]|challenge, near-impossible feat
+words.1|[l'exégèse]|exegesis, close interpretation (of a text)
+words.1|[le corollaire]|corollary, natural consequence
+words.1|[la digression]|digression
+words.1|[subsumer]|to subsume
+words.1|[expliciter]|to make explicit, spell out
+words.1|[circonscrire]|to delimit, contain (a problem, a fire)
+words.1|[récuser]|to reject, challenge (a witness, an argument)
+words.1|[conjecturer]|to conjecture, surmise
+words.1|[inférer]|to infer
+words.1|[objecter]|to object, raise as an objection
+words.1|[alléguer]|to put forward, plead (as an excuse)
+words.1|[concéder]|to concede, grant
+words.1|[se prévaloir de]|to invoke, take advantage of (a right, a title)
+words.1|[souscrire à]|to subscribe to, endorse (an idea)
+words.1|[obvier à]|to obviate, forestall
+words.1|[étoffer]|to flesh out, expand (a text, a team)
+words.1|[spécieux]|specious, plausible but false
+words.1|[caduc]|obsolete, lapsed, null and void
+words.1|[idoine]|appropriate, suitable (formal, often ironic)
+words.1|[liminaire]|introductory, preliminary
+words.1|[sibyllin]|cryptic, enigmatic
+words.1|[abscons]|abstruse, obscure
+words.1|[péremptoire]|peremptory, categorical
+words.1|[consubstantiel]|inherent, inseparable (à)
+words.1|[tributaire de]|dependent on
+words.1|[afférent]|relating to, pertaining to (à)
+words.1|[nonobstant]|notwithstanding, despite
+words.1|[a fortiori]|all the more so, a fortiori
+words.1|[a priori]|in principle, on the face of it; a priori
+words.1|[stricto sensu]|in the strict sense
+words.1|[in fine]|in the end, ultimately
+words.1|[mutatis mutandis]|with the necessary changes, mutatis mutandis
+words.1|[l'épiphénomène]|side issue, minor by-product
+words.2|[la Cour de cassation]|Court of Cassation (France's highest court for civil and criminal cases)
+words.2|[le Conseil d'État]|Council of State (highest administrative court and adviser to the government)
+words.2|[le Conseil constitutionnel]|Constitutional Council
+words.2|[la saisine]|referral (of a case to a court or body)
+words.2|[le pourvoi en cassation]|appeal to the Court of Cassation (on a point of law)
+words.2|[la mise en examen]|formal investigation of a suspect, being charged (by an investigating judge)
+words.2|[le juge d'instruction]|investigating judge, examining magistrate
+words.2|[le non-lieu]|dismissal of the case (no grounds to prosecute)
+words.2|[la relaxe]|acquittal (for a lesser offence)
+words.2|[le sursis]|suspended sentence; reprieve
+words.2|[la détention provisoire]|pre-trial detention, custody on remand
+words.2|[la prescription]|statute of limitations; (medical) prescription
+words.2|[le recel]|handling stolen goods; concealment
+words.2|[l'abus de biens sociaux]|misuse of company assets
+words.2|[la diffamation]|defamation, libel, slander
+words.2|[la partie civile]|civil party (a victim who joins a criminal case to claim damages)
+words.2|[le greffier]|court clerk, registrar
+words.2|[la plaidoirie]|(defence lawyer's) closing speech
+words.2|[le réquisitoire]|prosecutor's closing speech; (figurative) scathing indictment
+words.2|[le délibéré]|deliberation (of the judges); reserved judgement
+words.2|[l'abrogation]|repeal (of a law)
+words.2|[la promulgation]|promulgation, signing into law
+words.2|[la loi organique]|organic law (a law that fills in the Constitution)
+words.2|[le 49.3]|Article 49.3 (passing a bill without a vote, at the risk of a no-confidence motion)
+words.2|[la navette parlementaire]|shuttle (a bill going back and forth between the two chambers)
+words.2|[l'amendement]|amendment (to a bill)
+words.2|[le quorum]|quorum
+words.2|[le ballottage]|runoff situation (no outright winner in the first round)
+words.2|[le désistement]|withdrawal (of a candidate, in favour of another)
+words.2|[le front républicain]|republican front (parties uniting against the far right)
+words.2|[la dissolution]|dissolution (of parliament)
+words.2|[le cumul des mandats]|holding several elected offices at once
+words.2|[l'inéligibilité]|ineligibility (a ban from standing for election)
+words.2|[le préfet]|prefect (the State's representative in a département)
+words.2|[l'intercommunalité]|grouping of municipalities, inter-municipal body
+words.2|[le jacobinisme]|Jacobinism (belief in a strong central state)
+words.2|[la fonction publique]|the civil service
+words.2|[le haut fonctionnaire]|senior civil servant
+words.2|[l'énarque]|graduate of the ENA (now INSP), elite civil servant
+words.2|[le directeur de cabinet]|chief of staff (of a minister)
+words.2|[le pantouflage]|leaving the civil service for a private-sector job
+words.2|[le conflit d'intérêts]|conflict of interest
+words.2|[le trafic d'influence]|influence peddling
+words.2|[l'ingérence]|interference (in another country's affairs)
+words.2|[la raison d'État]|reason of state
+words.2|[le multilatéralisme]|multilateralism
+words.2|[l'embargo]|embargo
+words.2|[la ratification]|ratification
+words.2|[l'état d'urgence]|state of emergency
+words.2|[le droit d'asile]|right of asylum
+words.3|[la stagflation]|stagflation
+words.3|[la déflation]|deflation
+words.3|[la désinflation]|disinflation (inflation slowing down)
+words.3|[l'assouplissement quantitatif]|quantitative easing
+words.3|[le taux directeur]|key interest rate, policy rate
+words.3|[la politique monétaire]|monetary policy
+words.3|[la masse salariale]|wage bill, total payroll
+words.3|[les cotisations sociales]|social security contributions
+words.3|[le prélèvement à la source]|tax withheld at source, pay-as-you-earn
+words.3|[la niche fiscale]|tax break, tax loophole
+words.3|[le bouclier fiscal]|tax shield (a cap on a person's total tax)
+words.3|[le paradis fiscal]|tax haven
+words.3|[l'optimisation fiscale]|tax avoidance, tax planning
+words.3|[la plus-value]|capital gain
+words.3|[la moins-value]|capital loss
+words.3|[l'actif]|assets (on a balance sheet)
+words.3|[le passif]|liabilities
+words.3|[la trésorerie]|cash, cash position
+words.3|[le fonds de roulement]|working capital
+words.3|[l'amortissement]|depreciation; repayment (of a loan)
+words.3|[le ratio d'endettement]|debt ratio
+words.3|[la marge brute]|gross margin
+words.3|[le résultat net]|net income, bottom line
+words.3|[le seuil de rentabilité]|break-even point
+words.3|[l'introduction en Bourse]|stock market flotation, IPO
+words.3|[l'OPA]|takeover bid (offre publique d'achat)
+words.3|[la capitalisation boursière]|market capitalisation
+words.3|[le krach]|crash (on the stock market)
+words.3|[la titrisation]|securitisation
+words.3|[le produit dérivé]|derivative (financial)
+words.3|[l'effet de levier]|leverage
+words.3|[le fonds spéculatif]|hedge fund
+words.3|[le capital-risque]|venture capital
+words.3|[la levée de fonds]|fundraising, funding round
+words.3|[la jeune pousse]|start-up (the official French term)
+words.3|[la licorne]|unicorn (a start-up valued at over a billion dollars)
+words.3|[le redressement judiciaire]|court-supervised recovery, receivership
+words.3|[la liquidation judiciaire]|compulsory liquidation
+words.3|[le dépôt de bilan]|filing for bankruptcy
+words.3|[le plan social]|redundancy plan, mass layoffs
+words.3|[le chômage partiel]|short-time working, furlough
+words.3|[le dumping social]|social dumping
+words.3|[la concurrence déloyale]|unfair competition
+words.3|[l'entente]|cartel, price-fixing agreement; understanding
+words.3|[l'abus de position dominante]|abuse of a dominant position
+words.3|[la sous-traitance]|subcontracting
+words.3|[la chaîne de valeur]|value chain
+words.3|[l'externalisation]|outsourcing
+words.3|[le conseil d'administration]|board of directors
+words.3|[le parachute doré]|golden parachute
+words.4|[l'étiologie]|aetiology, the causes of a disease
+words.4|[la comorbidité]|comorbidity
+words.4|[l'iatrogénie]|iatrogenesis, harm caused by treatment
+words.4|[la prophylaxie]|prophylaxis, preventive treatment
+words.4|[asymptomatique]|asymptomatic
+words.4|[la morbidité]|morbidity (rate of disease)
+words.4|[la létalité]|lethality, case fatality rate
+words.4|[endémique]|endemic
+words.4|[la zoonose]|zoonosis, a disease passed from animals to humans
+words.4|[l'antibiorésistance]|antibiotic resistance
+words.4|[les soins palliatifs]|palliative care
+words.4|[l'acharnement thérapeutique]|aggressive over-treatment (keeping alive at all costs)
+words.4|[la fin de vie]|end of life
+words.4|[l'euthanasie]|euthanasia
+words.4|[le consentement éclairé]|informed consent
+words.4|[la cohorte]|cohort
+words.4|[l'étude en double aveugle]|double-blind study
+words.4|[la méta-analyse]|meta-analysis
+words.4|[la reproductibilité]|reproducibility
+words.4|[l'écart type]|standard deviation
+words.4|[l'intervalle de confiance]|confidence interval
+words.4|[la falsifiabilité]|falsifiability
+words.4|[l'entropie]|entropy
+words.4|[la thermodynamique]|thermodynamics
+words.4|[la mécanique quantique]|quantum mechanics
+words.4|[l'intrication]|entanglement (quantum)
+words.4|[le boson]|boson
+words.4|[l'accélérateur de particules]|particle accelerator
+words.4|[la fission]|fission
+words.4|[la radioactivité]|radioactivity
+words.4|[l'isotope]|isotope
+words.4|[le catalyseur]|catalyst
+words.4|[l'enzyme]|enzyme
+words.4|[le séquençage]|sequencing
+words.4|[l'épigénétique]|epigenetics
+words.4|[l'eugénisme]|eugenics
+words.4|[l'apprentissage automatique]|machine learning
+words.4|[l'IA générative]|generative AI
+words.4|[le réseau neuronal]|neural network
+words.4|[l'informatique quantique]|quantum computing
+words.4|[le chiffrement]|encryption
+words.4|[la cryptomonnaie]|cryptocurrency
+words.4|[la chaîne de blocs]|blockchain (the official French term)
+words.4|[les mégadonnées]|big data (the official French term)
+words.4|[l'informatique en nuage]|cloud computing
+words.4|[l'obsolescence programmée]|planned obsolescence
+words.4|[la nanotechnologie]|nanotechnology
+words.4|[la cybersécurité]|cybersecurity
+words.4|[le transhumanisme]|transhumanism
+words.4|[l'empreinte génétique]|DNA profile, genetic fingerprint
+words.5|[l'incipit]|opening lines (of a novel)
+words.5|[l'épilogue]|epilogue
+words.5|[le paratexte]|paratext (title, preface, notes around a text)
+words.5|[l'intertextualité]|intertextuality
+words.5|[le pastiche]|pastiche
+words.5|[la réécriture]|rewriting, retelling
+words.5|[l'oxymore]|oxymoron
+words.5|[la litote]|litotes, understatement
+words.5|[l'euphémisme]|euphemism
+words.5|[l'hyperbole]|hyperbole
+words.5|[l'anaphore]|anaphora (repeating words at the start of lines)
+words.5|[la métonymie]|metonymy
+words.5|[l'allitération]|alliteration
+words.5|[l'antithèse]|antithesis
+words.5|[le chiasme]|chiasmus
+words.5|[la prosopopée]|prosopopoeia (making the dead, the absent or things speak)
+words.5|[l'alexandrin]|alexandrine (twelve-syllable line)
+words.5|[l'hémistiche]|hemistich (half of a line of verse)
+words.5|[la césure]|caesura
+words.5|[le sonnet]|sonnet
+words.5|[l'élégie]|elegy
+words.5|[l'épopée]|epic
+words.5|[le conte philosophique]|philosophical tale (Voltaire's Candide)
+words.5|[le roman épistolaire]|epistolary novel
+words.5|[le roman d'apprentissage]|coming-of-age novel, Bildungsroman
+words.5|[le nouveau roman]|the nouveau roman (the experimental novel of the 1950s)
+words.5|[l'autofiction]|autofiction
+words.5|[le flux de conscience]|stream of consciousness
+words.5|[la focalisation]|focalisation, narrative point of view
+words.5|[le discours indirect libre]|free indirect speech
+words.5|[la catharsis]|catharsis
+words.5|[la bienséance]|propriety, decorum (in classical theatre)
+words.5|[la vraisemblance]|plausibility, verisimilitude
+words.5|[la règle des trois unités]|the rule of the three unities
+words.5|[le classicisme]|classicism
+words.5|[le baroque]|the baroque
+words.5|[le naturalisme]|naturalism
+words.5|[le symbolisme]|symbolism
+words.5|[l'existentialisme]|existentialism
+words.5|[le clair-obscur]|chiaroscuro
+words.5|[la nature morte]|still life
+words.5|[le trompe-l'œil]|trompe-l'œil
+words.5|[l'enluminure]|illumination (in a manuscript)
+words.5|[le palimpseste]|palimpsest
+words.5|[le pamphlet]|lampoon, satirical tract
+words.5|[le contre-emploi]|casting against type
+words.5|[la postérité]|posterity
+words.5|[le canon]|the (literary) canon
+words.5|[la quatrième de couverture]|back cover, blurb
+words.5|[la préciosité]|preciosity, affected refinement (17th-century salons)
+words.6|[avoir maille à partir avec]|(formal) to be at odds with, have a run-in with
+words.6|[tirer les marrons du feu]|(neutral) to reap the benefit of others' efforts; (originally) to take the risks for someone else
+words.6|[passer sous les fourches caudines]|(formal) to be forced to accept humiliating terms
+words.6|[une victoire à la Pyrrhus]|(neutral) a Pyrrhic victory
+words.6|[le tonneau des Danaïdes]|(neutral) a bottomless pit, an endless task
+words.6|[la boîte de Pandore]|(neutral) Pandora's box
+words.6|[le talon d'Achille]|(neutral) Achilles' heel
+words.6|[franchir le Rubicon]|(formal) to cross the Rubicon, make an irreversible decision
+words.6|[un travail de Romain]|(neutral) a huge, painstaking task
+words.6|[une querelle de clocher]|(neutral) a petty local quarrel
+words.6|[ménager la chèvre et le chou]|(neutral) to try to keep both sides happy
+words.6|[noyer le poisson]|(neutral) to muddy the waters, evade the question
+words.6|[botter en touche]|(neutral) to dodge the question (a rugby image)
+words.6|[se faire rouler dans la farine]|(informal) to be conned, taken for a ride
+words.6|[jeter le bébé avec l'eau du bain]|(neutral) to throw the baby out with the bathwater
+words.6|[découvrir le pot aux roses]|(neutral) to find out the secret, uncover what was going on
+words.6|[être sur la sellette]|(neutral) to be in the hot seat, one's job under threat
+words.6|[faire amende honorable]|(formal) to admit one's fault publicly and apologise
+words.6|[battre sa coulpe]|(formal) to beat one's breast, confess one's guilt
+words.6|[faire florès]|(literary) to be all the rage, enjoy great success
+words.6|[à son corps défendant]|(formal) reluctantly, against one's will
+words.6|[de guerre lasse]|(formal) worn down, giving in at last
+words.6|[peu ou prou]|(formal) more or less
+words.6|[un tant soit peu]|(formal) ever so slightly, the least bit
+words.6|[tant s'en faut]|(formal) far from it
+words.6|[sans coup férir]|(formal) without meeting any resistance, effortlessly
+words.6|[de prime abord]|(formal) at first sight
+words.6|[à brûle-pourpoint]|(neutral) point-blank, out of the blue
+words.6|[derechef]|(literary) once again
+words.6|[d'aucuns]|(literary) some (people)
+words.6|[avoir voix au chapitre]|(neutral) to have a say
+words.6|[prêcher pour sa paroisse]|(neutral) to argue for one's own interests
+words.6|[enfoncer des portes ouvertes]|(neutral) to state the obvious
+words.6|[chercher midi à quatorze heures]|(neutral) to make things more complicated than they are
+words.6|[couper les cheveux en quatre]|(neutral) to split hairs
+words.6|[se tirer une balle dans le pied]|(informal) to shoot oneself in the foot
+words.6|[avoir le melon]|(informal) to be big-headed
+words.6|[être à côté de la plaque]|(informal) to be completely off the mark
+words.6|[c'est la croix et la bannière]|(informal) it's a real ordeal, a nightmare (to get it done)
+words.6|[ça ne casse pas trois pattes à un canard]|(informal) it's nothing special, nothing to write home about
+words.6|[avoir un poil dans la main]|(informal) to be bone idle
+words.6|[se mettre le doigt dans l'œil]|(informal) to be badly mistaken
+words.6|[faire chou blanc]|(informal) to draw a blank, come away with nothing
+words.6|[payer rubis sur l'ongle]|(neutral) to pay in full, down to the last penny
+words.6|[un pétard mouillé]|(informal) a damp squib, a let-down
+words.6|[relou]|(informal, verlan of lourd) annoying, tiresome
+words.6|[chelou]|(informal, verlan of louche) weird, shady
+words.6|[magasiner]|(Quebec) to go shopping
+words.6|[le kot]|(Belgium) student room, student digs
+words.6|[l'esprit de l'escalier]|(neutral) thinking of the perfect reply too late

@@ -1,85 +1,61 @@
 # Korean TOPIK I level 1 reading: short texts in the style of the exam, written for this repo, in Korean with
 # translations, each with four questions in Korean (the language taught).
-# "=== part" starts a text, then its title and body in each language (ko, en, fr, de, zh-Hans, ja), then its questions:
+# "=== part" starts a text, then its title and body in each column (ko, en), then its questions:
 # q|Korean question|right answer|wrong|wrong|wrong
-@cols ko en fr de zh-Hans ja
+@cols ko en
 @taught ko
-@title reading.1|Short everyday texts|Textes courts du quotidien|Kurze Alltagstexte|日常短文|身近な短い文章
-@goal reading.1|저는 요리를 좋아해요.|The TOPIK I reading paper is made of short, practical texts: a self-introduction, a notice, a text message. Reading a whole paragraph shows how particles and endings work together. “{ex}”|L'épreuve de lecture du TOPIK I se compose de textes courts et pratiques : une présentation, un avis, un SMS. Lire un paragraphe entier montre comment particules et terminaisons fonctionnent ensemble. « {ex} »|Die Leseprüfung des TOPIK I besteht aus kurzen, praktischen Texten: eine Selbstvorstellung, eine Mitteilung, eine Textnachricht. Ein ganzer Absatz zeigt, wie Partikeln und Endungen zusammenwirken. „{ex}“|TOPIK I 的阅读题都是简短实用的文章：自我介绍、通知、短信。读完整的一段话，能看出助词和词尾是怎样配合的。“{ex}”|TOPIK I の読解は、自己紹介、お知らせ、メッセージなど、短く実用的な文章で構成されています。段落を通して読むと、助詞と語尾がどう組み合わさるかが見えてきます。「{ex}」|Read six short texts on everyday topics and answer questions in Korean about who, when, where, how much and what the text says.|Lire six textes courts sur la vie quotidienne et répondre à des questions en coréen : qui, quand, où, combien et ce que dit le texte.|Sechs kurze Texte zu Alltagsthemen lesen und Fragen auf Koreanisch dazu beantworten, wer, wann, wo, wie viel und was der Text sagt.|读懂六篇日常话题的短文，并用韩语回答关于谁、什么时候、在哪儿、多少钱以及文章内容的问题。|日常的な話題の短い文章を六つ読み、だれ・いつ・どこ・いくら・内容について韓国語の質問に答えられます。
+@title reading.1|Short everyday texts
+@goal reading.1|저는 요리를 좋아해요.|The TOPIK I reading paper is made of short, practical texts: a self-introduction, a notice, a text message. Reading a whole paragraph shows how particles and endings work together. “{ex}”|Read six short texts on everyday topics and answer questions in Korean about who, when, where, how much and what the text says.
 
 === reading.1
-title|자기소개|Introducing myself|Se présenter|Ich stelle mich vor|自我介绍|自己紹介
+title|자기소개|Introducing myself
 ko|안녕하세요? 제 이름은 이지영이에요. 저는 스물다섯 살이고 서울에 살아요. 저는 회사원이에요. 회사는 집에서 가까워요. 그래서 아침에 걸어서 회사에 가요. 우리 가족은 네 명이에요. 아버지, 어머니, 남동생 그리고 저예요. 남동생은 대학생이에요. 저는 요리를 좋아해요. 주말에는 집에서 가족하고 같이 음식을 만들어요. 제가 만든 불고기가 제일 맛있어요. 요즘은 수영도 배워요.
 en|Hello! My name is Lee Jiyoung. I'm twenty-five and I live in Seoul. I'm an office worker. My office is close to my home, so I walk to work in the morning. There are four of us in my family: my father, my mother, my younger brother and me. My brother is a university student. I like cooking. At the weekend I cook with my family at home. The bulgogi I make is the best. These days I'm also learning to swim.
-fr|Bonjour ! Je m'appelle Lee Jiyoung. J'ai vingt-cinq ans et j'habite à Séoul. Je suis employée de bureau. Mon bureau est près de chez moi, alors le matin j'y vais à pied. Nous sommes quatre dans ma famille : mon père, ma mère, mon petit frère et moi. Mon frère est étudiant. J'aime cuisiner. Le week-end, je cuisine avec ma famille à la maison. Le bulgogi que je prépare est le meilleur. En ce moment, j'apprends aussi à nager.
-de|Hallo! Ich heiße Lee Jiyoung. Ich bin fünfundzwanzig und wohne in Seoul. Ich bin Büroangestellte. Mein Büro ist nah bei meiner Wohnung, deshalb gehe ich morgens zu Fuß zur Arbeit. Wir sind vier in meiner Familie: mein Vater, meine Mutter, mein jüngerer Bruder und ich. Mein Bruder ist Student. Ich koche gern. Am Wochenende koche ich mit meiner Familie zu Hause. Mein Bulgogi ist das beste. Zurzeit lerne ich auch schwimmen.
-zh-Hans|大家好！我叫李智英，今年二十五岁，住在首尔。我是公司职员。公司离家很近，所以我早上走路去上班。我家有四口人：爸爸、妈妈、弟弟和我。弟弟是大学生。我喜欢做饭。周末我和家人一起在家做菜。我做的韩式烤肉最好吃。最近我还在学游泳。
-ja|こんにちは。私の名前はイ・ジヨンです。二十五歳で、ソウルに住んでいます。会社員です。会社は家から近いです。それで、朝は歩いて会社に行きます。家族は四人です。父、母、弟、そして私です。弟は大学生です。私は料理が好きです。週末は家で家族と一緒に料理を作ります。私が作ったプルコギがいちばんおいしいです。最近は水泳も習っています。
 q|지영 씨는 무슨 일을 해요?|회사원이에요.|대학생이에요.|요리사예요.|선생님이에요.
 q|지영 씨는 회사에 어떻게 가요?|걸어서 가요.|버스를 타고 가요.|지하철을 타고 가요.|자전거를 타고 가요.
 q|지영 씨 가족은 모두 몇 명이에요?|네 명이에요.|세 명이에요.|다섯 명이에요.|두 명이에요.
 q|이 글의 내용과 같은 것은?|지영 씨는 주말에 가족과 요리를 해요.|지영 씨의 남동생은 회사원이에요.|지영 씨는 집이 회사에서 멀어요.|지영 씨는 요즘 요리를 배워요.
 
 === reading.1
-title|나의 일주일|My week|Ma semaine|Meine Woche|我的一周|私の一週間
+title|나의 일주일|My week
 ko|저는 대학생이에요. 월요일부터 금요일까지 학교에 가요. 수업은 아침 아홉 시에 시작해요. 월요일과 수요일에는 한국 역사 수업이 있고, 화요일과 목요일에는 영어 수업이 있어요. 금요일에는 오전에만 수업이 있어요. 그래서 금요일 오후에는 도서관에서 공부하거나 친구를 만나요. 토요일에는 카페에서 아르바이트를 해요. 아르바이트는 오후 한 시부터 여섯 시까지예요. 일요일에는 집에서 쉬어요.
 en|I'm a university student. I go to university from Monday to Friday. Classes start at nine in the morning. On Mondays and Wednesdays I have Korean history, and on Tuesdays and Thursdays I have English. On Fridays I only have classes in the morning, so on Friday afternoons I study at the library or meet friends. On Saturdays I have a part-time job in a café. I work from one to six in the afternoon. On Sundays I rest at home.
-fr|Je suis étudiant. Je vais à l'université du lundi au vendredi. Les cours commencent à neuf heures du matin. Le lundi et le mercredi, j'ai cours d'histoire de la Corée, et le mardi et le jeudi, cours d'anglais. Le vendredi, je n'ai cours que le matin. Alors le vendredi après-midi, j'étudie à la bibliothèque ou je vois des amis. Le samedi, j'ai un petit boulot dans un café, de une heure à six heures de l'après-midi. Le dimanche, je me repose à la maison.
-de|Ich bin Studentin. Von Montag bis Freitag gehe ich zur Uni. Der Unterricht beginnt um neun Uhr morgens. Montags und mittwochs habe ich koreanische Geschichte, dienstags und donnerstags Englisch. Freitags habe ich nur vormittags Unterricht, deshalb lerne ich freitagnachmittags in der Bibliothek oder treffe Freunde. Samstags jobbe ich in einem Café. Ich arbeite von eins bis sechs Uhr nachmittags. Sonntags ruhe ich mich zu Hause aus.
-zh-Hans|我是大学生，从星期一到星期五去学校。课早上九点开始。星期一和星期三有韩国历史课，星期二和星期四有英语课。星期五只有上午有课，所以星期五下午我在图书馆学习或者和朋友见面。星期六我在咖啡馆打工，从下午一点到六点。星期日我在家休息。
-ja|私は大学生です。月曜日から金曜日まで学校に行きます。授業は朝九時に始まります。月曜日と水曜日には韓国の歴史の授業があり、火曜日と木曜日には英語の授業があります。金曜日は午前中だけ授業があります。それで、金曜日の午後は図書館で勉強したり、友だちに会ったりします。土曜日はカフェでアルバイトをします。アルバイトは午後一時から六時までです。日曜日は家で休みます。
 q|이 사람은 언제 아르바이트를 해요?|토요일에 해요.|금요일에 해요.|일요일에 해요.|수요일에 해요.
 q|금요일 오후에 무엇을 해요?|도서관에서 공부하거나 친구를 만나요.|영어 수업을 들어요.|카페에서 일해요.|집에서 쉬어요.
 q|아르바이트는 몇 시간 해요?|다섯 시간 해요.|여섯 시간 해요.|세 시간 해요.|한 시간 해요.
 q|이 글의 내용과 같은 것은?|화요일에 영어 수업이 있어요.|수업은 열 시에 시작해요.|일요일에 학교에 가요.|월요일에는 수업이 없어요.
 
 === reading.1
-title|도서관 안내|Library notice|Avis de la bibliothèque|Hinweise der Bibliothek|图书馆通知|図書館のお知らせ
+title|도서관 안내|Library notice
 ko|한빛도서관 안내. 도서관은 화요일부터 일요일까지 문을 엽니다. 월요일에는 쉽니다. 이용 시간은 오전 아홉 시부터 오후 여섯 시까지입니다. 책은 한 사람이 다섯 권까지 빌릴 수 있습니다. 빌린 책은 십사 일 안에 돌려주세요. 도서관 안에서는 음식을 먹을 수 없습니다. 물은 마실 수 있습니다. 그리고 휴대폰은 꺼 주세요. 감사합니다.
 en|Hanbit Library notice. The library is open from Tuesday to Sunday and closed on Mondays. Opening hours are from 9 a.m. to 6 p.m. Each person may borrow up to five books. Please return borrowed books within fourteen days. Food is not allowed inside the library, but you may drink water. Please also switch off your mobile phone. Thank you.
-fr|Avis de la bibliothèque Hanbit. La bibliothèque est ouverte du mardi au dimanche et fermée le lundi. Horaires : de 9 h à 18 h. Chaque personne peut emprunter jusqu'à cinq livres. Merci de rendre les livres empruntés sous quatorze jours. Il est interdit de manger dans la bibliothèque, mais on peut boire de l'eau. Merci aussi d'éteindre votre téléphone portable.
-de|Hinweise der Hanbit-Bibliothek. Die Bibliothek ist von Dienstag bis Sonntag geöffnet und montags geschlossen. Die Öffnungszeiten sind von 9 bis 18 Uhr. Jede Person darf bis zu fünf Bücher ausleihen. Bitte geben Sie ausgeliehene Bücher innerhalb von vierzehn Tagen zurück. Essen ist in der Bibliothek nicht erlaubt, Wasser dürfen Sie aber trinken. Bitte schalten Sie auch Ihr Handy aus. Vielen Dank.
-zh-Hans|韩光图书馆通知。图书馆周二至周日开放，周一闭馆。开放时间为上午九点至下午六点。每人最多可借五本书。借的书请在十四天内归还。图书馆内不能吃东西，但可以喝水。另外，请关闭手机。谢谢。
-ja|ハンビッ図書館のお知らせ。図書館は火曜日から日曜日まで開いています。月曜日は休館です。利用時間は午前九時から午後六時までです。本は一人五冊まで借りられます。借りた本は十四日以内に返してください。図書館の中では食べ物を食べることはできません。水は飲めます。また、携帯電話の電源は切ってください。ありがとうございます。
 q|도서관은 언제 쉬어요?|월요일에 쉬어요.|일요일에 쉬어요.|토요일에 쉬어요.|화요일에 쉬어요.
 q|한 사람이 책을 몇 권 빌릴 수 있어요?|다섯 권까지 빌릴 수 있어요.|두 권까지 빌릴 수 있어요.|열 권까지 빌릴 수 있어요.|세 권까지 빌릴 수 있어요.
 q|도서관 안에서 할 수 있는 것은?|물을 마셔요.|빵을 먹어요.|전화를 해요.|김밥을 먹어요.
 q|이 글의 내용과 같은 것은?|도서관은 오후 여섯 시에 문을 닫아요.|도서관은 오전 열 시에 문을 열어요.|책은 한 달 동안 빌릴 수 있어요.|도서관에서 휴대폰을 켜도 돼요.
 
 === reading.1
-title|친구의 문자|A text from a friend|Un SMS d'un ami|Eine Nachricht von einer Freundin|朋友的短信|友だちからのメッセージ
+title|친구의 문자|A text from a friend
 ko|서준아, 나 민지야. 내일 수업 끝나고 시간 있어? 내일이 지영이 생일이야. 그래서 지영이 선물을 사러 백화점에 갈 거야. 같이 갈래? 내일 수업은 세 시에 끝나. 세 시 반에 학교 앞에서 만나자. 선물을 사고 저녁도 같이 먹자. 저녁은 내가 살게. 시간 있으면 답장 줘.
 en|Seojun, it's Minji. Are you free tomorrow after class? Tomorrow is Jiyoung's birthday, so I'm going to the department store to buy her a present. Want to come with me? Class finishes at three tomorrow. Let's meet in front of the school at half past three. Let's buy the present and have dinner together too. Dinner's on me. Text me back if you're free.
-fr|Seojun, c'est Minji. T'es libre demain après les cours ? Demain, c'est l'anniversaire de Jiyoung, alors je vais au grand magasin lui acheter un cadeau. Tu viens avec moi ? Les cours finissent à trois heures demain. On se retrouve devant l'école à trois heures et demie. On achète le cadeau et on dîne ensemble aussi. C'est moi qui invite. Réponds-moi si t'es libre.
-de|Seojun, hier ist Minji. Hast du morgen nach dem Unterricht Zeit? Morgen hat Jiyoung Geburtstag, deshalb gehe ich ins Kaufhaus, um ihr ein Geschenk zu kaufen. Kommst du mit? Der Unterricht ist morgen um drei zu Ende. Treffen wir uns um halb vier vor der Schule. Lass uns das Geschenk kaufen und auch zusammen zu Abend essen. Das Abendessen geht auf mich. Schreib mir zurück, wenn du Zeit hast.
-zh-Hans|瑞俊，我是敏智。明天下课后你有空吗？明天是智英的生日，所以我要去百货商店给她买礼物。要一起去吗？明天三点下课。我们三点半在学校门口见吧。买完礼物再一起吃晚饭吧，晚饭我请。有空的话回我一下。
-ja|ソジュン、ミンジだよ。明日、授業のあと時間ある？明日はジヨンの誕生日なんだ。それで、ジヨンのプレゼントを買いにデパートに行くつもり。一緒に行かない？明日の授業は三時に終わるよ。三時半に学校の前で会おう。プレゼントを買って、夜ご飯も一緒に食べよう。夜ご飯は私がおごるね。時間があったら返事ちょうだい。
 q|민지 씨는 왜 백화점에 가요?|지영 씨의 생일 선물을 사러 가요.|옷을 바꾸러 가요.|서준 씨를 만나러 가요.|저녁을 먹으러 가요.
 q|두 사람은 어디에서 만나요?|학교 앞에서 만나요.|백화점 앞에서 만나요.|식당에서 만나요.|지영 씨 집에서 만나요.
 q|두 사람은 몇 시에 만나요?|세 시 반에 만나요.|세 시에 만나요.|네 시에 만나요.|두 시 반에 만나요.
 q|이 글의 내용과 같은 것은?|민지 씨가 저녁을 살 거예요.|오늘이 지영 씨 생일이에요.|서준 씨가 선물을 샀어요.|두 사람은 점심을 먹을 거예요.
 
 === reading.1
-title|시장에서|At the market|Au marché|Auf dem Markt|在市场|市場で
+title|시장에서|At the market
 ko|어제 저는 어머니와 같이 시장에 갔어요. 시장에는 사람이 아주 많았어요. 먼저 과일 가게에 갔어요. 사과가 한 개에 천 원이었어요. 사과 다섯 개하고 딸기를 샀어요. 그다음에 옷 가게에서 바지를 샀어요. 바지는 삼만 원이었지만 아주머니가 이만 오천 원에 주셨어요. 시장은 백화점보다 싸고 재미있어요. 쇼핑 후에 시장에서 떡볶이와 김밥을 먹었어요. 정말 맛있었어요.
 en|Yesterday I went to the market with my mother. There were a lot of people. First we went to a fruit stall. Apples were 1,000 won each. I bought five apples and some strawberries. Then I bought a pair of trousers at a clothes shop. They were 30,000 won, but the shopkeeper let me have them for 25,000. The market is cheaper and more fun than a department store. After shopping we ate tteokbokki and gimbap at the market. It was really delicious.
-fr|Hier, je suis allé au marché avec ma mère. Il y avait beaucoup de monde. D'abord, nous sommes allés chez un marchand de fruits. Les pommes coûtaient 1 000 wons pièce. J'ai acheté cinq pommes et des fraises. Ensuite, j'ai acheté un pantalon dans une boutique de vêtements. Il coûtait 30 000 wons, mais la vendeuse me l'a laissé à 25 000. Le marché est moins cher et plus amusant qu'un grand magasin. Après les courses, nous avons mangé des tteokbokki et du gimbap au marché. C'était vraiment délicieux.
-de|Gestern bin ich mit meiner Mutter auf den Markt gegangen. Es waren viele Leute da. Zuerst sind wir zu einem Obststand gegangen. Die Äpfel kosteten 1.000 Won das Stück. Ich habe fünf Äpfel und ein paar Erdbeeren gekauft. Dann habe ich in einem Kleidergeschäft eine Hose gekauft. Sie kostete 30.000 Won, aber der Verkäufer hat sie mir für 25.000 gegeben. Der Markt ist billiger und macht mehr Spaß als ein Kaufhaus. Nach dem Einkaufen haben wir auf dem Markt Tteokbokki und Gimbap gegessen. Es war wirklich lecker.
-zh-Hans|昨天我和妈妈一起去了市场。市场里人非常多。我们先去了水果店，苹果一个一千韩元。我买了五个苹果和一些草莓。然后我在服装店买了一条裤子。裤子要三万韩元，但是老板娘两万五千韩元卖给了我。市场比百货商店便宜，也更有意思。买完东西后，我们在市场吃了炒年糕和紫菜包饭，真好吃。
-ja|昨日、私は母と一緒に市場に行きました。市場には人がとても多かったです。まず果物屋に行きました。りんごは一個千ウォンでした。りんごを五個といちごを買いました。その次に、洋服屋でズボンを買いました。ズボンは三万ウォンでしたが、お店のおばさんが二万五千ウォンにしてくれました。市場はデパートより安くて楽しいです。買い物のあと、市場でトッポッキとキンパを食べました。本当においしかったです。
 q|사과는 한 개에 얼마였어요?|천 원이었어요.|오백 원이었어요.|이천 원이었어요.|오천 원이었어요.
 q|이 사람은 바지를 얼마에 샀어요?|이만 오천 원에 샀어요.|삼만 원에 샀어요.|이만 원에 샀어요.|삼만 오천 원에 샀어요.
 q|쇼핑 후에 무엇을 했어요?|시장에서 음식을 먹었어요.|백화점에 갔어요.|집에서 요리를 했어요.|친구를 만났어요.
 q|이 글의 내용과 같은 것은?|이 사람은 어머니와 시장에 갔어요.|시장에는 사람이 적었어요.|이 사람은 딸기를 안 샀어요.|시장은 백화점보다 비싸요.
 
 === reading.1
-title|지난 주말|Last weekend|Le week-end dernier|Letztes Wochenende|上周末|先週末
+title|지난 주말|Last weekend
 ko|지난 주말에 저는 친구 두 명과 부산에 여행을 갔어요. 서울에서 기차를 타고 갔어요. 기차로 세 시간쯤 걸렸어요. 토요일에는 날씨가 아주 좋았어요. 그래서 바다에서 수영을 하고 사진을 많이 찍었어요. 저녁에는 시장에서 생선을 먹었어요. 일요일에는 비가 왔어요. 그래서 박물관에 갔어요. 박물관은 조금 작았지만 재미있었어요. 오후에 다시 기차를 타고 서울에 돌아왔어요. 피곤했지만 정말 즐거운 여행이었어요.
 en|Last weekend I went on a trip to Busan with two friends. We took the train from Seoul. It took about three hours. On Saturday the weather was lovely, so we swam in the sea and took lots of photos. In the evening we ate fish at the market. On Sunday it rained, so we went to a museum. It was a bit small but interesting. In the afternoon we took the train back to Seoul. I was tired, but it was a really fun trip.
-fr|Le week-end dernier, je suis parti à Busan avec deux amis. Nous avons pris le train depuis Séoul. Le trajet a duré environ trois heures. Samedi, il faisait très beau, alors nous avons nagé dans la mer et pris beaucoup de photos. Le soir, nous avons mangé du poisson au marché. Dimanche, il a plu, alors nous sommes allés au musée. Il était un peu petit, mais intéressant. L'après-midi, nous sommes rentrés à Séoul en train. J'étais fatigué, mais c'était un voyage vraiment sympa.
-de|Letztes Wochenende bin ich mit zwei Freunden nach Busan gereist. Wir sind von Seoul aus mit dem Zug gefahren. Das hat etwa drei Stunden gedauert. Am Samstag war das Wetter herrlich, deshalb sind wir im Meer geschwommen und haben viele Fotos gemacht. Am Abend haben wir auf dem Markt Fisch gegessen. Am Sonntag hat es geregnet, deshalb sind wir in ein Museum gegangen. Es war ein bisschen klein, aber interessant. Am Nachmittag sind wir mit dem Zug nach Seoul zurückgefahren. Ich war müde, aber es war eine richtig schöne Reise.
-zh-Hans|上周末我和两个朋友去釜山旅行了。我们从首尔坐火车去，坐了大约三个小时。星期六天气非常好，所以我们在海里游泳，还拍了很多照片。晚上我们在市场吃了鱼。星期日下雨了，所以我们去了博物馆。博物馆有点儿小，但是很有意思。下午我们又坐火车回到了首尔。虽然很累，但这次旅行真的很开心。
-ja|先週末、私は友だち二人と釜山へ旅行に行きました。ソウルから列車に乗って行きました。列車で三時間ぐらいかかりました。土曜日はとてもいい天気でした。それで、海で泳いで、写真をたくさん撮りました。夜は市場で魚を食べました。日曜日は雨が降りました。それで、博物館に行きました。博物館は少し小さかったですが、面白かったです。午後、また列車に乗ってソウルに帰りました。疲れましたが、本当に楽しい旅行でした。
 q|이 사람은 부산에 무엇을 타고 갔어요?|기차를 타고 갔어요.|비행기를 타고 갔어요.|버스를 타고 갔어요.|자동차를 타고 갔어요.
 q|토요일에 무엇을 했어요?|바다에서 수영을 했어요.|박물관에 갔어요.|집에서 쉬었어요.|산에 갔어요.
 q|일요일에 박물관에 간 이유는 무엇이에요?|비가 와서 갔어요.|날씨가 더워서 갔어요.|친구가 박물관에서 일해서 갔어요.|기차가 늦어서 갔어요.

@@ -1,102 +1,101 @@
 # Spanish sounds and spelling, written for this repo. Spain's Spanish (es-ES) is the base; Latin American
 # pronunciation (seseo, yeísmo) is explained in the lessons (es-sounds-lessons.txt).
-# Word lines: part|[Spanish word]|English|French|German|Chinese (Simplified)|Japanese|Korean
-# German (de) was added on 2026-11-12, after the level went live; French stays as it was (no longer a UI language).
-@cols es en fr de zh-Hans ja ko
+# Word lines: part|[Spanish word]|English
+@cols es en
 @taught es
-@title sounds.1|Letters and sounds|Lettres et sons|Buchstaben und Laute|字母和发音|文字と音|글자와 소리
-@title spelling.1|Stress and written accents|L'accent tonique et les accents écrits|Betonung und Akzentzeichen|重音和重音符号|アクセントとアクセント記号|강세와 강세 부호
-@goal sounds.1|el perro, pero|Spanish is spelled almost exactly as it sounds: learn about a dozen letters and sounds and you can read any word. {ex}: one r or two changes the word.|L'espagnol s'écrit presque exactement comme il se prononce : apprenez une douzaine de lettres et de sons, et vous pouvez lire n'importe quel mot. {ex} : un r ou deux, et le mot change.|Spanisch wird fast genau so geschrieben, wie man es spricht: Lern etwa ein Dutzend Buchstaben und Laute, und du kannst jedes Wort lesen. {ex}: Ein r oder zwei, und schon ist es ein anderes Wort.|西班牙语几乎怎么写就怎么读：掌握十几个字母和发音，就能读出任何单词。{ex}：一个 r 还是两个 r，意思就不一样。|スペイン語はほぼ書いたとおりに読みます。十数個の文字と音を覚えれば、どんな単語も読めます。{ex}：r が一つか二つかで、別の単語になります。|스페인어는 거의 쓰인 그대로 읽어요. 열두어 개의 글자와 소리만 익히면 어떤 단어든 읽을 수 있어요. {ex}: r이 하나냐 둘이냐에 따라 다른 단어가 돼요.|Know how each Spanish letter sounds, including ll, ñ, j, g, c, z, qu, h, r and rr, and recognise and type 51 words that show them.|Savoir comment se prononce chaque lettre espagnole, dont ll, ñ, j, g, c, z, qu, h, r et rr, et reconnaître et écrire 51 mots qui les montrent.|Wissen, wie jeder spanische Buchstabe klingt, auch ll, ñ, j, g, c, z, qu, h, r und rr, und 51 Wörter, die sie zeigen, erkennen und eintippen.|知道每个西班牙语字母的发音，包括 ll、ñ、j、g、c、z、qu、h、r 和 rr，并认出、拼写体现这些发音的51个词。|ll、ñ、j、g、c、z、qu、h、r、rr を含め、スペイン語の各文字の音を知り、それを示す51語を見分けて入力できます。|ll, ñ, j, g, c, z, qu, h, r, rr를 포함해 스페인어 각 글자의 소리를 알고, 그 소리가 담긴 단어 51개를 알아보고 입력할 수 있어요.
-@goal spelling.1|tú, tu|A small written accent shows where the stress falls, and sometimes which word it is: {ex} are “you” and “your”. A few simple rules tell you when to write one.|Un petit accent écrit montre où tombe l'accent tonique, et parfois de quel mot il s'agit : {ex}, c'est « toi » et « ton ». Quelques règles simples disent quand l'écrire.|Ein kleines Akzentzeichen zeigt, wo die Betonung liegt, und manchmal, welches Wort gemeint ist: {ex} heißen „du“ und „dein“. Ein paar einfache Regeln sagen dir, wann du eines schreibst.|一个小小的重音符号能表明重音在哪儿，有时还能区分不同的词：{ex} 分别是“你”和“你的”。几条简单的规则就能告诉你什么时候要写。|小さなアクセント記号は、強く読む位置を示し、ときには別の単語を区別します。{ex} は「君」と「君の」。いつ書くかは、いくつかの簡単なルールでわかります。|작은 강세 부호는 어디를 강하게 읽는지 알려 주고, 때로는 다른 단어를 구별해 줘요. {ex}는 "너"와 "너의"예요. 언제 쓰는지는 몇 가지 간단한 규칙으로 알 수 있어요.|Know where the stress falls in a Spanish word and when it takes a written accent, tell apart pairs like tú and tu, and type words with accents, ¿? and ¡! correctly.|Savoir où tombe l'accent tonique d'un mot espagnol et quand il prend un accent écrit, distinguer des paires comme tú et tu, et écrire correctement les accents, ¿? et ¡!.|Wissen, wo in einem spanischen Wort die Betonung liegt und wann es ein Akzentzeichen bekommt, Paare wie tú und tu unterscheiden und Wörter mit Akzenten, ¿? und ¡! richtig eintippen.|知道西班牙语单词的重音在哪儿、什么时候要写重音符号，区分 tú 和 tu 这样的词，并正确输入重音符号以及 ¿? 和 ¡!。|スペイン語の単語のどこを強く読むか、いつアクセント記号を書くかを知り、tú と tu のようなペアを区別し、アクセント記号や ¿? ¡! を正しく入力できます。|스페인어 단어에서 어디에 강세가 오는지, 언제 강세 부호를 쓰는지 알고, tú와 tu 같은 짝을 구별하며, 강세 부호와 ¿? ¡!를 바르게 입력할 수 있어요.
-sounds.1|[la mesa]|table|la table|der Tisch|桌子|テーブル|탁자
-sounds.1|[el libro]|book|le livre|das Buch|书|本|책
-sounds.1|[la luna]|moon|la lune|der Mond|月亮|月|달
-sounds.1|[el oso]|bear|l'ours|der Bär|熊|クマ|곰
-sounds.1|[el aire]|air|l'air|die Luft|空气|空気|공기
-sounds.1|[bueno]|good|bon|gut|好|よい|좋다
-sounds.1|[el hotel]|hotel|l'hôtel|das Hotel|酒店|ホテル|호텔
-sounds.1|[la hora]|hour|l'heure|die Stunde|小时|時間|시간
-sounds.1|[el helado]|ice cream|la glace|das Eis (Speiseeis)|冰淇淋|アイスクリーム|아이스크림
-sounds.1|[hablar]|to speak|parler|sprechen|说话|話す|말하다
-sounds.1|[la llave]|key|la clé|der Schlüssel|钥匙|鍵|열쇠
-sounds.1|[la lluvia]|rain|la pluie|der Regen|雨|雨|비
-sounds.1|[la playa]|beach|la plage|der Strand|海滩|ビーチ|해변
-sounds.1|[yo]|I|je, moi|ich|我|私|나
-sounds.1|[y]|and|et|und|和|そして・と|그리고
-sounds.1|[el rey]|king|le roi|der König|国王|王様|왕
-sounds.1|[España]|Spain|l'Espagne|Spanien|西班牙|スペイン|스페인
-sounds.1|[el niño]|child|l'enfant|das Kind|孩子|子ども|아이
-sounds.1|[mañana]|tomorrow|demain|morgen|明天|明日|내일
-sounds.1|[la montaña]|mountain|la montagne|der Berg|山|山|산
-sounds.1|[el jamón]|ham|le jambon|der Schinken|火腿|ハム|햄
-sounds.1|[el ojo]|eye|l'œil|das Auge|眼睛|目|눈
-sounds.1|[el jardín]|garden|le jardin|der Garten|花园|庭|정원
-sounds.1|[la gente]|people|les gens|die Leute|人们|人々|사람들
-sounds.1|[la página]|page|la page|die Seite|页|ページ|페이지
-sounds.1|[el gimnasio]|gym|la salle de sport|das Fitnessstudio|健身房|ジム|헬스장
-sounds.1|[el gato]|cat|le chat|die Katze|猫|猫|고양이
-sounds.1|[la guitarra]|guitar|la guitare|die Gitarre|吉他|ギター|기타
-sounds.1|[la hamburguesa]|hamburger|le hamburger|der Hamburger|汉堡|ハンバーガー|햄버거
-sounds.1|[el pingüino]|penguin|le pingouin|der Pinguin|企鹅|ペンギン|펭귄
-sounds.1|[la casa]|house|la maison|das Haus|房子|家|집
-sounds.1|[el cine]|cinema|le cinéma|das Kino|电影院|映画館|영화관
-sounds.1|[la cerveza]|beer|la bière|das Bier|啤酒|ビール|맥주
-sounds.1|[el zapato]|shoe|la chaussure|der Schuh|鞋|靴|신발
-sounds.1|[la plaza]|square|la place|der Platz|广场|広場|광장
-sounds.1|[el queso]|cheese|le fromage|der Käse|奶酪|チーズ|치즈
-sounds.1|[quince]|fifteen|quinze|fünfzehn|十五|十五|십오 (15)
-sounds.1|[pero]|but|mais|aber|但是|でも|하지만
-sounds.1|[el perro]|dog|le chien|der Hund|狗|犬|개
-sounds.1|[caro]|expensive|cher|teuer|贵|高い|비싸다
-sounds.1|[el carro]|car (Latin America); cart|la voiture (Amérique latine) ; le chariot|das Auto (Lateinamerika); der Karren|汽车（拉美）；手推车|車（中南米）・カート|자동차(중남미), 수레
-sounds.1|[la rosa]|rose|la rose|die Rose|玫瑰|バラ|장미
-sounds.1|[el vino]|wine|le vin|der Wein|葡萄酒|ワイン|와인
-sounds.1|[la boca]|mouth|la bouche|der Mund|嘴|口|입
-sounds.1|[el vaso]|glass|le verre|das Glas|玻璃杯|コップ|유리컵
-sounds.1|[beber]|to drink|boire|trinken|喝|飲む|마시다
-sounds.1|[el chocolate]|chocolate|le chocolat|die Schokolade|巧克力|チョコレート|초콜릿
-sounds.1|[la noche]|night|la nuit|die Nacht|夜晚|夜|밤
-sounds.1|[ocho]|eight|huit|acht|八|八|팔 (8)
-sounds.1|[el taxi]|taxi|le taxi|das Taxi|出租车|タクシー|택시
-sounds.1|[la ciudad]|city|la ville|die Stadt|城市|都市|도시
-spelling.1|[la ventana]|window|la fenêtre|das Fenster|窗户|窓|창문
-spelling.1|[el examen]|exam|l'examen|die Prüfung|考试|試験|시험
-spelling.1|[hablan]|they speak|ils parlent|sie sprechen|他们说|彼らは話す|그들은 말한다
-spelling.1|[las flores]|flowers|les fleurs|die Blumen|花儿|花（複数）|꽃들
-spelling.1|[el árbol]|tree|l'arbre|der Baum|树|木|나무
-spelling.1|[fácil]|easy|facile|leicht, einfach|容易|簡単な|쉽다
-spelling.1|[difícil]|difficult|difficile|schwierig|难|難しい|어렵다
-spelling.1|[el lápiz]|pencil|le crayon|der Bleistift|铅笔|鉛筆|연필
-spelling.1|[el reloj]|watch, clock|la montre, l'horloge|die Uhr|手表/钟|時計|시계
-spelling.1|[la verdad]|truth|la vérité|die Wahrheit|真相|真実|진실
-spelling.1|[el amor]|love|l'amour|die Liebe|爱|愛|사랑
-spelling.1|[español]|Spanish|espagnol|Spanisch|西班牙语|スペイン語|스페인어
-spelling.1|[el café]|coffee|le café|der Kaffee|咖啡|コーヒー|커피
-spelling.1|[la canción]|song|la chanson|das Lied|歌|歌|노래
-spelling.1|[el autobús]|bus|le bus|der Bus|公交车|バス|버스
-spelling.1|[también]|also, too|aussi|auch|也|〜も|~도
-spelling.1|[francés]|French|français|Französisch|法语|フランス語|프랑스어
-spelling.1|[el médico]|doctor|le médecin|der Arzt|医生|医者|의사
-spelling.1|[la música]|music|la musique|die Musik|音乐|音楽|음악
-spelling.1|[el teléfono]|telephone|le téléphone|das Telefon|电话|電話|전화
-spelling.1|[el sábado]|Saturday|samedi|der Samstag|星期六|土曜日|토요일
-spelling.1|[el día]|day|le jour|der Tag|天|日|날
-spelling.1|[el país]|country|le pays|das Land|国家|国|나라
-spelling.1|[los exámenes]|exams|les examens|die Prüfungen|（多场）考试|試験（複数）|시험들
-spelling.1|[los jóvenes]|young people|les jeunes|die Jugendlichen|年轻人|若者たち|젊은이들
-spelling.1|[tú]|you (informal)|tu, toi|du|你|君|너
-spelling.1|[tu]|your (informal)|ton, ta|dein, deine|你的|君の|너의
-spelling.1|[él]|he|il, lui|er|他|彼|그
-spelling.1|[el]|the (masculine)|le|der (männlicher Artikel)|（阳性定冠词）|（男性名詞の定冠詞）|(남성 정관사)
-spelling.1|[sí]|yes|oui|ja|是的|はい|네
-spelling.1|[si]|if|si (condition)|wenn, falls|如果|もし|만약
-spelling.1|[más]|more|plus|mehr|更|もっと|더
-spelling.1|[mas]|but (literary)|mais (littéraire)|aber (gehoben)|但是（书面语）|しかし（文語）|그러나(문어)
-spelling.1|[mí]|me (after a preposition)|moi (après une préposition)|mich, mir (nach einer Präposition)|我（用在介词后）|私（前置詞のあと）|나(전치사 뒤)
-spelling.1|[mi]|my|mon, ma|mein, meine|我的|私の|나의
-spelling.1|[¿qué?]|what?|quoi ?|was?|什么？|何？|뭐?
-spelling.1|[que]|that (linking word)|que (conjonction)|dass (Bindewort)|（连接词）|〜ということ（接続詞）|~라는 것(접속사)
-spelling.1|[¿dónde?]|where?|où ?|wo?|哪里？|どこ？|어디?
-spelling.1|[¿cuándo?]|when?|quand ?|wann?|什么时候？|いつ？|언제?
-spelling.1|[¡hola!]|hello!|salut !|hallo!|你好！|やあ！|안녕!
-spelling.1|[¡qué bien!]|great!|super !|super!|太好了！|よかった！|잘됐다!
+@title sounds.1|Letters and sounds
+@title spelling.1|Stress and written accents
+@goal sounds.1|el perro, pero|Spanish is spelled almost exactly as it sounds: learn about a dozen letters and sounds and you can read any word. {ex}: one r or two changes the word.|Know how each Spanish letter sounds, including ll, ñ, j, g, c, z, qu, h, r and rr, and recognise and type 51 words that show them.
+@goal spelling.1|tú, tu|A small written accent shows where the stress falls, and sometimes which word it is: {ex} are “you” and “your”. A few simple rules tell you when to write one.|Know where the stress falls in a Spanish word and when it takes a written accent, tell apart pairs like tú and tu, and type words with accents, ¿? and ¡! correctly.
+sounds.1|[la mesa]|table
+sounds.1|[el libro]|book
+sounds.1|[la luna]|moon
+sounds.1|[el oso]|bear
+sounds.1|[el aire]|air
+sounds.1|[bueno]|good
+sounds.1|[el hotel]|hotel
+sounds.1|[la hora]|hour
+sounds.1|[el helado]|ice cream
+sounds.1|[hablar]|to speak
+sounds.1|[la llave]|key
+sounds.1|[la lluvia]|rain
+sounds.1|[la playa]|beach
+sounds.1|[yo]|I
+sounds.1|[y]|and
+sounds.1|[el rey]|king
+sounds.1|[España]|Spain
+sounds.1|[el niño]|child
+sounds.1|[mañana]|tomorrow
+sounds.1|[la montaña]|mountain
+sounds.1|[el jamón]|ham
+sounds.1|[el ojo]|eye
+sounds.1|[el jardín]|garden
+sounds.1|[la gente]|people
+sounds.1|[la página]|page
+sounds.1|[el gimnasio]|gym
+sounds.1|[el gato]|cat
+sounds.1|[la guitarra]|guitar
+sounds.1|[la hamburguesa]|hamburger
+sounds.1|[el pingüino]|penguin
+sounds.1|[la casa]|house
+sounds.1|[el cine]|cinema
+sounds.1|[la cerveza]|beer
+sounds.1|[el zapato]|shoe
+sounds.1|[la plaza]|square
+sounds.1|[el queso]|cheese
+sounds.1|[quince]|fifteen
+sounds.1|[pero]|but
+sounds.1|[el perro]|dog
+sounds.1|[caro]|expensive
+sounds.1|[el carro]|car (Latin America); cart
+sounds.1|[la rosa]|rose
+sounds.1|[el vino]|wine
+sounds.1|[la boca]|mouth
+sounds.1|[el vaso]|glass
+sounds.1|[beber]|to drink
+sounds.1|[el chocolate]|chocolate
+sounds.1|[la noche]|night
+sounds.1|[ocho]|eight
+sounds.1|[el taxi]|taxi
+sounds.1|[la ciudad]|city
+spelling.1|[la ventana]|window
+spelling.1|[el examen]|exam
+spelling.1|[hablan]|they speak
+spelling.1|[las flores]|flowers
+spelling.1|[el árbol]|tree
+spelling.1|[fácil]|easy
+spelling.1|[difícil]|difficult
+spelling.1|[el lápiz]|pencil
+spelling.1|[el reloj]|watch, clock
+spelling.1|[la verdad]|truth
+spelling.1|[el amor]|love
+spelling.1|[español]|Spanish
+spelling.1|[el café]|coffee
+spelling.1|[la canción]|song
+spelling.1|[el autobús]|bus
+spelling.1|[también]|also, too
+spelling.1|[francés]|French
+spelling.1|[el médico]|doctor
+spelling.1|[la música]|music
+spelling.1|[el teléfono]|telephone
+spelling.1|[el sábado]|Saturday
+spelling.1|[el día]|day
+spelling.1|[el país]|country
+spelling.1|[los exámenes]|exams
+spelling.1|[los jóvenes]|young people
+spelling.1|[tú]|you (informal)
+spelling.1|[tu]|your (informal)
+spelling.1|[él]|he
+spelling.1|[el]|the (masculine)
+spelling.1|[sí]|yes
+spelling.1|[si]|if
+spelling.1|[más]|more
+spelling.1|[mas]|but (literary)
+spelling.1|[mí]|me (after a preposition)
+spelling.1|[mi]|my
+spelling.1|[¿qué?]|what?
+spelling.1|[que]|that (linking word)
+spelling.1|[¿dónde?]|where?
+spelling.1|[¿cuándo?]|when?
+spelling.1|[¡hola!]|hello!
+spelling.1|[¡qué bien!]|great!

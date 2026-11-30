@@ -159,13 +159,9 @@
   }
 
   // ---------- Rows and questions ----------
-  // Chinese rows: words [hanzi, pinyin, en, fr, ja, ko, traditional, de]; idioms and spoken words
-  // [hanzi, pinyin, en, fr, ja, ko, de]: German sits at the end of the row, and a row without it reads English.
-  // There is no Chinese meaning column: a Chinese page reads English
-  const ZCOL = { en: 2, fr: 3, ja: 4, ko: 5 };
-  const zcol = (r, chengyu) => (lang === 'de' ? (chengyu ? 6 : 7) : ZCOL[lang] || 2);
+  // Chinese rows: words [hanzi, pinyin, en, traditional]; idioms and spoken words [hanzi, pinyin, en]. Meanings are
+  // English only (the only UI language)
   const plain = s => s.replace(/[[\]]/g, '');   // mirrored
-  const meanLang = (r, chengyu) => (ZCOL[lang] || (lang === 'de' && r && r[zcol(r, chengyu)]) ? lang : 'en');
   // Packs made of several kinds of words (idioms, spoken words), in stage order
   const ZH_SETS = { chengyu: ['idioms', 'phrases'], spoken: ['expressions', 'address', 'screen'] };
   // Packs from the sentences app's files: the kinds of rows they play, in stage order
@@ -176,15 +172,15 @@
   const sentText = (s, taught) => (taught === 'ja' ? plain(s).replace(KANJI_READ, '$1').replace(/\s+/g, '') : plain(s).trim());   // mirrored
   // The same cell read aloud: every kanji run replaced by its reading
   const sentRead = s => plain(s).replace(KANJI_READ, '$2').replace(/\s+/g, '');
-  // Meanings: the UI language, else (the language taught, or a cell not written yet) the next of these with text
-  const MEAN_ORDER = ['en', 'de', 'zh-Hans', 'ja', 'ko'];
+  // Meanings: the English column (the only UI language; the sentence files keep no other meaning column)
+  const MEAN_ORDER = ['en'];
   // Longer words do not fit an answer pad even at the smallest size: left out of the arcade (a few C2 proverbs).
   // Changing it shifts stage sizes: run arcade/tools/build_packs.js
   const PAD_MAX = 32;
   const sentWordOf = (c, data) => { const wc = Math.max(0, (data.cols || []).indexOf(c.lang)); return r => sentText(r[wc], c.lang); };   // mirrored
   const padFits = (c, t, data) => { const w = sentWordOf(c, data); return r => t.kind !== 'words' || w(r).length <= PAD_MAX; };   // mirrored
-  // Chengyu meanings start with the same-character idiom ("一挙両得：…"); questions show only the explanation
-  const zhMean = (r, chengyu) => { const m = r[zcol(r, chengyu)] || r[2]; return chengyu ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m; };
+  // An idiom's or spoken word's meaning may start with a lead before a colon; questions show only the explanation
+  const zhMean = (r, chengyu) => { const m = r[2]; return chengyu ? m.replace(/^[^:：]{1,20}[:：]\s*/, '') : m; };
 
   // A pack's rows in stage order: one stage per part of the study app, with the part's name, so "stage n" is
   // "part n" there. A row that cannot be asked (not a row, a missing text, a word too long for a pad) is left out
@@ -232,7 +228,7 @@
       // glance). The question and the answer are that way round for every pack with words to learn: noteWords
       // saves the answer as the word and the question as its meaning
       const cols = arr(data.cols), { rows, parts } = sentParts(c, t, data);
-      const order = [lang, ...MEAN_ORDER].filter((l, i, a) => l !== c.lang && a.indexOf(l) === i && cols.includes(l));
+      const order = MEAN_ORDER.filter(l => l !== c.lang && cols.includes(l));
       const meanOf = r => { for (const l of order) { const v = r[cols.indexOf(l)]; if (isText(v)) return [plain(v).trim(), l]; } return ['', 'en']; };
       const wordOf = sentWordOf(c, data), wc = Math.max(0, cols.indexOf(c.lang));
       const words = rows.map(wordOf);
@@ -279,7 +275,7 @@
     if (t.kind === 'zh') {
       // Chinese words, idioms and spoken words: always the meaning asked and the word answered (see words above)
       const chengyu = !!ZH_SETS[t.file];
-      const sound = r => { if (!Array.isArray(r) || !isText(r[0]) || !isText(r[2])) return false; const v = r[zcol(r, chengyu)]; return !v || typeof v === 'string'; };
+      const sound = r => Array.isArray(r) && isText(r[0]) && isText(r[2]);
       const { rows, parts } = partsOf(data, ZH_SETS[t.file] || ['words'], k => data[k], sound, chengyu);
       const hz = rows.map(r => r[0]);
       // Words that share a meaning must not be wrong options for each other
@@ -287,7 +283,7 @@
       return { rows, parts, make: r => {
         const m = zhMean(r, chengyu), read = isText(r[1]) ? r[1] : '';
         return { label: T.qWord, html: esc(m), cls: m.length > 40 ? 'long' : '', sub: '', right: r[0], opts: shuffle([r[0], ...others(hz, r[0], 3, byMean.get(m))]),
-          lang: meanLang(r, chengyu), optLang: 'zh-CN', read, readLang: read ? 'zh-Latn-pinyin' : '' };
+          lang: 'en', optLang: 'zh-CN', read, readLang: read ? 'zh-Latn-pinyin' : '' };
       } };
     }
     return { rows: [], parts: [], make: () => null };
@@ -580,6 +576,6 @@
       loadTrack: (c, t) => load(c, t).then(p => (t.kind === 'mine' ? { mine: p.pool } : p.data)),
       buildPool: (c, t, data) => (t.kind === 'mine' ? data.mine : buildPool(c, t, data)),
       songsOf: stages, previewOf, topicName, learnIdOf, studyHref, findTrack: find, courseOfFile, minePart, mineList, mineBoxes, allBoxesOn, firstTrack,
-      plain, sentText, sentRead, sentWordOf, padFits, sentParts, zcol, meanLang, zhMean, others, groupBy }
+      plain, sentText, sentRead, sentWordOf, padFits, sentParts, zhMean, others, groupBy }
   };
 })();

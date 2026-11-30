@@ -1,85 +1,61 @@
 # Japanese JLPT N5 reading: short everyday texts written for this repo, in Japanese with translations, each with
 # four questions in Japanese (the language taught). Japanese lines use tile spaces and 漢字{かんじ} readings.
-# "=== part" starts a text, then its title and body in each language (ja, en, fr, de, zh-Hans, ko), then its questions:
+# "=== part" starts a text, then its title and body in each column (ja, en), then its questions:
 # q|Japanese question|right answer|wrong|wrong|wrong
-@cols ja en fr de zh-Hans ko
+@cols ja en
 @taught ja
-@title reading.1|Short everyday texts|Textes courts du quotidien|Kurze Alltagstexte|日常短文|일상의 짧은 글
-@goal reading.1|先週の週末は友だちと京都へ行きました。|The JLPT N5 reading section is made of short, practical texts: a self-introduction, a notice, a message from a friend. Reading a whole paragraph shows how particles, verb endings and time words work together. “{ex}”|L'épreuve de lecture du JLPT N5 se compose de textes courts et pratiques : une présentation, un avis, un message d'ami. Lire un paragraphe entier montre comment particules, terminaisons verbales et mots du temps fonctionnent ensemble. « {ex} »|Der Leseteil des JLPT N5 besteht aus kurzen, praktischen Texten: eine Selbstvorstellung, ein Aushang, eine Nachricht von einem Freund. Wer einen ganzen Absatz liest, sieht, wie Partikeln, Verbendungen und Zeitwörter zusammenwirken. „{ex}“|JLPT N5 的阅读题都是简短实用的文章：自我介绍、通知、朋友的消息。读完整的一段话，能看出助词、动词词尾和时间词是怎样配合的。“{ex}”|JLPT N5 독해는 자기소개, 안내문, 친구의 메시지처럼 짧고 실용적인 글로 되어 있습니다. 한 단락을 통째로 읽으면 조사, 동사 어미, 시간 표현이 어떻게 함께 쓰이는지 보입니다. “{ex}”|Understand six short texts on everyday topics and choose the right answer to questions in Japanese about who, when, where, how much and what the text says.|Comprendre six textes courts sur la vie quotidienne et choisir la bonne réponse à des questions en japonais : qui, quand, où, combien et ce que dit le texte.|Sechs kurze Texte zu Alltagsthemen verstehen und die richtige Antwort auf Fragen auf Japanisch wählen: wer, wann, wo, wie viel und was im Text steht.|读懂六篇日常话题的短文，并选出日语问题的正确答案：谁、什么时候、在哪儿、多少钱以及文章内容。|일상적인 주제의 짧은 글 여섯 편을 이해하고, 누가·언제·어디서·얼마·글의 내용에 관한 일본어 질문에 알맞은 답을 고를 수 있습니다.
+@title reading.1|Short everyday texts
+@goal reading.1|先週の週末は友だちと京都へ行きました。|The JLPT N5 reading section is made of short, practical texts: a self-introduction, a notice, a message from a friend. Reading a whole paragraph shows how particles, verb endings and time words work together. “{ex}”|Understand six short texts on everyday topics and choose the right answer to questions in Japanese about who, when, where, how much and what the text says.
 
 === reading.1
-title|自己紹介{じこしょうかい}|Introducing myself|Se présenter|Ich stelle mich vor|自我介绍|자기소개
+title|自己紹介{じこしょうかい}|Introducing myself
 ja|はじめまして。 わたし は 山田{やまだ} ゆき です。 二十歳{はたち} です。 大学{だいがく} で 英語{えいご} を 勉強{べんきょう} して います。 家族{かぞく} は 四人{よにん} です。 父{ちち} と 母{はは} と 弟{おとうと} と わたし です。 父{ちち} は 会社員{かいしゃいん} で、 母{はは} は 先生{せんせい} です。 わたし は 料理{りょうり} が 好{す}き です。 週末{しゅうまつ} は よく 友{とも}だち と カフェ へ 行{い}きます。 どうぞ よろしく お願{ねが}いします。
 en|Nice to meet you. I'm Yuki Yamada. I'm twenty. I'm studying English at university. There are four of us in my family: my father, my mother, my younger brother and me. My father is an office worker and my mother is a teacher. I like cooking. At the weekend I often go to cafés with friends. I look forward to getting to know you.
-fr|Enchantée. Je m'appelle Yuki Yamada. J'ai vingt ans. J'étudie l'anglais à l'université. Nous sommes quatre dans ma famille : mon père, ma mère, mon petit frère et moi. Mon père est employé de bureau et ma mère est professeure. J'aime cuisiner. Le week-end, je vais souvent au café avec des amis. Au plaisir de faire votre connaissance.
-de|Freut mich, Sie kennenzulernen. Ich bin Yuki Yamada. Ich bin zwanzig. Ich studiere Englisch an der Universität. Wir sind zu viert in meiner Familie: mein Vater, meine Mutter, mein jüngerer Bruder und ich. Mein Vater ist Büroangestellter, und meine Mutter ist Lehrerin. Ich koche gern. Am Wochenende gehe ich oft mit Freunden ins Café. Auf gute Bekanntschaft!
-zh-Hans|初次见面，我叫山田ゆき，今年二十岁，在大学学习英语。我家有四口人：爸爸、妈妈、弟弟和我。爸爸是公司职员，妈妈是老师。我喜欢做饭。周末我常和朋友去咖啡馆。请多关照。
-ko|처음 뵙겠습니다. 저는 야마다 유키예요. 스무 살이에요. 대학교에서 영어를 공부하고 있어요. 가족은 네 명이에요. 아버지, 어머니, 남동생, 그리고 저예요. 아버지는 회사원이고 어머니는 선생님이에요. 저는 요리를 좋아해요. 주말에는 자주 친구하고 카페에 가요. 잘 부탁드립니다.
 q|ゆきさん は 何歳{なんさい} です か。|二十歳{はたち} です。|十八歳{じゅうはっさい} です。|二十二歳{にじゅうにさい} です。|十九歳{じゅうきゅうさい} です。
 q|ゆきさん は 大学{だいがく} で 何{なに} を 勉強{べんきょう} して います か。|英語{えいご} です。|日本語{にほんご} です。|料理{りょうり} です。|音楽{おんがく} です。
 q|ゆきさん の お母{かあ}さん の 仕事{しごと} は 何{なん} です か。|先生{せんせい} です。|会社員{かいしゃいん} です。|医者{いしゃ} です。|店員{てんいん} です。
 q|正{ただ}しい の は どれ です か。|ゆきさん は 弟{おとうと} が います。|ゆきさん は 料理{りょうり} が 嫌{きら}い です。|ゆきさん の 家族{かぞく} は 三人{さんにん} です。|ゆきさん は 週末{しゅうまつ} に 仕事{しごと} を します。
 
 === reading.1
-title|わたし の 一日{いちにち}|My day|Ma journée|Mein Tag|我的一天|나의 하루
+title|わたし の 一日{いちにち}|My day
 ja|わたし は 毎朝{まいあさ} 六時半{ろくじはん} に 起{お}きます。 朝{あさ}ご飯{はん} は パン と コーヒー です。 七時半{しちじはん} に 家{いえ} を 出{で}て、 電車{でんしゃ} で 会社{かいしゃ} へ 行{い}きます。 会社{かいしゃ} は 九時{くじ} から 六時{ろくじ} まで です。 昼{ひる}ご飯{はん} は 会社{かいしゃ} の 近{ちか}く の 食堂{しょくどう} で 食{た}べます。 仕事{しごと} の 後{あと}で、 ときどき ジム で 運動{うんどう} します。 夜{よる} は 家{いえ} で 晩{ばん}ご飯{はん} を 作{つく}ります。 寝{ね}る 前{まえ}に 少{すこ}し 本{ほん} を 読{よ}みます。 十一時{じゅういちじ} ごろ 寝{ね}ます。
 en|I get up at half past six every morning. For breakfast I have bread and coffee. I leave home at half past seven and go to work by train. Work is from nine to six. I have lunch at a canteen near the office. After work I sometimes exercise at the gym. In the evening I cook dinner at home. Before going to bed I read a little. I go to sleep at around eleven.
-fr|Je me lève à six heures et demie tous les matins. Au petit-déjeuner, je prends du pain et du café. Je pars de chez moi à sept heures et demie et je vais au bureau en train. Je travaille de neuf heures à dix-huit heures. Je déjeune dans une cantine près du bureau. Après le travail, je fais parfois du sport à la salle. Le soir, je prépare le dîner chez moi. Avant de me coucher, je lis un peu. Je me couche vers vingt-trois heures.
-de|Ich stehe jeden Morgen um halb sieben auf. Zum Frühstück gibt es Brot und Kaffee. Um halb acht gehe ich aus dem Haus und fahre mit dem Zug zur Arbeit. Die Arbeit geht von neun bis sechs. Zu Mittag esse ich in einer Kantine in der Nähe des Büros. Nach der Arbeit mache ich manchmal Sport im Fitnessstudio. Abends koche ich zu Hause das Abendessen. Vor dem Schlafengehen lese ich ein bisschen. Gegen elf gehe ich schlafen.
-zh-Hans|我每天早上六点半起床。早饭是面包和咖啡。七点半出门，坐电车去公司。公司从九点上班到六点。午饭在公司附近的食堂吃。下班后，我有时去健身房运动。晚上在家做晚饭。睡觉前看一会儿书。十一点左右睡觉。
-ko|저는 매일 아침 여섯 시 반에 일어나요. 아침은 빵과 커피예요. 일곱 시 반에 집을 나가서 전철로 회사에 가요. 회사는 아홉 시부터 여섯 시까지예요. 점심은 회사 근처 식당에서 먹어요. 퇴근 후에 가끔 헬스장에서 운동해요. 저녁에는 집에서 저녁밥을 만들어요. 자기 전에 책을 조금 읽어요. 열한 시쯤 자요.
 q|この 人{ひと} は 何時{なんじ} に 起{お}きます か。|六時半{ろくじはん} です。|七時半{しちじはん} です。|六時{ろくじ} です。|九時{くじ} です。
 q|会社{かいしゃ} へ 何{なに} で 行{い}きます か。|電車{でんしゃ} で 行{い}きます。|バス で 行{い}きます。|自転車{じてんしゃ} で 行{い}きます。|歩{ある}いて 行{い}きます。
 q|昼{ひる}ご飯{はん} は どこ で 食{た}べます か。|会社{かいしゃ} の 近{ちか}く の 食堂{しょくどう} です。|家{いえ} です。|会社{かいしゃ} の 中{なか} です。|ジム の 近{ちか}く の カフェ です。
 q|正{ただ}しい の は どれ です か。|寝{ね}る 前{まえ}に 本{ほん} を 読{よ}みます。|毎日{まいにち} ジム へ 行{い}きます。|晩{ばん}ご飯{はん} は 外{そと} で 食{た}べます。|朝{あさ}ご飯{はん} に ご飯{はん} を 食{た}べます。
 
 === reading.1
-title|図書館{としょかん} の お知{し}らせ|A notice from the library|Avis de la bibliothèque|Ein Aushang der Bibliothek|图书馆通知|도서관 안내
+title|図書館{としょかん} の お知{し}らせ|A notice from the library
 ja|さくら 図書館{としょかん} から の お知{し}らせ です。 来月{らいげつ} から 図書館{としょかん} の 時間{じかん} が 変{か}わります。 火曜日{かようび} から 金曜日{きんようび} は 午前{ごぜん} 九時{くじ} から 午後{ごご} 八時{はちじ} まで、 土曜日{どようび} と 日曜日{にちようび} は 午前{ごぜん} 十時{じゅうじ} から 午後{ごご} 五時{ごじ} まで です。 月曜日{げつようび} は 休{やす}み です。 本{ほん} は 一人{ひとり} 五冊{ごさつ} まで、 二週間{にしゅうかん} 借{か}りる こと が できます。 図書館{としょかん} の 中{なか} で 食{た}べ物{もの} を 食{た}べないで ください。
 en|A notice from Sakura Library. From next month, the library's opening hours will change. Tuesday to Friday: 9 a.m. to 8 p.m. Saturday and Sunday: 10 a.m. to 5 p.m. The library is closed on Mondays. Each person can borrow up to five books for two weeks. Please do not eat inside the library.
-fr|Avis de la bibliothèque Sakura. À partir du mois prochain, les horaires de la bibliothèque changent. Du mardi au vendredi : de 9 h à 20 h. Samedi et dimanche : de 10 h à 17 h. La bibliothèque est fermée le lundi. Chaque personne peut emprunter jusqu'à cinq livres pour deux semaines. Merci de ne pas manger dans la bibliothèque.
-de|Ein Hinweis der Sakura-Bibliothek. Ab nächstem Monat ändern sich die Öffnungszeiten der Bibliothek. Dienstag bis Freitag: 9 bis 20 Uhr. Samstag und Sonntag: 10 bis 17 Uhr. Montags ist die Bibliothek geschlossen. Jede Person kann bis zu fünf Bücher für zwei Wochen ausleihen. Bitte essen Sie nicht in der Bibliothek.
-zh-Hans|樱花图书馆通知：从下个月起，图书馆的开放时间有变化。星期二到星期五，上午九点到晚上八点；星期六和星期日，上午十点到下午五点。星期一闭馆。每人最多可借五本书，借期两周。请不要在图书馆内吃东西。
-ko|사쿠라 도서관 안내입니다. 다음 달부터 도서관 이용 시간이 바뀝니다. 화요일부터 금요일까지는 오전 아홉 시부터 오후 여덟 시까지, 토요일과 일요일은 오전 열 시부터 오후 다섯 시까지입니다. 월요일은 휴관입니다. 책은 한 사람당 다섯 권까지 2주 동안 빌릴 수 있습니다. 도서관 안에서는 음식을 먹지 마세요.
 q|図書館{としょかん} は 何曜日{なんようび} が 休{やす}み です か。|月曜日{げつようび} です。|水曜日{すいようび} です。|日曜日{にちようび} です。|土曜日{どようび} です。
 q|土曜日{どようび} は 何時{なんじ} まで です か。|午後{ごご} 五時{ごじ} まで です。|午後{ごご} 八時{はちじ} まで です。|午前{ごぜん} 十時{じゅうじ} まで です。|午後{ごご} 九時{くじ} まで です。
 q|本{ほん} は 何冊{なんさつ} まで 借{か}りる こと が できます か。|五冊{ごさつ} です。|二冊{にさつ} です。|十冊{じゅっさつ} です。|三冊{さんさつ} です。
 q|正{ただ}しい の は どれ です か。|図書館{としょかん} の 中{なか} で 食{た}べ物{もの} を 食{た}べません。|本{ほん} は 一{いっ}か月{げつ} 借{か}りる こと が できます。|日曜日{にちようび} は 午後{ごご} 八時{はちじ} まで です。|来月{らいげつ} から 毎日{まいにち} 開{あ}いて います。
 
 === reading.1
-title|友{とも}だち から の メッセージ|A message from a friend|Un message d'un ami|Eine Nachricht von einer Freundin|朋友发来的消息|친구에게서 온 메시지
+title|友{とも}だち から の メッセージ|A message from a friend
 ja|けん、 元気{げんき}？ ゆき だよ。 来週{らいしゅう} の 土曜日{どようび}、 ひま？ 駅{えき} の 近{ちか}く に 新{あたら}しい ラーメン屋{や} が できた よ。 とても おいしい そう。 いっしょに 行{い}かない？ 十二時{じゅうにじ} に 駅{えき} の 北口{きたぐち} で 会{あ}おう。 その 後{あと}、 公園{こうえん} を 散歩{さんぽ} しよう。 雨{あめ} だったら、 映画{えいが} を 見{み}よう。 返事{へんじ} 待{ま}ってる ね。
 en|Hi Ken, how are you? It's Yuki. Are you free next Saturday? A new ramen place has opened near the station. Apparently it's really good. Want to go together? Let's meet at the north exit of the station at twelve. After that, let's go for a walk in the park. If it rains, let's see a film. Waiting for your reply!
-fr|Salut Ken, ça va ? C'est Yuki. Tu es libre samedi prochain ? Un nouveau restaurant de ramen a ouvert près de la gare. Il paraît qu'il est super bon. On y va ensemble ? Rendez-vous à midi à la sortie nord de la gare. Après, on pourra se promener dans le parc. S'il pleut, on ira voir un film. J'attends ta réponse !
-de|Hallo Ken, wie geht's? Hier ist Yuki. Hast du nächsten Samstag Zeit? In der Nähe des Bahnhofs hat ein neues Ramen-Restaurant aufgemacht. Es soll richtig gut sein. Wollen wir zusammen hingehen? Treffen wir uns um zwölf am Nordausgang des Bahnhofs. Danach gehen wir im Park spazieren. Wenn es regnet, schauen wir einen Film. Ich warte auf deine Antwort!
-zh-Hans|けん，你好吗？我是ゆき。下周六有空吗？车站附近新开了一家拉面店，听说特别好吃。要不要一起去？十二点在车站北口见吧。然后我们去公园散散步。如果下雨，就去看电影吧。等你回复哦。
-ko|켄, 잘 지내? 나 유키야. 다음 주 토요일에 시간 있어? 역 근처에 새 라멘 가게가 생겼어. 엄청 맛있대. 같이 갈래? 열두 시에 역 북쪽 출구에서 만나자. 그다음에 공원을 산책하자. 비가 오면 영화 보자. 답장 기다릴게.
 q|ゆきさん は いつ ラーメン を 食{た}べに 行{い}きたい です か。|来週{らいしゅう} の 土曜日{どようび} です。|今週{こんしゅう} の 日曜日{にちようび} です。|明日{あした} です。|来週{らいしゅう} の 金曜日{きんようび} です。
 q|二人{ふたり} は どこ で 会{あ}います か。|駅{えき} の 北口{きたぐち} です。|ラーメン屋{や} の 前{まえ} です。|公園{こうえん} です。|映画館{えいがかん} です。
 q|雨{あめ} の とき は 何{なに} を します か。|映画{えいが} を 見{み}ます。|公園{こうえん} を 散歩{さんぽ} します。|家{いえ} で 休{やす}みます。|買{か}い物{もの} を します。
 q|正{ただ}しい の は どれ です か。|ラーメン屋{や} は 駅{えき} の 近{ちか}く に あります。|二人{ふたり} は 一時{いちじ} に 会{あ}います。|ゆきさん は もう その 店{みせ} へ 行{い}きました。|けんさん が この メッセージ を 書{か}きました。
 
 === reading.1
-title|デパート で 買{か}い物{もの}|Shopping at a department store|Courses au grand magasin|Einkaufen im Kaufhaus|在百货商店购物|백화점에서 쇼핑
+title|デパート で 買{か}い物{もの}|Shopping at a department store
 ja|昨日{きのう}、 母{はは} と いっしょに デパート へ 行{い}きました。 来週{らいしゅう} は 父{ちち} の 誕生日{たんじょうび} です から、 プレゼント を 買{か}いたかった です。 三階{さんがい} で 青{あお}い シャツ を 見{み}ました。 とても きれい でした が、 八千円{はっせんえん} で、 少{すこ}し 高{たか}かった です。 それで、 隣{となり} の 店{みせ} で 黒{くろ}い ネクタイ を 買{か}いました。 四千五百円{よんせんごひゃくえん} でした。 それから、 地下{ちか} で ケーキ も 買{か}いました。 父{ちち} は 甘{あま}い 物{もの} が 大好{だいす}き です。
 en|Yesterday I went to a department store with my mother. It's my father's birthday next week, so I wanted to buy a present. On the third floor I saw a blue shirt. It was very nice, but it was 8,000 yen, a little expensive. So I bought a black tie at the shop next door. It was 4,500 yen. Then I also bought a cake in the basement. My father loves sweet things.
-fr|Hier, ma mère et moi sommes allés au grand magasin. C'est l'anniversaire de mon père la semaine prochaine, alors je voulais lui acheter un cadeau. Au deuxième étage, j'ai vu une chemise bleue. Elle était très jolie, mais elle coûtait 8 000 yens, c'était un peu cher. Alors j'ai acheté une cravate noire dans la boutique d'à côté. Elle coûtait 4 500 yens. Ensuite, j'ai aussi acheté un gâteau au sous-sol. Mon père adore les sucreries.
-de|Gestern war ich mit meiner Mutter im Kaufhaus. Nächste Woche hat mein Vater Geburtstag, deshalb wollte ich ein Geschenk kaufen. Im dritten Stock habe ich ein blaues Hemd gesehen. Es war sehr schön, aber mit 8.000 Yen ein bisschen teuer. Deshalb habe ich im Laden nebenan eine schwarze Krawatte gekauft. Sie hat 4.500 Yen gekostet. Dann habe ich im Untergeschoss noch einen Kuchen gekauft. Mein Vater isst sehr gern Süßes.
-zh-Hans|昨天我和妈妈一起去了百货商店。下周是爸爸的生日，所以我想买礼物。在三楼看到了一件蓝色的衬衫，很好看，但是要八千日元，有点儿贵。所以我在旁边的店里买了一条黑色的领带，四千五百日元。然后还在地下一层买了蛋糕。爸爸非常喜欢吃甜的东西。
-ko|어제 어머니와 같이 백화점에 갔어요. 다음 주가 아버지 생신이라서 선물을 사고 싶었어요. 3층에서 파란 셔츠를 봤어요. 아주 예뻤지만 8,000엔이라서 좀 비쌌어요. 그래서 옆 가게에서 검은 넥타이를 샀어요. 4,500엔이었어요. 그리고 지하에서 케이크도 샀어요. 아버지는 단것을 아주 좋아하세요.
 q|だれ と デパート へ 行{い}きました か。|お母{かあ}さん と 行{い}きました。|お父{とう}さん と 行{い}きました。|友{とも}だち と 行{い}きました。|一人{ひとり} で 行{い}きました。
 q|どうして シャツ を 買{か}いませんでした か。|少{すこ}し 高{たか}かった から です。|色{いろ} が よく なかった から です。|大{おお}きかった から です。|店{みせ} に シャツ が なかった から です。
 q|ネクタイ は いくら でした か。|四千五百円{よんせんごひゃくえん} でした。|八千円{はっせんえん} でした。|四千円{よんせんえん} でした。|五千四百円{ごせんよんひゃくえん} でした。
 q|正{ただ}しい の は どれ です か。|地下{ちか} で ケーキ を 買{か}いました。|お父{とう}さん の 誕生日{たんじょうび} は 昨日{きのう} でした。|三階{さんがい} で ネクタイ を 買{か}いました。|お父{とう}さん は 甘{あま}い 物{もの} が 嫌{きら}い です。
 
 === reading.1
-title|週末{しゅうまつ} の こと|My weekend|Mon week-end|Mein Wochenende|我的周末|나의 주말
+title|週末{しゅうまつ} の こと|My weekend
 ja|先週{せんしゅう} の 週末{しゅうまつ} は 友{とも}だち と 京都{きょうと} へ 行{い}きました。 土曜日{どようび} の 朝{あさ}、 新幹線{しんかんせん} に 乗{の}りました。 東京{とうきょう} から 京都{きょうと} まで 二時間{にじかん} ぐらい でした。 京都{きょうと} で は 有名{ゆうめい}な お寺{てら} を 三{みっ}つ 見{み}ました。 人{ひと} が とても 多{おお}かった です。 夜{よる} は 旅館{りょかん} に 泊{と}まりました。 晩{ばん}ご飯{はん} は 魚{さかな} と 野菜{やさい} の 料理{りょうり} で、 とても おいしかった です。 日曜日{にちようび} は 雨{あめ} でした から、 お土産{みやげ} を 買{か}って、 早{はや}く 帰{かえ}りました。 疲{つか}れました が、 楽{たの}しかった です。 また 行{い}きたい です。
 en|Last weekend I went to Kyoto with a friend. On Saturday morning we took the shinkansen. It took about two hours from Tokyo to Kyoto. In Kyoto we saw three famous temples. There were a lot of people. At night we stayed at a ryokan, a Japanese inn. Dinner was fish and vegetables, and it was delicious. On Sunday it rained, so we bought souvenirs and went home early. I was tired, but it was fun. I want to go again.
-fr|Le week-end dernier, je suis allé à Kyoto avec un ami. Samedi matin, nous avons pris le shinkansen. De Tokyo à Kyoto, il a fallu environ deux heures. À Kyoto, nous avons visité trois temples célèbres. Il y avait beaucoup de monde. Le soir, nous avons dormi dans un ryokan, une auberge japonaise. Le dîner, du poisson et des légumes, était délicieux. Dimanche, il pleuvait, alors nous avons acheté des souvenirs et nous sommes rentrés tôt. J'étais fatigué, mais c'était super. J'ai envie d'y retourner.
-de|Letztes Wochenende bin ich mit einem Freund nach Kyoto gefahren. Am Samstagmorgen haben wir den Shinkansen genommen. Von Tokyo bis Kyoto hat es etwa zwei Stunden gedauert. In Kyoto haben wir drei berühmte Tempel besichtigt. Es waren sehr viele Leute da. In der Nacht haben wir in einem Ryokan übernachtet, einem japanischen Gasthaus. Zum Abendessen gab es Fisch und Gemüse, und es war lecker. Am Sonntag hat es geregnet, deshalb haben wir Souvenirs gekauft und sind früh nach Hause gefahren. Ich war müde, aber es hat Spaß gemacht. Ich möchte wieder hinfahren.
-zh-Hans|上周末我和朋友去了京都。星期六早上我们坐了新干线，从东京到京都大约两个小时。在京都我们参观了三座有名的寺庙，人非常多。晚上住在日式旅馆。晚饭是鱼和蔬菜做的菜，非常好吃。星期日下雨了，所以我们买了特产就早早回来了。虽然很累，但是很开心。我还想再去。
-ko|지난 주말에 친구하고 교토에 갔어요. 토요일 아침에 신칸센을 탔어요. 도쿄에서 교토까지 두 시간쯤 걸렸어요. 교토에서는 유명한 절을 세 군데 봤어요. 사람이 아주 많았어요. 밤에는 료칸에서 묵었어요. 저녁은 생선과 채소 요리였는데 아주 맛있었어요. 일요일에는 비가 와서 기념품을 사고 일찍 돌아왔어요. 피곤했지만 즐거웠어요. 또 가고 싶어요.
 q|京都{きょうと} へ 何{なに} で 行{い}きました か。|新幹線{しんかんせん} で 行{い}きました。|飛行機{ひこうき} で 行{い}きました。|バス で 行{い}きました。|車{くるま} で 行{い}きました。
 q|お寺{てら} を いくつ 見{み}ました か。|三{みっ}つ です。|二{ふた}つ です。|四{よっ}つ です。|一{ひと}つ です。
 q|日曜日{にちようび} の 天気{てんき} は どう でした か。|雨{あめ} でした。|晴{は}れ でした。|雪{ゆき} でした。|曇{くも}り でした。
