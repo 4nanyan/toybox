@@ -142,7 +142,7 @@
     <path class="arc-spark arc-spark2" d="M2 -22l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#fff"/>
   </svg>`;
   // Course signs (the owner's choice, 2026-11-14): each course is named the way its own speakers name it, as one
-  // neon sign: EN, ES, FR (their own two-letter names, also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as
+  // neon sign: ES, FR (their own two-letter names, also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as
   // Hunminjeongeum wrote it, with arae-a). Never a flag: a language is not a country. Each is drawn from centre
   // lines, one per stroke (no font): ᄒᆞᆫ as one bent tube, the others as hollow tubes (the strokes drawn wide with
   // the same strokes drawn narrow cut out through a mask, so the inside is empty and the glow follows the walls).
@@ -152,14 +152,13 @@
   // sign swells once and settles; the sign left behind fades like an afterglow. Calm mode: it simply comes on
   const SIGN_STEP = 45; // ms between the starts of two strokes
   const SIGNS = {
-    english: 'M12 24V76M12 24H40M12 50H35M12 76H40M56 76V24L88 76V24',
     spanish: 'M12 24V76M12 24H40M12 50H35M12 76H40M87 32Q83 24 72 24Q57 24 57 37Q57 47 72 50Q88 53 88 64Q88 76 72 76Q60 76 55 68',
     french: 'M14 24V76M14 24H42M14 49H37M58 76V24H74Q88 24 88 37Q88 50 74 50H58M72 50L88 76',
     chinese: 'M14 20L22 27M10 44L19 51M9 84L23 62M38 24H82Q77 58 42 86M50 38Q62 68 91 85',
     japanese: 'M28 14V86M28 14H72V86M28 50H72M28 86H72',
     korean: 'M50 4V13M14 20H86M36 37a14 14 0 1 0 28 0a14 14 0 1 0-28 0M50 60.5v1M18 69V90H86'
   };
-  const HOLLOW = new Set(['english', 'spanish', 'french', 'chinese', 'japanese']);
+  const HOLLOW = new Set(['spanish', 'french', 'chinese', 'japanese']);
   const strokesOf = id => (SIGNS[id] || '').split(/(?=M)/).filter(Boolean);
   // .lit: the tube drawn again in light on top, stroke by stroke (pathLength 1, so one dash value draws any
   // stroke); it is always in the drawing and shown only on the picked sign, so a pick redraws nothing

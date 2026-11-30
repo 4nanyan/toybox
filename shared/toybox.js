@@ -412,7 +412,7 @@
   // Text fields are keyed by language id; English is the fallback (zh-Hant falls back to zh-Hans first)
   // A level step made of small parts (about 50 items each) that share one study app.
   // counts: { words: [49, 49], chars: [50], grammar: [44] }
-  // Part sizes of the sentence levels (English and French share one set: sentences/src/<level>.txt)
+  // Part sizes of the sentence levels (French C2 takes its shared parts from one set: sentences/src/c2.txt)
   // BEGIN SENT_SIZES (written by sentences/tools/build.py; do not edit by hand)
   const SENT_SIZES = {
     'c2': {"grammar":[40,40],"examples":[40],"talk":[30,30],"reading":[24]},
@@ -420,8 +420,6 @@
     'ko-topik1': {"words":[50,51,50,50,52,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
     'ko-hangul': {"batchim":[50]},
     'es-sounds': {"sounds":[51],"spelling":[41]},
-    'en-a1': {"grammar":[40,40],"talk":[30,30],"words":[50,51,50,50,51,50],"reading":[24]},
-    'en-sounds': {"sounds":[50],"spelling":[41]},
     'es-a2': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,51,50,50],"reading":[24]},
     'fr-a1': {"grammar":[40,40],"talk":[30,30],"words":[50,52,50,50,51,51],"reading":[24]},
     'ja-kana': {"hiraganaPlus":[25,33],"katakana":[46],"katakanaPlus":[25,45]},
@@ -430,20 +428,15 @@
     'fr-sounds': {"sounds":[50],"spelling":[43]},
     'es-b1': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'ko-topik3': {"words":[50,50,50,50,50,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
-    'en-a2': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'es-b2': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'ko-topik4': {"words":[50,50,50,50,50,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
     'ja-n4': {"words":[50,51,53,51,50,50,51,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
-    'en-b1': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'es-c1': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'ko-topik5': {"words":[50,50,50,50,50,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
     'es-c2': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
-    'en-b2': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'ja-n3': {"words":[50,50,50,50,50,50,50,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
     'ko-topik6': {"words":[50,50,50,50,50,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
-    'en-c1': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'ja-n2': {"words":[50,50,50,50,50,50,50,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
-    'en-c2': {"words":[50,50,50,50,50,50]},
     'fr-a2': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
     'ja-n1': {"words":[50,50,50,50,50,50,50,50],"grammar":[40,40],"talk":[30,30],"reading":[24]},
     'fr-b1': {"grammar":[40,40],"talk":[30,30],"words":[50,50,50,50,50,50],"reading":[24]},
@@ -491,12 +484,12 @@
   }
 
   // A course's glyph is the way its own speakers name the language, as one sign (2026-11-14; the arcade's neon signs
-  // show the same six): EN, ES, FR (also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as Hunminjeongeum wrote it, with
+  // show the same five): ES, FR (also ISO 639-1), 汉 (汉语), 日 (日本語) and ᄒᆞᆫ (한 as Hunminjeongeum wrote it, with
   // arae-a). ᄒᆞᆫ is drawn here: fonts seldom compose old Hangul. Thin horizontals and thick verticals, as in the
   // Myeongjo the other glyphs are set in; it takes the size and colour of the text around it (.glyph-svg)
   const GLYPH_HON = '<svg class="glyph-svg" viewBox="0 0 100 100" aria-hidden="true"><path class="k" d="M50 5V15M20 68V90"/><path class="t" d="M15 22H85M20 90H87M36 39a14 14 0 1 0 28 0a14 14 0 1 0-28 0"/><circle cx="50" cy="62" r="5.2"/></svg>';
   // Language of each course glyph, so serif fonts are matched per script
-  const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', english: 'en', french: 'fr', spanish: 'es' };
+  const GLYPH_LANG = { japanese: 'ja', chinese: 'zh-Hans', korean: 'ko', french: 'fr', spanish: 'es' };
 
   // ACCA BT: [part id, syllabus code, live outcomes, title] in code order, and the parts that have content
   const ACCA_BT_PARTS = [
@@ -784,60 +777,6 @@
       ]
     },
     {
-      id: 'english',
-      glyph: 'EN',
-      glyphClass: 'glyph-latin',
-      color: '#6d4bd8',
-      name: { en: 'English', fr: 'Anglais', 'zh-Hans': '英语', ja: '英語', ko: '영어', de: 'Englisch' },
-      goal: { en: 'The language the world meets in, from hello to the perfect phrase', fr: 'La langue où le monde se retrouve, du premier bonjour à la phrase juste', 'zh-Hans': '世界相遇的语言，从一声问候到恰到好处的一句话', ja: '世界が出会う言葉。最初のあいさつから、ぴたりと決まる一文まで', ko: '세상이 만나는 언어, 첫인사부터 꼭 맞는 한 문장까지', de: 'Die Sprache, in der sich die Welt trifft, vom ersten Hello bis zur perfekten Formulierung' },
-      steps: [
-        {
-          id: 'en-sounds', href: 'english/sounds/',
-          parts: makeParts('sentences/', 'en-sounds', SENT_SIZES['en-sounds']),
-          name: { en: 'Sounds and spelling', fr: 'Sons et orthographe', 'zh-Hans': '发音与拼写', ja: '発音とつづり', ko: '발음과 철자', de: 'Laute und Rechtschreibung' },
-          desc: { en: 'Hear it, say it, spell it', fr: 'L’entendre, le dire, l’écrire', 'zh-Hans': '听得出、说得出、写得对', ja: '聞いて、言って、つづる', ko: '듣고, 말하고, 쓰기', de: 'Hören, sprechen, schreiben' }
-        },
-        {
-          id: 'en-a1', href: 'english/a1/',
-          parts: makeParts('sentences/', 'en-a1', SENT_SIZES['en-a1']),
-          name: { en: 'A1', fr: 'A1', 'zh-Hans': 'A1', ja: 'A1', ko: 'A1', de: 'A1' },
-          desc: { en: 'Beginner · greetings, numbers, shopping, family', fr: 'Débutant · salutations, nombres, achats, famille', 'zh-Hans': '入门 · 问候、数字、购物、家人', ja: '入門 · あいさつ、数字、買い物、家族', ko: '입문 · 인사, 숫자, 쇼핑, 가족', de: 'Anfänger · Begrüßungen, Zahlen, Einkaufen, Familie' }
-        },
-        {
-          id: 'en-a2', href: 'english/a2/',
-          parts: makeParts('sentences/', 'en-a2', SENT_SIZES['en-a2']),
-          name: { en: 'A2', fr: 'A2', 'zh-Hans': 'A2', ja: 'A2', ko: 'A2', de: 'A2' },
-          desc: { en: 'Elementary · the past, plans, transport, health', fr: 'Élémentaire · le passé, les projets, les transports, la santé', 'zh-Hans': '初级 · 过去、计划、交通、健康', ja: '初級 · 過去、予定、交通、健康', ko: '초급 · 지난 일, 계획, 교통, 건강', de: 'Grundstufe · Vergangenheit, Pläne, Verkehr, Gesundheit' }
-        },
-        {
-          id: 'en-b1', href: 'english/b1/',
-          parts: makeParts('sentences/', 'en-b1', SENT_SIZES['en-b1']),
-          name: { en: 'B1', fr: 'B1', 'zh-Hans': 'B1', ja: 'B1', ko: 'B1', de: 'B1' },
-          desc: { en: 'Intermediate · opinions, work, media, feelings', fr: 'Intermédiaire · opinions, travail, médias, sentiments', 'zh-Hans': '中级 · 观点、工作、媒体、情感', ja: '中級 · 意見、仕事、メディア、気持ち', ko: '중급 · 의견, 일, 미디어, 감정', de: 'Mittelstufe · Meinungen, Arbeit, Medien, Gefühle' }
-        },
-        {
-          id: 'en-b2', href: 'english/b2/',
-          parts: makeParts('sentences/', 'en-b2', SENT_SIZES['en-b2']),
-          name: { en: 'B2', fr: 'B2', 'zh-Hans': 'B2', ja: 'B2', ko: 'B2', de: 'B2' },
-          desc: { en: 'Upper intermediate · debate, business, science, society', fr: 'Intermédiaire avancé · débats, affaires, sciences, société', 'zh-Hans': '中高级 · 辩论、商业、科学、社会', ja: '中上級 · 議論、ビジネス、科学、社会', ko: '중상급 · 토론, 비즈니스, 과학, 사회', de: 'Obere Mittelstufe · Debatten, Wirtschaft, Wissenschaft, Gesellschaft' }
-        },
-        {
-          id: 'en-c1', href: 'english/c1/',
-          parts: makeParts('sentences/', 'en-c1', SENT_SIZES['en-c1']),
-          name: { en: 'C1', fr: 'C1', 'zh-Hans': 'C1', ja: 'C1', ko: 'C1', de: 'C1' },
-          desc: { en: 'Advanced · academic English, negotiation, law, the arts', fr: 'Avancé · anglais universitaire, négociation, droit, arts', 'zh-Hans': '高级 · 学术英语、谈判、法律、艺术', ja: '上級 · 学術英語、交渉、法律、芸術', ko: '고급 · 학술 영어, 협상, 법, 예술', de: 'Fortgeschritten · Wissenschaftssprache, Verhandlungen, Recht, Kunst' }
-        },
-        {
-          id: 'en-c2', href: 'english/c2/',
-          // English-only word parts (data/en-c2.js), then the C2 set shared with the French course (data/c2.js)
-          parts: [...makeParts('sentences/', 'en-c2', SENT_SIZES['en-c2']),
-            ...makeParts('sentences/', 'en-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, 'c2')],
-          name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2', de: 'C2' },
-          desc: { en: 'Proficient · nuance, law, finance, literature, idioms', fr: 'Maîtrise · nuances, droit, finance, littérature, expressions', 'zh-Hans': '精通 · 细微差别、法律、金融、文学、习语', ja: '最上級 · ニュアンス、法律、金融、文学、慣用句', ko: '최고급 · 뉘앙스, 법, 금융, 문학, 관용구', de: 'Sehr fortgeschritten · Nuancen, Recht, Finanzen, Literatur, Redewendungen' }
-        }
-      ]
-    },
-    {
       id: 'french',
       glyph: 'FR',
       glyphClass: 'glyph-latin',
@@ -884,7 +823,7 @@
         {
           id: 'fr-c2', href: 'french/c2/',
           // French-only word parts (data/fr-c2.js, which also holds the French lessons and notes of the shared parts),
-          // then the C2 set shared with the English course (data/c2.js)
+          // then the C2 set of the old shared sentence levels (data/c2.js)
           parts: [...makeParts('sentences/', 'fr-c2', SENT_SIZES['fr-c2']),
             ...makeParts('sentences/', 'fr-c2', { grammar: [40, 40], examples: [40], talk: [30, 30], reading: [24] }, 'c2')],
           name: { en: 'C2', fr: 'C2', 'zh-Hans': 'C2', ja: 'C2', ko: 'C2', de: 'C2' },
@@ -1066,8 +1005,7 @@
   }
 
   let lang = detectLang();
-  // Content missing in the page language falls back to English (a course with no English, the English course, to its
-  // first language), never to "undefined"
+  // Content missing in the page language falls back to English (a course with no English to its first language), never to "undefined"
   const pick = field => field[lang] || (lang === 'zh-Hant' && field['zh-Hans']) || field.en || Object.values(field).find(v => v) || '';
   const esc = x => String(x).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
@@ -1483,7 +1421,7 @@
   // { mastered } under a catalog storageKey takes part without extra code.
   // The old English and French sentence steps were taken down (2026-11-02); the new courses use different cards,
   // so their saved progress, review items and arcade records are deleted rather than kept unused
-  // Only the retired sentence steps' own parts (their kinds), never the new per-language levels (en-a1-words-1-v1…)
+  // Only the retired sentence steps' own parts (their kinds), never the new per-language levels (fr-a1-words-1-v1…)
   const OLD_SENT = /^(en|fr)-(a1-(meet|daily|out)|a2-(past|plans|health)|b1-(opinions|work|stories)|b2-(debate|society|tact)|idioms-(feelings|effort|chatter|sayings)|writing-(linking|essays|emails|reports))-\d{1,2}-v1$/;
   function dropOldSentences() {
     try {
@@ -1496,6 +1434,38 @@
     } catch (e) {}
     const R = window.ToyboxReview;
     if (R) { const stale = R.ids().filter(id => OLD_SENT.test(id.slice(0, id.indexOf('|')))); if (stale.length) R.remove(stale); }
+    dropEnglish();
+  }
+  // The English course was deleted (2026-12-01): its parts' progress (en-<level>-<kind>-<n>-v1), their review items
+  // and words to learn, its arcade records (track ids en-…, the review-box pack mine-english), its placement and
+  // the Continue card that pointed at it go too
+  const EN_PART = /^en-(sounds|a1|a2|b1|b2|c1|c2)-[A-Za-z]+-\d{1,2}-v1$/;
+  const enId = id => EN_PART.test(String(id).slice(0, String(id).indexOf('|')));
+  function dropEnglish() {
+    try {
+      Object.keys(localStorage).filter(k => EN_PART.test(k)).forEach(k => localStorage.removeItem(k));
+      const enRec = k => /^en-|^mine-english\|/.test(k);
+      [...ARCADE_RECS, 'arcade-grades-v1'].forEach(key => {
+        const v = JSON.parse(localStorage.getItem(key) || 'null');
+        if (!v || typeof v !== 'object' || Array.isArray(v)) return;
+        const old = Object.keys(v).filter(enRec);
+        if (old.length) { old.forEach(k => delete v[k]); localStorage.setItem(key, JSON.stringify(v)); }
+      });
+      const learn = JSON.parse(localStorage.getItem('toybox-learn-v1') || 'null');
+      if (learn && learn.items && typeof learn.items === 'object') {
+        const old = Object.keys(learn.items).filter(enId);
+        if (old.length) { old.forEach(k => delete learn.items[k]); localStorage.setItem('toybox-learn-v1', JSON.stringify(learn)); }
+      }
+      const pl = readPlaced();
+      if (pl.english) { delete pl.english; localStorage.setItem(PLACED_KEY, JSON.stringify(pl)); }
+      const hid = JSON.parse(localStorage.getItem(HIDE_KEY) || '[]');
+      if (Array.isArray(hid) && hid.includes('english')) localStorage.setItem(HIDE_KEY, JSON.stringify(hid.filter(x => x !== 'english')));
+      const last = JSON.parse(localStorage.getItem('toybox-last-v1') || 'null');
+      if (last && (last.course === 'english' || EN_PART.test(String(last.key)))) localStorage.removeItem('toybox-last-v1');
+      if (EN_PART.test(localStorage.getItem('toybox-recent') || '')) localStorage.removeItem('toybox-recent');
+    } catch (e) {}
+    const R = window.ToyboxReview;
+    if (R) { const stale = R.ids().filter(enId); if (stale.length) R.remove(stale); }
   }
   function seedReview() {
     const R = window.ToyboxReview;
@@ -1725,7 +1695,7 @@
     namesAsked = true;
     const go = () => {
       const s = document.createElement('script');
-      s.src = `${root}shared/part-names.js?v=2026-11-24.13`;
+      s.src = `${root}shared/part-names.js?v=2026-11-30.1`;
       s.onload = () => {
         nameParts();
         if (ToyboxApp.named) ToyboxApp.named(u.storageKey, u.title || {});

@@ -47,7 +47,6 @@ CJK_LANGS = {'zh-Hans', 'ja', 'ko'}
 UNUSED = {'fr'}  # page languages no longer offered: their columns stay in the files, unchecked
 # Lower levels first: a word card should not come back in a later level of the same course
 COURSE_ORDER = {
-    'en': ['en-sounds', 'en-a1', 'en-a2', 'en-b1', 'en-b2', 'en-c1', 'en-c2'],
     'es': ['es-sounds', 'es-a1', 'es-a2', 'es-b1', 'es-b2', 'es-c1', 'es-c2'],
     'fr': ['fr-sounds', 'fr-a1', 'fr-a2', 'fr-b1', 'fr-b2', 'fr-c1', 'fr-c2'],
     'ja': ['ja-kana', 'ja-n5', 'ja-n4', 'ja-n3', 'ja-n2', 'ja-n1'],
@@ -589,19 +588,19 @@ def live_levels():
         if not done:
             out.append((level, app, kinds))
         elif out[done[0]][2] is not None:
-            # A step listing parts from two sets (English C2: its own words, then the shared C2): all kinds of each
+            # A step listing parts from two sets (French C2: its own words, then the shared C2): all kinds of each
             out[done[0]] = (level, app, None if kinds is None else out[done[0]][2] + kinds)
     return out
 
 
-SHARED_SETS = ('c2', 'idioms', 'writing')
+SHARED_SETS = ('c2',)
 
 
 def sentence_files(level):
-    """The data files of a sentences level: English and French share their C2, idioms and writing sets
-    (sentences/data/<set>.js); word parts are never shared and live in sentences/data/<level>.js (English C2)."""
+    """The data files of a sentences level: French C2 takes its other parts from the shared C2 set
+    (sentences/data/c2.js); word parts are never shared and live in sentences/data/<level>.js (French C2)."""
     taught, rest = level.split('-', 1)
-    if taught in ('en', 'fr') and rest in SHARED_SETS:
+    if taught == 'fr' and rest in SHARED_SETS:
         own = f'sentences/data/{level}.js'
         return [f'sentences/data/{rest}.js'] + ([own] if os.path.exists(os.path.join(ROOT, own)) else [])
     return [f'sentences/data/{level}.js']

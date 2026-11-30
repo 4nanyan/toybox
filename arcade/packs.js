@@ -24,15 +24,7 @@
   // (French names stay in the list, unused: French is no longer a UI language)
   const N = (en, fr, zh, ja, ko) => ({ en, fr, 'zh-Hans': zh, ja, ko, de: DE_NAMES[en] || en });
   const ALL_COURSES = [
-    // English, Spanish and French: the word parts of each level (sentences/data/<file>.js), like the other languages
-    { id: 'english', name: 'English', lang: 'en', study: '../english/', tracks: [
-      { id: 'en-a1-words', file: 'en-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
-      { id: 'en-a2-words', file: 'en-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
-      { id: 'en-b1-words', file: 'en-b1', bpm: 110, kind: 'words', name: N('B1 words', 'Mots B1', 'B1 词汇', 'B1 単語', 'B1 단어') },
-      { id: 'en-b2-words', file: 'en-b2', bpm: 130, kind: 'words', name: N('B2 words', 'Mots B2', 'B2 词汇', 'B2 単語', 'B2 단어') },
-      { id: 'en-c1-words', file: 'en-c1', bpm: 105, kind: 'words', name: N('C1 words', 'Mots C1', 'C1 词汇', 'C1 単語', 'C1 단어') },
-      { id: 'en-c2-words', file: 'en-c2', bpm: 125, kind: 'words', name: N('C2 words', 'Mots C2', 'C2 词汇', 'C2 単語', 'C2 단어') }
-    ] },
+    // Spanish and French: the word parts of each level (sentences/data/<file>.js), like the other languages
     { id: 'spanish', name: 'Español', lang: 'es', study: '../spanish/', tracks: [
       { id: 'es-a1-words', file: 'es-a1', bpm: 100, kind: 'words', name: N('A1 words', 'Mots A1', 'A1 词汇', 'A1 単語', 'A1 단어') },
       { id: 'es-a2-words', file: 'es-a2', bpm: 120, kind: 'words', name: N('A2 words', 'Mots A2', 'A2 词汇', 'A2 単語', 'A2 단어') },
@@ -103,8 +95,8 @@
     }
     return null;
   };
-  // English, Spanish and French packs have the same names (A1 words …): outside its course a pack is named with it
-  const trackName = (c, t, withCourse) => (withCourse && /^(english|french|spanish)$/.test(c.id) && c.tracks.some(x => x.kind === 'words')
+  // Spanish and French packs have the same names (A1 words …): outside its course a pack is named with it
+  const trackName = (c, t, withCourse) => (withCourse && /^(french|spanish)$/.test(c.id) && c.tracks.some(x => x.kind === 'words')
     ? `${c.name} ${pick(t.name)}` : pick(t.name));
 
   // ---------- My review boxes: which saved parts can be played here ----------
@@ -115,9 +107,9 @@
     [/^zh-(hsk[1-6])-(words)-(\d{1,2})-v1$/, 'chinese', 'zh'],
     [/^(hiragana)-studio-v1$/, 'japanese', 'script'],
     [/^(hangul)-studio-v1$/, 'korean', 'script'],
-    // Word parts of the sentences app (en-a1-words-3-v1, ja-n5-words-1-v1, ko-topik2-words-4-v1) and its katakana
+    // Word parts of the sentences app (es-a1-words-3-v1, ja-n5-words-1-v1, ko-topik2-words-4-v1) and its katakana
     // parts (ja-kana-katakana-1-v1), for the sets that have a pack here
-    [/^((?:en|es|fr)-(?:a1|a2|b1|b2|c1|c2)|ja-n[1-5]|ko-topik[1-6])-(words)-(\d{1,2})-v1$/, null, 'words'],
+    [/^((?:es|fr)-(?:a1|a2|b1|b2|c1|c2)|ja-n[1-5]|ko-topik[1-6])-(words)-(\d{1,2})-v1$/, null, 'words'],
     [/^(ja-kana)-(katakana|katakanaPlus)-(\d{1,2})-v1$/, null, 'kana']
   ];
   // Which course plays a sentences-app set: the one with a live pack made from that file

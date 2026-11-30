@@ -36,7 +36,7 @@ ZH_DE_AT = {'words': [7], 'grammar': [14, 15], 'examples': [9], 'talk': [14, 15]
 
 def no_de(row, i):
     return len(row) <= i or not str(row[i] or '').strip()
-COURSE_OF = {'en': 'English', 'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'ja': 'Japanese'}
+COURSE_OF = {'fr': 'French', 'es': 'Spanish', 'ko': 'Korean', 'ja': 'Japanese'}
 
 LOADER = r"""
 const fs = require('fs'), vm = require('vm');
@@ -78,8 +78,8 @@ def live_ids():
     with open(os.path.join(ROOT, 'shared', 'toybox.js'), encoding='utf8') as f:
         src = f.read()
     ids = set(re.findall(r"makeParts\('[a-z/]+', '([a-z0-9-]+)'", src))
-    # English and French C2 share sentences/data/c2.js
-    if ids & {'en-c2', 'fr-c2'}:
+    # French C2 takes its other parts from sentences/data/c2.js
+    if 'fr-c2' in ids:
         ids.add('c2')
     return ids
 
@@ -93,7 +93,7 @@ def sentence_levels(live):
         D = load(os.path.join('sentences', 'data', name))['SENTENCES']
         lid = D.get('id') or name[:-3]
         prefix = lid.split('-')[0]
-        course = COURSE_OF.get(prefix, 'English and French (shared)')
+        course = COURSE_OF.get(prefix, 'French (shared C2)')
         has_de = 'de' in (D.get('cols') or [])
         count = {
             'rows': 0 if has_de else sum(len(r) for r in D.get('rows', {}).values()),

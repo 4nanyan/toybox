@@ -17,7 +17,7 @@
   if (window.ToyboxApp) return;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-11-30.8';
+  const BUILD = '2026-11-30.9';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -257,7 +257,7 @@
   }
 
   // ---------- Continue: the part opened last ----------
-  const COURSE_OF = { zh: 'chinese', ja: 'japanese', hiragana: 'japanese', ko: 'korean', hangul: 'korean', en: 'english', fr: 'french', es: 'spanish', acca: 'acca' };
+  const COURSE_OF = { zh: 'chinese', ja: 'japanese', hiragana: 'japanese', ko: 'korean', hangul: 'korean', fr: 'french', es: 'spanish', acca: 'acca' };
   const courseOfKey = k => COURSE_OF[String(k).split('-')[0]] || null;
   const relUrl = () => (location.href.startsWith(ROOT) ? location.href.slice(ROOT.length).split('#')[0] : '');
   function opened(key, total) {

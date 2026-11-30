@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Sentences · Toybox</title>
-  <meta name="description" content="Learn English and French through everyday sentences, idioms and writing phrases.">
+  <meta name="description" content="Learn French, Spanish, Japanese and Korean words and sentences.">
   <meta name="theme-color" content="#f6f3ed">
   <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Sentences · Toybox">
-  <meta property="og:description" content="Learn English and French through everyday sentences, idioms and writing phrases.">
+  <meta property="og:description" content="Learn French, Spanish, Japanese and Korean words and sentences.">
   <meta property="og:image" content="https://nanyan4.github.io/toybox/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="/toybox/toybox-icon-32.png?v=4">
@@ -263,9 +263,9 @@
   </header>
   <main class="page" id="page"><p class="msg">…</p></main>
 
-  <script src="i18n.js?v=2026-11-12.2"></script>
+  <script src="i18n.js?v=2026-11-30.1"></script>
   <script src="../shared/review.js?v=2026-11-25.1"></script>
-  <script src="../shared/app.js?v=2026-11-30.8"></script>
+  <script src="../shared/app.js?v=2026-11-30.9"></script>
   <script>
   (() => {
     'use strict';
@@ -277,7 +277,6 @@
     const LANG_KEY = 'toybox-lang';
     const PREFS_KEY = 'sentences-prefs';
     const COURSE = {
-      en: { col: 0, speech: 'en-GB', color: '#6d4bd8', rgb: '109, 75, 216', dir: 'english' },
       fr: { col: 1, speech: 'fr-FR', color: '#1f7a8c', rgb: '31, 122, 140', dir: 'french' },
       // Spanish data files keep their own column order (D.cols: es, en, fr, zh-Hans, ja, ko)
       es: { col: 0, speech: 'es-ES', color: '#c2410c', rgb: '194, 65, 12', dir: 'spanish', file: 'es-' },
@@ -313,11 +312,12 @@
     const learning = () => wanted.size > 0;
     const APPT = () => (window.ToyboxApp ? ToyboxApp.text(document.documentElement.lang || lang) : null);
     // Cache versions of the data files that changed after 2026-10-31
-    const DATA_V = { c2: '2026-11-12.3', 'es-a1': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'en-a1': '2026-11-12.2', 'en-sounds': '2026-11-12.2', 'es-a2': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'ja-kana': '2026-11-12.1', 'ja-n4': '2026-11-12.2', 'ja-n5': '2026-11-12.2', 'ko-topik2': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'en-a2': '2026-11-11.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'en-b1': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'en-b2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'en-c1': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'en-c2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1', 'fr-c1': '2026-11-12.1', 'fr-c2': '2026-11-12.1' };
-    const SHARED = ['c2', 'idioms', 'writing'];
-    const m = setId.match(/^(en|fr|es|ko|ja)-(a1|a2|b1|b2|c1|c2|idioms|writing|topik[1-6]|sounds|hangul|kana|n[1-5])-([a-zA-Z]+)-(\d{1,2})$/);
+    const DATA_V = { c2: '2026-11-12.3', 'es-a1': '2026-11-12.1', 'es-sounds': '2026-11-12.1', 'ko-topik1': '2026-11-12.1', 'ko-hangul': '2026-11-12.1', 'es-a2': '2026-11-12.1', 'es-b1': '2026-11-12.1', 'fr-a1': '2026-11-12.1', 'fr-sounds': '2026-11-12.1', 'ja-kana': '2026-11-12.1', 'ja-n4': '2026-11-12.2', 'ja-n5': '2026-11-12.2', 'ko-topik2': '2026-11-12.1', 'ko-topik3': '2026-11-12.1', 'es-b2': '2026-11-11.1', 'ko-topik4': '2026-11-11.1', 'ko-topik5': '2026-11-12.1', 'es-c1': '2026-11-12.1', 'es-c2': '2026-11-12.1', 'ja-n3': '2026-11-12.2', 'ko-topik6': '2026-11-12.1', 'ja-n2': '2026-11-12.1', 'fr-a2': '2026-11-12.1', 'ja-n1': '2026-11-12.1', 'fr-b1': '2026-11-12.1', 'fr-b2': '2026-11-12.1', 'fr-c1': '2026-11-12.1', 'fr-c2': '2026-11-12.1' };
+    const SHARED = ['c2'];
+    const m = setId.match(/^(fr|es|ko|ja)-(a1|a2|b1|b2|c1|c2|topik[1-6]|sounds|hangul|kana|n[1-5])-([a-zA-Z]+)-(\d{1,2})$/);
     const LV = m ? m[2] : '';
-    const taught = m ? m[1] : 'en';
+    // (a set not found is shown on the French course's colours: any course but one teaching a page language)
+    const taught = m ? m[1] : 'fr';
     const C = COURSE[taught];
     document.documentElement.style.setProperty('--c', C.color);
     document.documentElement.style.setProperty('--c-rgb', C.rgb);
@@ -335,7 +335,7 @@
         const id = x.startsWith('zh') ? (/^zh-(hant|tw|hk|mo)\b/.test(x) ? 'zh-Hant' : 'zh-Hans') : x.split('-')[0];
         if (LANG_IDS.includes(id)) return id;
       }
-      // English, or in the English course the first language after it (the list's order starts with Deutsch)
+      // English, or else the first language offered (the list's order starts with Deutsch)
       return ['en', 'zh-Hans', 'zh-Hant', 'ja', 'ko'].find(id => LANG_IDS.includes(id)) || LANG_IDS[0];
     }
     // pageLang: the page language (picker, <html lang>, saved choice); lang: the language of the texts and data read.
@@ -439,17 +439,8 @@
       return [...group(before), chunk, ...group(after)];
     }
 
-    const CONTRACTIONS = {
-      "i'm": 'i am', "you're": 'you are', "it's": 'it is', "what's": 'what is', "that's": 'that is', "there's": 'there is',
-      "he's": 'he is', "she's": 'she is', "we're": 'we are', "they're": 'they are', "don't": 'do not', "doesn't": 'does not',
-      "isn't": 'is not', "aren't": 'are not', "can't": 'cannot', 'can not': 'cannot', "i'd": 'i would', "i'll": 'i will',
-      "i've": 'i have', "let's": 'let us', "won't": 'will not'
-    };
     function norm(s, keepAccents) {
       let x = s.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?¿¡;:«»"()…  ]/g, ' ').replace(/\s+/g, ' ').trim();
-      if (taught === 'en') {
-        Object.entries(CONTRACTIONS).forEach(([a, b]) => { x = x.replace(new RegExp(`(^| )${a.replace("'", "'")}(?= |$)`, 'g'), `$1${b}`); });
-      }
       if (!keepAccents) x = x.normalize('NFD').replace(/[̀-ͯ]/g, '');
       return x;
     }
@@ -496,8 +487,8 @@
       return true;
     }
     // Translations keep their spaces (plain() also folds Japanese text, which is only for the taught column)
-    // Content in the page language; where the data has none (German, until it is written) English, and in the English
-    // course, which teaches English, the first other language. trTag: the lang attribute for what trCol() reads
+    // Content in the page language; where the data has none (German, until it is written) English, else the first
+    // other language. trTag: the lang attribute for what trCol() reads
     const FALLBACK = ['en', 'fr', 'zh-Hans', 'ja', 'ko'];
     const hasCol = l => { const c = colOf(l); return c !== undefined && c >= 0; };
     const trLang = () => [lang, ...FALLBACK].find(l => l !== taught && hasCol(l)) || lang;
@@ -927,7 +918,7 @@
       const sizes = D.parts[kind];
       if (partNo < sizes.length) return `?set=${taught}-${LV}-${kind}-${partNo + 1}`;
       const k = kinds[kinds.indexOf(kind) + 1];
-      // A level whose word parts have their own file (English C2) goes on to the shared set's first part
+      // A level whose word parts have their own file (French C2) goes on to the shared set's first part
       if (!k && kind === 'words' && SHARED.includes(LV) && !off.includes('grammar')) return `?set=${taught}-${LV}-grammar-1`;
       return k ? `?set=${taught}-${LV}-${k}-1` : null;
     }
@@ -984,7 +975,7 @@
       loadHant();
       const pt = D && D.titles && D.titles[kind] && D.titles[kind][partNo - 1];
       if (D && !nameSaved && window.ToyboxApp && ToyboxApp.named) { nameSaved = true; ToyboxApp.named(storageKey, pt || {}); }
-      // English and French name their old sentence levels; other courses use CEFR or TOPIK, or the step's name
+      // CEFR levels, TOPIK or JLPT, or else the step's name
       const lvName = /^[abc][12]$/.test(LV) ? LV.toUpperCase() : /^topik/.test(LV) ? LV.replace('topik', 'TOPIK ')
         : /^n[1-5]$/.test(LV) ? 'JLPT ' + LV.toUpperCase() : T.levels[LV] || LV;
       const title = D ? `${lvName} · ${T.kinds[kind] || kind}${pt ? ' · ' + loc(pt) : ''}` : T.course[taught];
@@ -1082,9 +1073,9 @@
     // The part opened last: Today's Continue card opens it again (shared/app.js)
     if (window.ToyboxApp) ToyboxApp.opened(storageKey);
     const script = document.createElement('script');
-    // English and French share their C2, idioms and writing sets (data/<level>.js); every other level has a file
-    // per language (data/<lang>-<level>.js). Word parts are never shared: English C2 words are in data/en-c2.js
-    const FILE = (taught === 'en' || taught === 'fr') && SHARED.includes(m[2]) && m[3] !== 'words' ? m[2] : `${taught}-${m[2]}`;
+    // French C2 takes its grammar, examples, conversation and reading parts from the shared C2 set (data/c2.js); every
+    // other level has a file per language (data/<lang>-<level>.js). Word parts are never shared: data/fr-c2.js
+    const FILE = taught === 'fr' && SHARED.includes(m[2]) && m[3] !== 'words' ? m[2] : `${taught}-${m[2]}`;
     script.src = `data/${FILE}.js?v=${DATA_V[FILE] || '2026-10-31.3'}`;
     // A course whose own set also explains the shared parts (French C2: data/fr-c2.js, "@shared c2" in its source)
     // adds that set's lessons and notes for this part to the shared data

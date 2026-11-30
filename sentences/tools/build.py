@@ -1,6 +1,6 @@
 """Build sentences/data/<level>.js from sentences/src/<level>.txt.
 
-Usage (from the repo root): python3 sentences/tools/build.py a1 a2 b1 b2 idioms writing c2
+Usage (from the repo root): python3 sentences/tools/build.py c2 fr-c2 es-a1 ...
 Each source line is part|English|French|Chinese|Japanese|Korean with one [key phrase] in English
 and French. Parts keep the order in which they first appear.
 A part written kind.N (grammar.1, grammar.2) is part N of that kind; a plain name is a kind with one part.
@@ -12,8 +12,7 @@ A source may start with "@cols" (its language columns) and "@taught" (the column
 the default is "@cols en fr zh-Hans ja ko" and "@taught en fr". Spanish: "@cols es en fr zh-Hans ja ko",
 "@taught es", in sentences/src/es-<level>.txt (data/es-<level>.js, stored with its "cols").
 "@names" (optional, after @cols) lists the languages of the @title and @goal lines when they are more than the UI
-languages: the English course writes "@names en fr zh-Hans ja ko" so its part names and goals also have English,
-which the course pages show in an English page (the sentences app itself offers no English for it).
+languages (e.g. "@names en fr zh-Hans ja ko" gives the part names and goals in those languages too).
 In long sentences (more than LONG words) the app types only the key phrase and keeps it as one
 tile when ordering, so there the brackets must sit on word boundaries.
 "@shared <set>" (French C2: "@shared c2") says that the course also uses the parts of a set shared with another

@@ -34,7 +34,7 @@ async function route(context, root, overrides) {
 const external = [];
 
 async function open(opts = {}) {
-  const root = opts.root || '/home/user/toybox';
+  const root = opts.root || path.resolve(__dirname, '..', '..', '..');
   const browser = opts.browser || await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'].concat(opts.args || []) });
   const dev = opts.device ? devices[opts.device] : null;
   const context = await browser.newContext(Object.assign({}, dev || { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 }, opts.context || {}, { serviceWorkers: 'block' }));
