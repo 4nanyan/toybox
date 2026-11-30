@@ -14,8 +14,10 @@ State (2026-11-30, UTC):
   LW 21) are queued; fetch them one at a time, 45 s apart, waiting 30 minutes when refused. Then per paper:
   sections (one agent per about 10 videos), starts (one agent per about 25 outcomes), the check, build, release.
 
-Captions: `youtube-transcript-api` (pip, into a temporary folder), `YouTubeTranscriptApi().fetch(id,
-languages=['en', 'en-GB', 'en-US'])`. yt-dlp 2025.10.14, the last that runs on the Mac's Python 3.9, no longer reads
+Captions: `acca/tools/lectures/captions.py <tmp folder> aa tx fa lw ma fr` (its header says how to install
+`youtube-transcript-api` into a temporary folder); it queues every long video without sections yet, and can be run
+again and again. On 2026-11-30 YouTube refused this IP from about 01:30 to at least 05:00 (UTC) after about 30 quick
+requests in the morning: start it on a fresh day, and never fetch fast. yt-dlp 2025.10.14, the last that runs on the Mac's Python 3.9, no longer reads
 YouTube. The captions stay outside the repository: they are OpenTuition's lectures.
 
 The player (lecture.js): a section starts at its start and stays inside it: iOS ignores YouTube's `end=`, so the page
