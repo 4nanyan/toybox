@@ -15,7 +15,11 @@ Captions: `youtube-transcript-api` (pip, into a temporary folder), `YouTubeTrans
 languages=['en', 'en-GB', 'en-US'])`. yt-dlp 2025.10.14, the last that runs on the Mac's Python 3.9, no longer reads
 YouTube. The captions stay outside the repository: they are OpenTuition's lectures.
 
-Not checked: the sheet in a real browser (the Mac had no browser for Playwright; lecture.js was run in Node against
-the built data with a stand-in page: titles, "from m:ss · n min", the player's `start`).
+The player (lecture.js): a section starts at its start and stays inside it: iOS ignores YouTube's `end=`, so the page
+listens to the player's time through YouTube's iframe messages (`enablejsapi=1`; no script loaded from YouTube),
+jumps back to the start when moved before it, and at the end pauses and goes back to the start. Checked in Node with
+a stand-in player, and by the owner on an iPhone (Safari, 2026-11-30): starts, stays inside, pauses at the end.
+YouTube's ads cannot be removed in the embedded player (it never knows the viewer's account; Safari blocks the
+cookies); an "Open in YouTube" link was tried and dropped at the owner's word.
 
 The other five papers already have a video per section; decide later whether they need this too.
