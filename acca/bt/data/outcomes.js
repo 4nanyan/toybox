@@ -9,6 +9,8 @@
 window.ACCA_BT = {
   meta: {
     paper: 'BT',
+    // the same exam on ACCA's FIA route (FIA's name for it)
+    fia: 'FBT',
     name: 'Business and Technology',
     // the exam window the content aims at (ACCA's syllabus year runs September to the following June or August)
     syllabus: '2026-09/2027-06',

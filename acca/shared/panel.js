@@ -9,7 +9,9 @@
   'use strict';
   const A = window.Acca, E = window.AccaEngine, R = window.ToyboxReview, esc = E.esc;
   // ACCA's levels: Applied Knowledge (BT, MA, FA), Applied Skills (the other six here)
-  const LEVEL = ['bt', 'ma', 'fa'].includes(A.PAPER) ? 'Applied Knowledge' : 'Applied Skills';
+  const LEVEL = ['bt', 'ma', 'fa'].includes(A.PAPER) ? 'Applied Knowledge · FIA' : 'Applied Skills';
+  // (a paper also sat on ACCA's FIA route carries both names: BT/FBT)
+  const codeOf = m => m.fia ? `${m.paper}/${m.fia}` : m.paper;
   let b = A.syllabus();
   // (outcomes.js did not come with the page: fetched now, the dashboard follows)
   if (!b) E.load(`data/outcomes.js?v=${A.DATA_V}`).then(() => { b = A.syllabus(); place(); }, e => console.error(e));
@@ -50,7 +52,7 @@
     warm();
   }
 
-  const head = s => `<header class="ap-head" lang="en"><p class="ap-kicker">${LEVEL} · ${esc(s.P.meta.paper)}</p><h1>${esc(s.P.meta.name)}</h1></header>${prov(s.P.meta)}`;
+  const head = s => `<header class="ap-head" lang="en"><p class="ap-kicker">${LEVEL} · ${esc(codeOf(s.P.meta))}</p><h1>${esc(s.P.meta.name)}</h1></header>${prov(s.P.meta)}`;
   // Where the content comes from and how it was checked (owner, 2026-11-27: let the page show its curation). The
   // numbers are meta.counts (acca/tools/counts.js), so the line needs nothing but outcomes.js
   const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -61,7 +63,7 @@
     const n = x => x.toLocaleString('en');
     const kinds = [`${n(c.questions)} questions`].concat(c.mtq ? [`${n(c.mtq)} multi-task questions`] : [], c.cr ? [`${n(c.cr)} written-answer questions`] : []);
     const list = kinds.length > 1 ? `${kinds.slice(0, -1).join(', ')} and ${kinds[kinds.length - 1]}` : kinds[0];
-    return `<p class="ap-prov" lang="en"><b>Sources</b><span>Written for this app from ACCA’s ${esc(meta.paper)} syllabus${span.length === 2 ? `, ${span[0]} – ${span[1]}` : ''}. ${list}, each solved blind and fact-checked before use.</span></p>`;
+    return `<p class="ap-prov" lang="en"><b>Sources</b><span>Written for this app from ACCA’s ${esc(codeOf(meta))} syllabus${span.length === 2 ? `, ${span[0]} – ${span[1]}` : ''}. ${list}, each solved blind and fact-checked before use.</span></p>`;
   }
 
   // Three figures: outcomes learnt, days to the exam (a tap opens the exam date), the last mock (a tap opens the mock)

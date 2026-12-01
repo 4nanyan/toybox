@@ -10,6 +10,8 @@
 window.ACCA_MA = {
   meta: {
     paper: 'MA',
+    // the same exam on ACCA's FIA route (FIA's name for it)
+    fia: 'FMA',
     name: 'Management Accounting',
     // the exam window the content aims at
     syllabus: '2026-09/2027-08',

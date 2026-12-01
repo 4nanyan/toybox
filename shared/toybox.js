@@ -40,7 +40,10 @@
       arcadeCourse: 'Play in the arcade',
       start: 'Start',
       allSteps: 'All steps',
-      groups: { base: 'Foundations', level: 'Levels', real: 'Real-life language', papers: 'Exam papers', knowledge: 'Applied Knowledge', skills: 'Applied Skills' }, later: 'Later',
+      groups: { base: 'Foundations', level: 'Levels', real: 'Real-life language', papers: 'Exam papers', knowledge: 'Applied Knowledge · FIA', skills: 'Applied Skills' }, later: 'Later',
+      // (a line under a group's heading: on ACCA's FIA route the three Applied Knowledge papers are sat as FBT, FMA and
+      // FFA, the same syllabus and exam; owner, 2026-12-02)
+      groupNotes: { knowledge: 'On ACCA’s FIA route these three are sat as FBT, FMA and FFA: the same syllabus and exam. Passing them exempts BT, MA and FA when you move to the ACCA Qualification. FIA also asks for Foundations in Professionalism (FiP), ACCA’s free online module of about three hours, done on ACCA’s own site.' },
       kinds: { outcomes: 'Syllabus areas', tonedrill: 'Tone drill', talk: 'Conversation', words: 'Words', chars: 'Characters', grammar: 'Grammar', tones: 'Tones', initials: 'Initials', finals: 'Finals', meet: 'Meeting people', daily: 'Daily life', out: 'Out and about', past: 'The past', plans: 'Plans and invitations', health: 'Health and services', opinions: 'Opinions and feelings', work: 'Work and studies', stories: 'Telling stories', debate: 'Making a case', society: 'Society and the world', tact: 'Tact and polite requests', idioms: 'Idioms (chengyu)', phrases: 'Sayings and slang', feelings: 'Feelings and people', effort: 'Work, effort and money', chatter: 'Conversation and daily life', sayings: 'Sayings and proverbs', linking: 'Linking ideas', essays: 'Essays and arguments', emails: 'Emails and letters', reports: 'Reports and summaries', examples: 'Example sentences', typing: 'Typing practice', reading: 'Reading and listening', kanji: 'Kanji', expressions: 'Spoken expressions', address: 'Forms of address', screen: 'Words for dramas and films', meetings: 'Meetings', calls: 'Phone calls', fourchar: 'Four-character idioms', alphabet: 'The alphabet', sounds: 'Sounds', spelling: 'Spelling', phrasal: 'Phrasal verbs', idiomatic: 'Idiomatic expressions', hiragana: 'Hiragana', hiraganaPlus: 'Hiragana: voiced sounds and combinations', katakana: 'Katakana', katakanaPlus: 'Katakana: voiced sounds and combinations', jamo: 'Letters and syllables', batchim: 'Batchim (final consonants)' },
       part: n => `Part ${n}`,
       backup: 'Back up or restore progress',
@@ -570,21 +573,21 @@
           id: 'acca-bt', href: 'acca/bt/', group: 'knowledge',
           parts: ACCA_BT_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-bt-${id}-v1`,
             href: `acca/bt/study/?set=${id}`, soon: !ACCA_BT_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
-          name: { en: 'Business and Technology (BT)' },
+          name: { en: 'Business and Technology (BT/FBT)' },
           desc: { en: 'Organisations, economics, management, ethics' }
         },
         {
           id: 'acca-ma', href: 'acca/ma/', group: 'knowledge',
           parts: ACCA_MA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-ma-${id}-v1`,
             href: `acca/ma/study/?set=${id}`, soon: !ACCA_MA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
-          name: { en: 'Management Accounting (MA)' },
+          name: { en: 'Management Accounting (MA/FMA)' },
           desc: { en: 'Costing, budgets, variances, performance' }
         },
         {
           id: 'acca-fa', href: 'acca/fa/', group: 'knowledge',
           parts: ACCA_FA_PARTS.map(([id, code, total, title], i) => ({ kind: 'outcomes', n: i + 1, total, storageKey: `acca-fa-${id}-v1`,
             href: `acca/fa/study/?set=${id}`, soon: !ACCA_FA_LIVE.includes(id), title: { en: `${code} · ${title}` } })),
-          name: { en: 'Financial Accounting (FA)' },
+          name: { en: 'Financial Accounting (FA/FFA)' },
           desc: { en: 'Double entry, financial statements, groups' }
         },
         {
@@ -1628,6 +1631,7 @@
         <div class="split-main">
         ${['base', 'level', 'real', 'papers', 'knowledge', 'skills'].filter(g => course.steps.some(st2 => groupOf(course, st2) === g)).map(g => `
         <h2 class="section-title">${T.groups[g]}</h2>
+        ${course.id === 'acca' && T.groupNotes[g] ? `<p class="banner-note prov"><b>FIA</b><span>${T.groupNotes[g]}</span></p>` : ''}
         <ol class="steps">
           ${course.steps.filter(st2 => groupOf(course, st2) === g).map(st2 => stepRow(st2, course.steps.indexOf(st2))).join('')}
         </ol>`).join('')}

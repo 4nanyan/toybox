@@ -44,7 +44,7 @@
     const rule = (pic, t) => `<li>${svg(PIC[pic])}<span>${t}</span></li>`;
     const nB = b.mtq.length && X.mtq ? Math.min(X.mtq, b.mtq.length) : 0, nC = (b.cr || []).length && X.cr ? Math.min(X.cr, b.cr.length) : 0;
     page.innerHTML = `<section class="po-hero">
-        <p class="po-code">ACCA ${esc(b.P.meta.paper)}</p><h1 class="po-title">${plan.full ? 'Mock exam' : 'Mini mock'}</h1>
+        <p class="po-code">ACCA ${esc(b.P.meta.paper + (b.P.meta.fia ? '/' + b.P.meta.fia : ''))}</p><h1 class="po-title">${plan.full ? 'Mock exam' : 'Mini mock'}</h1>
         <div class="mk-stats"><div><b>${plan.otq2 + plan.otq1 + plan.mtq + (plan.cr || 0)}</b><span>questions</span></div><div><b>${marks}</b><span>marks</span></div><div><b>${plan.minutes}</b><span>minutes</span></div></div>
         <button type="button" class="btn-solid po-next" id="go"><span>Start</span><small>The clock starts at once</small><i aria-hidden="true">${svg(PIC.go, 2.4)}</i></button>
       </section>
@@ -200,7 +200,7 @@
         <p class="res-verdict">${res.pass ? 'Pass' : 'Not yet a pass'}</p>
         <p class="res-line">${res.got} of ${res.max} marks · pass mark ${b.P.meta.exam.passMark}%</p>`;
   function report(res, timeUp, done) {
-    title.textContent = 'Result'; sub.textContent = `ACCA ${b.P.meta.paper}`;
+    title.textContent = 'Result'; sub.textContent = `ACCA ${b.P.meta.paper}${b.P.meta.fia ? '/' + b.P.meta.fia : ''}`;
     const X = b.P.meta.exam, pc = (g, m) => (m ? Math.round(100 * g / m) : 0);
     const missed = res.missed.map(o => b.outcome[o]).filter(Boolean);
     const areaName = {}; b.P.areas.forEach(a => { areaName[a.id] = a.title; });

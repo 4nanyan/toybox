@@ -57,6 +57,17 @@ preparation (tones need not be dug that deep, business and the like are not need
   (1 of 4 due items asked, the 3 hidden ones kept), the arcade's packs and a link to a hidden pack.
 
 
+## ACCA and the FIA route (2026-12-02, UTC)
+
+Owner: the ACCA course is taken by ACCA's FIA route. BT, MA and FA are the same syllabus and exam as FIA's FBT, FMA
+and FFA (ACCA publishes one BT/FBT, MA/FMA and FA/FFA syllabus and study guide), so no content changes: the three
+papers carry both names (`meta.fia` in their outcomes.js; "BT/FBT" in the catalogue, the paper's page, its sources
+line and the mock), and the Applied Knowledge group on the course page says that passing FBT, FMA and FFA exempts
+BT, MA and FA on transfer and that FIA also asks for Foundations in Professionalism (FiP), ACCA's free online module
+of about three hours on ACCA's own site. FiP is not a subject here (ACCA runs and marks it). Not checked: ACCA's
+dates for the FIA suite's replacement (its transition pages name mid-July 2027 for FIA diplomas; check there).
+
+
 ## UI language (2026-12-01, UTC): English only
 
 Owner: the site is for personal use, so English is the only UI language. Every other UI language (German, French,

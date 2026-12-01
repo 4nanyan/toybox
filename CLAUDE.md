@@ -90,7 +90,9 @@ This repository is public. Never put personal or sensitive information in it:
   written answers marked by the learner against a marking guide: FORMAT.md "Write") and AA (sections named by
   `exam.sections`, Section B of 30 + 20 + 20 marks by `exam.crMarksList`) PM (`crAreas: ['e', 'cd']`: one
   Section C question from E, one from C or D) FM (`crAreas: ['cde', 'cde']`) and TX-UK (the
-  exam's tax rates in acca/tx/data/rates.js; Section C of 10 + 15 + 15 marks, `crAreas` one entry per size). PM and FM are switched off (owner, 2026-11-29: `OFF_STEPS` in shared/toybox.js; hidden,
+  exam's tax rates in acca/tx/data/rates.js; Section C of 10 + 15 + 15 marks, `crAreas` one entry per size). The course follows ACCA's FIA route as well (owner, 2026-12-02): BT, MA and FA are the same syllabus and exam as
+  FIA's FBT, FMA and FFA, so they carry both names (`meta.fia`; BT/FBT on the pages) and the Applied Knowledge group
+  says so, with Foundations in Professionalism (FiP) named as ACCA's own module (nothing to build for it). PM and FM are switched off (owner, 2026-11-29: `OFF_STEPS` in shared/toybox.js; hidden,
   not deleted, their own pages still open), and the course lists TX before AA. Its content (lessons, questions, the study, review and mock pages) is
   English only, as the exams are; the words-first and arcade rules do not apply to it (`noArcade`). It is a course in
   `COURSES` like the others (Learn grid, edit toggle, Today, Continue, the daily goal and streak through
