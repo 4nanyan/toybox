@@ -34,6 +34,12 @@
 .lx-title { display: flex; align-items: baseline; gap: 10px; margin: 10px 0 0; font-size: 15px; line-height: 1.35; }
 .lx-title span { flex: none; font-family: var(--ff-display); font-size: 15px; color: var(--text-2); }
 .lx-title small { color: var(--text-2); white-space: nowrap; }
+.lx-ot { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; margin-top: 8px; padding: 10px 12px;
+  border-radius: var(--r-ctl); background: var(--surface-2); color: var(--text); text-decoration: none; font-size: 13.5px; line-height: 1.4; }
+.lx-ot-go { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--c-ink); }
+.lx-ot-go svg { width: 14px; height: 14px; }
+.lx-ot-at { color: var(--text-2); }
+.lx-ot-at b { color: var(--text); font-weight: 700; font-variant-numeric: tabular-nums; }
 .lx-src { margin: 14px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-2); }
 .lx-src a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--text); font-weight: 600; }
 .lx-src a svg { width: 14px; height: 14px; }

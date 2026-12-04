@@ -30,7 +30,9 @@
       <span class="lx-txt"><b>${n ? 'Watch the lecture' : 'Read the chapter'}</b><small>${n ? `${n === 1 ? '1 video' : `${n} videos`} · ${mins(t)} · OpenTuition` : 'OpenTuition’s notes'}</small></span></button>`;
   }
   // The sheet: one row per video (its section's title and length); a tap puts YouTube's player in its place (a section
-// plays from its start and stops at its end: YouTube's start and end)
+// plays from its start and stops at its end: YouTube's start and end). Under each, the same video on OpenTuition's own
+// page, with the times to play (owner, 2026-12-04: YouTube shows ads in its player on this site and not on
+// OpenTuition's, whatever the player's settings; their page opens at the video's section, the times say where to go)
   let dlg = null;
   function open(id, label) {
     const e = entry(id); if (!e) return;
@@ -41,8 +43,9 @@
     dlg.innerHTML = `<div class="lx-box">
       <header class="lx-head"><div><p class="lx-kicker">Lecture</p><h2>${esc(c ? c[1] : 'OpenTuition')}</h2>${o ? `<p class="lx-for">${esc(o)}</p>` : ''}</div>
         <button type="button" class="lx-x" aria-label="Close">${svg(X)}</button></header>
-      <ol class="lx-list">${e.v.map(([vid, sec, ch, anchor, title, start, len, part], i) => { const name = start ? part : title; return `<li><div class="lx-frame" data-v="${esc(vid)}" data-s="${start ? Math.floor(start) : 0}" data-e="${start ? Math.ceil(start + len) : 0}"><button type="button" class="lx-play" aria-label="Play: ${esc(name)}">${svg(PLAY)}</button></div>
-        <p class="lx-title"><span>${i + 1}</span>${esc(name)} <small>${start ? `from ${clock(start)} · ${mins(len)}` : mins(sec)}${ch !== e.ch ? ` · chapter ${ch}` : ''}</small></p></li>`; }).join('')}</ol>
+      <ol class="lx-list">${e.v.map(([vid, sec, ch, anchor, title, start, len, part], i) => { const name = start ? part : title, vc = chapter(ch); return `<li><div class="lx-frame" data-v="${esc(vid)}" data-s="${start ? Math.floor(start) : 0}" data-e="${start ? Math.ceil(start + len) : 0}"><button type="button" class="lx-play" aria-label="Play: ${esc(name)}">${svg(PLAY)}</button></div>
+        <p class="lx-title"><span>${i + 1}</span>${esc(name)} <small>${start ? `from ${clock(start)} · ${mins(len)}` : mins(sec)}${ch !== e.ch ? ` · chapter ${ch}` : ''}</small></p>
+        ${vc ? `<a class="lx-ot" href="${esc(chapterUrl(vc, anchor))}" target="_blank" rel="noopener noreferrer"><span class="lx-ot-go">Watch on OpenTuition ${svg(OUT)}</span><span class="lx-ot-at">${start ? `Play from <b>${clock(start)}</b> to <b>${clock(start + len)}</b>` : `The whole video, <b>${clock(sec)}</b>`}${title && start ? ` in “${esc(title)}”` : ''}</span></a>` : ''}</li>`; }).join('')}</ol>
       <p class="lx-src">Lectures by OpenTuition, played from YouTube. ${c ? `<a href="${esc(chapterUrl(c))}" target="_blank" rel="noopener noreferrer">Chapter ${c[0]} on OpenTuition ${svg(OUT)}</a>` : ''}</p>
       <p class="lx-off" hidden>No connection: the videos need the internet.</p>
     </div>`;

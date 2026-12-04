@@ -57,6 +57,17 @@ preparation (tones need not be dug that deep, business and the like are not need
   (1 of 4 due items asked, the 3 hidden ones kept), the arcade's packs and a link to a hidden pack.
 
 
+## Lectures: Watch on OpenTuition, with the times (2026-12-04, UTC)
+
+Owner: ads in the lecture player here, none on OpenTuition. Tested the same video in the same player
+(youtube-nocookie) with our settings and with OpenTuition's exact ones, on a page at this site's address and at
+opentuition.com: ads on this site every time, none on theirs, whatever the settings; without a referrer the video does
+not play, and OpenTuition's pages cannot be framed (X-Frame-Options: SAMEORIGIN). So YouTube decides by the site and
+nothing here can change it. Each video in the lecture sheet now has "Watch on OpenTuition" (their chapter page, at the
+video's section where the data has its anchor) with the times to play written out: "Play from 10:40 to 14:00" for a
+section, "The whole video, 15:33" otherwise (acca/shared/lecture.js, lecture.css). The player here stays.
+
+
 ## Backup on Today, with ACCA's records (2026-12-04, UTC)
 
 Owner: progress between the Mac and the iPhone through iCloud Drive. Safari keeps each site's storage per device and
