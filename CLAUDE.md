@@ -1,11 +1,13 @@
 # Rules for working on this repository
 
-This repository is public. Never put personal or sensitive information in it:
+This repository is public (owner, 2026-12-04: made public on GitHub's free plan; the site is served by GitHub Pages at
+https://4nanyan.github.io/toybox/). Never put personal or sensitive information in it:
 
 - No names, emails, phone numbers, locations, chat IDs, account IDs, tokens, keys, watchlists,
   saved lists or message text in code, commits, commit messages, logs, issues or pull requests.
 - Commit author email: GitHub's private noreply address only, never a personal one.
-  Check `git config user.email` before committing.
+  Check `git config user.email` before committing. Author name 4nanyan, never a real name; commit times in UTC
+  (`TZ=UTC`), never a local offset. The history was rewritten to this on 2026-12-04.
 - Secrets live only in GitHub Actions secrets; personal data is stored encrypted (state.enc).
 - Logs print only counts and error types, never what was looked up or who sent it.
 - Code and comments are written in English.
