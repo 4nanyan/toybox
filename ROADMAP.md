@@ -57,6 +57,21 @@ preparation (tones need not be dug that deep, business and the like are not need
   (1 of 4 due items asked, the 3 hidden ones kept), the arcade's packs and a link to a hidden pack.
 
 
+## ACCA keys on a computer (2026-12-04, UTC)
+
+Owner: on a Mac, less of the trackpad. The study, lesson and mock pages take keys (acca/shared/acca.js `keys`, read
+by the key's place so any input source works; never while a field is typed in, a dialog is open or Command is held):
+a question's answers by A to H or 1 to 9 (the letters on them), Enter gives the answer as Sure, Shift+Enter as Not
+sure, ? is I don't know, then Enter, Space or → goes on; in a box for a figure Enter gives the answer once every box is
+filled, in a written answer Command+Enter. A lesson turns with → and ←, Enter does the next thing on a card (the
+example's next step, the next card, the last card's action), ↓ and ↑ scroll a long card, 1 to 9 open its terms or
+points, A to C answer its quick check. L opens the lesson, Esc is the bar's arrow, Enter presses a page's main button
+(Continue, a result's way on). The mock: ← and → between questions, F flags, a letter answers in Section A; no key
+submits. The buttons show their keys only where there is a mouse or trackpad (`.kh`, acca.css). Matching rows and
+Section B and C parts are still by pointer or Tab. Test: acca/tools/tests/keys.js. The same day the answer letters
+went up to H (FA has questions with eight answers, whose last two showed "undefined" in place of a letter).
+
+
 ## ACCA and the FIA route (2026-12-02, UTC)
 
 Owner: the ACCA course is taken by ACCA's FIA route. BT, MA and FA are the same syllabus and exam as FIA's FBT, FMA

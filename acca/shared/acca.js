@@ -204,5 +204,28 @@
   // own calibration shown on the paper's page
   const conf = () => { const v = get(CONF); return Array.isArray(v) && v.length === 4 && v.every(n => Number.isFinite(n)) ? v : [0, 0, 0, 0]; };
   function addConf(sure, ok) { const c = conf(); c[(sure ? 0 : 2) + (ok ? 0 : 1)]++; put(CONF, c); }
-  window.Acca = { today, missed, miss, unmiss, dropMissed, conf, addConf, crMarksOf, examMarksOf, secName, passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, syllabus, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
+  // Keys on a computer (owner, 2026-12-04: fewer trips to the trackpad). A page's keys work while nothing else has
+  // the focus or the focus is inside what they act on; never while a field is typed in, a dialog, the formulae sheet
+  // or a definition is open, or Command, Control or Option is held (the browser's own shortcuts stay). Letters and
+  // digits are read from the key's place (KeyboardEvent.code), so they work whatever input source is set
+  const keys = {
+    free(e, root) {
+      if (e.defaultPrevented || e.isComposing || e.metaKey || e.ctrlKey || e.altKey) return false;
+      if (document.querySelector('dialog[open], .gl-pop:not([hidden])') || document.body.classList.contains('fx-open')) return false;
+      const a = document.activeElement;
+      if (!a || a === document.body || a === document.documentElement) return true;
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable) return false;
+      return !root || root.contains(a);
+    },
+    // (a focused button or link answers Enter and Space by itself)
+    onControl() { const a = document.activeElement; return !!(a && a.closest && a.closest('button, a[href], [role="button"], summary')); },
+    // An answer's place from its key: 1 to 9, or A to H (the letters shown on the answers); -1 for any other key
+    pick(e) {
+      const d = /^(?:Digit|Numpad)([1-9])$/.exec(e.code || ''); if (d) return Number(d[1]) - 1;
+      const l = /^Key([A-H])$/.exec(e.code || ''); return l ? l[1].charCodeAt(0) - 65 : -1;
+    },
+    // A key's sign drawn on a button, only where there is a keyboard and a mouse or trackpad (acca.css .kh)
+    hint: t => `<kbd class="kh" aria-hidden="true">${t}</kbd>`
+  };
+  window.Acca = { keys, today, missed, miss, unmiss, dropMissed, conf, addConf, crMarksOf, examMarksOf, secName, passed, setPassed, gloss, sound, DATA_V, GROUP, PAPERS, PAPER, isPaper, isMine, isBt, get, put, progress, saveProgress, bank, syllabus, mockWeight, mockPlan, mocks, addMock, replaceLastMock, MOCKS, RUN };
 })();

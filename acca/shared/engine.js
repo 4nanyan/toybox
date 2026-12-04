@@ -236,7 +236,7 @@
 
   // ---------- Drawing (pages only) ----------
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const LETTER = 'ABCDEF';
+  const LETTER = 'ABCDEFGH';
   // Draws a question into box. opts: { order (true: shuffle the options for display), rnd, value (a response to
   // restore), onChange(resp), onPick (mc only: called at once with the choice, for instant answers) }.
   // Returns { value(), show(feedback: true) marks right and wrong and locks, lock() }. Options keep their index

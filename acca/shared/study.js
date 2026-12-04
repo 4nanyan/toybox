@@ -28,6 +28,21 @@
   const qs = new URLSearchParams(location.search), esc = E.esc;
   const mode = qs.get('mode') === 'mixed' ? 'mixed' : qs.get('mode') === 'review' ? 'review' : qs.get('mode') === 'missed' ? 'missed' : 'set';
   let b = null;
+  // Keys (acca.js keys; owner, 2026-12-04): one listener, and each screen says what its keys do. Everywhere Esc is
+  // the arrow in the bar; on a page with a main button (Continue, a result's way on) Enter presses it
+  const K = A.keys;
+  const escBack = () => { document.querySelector('.bar .icon-btn').click(); return true; };
+  const plain = e => {
+    if (!K.free(e, page)) return false;
+    if (e.key === 'Escape') return escBack();
+    if (e.key !== 'Enter' || e.shiftKey || K.onControl()) return false;
+    const p = page.querySelector('#po-next, .btn-row .btn-solid');
+    if (p) { p.click(); return true; }
+    return false;
+  };
+  let onKey = plain;
+  // (on the window, before the page's other keys: a definition or the formulae sheet closes on Esc by itself)
+  window.addEventListener('keydown', e => { if (onKey && onKey(e)) { e.preventDefault(); e.stopPropagation(); } }, true);
 
   // Tap-to-define (acca/shared/gloss.js): the terms in whatever the page draws become buttons with a definition
   const G = window.AccaGloss;
@@ -108,7 +123,7 @@
   const capOf = o => (b.lessons[o.id] && b.lessons[o.id].cap) || '';
   const learnt = () => A.progress(part.storageKey).mastered.filter(id => part.outcomes.some(x => x.id === id));
   function overview() {
-    onOverview = true; fit(false); lessonBtn.hidden = true;
+    onOverview = true; fit(false); lessonBtn.hidden = true; onKey = plain;
     const p = A.progress(part.storageKey), done = learnt(), next = part.outcomes.find(x => !done.includes(x.id));
     // (the part's name and count are in the page itself here; the bar says where the page belongs)
     title.textContent = b.P.meta.name; sub.textContent = `ACCA ${b.P.meta.paper}`;
@@ -188,8 +203,9 @@
     const ready = pool.length >= NEED && pool.some(q => q.marks === 2);
     page.innerHTML = '<div class="fit-fill" id="deck-box"></div>';
     window.scrollTo(0, 0);
-    AccaLesson.render(document.getElementById('deck-box'), { o, L, start,
+    const dk = AccaLesson.render(document.getElementById('deck-box'), { o, L, start,
       action: ready ? { label: first ? 'Start the questions' : 'Back to the questions', go: () => { A.sound.page(); ask(); } } : null });
+    onKey = e => (e.key === 'Escape' ? K.free(e) && escBack() : dk.key(e));
     const idea = document.querySelector('#deck-box .lc-idea'); if (idea) lectureLine(idea, o, 'beforeend');
   }
   // The next question of the outcome: one not in the current run of right answers and not the last one asked.
@@ -303,7 +319,7 @@
       if (i >= list.length) {
         // (green from the exam's pass mark up)
         const pct = Math.round(100 * right / first), ok = pct >= b.P.meta.exam.passMark;
-        fit(false); if (Date.now() >= goalUntil) A.sound.done(ok); sub.textContent = '';
+        fit(false); if (Date.now() >= goalUntil) A.sound.done(ok); sub.textContent = ''; onKey = plain;
         page.innerHTML = `<section class="res-card ${ok ? 'pass' : ''}">${E.ringHtml(pct, `${pct}<small>%</small>`)}
           <p class="res-verdict">${esc(doneTitle)}</p><p class="res-line">${right} of ${first} right at the first try${retry.length ? ` · ${fixed} of ${retry.length} at the second` : ''}</p></section>
           <div class="btn-row">${mode === 'mixed' ? `<a class="btn-soft" href="./${esc(location.search)}">Again</a>` : ''}<a class="btn-solid" href="../">Back to ${esc(b.P.meta.paper)}</a></div>`;
@@ -327,7 +343,8 @@
   function showLessonOnly(o, back) {
     fit(true); lessonBtn.hidden = true;
     page.innerHTML = '<div class="fit-fill" id="deck-box"></div>';
-    AccaLesson.render(document.getElementById('deck-box'), { o, L: b.lessons[o.id] || { points: [] }, start: 'visual', action: { label: 'Back to the questions', go: back } });
+    const dk = AccaLesson.render(document.getElementById('deck-box'), { o, L: b.lessons[o.id] || { points: [] }, start: 'visual', action: { label: 'Back to the questions', go: back } });
+    onKey = e => (e.key === 'Escape' ? K.free(e) && escBack() : dk.key(e));
     const idea = document.querySelector('#deck-box .lc-idea'); if (idea) lectureLine(idea, o, 'beforeend');
   }
 
@@ -359,9 +376,9 @@
         <div id="ans"></div>
       </div>
       <div class="aq-acts" id="acts" role="group" aria-labelledby="aq-how"><p class="aq-how" id="aq-how">How sure are you?</p>
-        <button type="button" class="btn-text aq-idk" id="idk">I don't know</button>
-        <button type="button" class="btn-soft aq-unsure" id="unsure" disabled>Not sure</button>
-        <button type="button" class="btn-solid check-btn" id="check" disabled>Sure</button></div>
+        <button type="button" class="btn-text aq-idk" id="idk" aria-keyshortcuts="?">I don't know${K.hint('?')}</button>
+        <button type="button" class="btn-soft aq-unsure" id="unsure" aria-keyshortcuts="Shift+Enter" disabled>Not sure${K.hint('⇧⏎')}</button>
+        <button type="button" class="btn-solid check-btn" id="check" aria-keyshortcuts="Enter" disabled>Sure${K.hint('⏎')}</button></div>
       <div class="answer-sheet" id="sheet" aria-live="polite"></div>
     </div>`;
     const box = document.getElementById('ans'), check = document.getElementById('check'), unsure = document.getElementById('unsure'), acts = document.getElementById('acts'), sheet = document.getElementById('sheet'), count = document.getElementById('aq-count');
@@ -381,6 +398,32 @@
     // wrong answer and asks nobody how sure they are)
     const idk = document.getElementById('idk');
     check.onclick = () => finish('sure'); unsure.onclick = () => finish('unsure'); idk.onclick = () => finish('idk');
+    // Keys: A to H or 1 to 9 choose an answer (the letters on them), Enter gives it as Sure, Shift+Enter as Not sure,
+    // ? is I don't know; then Enter, Space or → goes on. In a box for a figure Enter gives the answer once every box
+    // is filled (else it goes to the next empty one); in a written answer, Command+Enter. L opens the lesson
+    onKey = e => {
+      const a = document.activeElement;
+      if (!answered && a && box.contains(a) && /^(INPUT|TEXTAREA)$/.test(a.tagName)) {
+        if (e.key !== 'Enter' || e.isComposing || (a.tagName === 'TEXTAREA' && !(e.metaKey || e.ctrlKey))) return false;
+        if (!check.disabled) { finish(e.shiftKey ? 'unsure' : 'sure'); return true; }
+        const gap = a.tagName === 'INPUT' && Array.from(box.querySelectorAll('input')).find(x => x !== a && !x.value.trim());
+        if (gap) { gap.focus(); return true; }
+        return false;
+      }
+      if (!K.free(e, page)) return false;
+      if (e.key === 'Escape') return escBack();
+      if (e.code === 'KeyL' && !e.shiftKey && !lessonBtn.hidden) { lessonBtn.click(); return true; }
+      const nx = document.getElementById('next');
+      if (answered) {
+        if (nx && (e.key === 'ArrowRight' || ((e.key === 'Enter' || e.key === ' ') && !K.onControl()))) { nx.click(); return true; }
+        return false;
+      }
+      if (e.key === 'Enter' && !K.onControl()) { const w = e.shiftKey ? unsure : check; if (!w.disabled) w.click(); return true; }
+      if (e.code === 'Slash') { idk.click(); return true; }
+      const opt = box.querySelectorAll('.ac-opt')[K.pick(e)];
+      if (opt && !opt.disabled) { opt.click(); return true; }
+      return false;
+    };
     function finish(how) {
       if (answered) return; answered = true;
       const gaveUp = how === 'idk', ok = !gaveUp && E.right(q, ctl.value());
@@ -403,7 +446,7 @@
         <button type="button" class="aq-grip" id="grip" aria-expanded="true" aria-label="Hide the explanation"><i></i></button>
         <div class="aq-verdict ${ok ? 'good' : 'bad'}"><span class="aq-icon">${svg(ok ? PIC.tick : PIC.cross, 3)}</span><b>${ok ? 'Right' : gaveUp ? 'Here is the answer' : 'Not quite'}</b>${d.note && !d.learnt ? `<em>${esc(d.note)}</em>` : ''}</div>
         ${ok ? '' : key}${c.pre ? '' : E.whyHtml(q)}${back ? `<p class="aq-back${!c.pre && !ok && how === 'sure' ? ' hot' : ''}">${back}</p>` : ''}
-        <button type="button" class="next-btn btn-solid" id="next">${esc(d.next)}</button>`;
+        <button type="button" class="next-btn btn-solid" id="next" aria-keyshortcuts="Enter ArrowRight">${esc(d.next)}${K.hint('⏎')}</button>`;
       sheet.classList.add('up'); sheet.parentNode.classList.add('answered');
       // Terms in the question are marked only now (before an answer, a definition could give the answer away)
       if (G) G.mark(page.querySelector('.aq-stem'));

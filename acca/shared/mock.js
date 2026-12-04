@@ -99,6 +99,21 @@
   const left = () => run.start + run.minutes * 60000 - Date.now();
   const mmss = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
 
+  // Keys (acca.js keys; owner, 2026-12-04): ← and → the previous and next question, F flags it (unless the question
+  // has an answer F), and A to H or 1 to 9 choose an answer of a Section A question. Nothing submits by a key
+  window.addEventListener('keydown', e => {
+    const K = A.keys;
+    if (!run || !paper || shown < 0 || !page.querySelector('.mock-foot') || !K.free(e, page)) return;
+    const it = paper.items[shown], opts = it.section === 'A' ? page.querySelectorAll('.ac-opt') : [];
+    const n = K.pick(e), opt = opts[n];
+    let used = true;
+    if (e.key === 'ArrowLeft' && shown > 0) show(shown - 1);
+    else if (e.key === 'ArrowRight' && shown < paper.items.length - 1) show(shown + 1);
+    else if (opt && !opt.disabled) opt.click();
+    else if (e.code === 'KeyF' && !e.shiftKey) document.getElementById('flag').click();
+    else used = false;
+    if (used) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
   function exam() {
     title.textContent = run.kind === 'B' ? `Section ${A.secName(b.P.meta.exam, 'B')} practice` : run.kind === 'C' ? `Section ${A.secName(b.P.meta.exam, 'C')} practice` : run.full ? 'Mock exam' : 'Mini mock';
     timeEl.hidden = false;
@@ -133,9 +148,9 @@
           <div class="mock-parts">${it.m.items.map((q, k) => `<div class="mtq-part"><div class="aq-top"><span class="chip">Part ${k + 1} of ${it.m.items.length}</span><span class="chip">${mk(q.marks)}</span></div>${ask(q, k)}</div>`).join('')}</div>`}
       </section>
       ${i < n - 1 ? '<div class="mock-end"><button type="button" class="btn-text" id="end">Submit the paper</button></div>' : ''}
-      <div class="mock-foot"><button type="button" class="btn-soft" id="prev" ${i ? '' : 'disabled'}>Previous</button>
-        <button type="button" class="btn-soft${flagged ? ' on' : ''}" id="flag" aria-pressed="${flagged}">${svg(PIC.flag)}${flagged ? 'Flagged' : 'Flag'}</button>
-        ${i < n - 1 ? '<button type="button" class="btn-solid" id="nextq">Next</button>' : '<button type="button" class="btn-solid" id="end">Submit</button>'}</div>`;
+      <div class="mock-foot"><button type="button" class="btn-soft" id="prev" aria-keyshortcuts="ArrowLeft" ${i ? '' : 'disabled'}>Previous${A.keys.hint('←')}</button>
+        <button type="button" class="btn-soft${flagged ? ' on' : ''}" id="flag" aria-keyshortcuts="F" aria-pressed="${flagged}">${svg(PIC.flag)}${flagged ? 'Flagged' : 'Flag'}${A.keys.hint('F')}</button>
+        ${i < n - 1 ? `<button type="button" class="btn-solid" id="nextq" aria-keyshortcuts="ArrowRight">Next${A.keys.hint('→')}</button>` : '<button type="button" class="btn-solid" id="end">Submit</button>'}</div>`;
     // (the strip keeps the current number in view)
     const curBtn = page.querySelector('.mock-nav .cur'); if (curBtn) { const nv = curBtn.parentNode; nv.scrollLeft = curBtn.offsetLeft - nv.clientWidth / 2 + curBtn.offsetWidth / 2; }
     const qsOf = it.section === 'A' ? [it.q] : it.m.items;

@@ -230,7 +230,31 @@
     track.addEventListener('scroll', () => { if (track.scrollLeft) track.scrollLeft = 0; }, { passive: true });
     back.onclick = () => go(cur - 1); next.onclick = () => go(cur + 1);
     dots.forEach(d => { d.onclick = () => go(Number(d.dataset.to)); });
-    track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { go(cur + 1); e.preventDefault(); } if (e.key === 'ArrowLeft') { go(cur - 1); e.preventDefault(); } });
+    // Keys (the page that shows the deck passes them on: key(e) returns true for a key used). → and ← turn a card,
+    // Enter or Space does the next thing on it (the example's next step, then the next card, on the last card its
+    // action), ↓ and ↑ scroll a long card, 1 to 9 open the terms or points of a card in turn, and A to C (or 1 to 3)
+    // answer the quick check
+    const K = window.Acca && Acca.keys;
+    const key = e => {
+      if (!box.isConnected || !K || !K.free(e, box)) return false;
+      const sec = secs[cur], body = sec && sec.querySelector('.lc-body'), kind = cards[cur] && cards[cur].k;
+      const press = el => { if (!el || el.disabled || el.hidden) return false; el.click(); return true; };
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') { go(cur + 1); return true; }
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') { go(cur - 1); return true; }
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { if (body) body.scrollBy({ top: (e.key === 'ArrowDown' ? 1 : -1) * 80, behavior: still() ? 'auto' : 'smooth' }); return true; }
+      if ((e.key === 'Enter' || e.key === ' ') && !e.shiftKey && !K.onControl()) {
+        if (kind === 'example') { const m = sec.querySelector('.lc-more'); if (m && !m.hidden) return press(m); }
+        if (cur < cards.length - 1) { go(cur + 1); return true; }
+        return press(box.querySelector('#lc-action'));
+      }
+      const n = K.pick(e);
+      if (n < 0) return false;
+      if (kind === 'check') return press(sec.querySelectorAll('.lc-opts .ac-opt')[n]);
+      if (kind === 'terms' || kind === 'recall') return /^(Digit|Numpad)/.test(e.code) && press(sec.querySelectorAll('.lc-term, .lc-rc')[n]);
+      return false;
+    };
+    back.innerHTML = `Back${K ? K.hint('←') : ''}`; next.innerHTML = `Next${K ? K.hint('→') : ''}`;
+    back.setAttribute('aria-keyshortcuts', 'ArrowLeft'); next.setAttribute('aria-keyshortcuts', 'ArrowRight');
     box.querySelectorAll('.lc-term, .lc-rc').forEach(b => { b.onclick = () => { const on = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', String(on)); if ((window.Acca && Acca.sound)) Acca.sound.flip(); }; });
     const more = box.querySelector('.lc-more');
     if (more) more.onclick = () => {
@@ -256,7 +280,7 @@
     const startAt = opts.start === 'visual' ? cards.findIndex(x => x.k === 'visual') : Array.isArray(was) && was[1] === cards.length && was[0] > 0 && was[0] < cards.length ? was[0] : 0;
     size();
     requestAnimationFrame(() => go(startAt > 0 ? startAt : 0, false));
-    return { go };
+    return { go, key };
   }
 
   window.AccaLesson = { render, icon, ICONS: Object.keys(P) };

@@ -145,6 +145,8 @@ writes to a scratch file in the same format under a temporary key, and the two a
      a miss comes back after two other questions), after a change to the study page or to the run rule in engine.js;
    - `node acca/tools/tests/mock.js <paper>`: the live mock answered with its keys scores 100%;
    - `node acca/tools/tests/deck.js <paper>`: every live lesson at 390 and 320 px without overflow;
+   - `node acca/tools/tests/keys.js <paper> <part>`: the keys on a computer (answers, Enter, Shift+Enter, ?, the
+     lesson's cards, L, Esc, the mock's arrows and F), after a change to the study, lesson or mock page;
    - `node acca/tools/tests/ovf.js <paper> 320 568` and `... 390 844`: no screen scrolls sideways;
    - `node acca/tools/tests/tablet.js <paper>` and `... 1180 820`: on an iPad no key-point card runs over;
    - `node acca/tools/build_glossary.js <paper>`, then `node acca/tools/tests/gloss.js <paper>`: new lesson terms need
