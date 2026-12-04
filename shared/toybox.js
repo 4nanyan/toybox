@@ -777,6 +777,104 @@
     return Object.keys(data).length ? data : null;
   }
 
+  // ACCA's records besides what is learnt (acca/shared/acca.js): the counts per outcome, the tries before a lesson,
+  // the questions to come back to, how sure and how right, the mock results, where a lesson was left and the papers
+  // passed. Only in a backup file (owner, 2026-12-04: a file kept in iCloud Drive moves the records between devices);
+  // the code and the link stay short without them. A mock being sat is not carried
+  const ACCA_LIST = /^acca-[a-z0-9]+-(missed|conf|mocks|lesson)-v1$/, ACCA_PASSED = 'acca-passed-v1';
+  const accaParts = () => allUnits().map(u => u.storageKey).filter(k => typeof k === 'string' && k.startsWith('acca-'));
+  function accaData() {
+    const out = {}, parts = new Set(accaParts());
+    const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (!k) continue;
+      if (ACCA_LIST.test(k) || k === ACCA_PASSED) { const v = read(k); if (v != null) out[k] = v; }
+      else if (parts.has(k)) { const v = read(k); if (v && typeof v === 'object' && (v.st || v.pre || v.last)) out[k] = { st: v.st || {}, pre: v.pre || {}, last: v.last || {} }; }
+    }
+    return Object.keys(out).length ? out : null;
+  }
+  // Merged into this device's records: the higher of each count, every question still to come back to (its later
+  // day, its stronger flag), every mock result once, a lesson's place where this device has none, every paper passed
+  function accaRestore(acca) {
+    if (!acca || typeof acca !== 'object') return 0;
+    const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+    const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+    const isObj = v => v && typeof v === 'object' && !Array.isArray(v);
+    const parts = new Set(accaParts());
+    let n = 0;
+    Object.entries(acca).forEach(([k, v]) => {
+      const m = ACCA_LIST.exec(k);
+      if (parts.has(k) && isObj(v)) {
+        const p = read(k); const local = isObj(p) ? p : { mastered: [] };
+        local.st = isObj(local.st) ? local.st : {}; local.pre = isObj(local.pre) ? local.pre : {}; local.last = isObj(local.last) ? local.last : {};
+        if (isObj(v.st)) Object.entries(v.st).forEach(([o, c]) => { if (!Array.isArray(c)) return; const a = Array.isArray(local.st[o]) ? local.st[o] : [0, 0]; local.st[o] = [Math.max(a[0] || 0, c[0] || 0), Math.max(a[1] || 0, c[1] || 0)]; });
+        if (isObj(v.pre)) Object.keys(v.pre).forEach(o => { local.pre[o] = 1; });
+        if (isObj(v.last)) Object.entries(v.last).forEach(([o, q]) => { if (!local.last[o] && typeof q === 'string') local.last[o] = q; });
+        if (!Array.isArray(local.mastered)) local.mastered = [];
+        put(k, local); n++;
+      } else if (m && m[1] === 'missed' && isObj(v)) {
+        const local = isObj(read(k)) ? read(k) : {};
+        Object.entries(v).forEach(([id, x]) => { if (!Array.isArray(x) || typeof x[0] !== 'string') return; const o = local[id]; local[id] = !Array.isArray(o) ? [x[0], x[1] || 0] : [o[0] > x[0] ? o[0] : x[0], Math.max(o[1] || 0, x[1] || 0)]; });
+        put(k, local); n++;
+      } else if (m && m[1] === 'conf' && Array.isArray(v) && v.length === 4) {
+        const local = read(k), a = Array.isArray(local) && local.length === 4 ? local : [0, 0, 0, 0];
+        put(k, a.map((x, i) => Math.max(Number(x) || 0, Number(v[i]) || 0))); n++;
+      } else if (m && m[1] === 'mocks' && Array.isArray(v)) {
+        const local = Array.isArray(read(k)) ? read(k) : [], seen = new Set(local.map(r => JSON.stringify(r)));
+        v.forEach(r => { if (isObj(r) && !seen.has(JSON.stringify(r))) { seen.add(JSON.stringify(r)); local.push(r); } });
+        local.sort((x, y) => (String(x.date) < String(y.date) ? -1 : String(x.date) > String(y.date) ? 1 : 0));
+        put(k, local.slice(-50)); n++;
+      } else if (m && m[1] === 'lesson' && isObj(v)) {
+        const local = isObj(read(k)) ? read(k) : {};
+        Object.entries(v).forEach(([o, x]) => { if (!local[o] && Array.isArray(x)) local[o] = x; });
+        put(k, local); n++;
+      } else if (k === ACCA_PASSED && isObj(v)) {
+        // (a paper passed leaves the review, as Me's switch on the paper's page does: acca.js setPassed)
+        const local = isObj(read(k)) ? read(k) : {};
+        let skip = read('toybox-review-skip-v1'); if (!Array.isArray(skip)) skip = [];
+        Object.entries(v).forEach(([paper, day]) => {
+          if (!/^[a-z0-9]+$/.test(paper) || typeof day !== 'string') return;
+          if (!local[paper]) local[paper] = day;
+          const prefix = `acca-${paper}-`;
+          if (!skip.includes(prefix)) skip.push(prefix);
+          if (window.ToyboxReview) ToyboxReview.remove(ToyboxReview.ids().filter(id => id.startsWith(prefix)));
+        });
+        put(k, local); put('toybox-review-skip-v1', skip); n++;
+      }
+    });
+    return n;
+  }
+  // A backup file: what a code carries and ACCA's records, as YYYY-MM-DD_toybox-backup.json (the browser asks where
+  // to keep it: on an iPhone or a Mac, iCloud Drive). Returns its name, or '' when there is nothing to save
+  const SAVED_AT = 'toybox-backup-at-v1';
+  function saveBackupFile() {
+    const data = savedData(), acca = accaData();
+    if (!data && !acca) return '';
+    const all = Object.assign({}, data || {}, acca ? { acca } : {});
+    const d = new Date(), pad = n => String(n).padStart(2, '0');
+    const name = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}_toybox-backup.json`;
+    const url = URL.createObjectURL(new Blob([JSON.stringify({ format: 'toybox-backup', v: 1, data: all }, null, 1)], { type: 'application/json' }));
+    const a = document.createElement('a');
+    a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+    try { localStorage.setItem(SAVED_AT, JSON.stringify(Date.now())); } catch (e) {}
+    return name;
+  }
+  // A backup file read back: { text } on success, { bad } when it is not one or holds nothing
+  function loadBackupFile(f) {
+    const T = TEXT[lang];
+    return f.text().then(text => {
+      let obj = null;
+      try { obj = JSON.parse(text); } catch (err) {}
+      if (!obj || obj.format !== 'toybox-backup' || obj.v !== 1 || !obj.data || typeof obj.data !== 'object') return { bad: T.fileBad };
+      const { found, arcade, daily } = restoreData(obj.data);
+      const acca = accaRestore(obj.data.acca);
+      if (!found.length && !arcade && !daily && !acca) return { bad: T.emptyCode };
+      return { text: restoredMessage(found, arcade, daily, acca) };
+    }, () => ({ bad: T.fileBad }));
+  }
+
   function payload() {
     const data = savedData();
     return data && toBase64Url(new TextEncoder().encode(JSON.stringify({ v: 1, data })));
@@ -888,10 +986,11 @@
     return { found, arcade, daily };
   }
 
-  function restoredMessage(found, arcade, daily) {
+  function restoredMessage(found, arcade, daily, acca) {
     const T = TEXT[lang];
     const parts = found.map(([step, n]) => `${unitName(step)} ${n}`);
     if (arcade) parts.push(T.arcadeRecords(arcade));
+    if (acca) parts.push('ACCA records');
     if (daily && window.ToyboxApp) parts.push(ToyboxApp.text(lang).goalSet);
     return T.restoredList(parts.join(' · '));
   }
@@ -919,6 +1018,8 @@
   let coursesOpen = false;
   const hiddenCourses = () => { try { const v = JSON.parse(localStorage.getItem(HIDE_KEY) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } };
   let backupOpen = false;
+  // Today's backup line: what its last Save or Load said (until another tab is opened)
+  let syncMsg = '', syncBad = false;
 
   // Steps passed in the level test (placement/): { courseId: { skip: [stepIds], date } }. They count as done and
   // say "Skipped"; their items join the review only once they are practised and mastered
@@ -1387,6 +1488,33 @@
       <span class="t-n num${n ? '' : ' zero'}">${n}</span>${ICON_CHEVRON}
     </a>`;
   }
+  // Backup on Today (owner, 2026-12-04): Save writes a backup file (kept in iCloud Drive, it moves the progress to the
+  // other device), Load adds one's progress to this device's. The line says when this device last saved
+  function backupLine() {
+    let at = 0;
+    try { at = Number(JSON.parse(localStorage.getItem(SAVED_AT))) || 0; } catch (e) {}
+    const days = at ? Math.floor((new Date().setHours(0, 0, 0, 0) - new Date(at).setHours(0, 0, 0, 0)) / 864e5) : -1;
+    const when = days < 0 ? (started() ? 'Not saved on this device yet' : 'Load a backup from another device') : days === 0 ? 'Saved today' : days === 1 ? 'Saved yesterday' : `Last saved ${days} days ago`;
+    return `<div class="t-line t-backup">
+      <span class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5z"/><path d="M12 11v6M9.5 13.5 12 11l2.5 2.5"/></svg></span>
+      <span class="t-text"><b>Backup</b><small class="${syncBad ? 'bad' : ''}" role="status">${esc(syncMsg || when)}</small></span>
+      <span class="t-acts"><button type="button" class="btn btn-ghost" data-sync="save">Save</button><label class="btn btn-ghost file-btn">Load<input type="file" accept=".json,application/json" data-sync="load" aria-label="Load a backup file"></label></span>
+    </div>`;
+  }
+  function bindSync(app) {
+    const save = app.querySelector('[data-sync="save"]'), load = app.querySelector('[data-sync="load"]');
+    if (!save || !load) return;
+    save.addEventListener('click', () => {
+      const name = saveBackupFile();
+      syncMsg = name ? `Saved as ${name}` : TEXT[lang].nothingHere; syncBad = !name;
+      render();
+    });
+    load.addEventListener('change', e => {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      loadBackupFile(f).then(r => { syncMsg = r.bad || r.text; syncBad = !!r.bad; render(); });
+    });
+  }
   // A course's level now and how far through that level the learner is
   function courseNow(c) {
     const s = levelNow(c);
@@ -1417,7 +1545,7 @@
         ${installBanner()}
         ${continueCard()}
         ${goalCard()}
-        <div class="t-list">${reviewTile()}</div>
+        <div class="t-list">${reviewTile()}${backupLine()}</div>
         ${miniCourses()}
       </main>`;
   }
@@ -1774,6 +1902,7 @@
       if (again) { if (!again.hasAttribute('tabindex') && again.tagName !== 'BUTTON') again.setAttribute('tabindex', '-1'); again.focus({ preventScroll: true }); }
     }));
     if (page === 'me') { bindBackup(app); }
+    if (page === 'home') bindSync(app);
     if (page === 'me' || page === 'home') bindIntro(app);
     if (page === 'learn') bindChoose(app);
     if (page === 'level') bindJump(app);
@@ -1821,7 +1950,7 @@
   function show(id, hash, top) {
     scrolls[page] = window.scrollY;
     // What a fresh load would not carry over: edit mode in Learn, the open backup and its message, the how-to card
-    coursesOpen = false; backupOpen = false; backupMessage = ''; introAgain = false;
+    coursesOpen = false; backupOpen = false; backupMessage = ''; introAgain = false; syncMsg = ''; syncBad = false;
     page = id;
     root = id === FIRST.page ? FIRST.root : VIEWS[id] ? '../' : '';
     document.body.dataset.page = page;
@@ -1989,31 +2118,16 @@
       say('');
     });
 
-    // File backup: YYYY-MM-DD_toybox-backup.json, saved on this device only
+    // File backup (saveBackupFile, loadBackupFile)
     app.querySelector('[data-act="save-file"]').addEventListener('click', () => {
-      const data = savedData();
       out.hidden = true; input.hidden = true;
-      if (!data) return say(T.nothingHere, true);
-      const d = new Date(), pad = n => String(n).padStart(2, '0');
-      const name = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}_toybox-backup.json`;
-      const url = URL.createObjectURL(new Blob([JSON.stringify({ format: 'toybox-backup', v: 1, data }, null, 1)], { type: 'application/json' }));
-      const a = document.createElement('a');
-      a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 2000);
-      say(T.fileSaved(name));
+      const name = saveBackupFile();
+      say(name ? T.fileSaved(name) : T.nothingHere, !name);
     });
     app.querySelector('[data-act="load-file"]').addEventListener('change', e => {
       const f = e.target.files && e.target.files[0];
       if (!f) return;
-      f.text().then(text => {
-        let obj = null;
-        try { obj = JSON.parse(text); } catch (err) {}
-        if (!obj || obj.format !== 'toybox-backup' || obj.v !== 1 || !obj.data || typeof obj.data !== 'object') return say(T.fileBad, true);
-        const { found, arcade, daily } = restoreData(obj.data);
-        if (!found.length && !arcade && !daily) return say(T.emptyCode, true);
-        backupMessage = restoredMessage(found, arcade, daily);
-        render();
-      }, () => say(T.fileBad, true));
+      loadBackupFile(f).then(r => { if (r.bad) return say(r.bad, true); backupMessage = r.text; render(); });
     });
 
     app.querySelector('[data-act="apply"]').addEventListener('click', () => {

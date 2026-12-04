@@ -57,6 +57,18 @@ preparation (tones need not be dug that deep, business and the like are not need
   (1 of 4 due items asked, the 3 hidden ones kept), the arcade's packs and a link to a hidden pack.
 
 
+## Backup on Today, with ACCA's records (2026-12-04, UTC)
+
+Owner: progress between the Mac and the iPhone through iCloud Drive. Safari keeps each site's storage per device and
+a page cannot reach iCloud by itself (Apple's CloudKit would cost a developer membership and load Apple's code), so
+the backup file is the way: Today has a Backup line with Save (a dated backup file; the browser asks where, iCloud
+Drive) and Load (adds a file's progress to this device's), saying when this device last saved. The file now also
+carries ACCA's own records (`accaData`, `accaRestore` in shared/toybox.js): counts per outcome, tries before a lesson,
+questions to come back to, calibration, mock results, a lesson's place and the papers passed, merged on load (the
+higher count, both devices' misses and mocks once each); a mock being sat stays on its device. The code and link
+backups under Me stay as they were. Test: shared/tools/tests/backup.js (two devices, back and forth).
+
+
 ## ACCA keys on a computer (2026-12-04, UTC)
 
 Owner: on a Mac, less of the trackpad. The study, lesson and mock pages take keys (acca/shared/acca.js `keys`, read

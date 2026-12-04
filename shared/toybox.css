@@ -970,6 +970,12 @@ a.t-stat:active { background: var(--surface-2); }
 .t-text small { font-size: 13px; line-height: 1.35; color: var(--text-2); word-break: keep-all; overflow-wrap: anywhere; }
 .t-n { font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--bad); }
 .t-n.zero { color: var(--text-3); }
+/* Today's backup line: Save and Load beside its text (not a link: the line itself does nothing) */
+.t-backup { grid-template-columns: auto minmax(0, 1fr) auto; }
+.t-backup:active { background: none; }
+.t-acts { display: flex; gap: 6px; }
+.t-acts .btn { padding: 7px 13px; font-size: 13px; }
+.t-text small.bad { color: var(--bad); }
 .t-pc { display: grid; gap: 5px; justify-items: end; width: 64px; }
 .t-pc b { font-size: 13px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--text-2); }
 .t-pc .t-meter { width: 100%; }
