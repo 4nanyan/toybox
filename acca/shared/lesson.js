@@ -150,7 +150,13 @@
     const per = plain ? (W >= 600 && H >= 1000 ? 2 : 1) : W >= 600 && H >= 1000 ? 4 : W >= 600 && H >= 760 ? 3 : 2;
     for (let i = 0; i < points.length; i += per) {
       cards.push({ k: 'points', html: `<p class="lc-kicker">${icon('bulb', 'ic sm')} Key points</p><ol class="lc-points" start="${i + 1}">${points.slice(i, i + per).map((p, k) =>
-        `<li><span class="lc-num">${i + k + 1}</span><div>${p.h ? `<h3>${esc(p.h)}</h3>` : ''}<p>${rich(p.t)}</p>${p.e ? `<div class="lc-plain"><p class="lc-plain-k">In plain words</p>${String(p.e).split('\n').map(x => `<p>${rich(x)}</p>`).join('')}</div>` : ''}</div></li>`).join('')}</ol>` });
+        p.e
+          // With its plain words (owner, 2026-12-06: easier to understand, now laid out cleanly): the idea told from an
+          // everyday case first, full width, then the point itself to keep, in a tinted box
+          ? `<li class="lc-pt-plain"><div class="lc-pt-head"><span class="lc-num">${i + k + 1}</span>${p.h ? `<h3>${esc(p.h)}</h3>` : ''}</div>
+            <div class="lc-story">${String(p.e).split('\n').map(x => `<p>${rich(x)}</p>`).join('')}</div>
+            <div class="lc-keep"><p class="lc-keep-k">${icon('bulb', 'ic sm')} In short</p><p>${rich(p.t)}</p></div></li>`
+          : `<li><span class="lc-num">${i + k + 1}</span><div>${p.h ? `<h3>${esc(p.h)}</h3>` : ''}<p>${rich(p.t)}</p></div></li>`).join('')}</ol>` });
     }
     if (L.visual && VIS[L.visual.kind]) cards.push({ k: 'visual', html: visualHtml(L.visual) });
     if (L.terms && L.terms.length) cards.push({ k: 'terms', html: `<p class="lc-kicker">${icon('book', 'ic sm')} Terms</p><p class="lc-hint">Say what each means, then tap to check.</p>

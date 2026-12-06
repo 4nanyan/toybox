@@ -71,11 +71,16 @@
 .lc-points h3 { margin: 4px 0 6px; font-family: var(--ff-display); font-size: 20px; font-weight: 500; line-height: 1.25; }
 .lc-points p { margin: 0; font-size: 16px; line-height: 1.55; }
 .lc-points b, .vx b { color: var(--c-ink); }
-/* The point in plain words, from zero with an everyday example (a point's e) */
-.lc-plain { margin-top: 14px; padding: 12px 0 0; border-top: 1px dashed var(--line-strong); }
-.lc-plain p { color: var(--text-2); font-size: 16px; line-height: 1.6; }
-.lc-plain p + p { margin-top: 8px; }
-.lc-points .lc-plain-k { margin: 0 0 6px; font-size: var(--label-size); letter-spacing: var(--label-track); text-transform: uppercase; font-weight: 700; color: var(--c-ink); }
+/* A point with its plain words (a point's e): heading with its number, the idea told from an everyday case at full
+   width, then the point itself to keep in a tinted box */
+.lc-points li.lc-pt-plain { display: block; padding: 14px 0 4px; }
+.lc-pt-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.lc-pt-head h3 { margin: 0; }
+.lc-story p { margin: 0; font-size: 16.5px; line-height: 1.62; color: var(--text); }
+.lc-story p + p { margin-top: 10px; }
+.lc-keep { margin-top: 16px; padding: 12px 14px 13px; border-radius: var(--r-sm); background: var(--c-soft); }
+.lc-points .lc-keep p { font-size: 15px; line-height: 1.5; color: var(--text); }
+.lc-points .lc-keep .lc-keep-k { display: flex; align-items: center; gap: 6px; margin: 0 0 4px; font-size: var(--label-size); letter-spacing: var(--label-track); text-transform: uppercase; font-weight: 700; color: var(--c-ink); }
 
 /* Pictures */
 .vx { display: grid; gap: 3px; }

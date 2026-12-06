@@ -108,7 +108,8 @@ quick check. An unfinished lesson opens at the card it was left on. Fields of `l
   starts from an everyday situation (a bakery, a phone shop, a household), explains every technical word the first
   time it is used, walks through the idea with small numbers where it helps, and ends by tying the example back to
   the exam's words. No new facts beyond the point and the lesson; `**bold**` allowed for the exam's terms; `\n`
-  starts a new paragraph. A lesson with `e` shows one point to a card on a phone. Reviewed like questions: a fact
+  starts a new paragraph. A lesson with `e` shows one point to a card on a phone: the heading, the plain words
+  first at full width, then `t` in a tinted box headed "In short" (the point to keep). Reviewed like questions: a fact
   check, then a second reader with no background who flags any sentence they could not follow.
 - No unexplained abbreviations anywhere a learner reads (owner, 2026-12-06): Qd, Qs, MC, AC and the like are
   written in full; a short form the exam itself uses (PED, GDP, SWOT, PESTEL, CSR, CPD) comes with its full name in
