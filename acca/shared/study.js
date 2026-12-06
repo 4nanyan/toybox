@@ -12,7 +12,7 @@
   // The formulae and tables the exam gives (acca/shared/formulae.js; only the papers whose exam gives them load it)
   const fxBtn = document.getElementById('fx-btn');
   if (fxBtn && window.AccaFormulae) { fxBtn.hidden = false; fxBtn.addEventListener('click', () => { window.Acca.sound.ui(); window.AccaFormulae.open(); }); }
-  // Four ways in: ?set=<part> learns a part outcome by outcome (a try before the lesson, the lesson, then questions
+  // Four ways in: ?set=<part> learns a part outcome by outcome (the lesson, then questions
   // until three different ones are right and sure in a row, one of them worth 2 marks); ?mode=mixed[&areas=a,b]
   // mixes questions over everything learnt (or the areas named), weak outcomes more often; ?mode=review asks the
   // outcomes the spaced review has due (shared/review.js), each with a question it did not ask last time;
@@ -185,7 +185,11 @@
   // counted (no run, no counts, no list of misses). Trying first, right or wrong, makes what is then read stay
   // longer than reading alone (the pretesting effect). Only its verdict, the answer and the reason a chosen option
   // is wrong are shown: the lesson is the explanation
+  // Off (owner, 2026-12-06: a question on what has not been taught yet, with no explanation, stops a learner who
+  // starts from nothing): every outcome opens on its lesson. PRETEST = true brings the try back
+  const PRETEST = false;
   function pretest(o) {
+    if (!PRETEST) return showLesson(o, true);
     const p = A.progress(part.storageKey), st = p.st[o.id], pool = poolOf(o.id).filter(q => q.type === 'mc');
     if (p.pre[o.id] || (Array.isArray(st) && st[0] + st[1] > 0) || p.mastered.includes(o.id) || !pool.length) return showLesson(o, true);
     const low = Math.min(...pool.map(q => q.diff || 2)), easy = pool.filter(q => (q.diff || 2) === low), q = easy[Math.floor(Math.random() * easy.length)];
