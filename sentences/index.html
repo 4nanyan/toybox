@@ -264,7 +264,7 @@
 
   <script src="i18n.js?v=2026-11-30.2"></script>
   <script src="../shared/review.js?v=2026-11-30.1"></script>
-  <script src="../shared/app.js?v=2026-12-04.4"></script>
+  <script src="../shared/app.js?v=2026-12-06.2"></script>
   <script>
   (() => {
     'use strict';
@@ -903,7 +903,7 @@
       const can = g ? `<p class="goal-done">${ICON_CHECK}<span><b>${esc(T.nowCan)}</b>${esc(loc(g.can))}</span></p>` : '';
       return `<div class="done"><h2>${esc(T.allMastered(items.length))}</h2>${can}${keepHtml()}${stats}
         <div class="actions">
-          ${learning() && BACK && APPT() ? `<a class="btn-solid" href="../arcade/#${BACK}">${esc(APPT().wlBack)}</a>` : nextHref ? `<a class="btn-solid" href="${nextHref}">${esc(T.nextPart)}</a>` : ''}
+          ${learning() && BACK && APPT() && !ToyboxApp.arcadeOff ? `<a class="btn-solid" href="../arcade/#${BACK}">${esc(APPT().wlBack)}</a>` : nextHref ? `<a class="btn-solid" href="${nextHref}">${esc(T.nextPart)}</a>` : ''}
           <button type="button" class="btn-soft" id="review">${esc(T.review)}</button>
           <a class="btn-soft" href="${levelHref()}">${esc(T.allParts)}</a>
         </div><p>${esc(T.reviewNote)}</p></div>`;
@@ -1068,6 +1068,6 @@
     document.head.appendChild(script);
   })();
   </script>
-  <script src="../shared/cafe.js?v=2026-11-20.2"></script>
+  <script src="../shared/cafe.js?v=2026-12-06.1"></script>
 </body>
 </html>

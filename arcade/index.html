@@ -17,7 +17,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="icon" type="image/png" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
   <link rel="apple-touch-icon" sizes="180x180" href="/toybox/toybox-icon-180.png?v=4">
-  <link rel="stylesheet" href="../shared/app.css?v=2026-11-28.3">
+  <link rel="stylesheet" href="../shared/app.css?v=2026-12-06.1">
   <!-- The arcade's own files all carry one version: bump every ?v= on this page together when any of them changes
        (the service worker never fetches a versioned file again once it is kept) -->
   <link rel="stylesheet" href="arcade.css?v=2026-11-30.4">
@@ -38,8 +38,10 @@
 
   <script src="i18n.js?v=2026-11-30.4"></script>
   <script src="../shared/review.js?v=2026-11-30.1"></script>
-  <script src="../shared/app.js?v=2026-12-04.4"></script>
+  <script src="../shared/app.js?v=2026-12-06.2"></script>
   <script>
+    // The arcade is hidden (owner, 2026-12-06; ARCADE_OFF in shared/app.js): its page goes to Today
+    if (window.ToyboxApp && ToyboxApp.arcadeOff) location.replace('../');
     // Kept in the page, not in a script file: the data versions change with every content update and the pack sizes
     // are written by arcade/tools/build_packs.js; packs.js reads both (top-level consts are shared between scripts)
     const V_SENT = '2026-12-01.2', V_ZH = '2026-12-01.2';

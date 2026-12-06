@@ -4,6 +4,14 @@
 // The study apps have no background music (taken out 2026-11-11: it did not help learning); the arcade keeps its own.
 (() => {
   'use strict';
+  // No sound anywhere (owner, 2026-12-06; SOUND_OFF in shared/app.js): every effect is silent, and nothing here
+  // touches the phone's audio (the keep-awake tone and the silent media element paused other apps' music on iPhone)
+  const SOUND_OFF = true;
+  if (SOUND_OFF) {
+    const none = () => {};
+    window.ToyboxCafe = { init: () => false, marimba: none, tap: none, bell: none, swish: none, hold: none, awake: () => false, toggle: none, sync: none, isOn: () => false, state: () => 'none', playing: () => false, level: () => 0 };
+    return;
+  }
   let ctx = null, out = null, noiseBuf = null, stuckSince = 0, keep = null, keepTimer = 0;
 
   function init() {

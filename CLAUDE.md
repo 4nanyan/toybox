@@ -55,6 +55,11 @@ https://4nanyan.github.io/toybox/). Never put personal or sensitive information 
   work (HSK 7-9 words next). The other five courses stay, with less weight: no large new content for them, and each
   level page says plainly that its words are a selection, not an official list (`basisNote` in shared/toybox.js).
   A course may carry an exam's name as "the official list" only when its words are that list.
+- No sound, arcade hidden (owner, 2026-12-06): the site makes no sound at all, so it never stops music playing on
+  the phone (on iPhone even a silent sound took the phone's audio). `SOUND_OFF` in shared/app.js mutes spoken words,
+  Web Audio and media before any page script runs and hides the sound buttons; shared/cafe.js has its own switch.
+  `ARCADE_OFF` in shared/app.js takes the Arcade tab and links away and sends arcade/ to Today. Nothing is deleted;
+  the arcade rules below apply again only if the owner switches it back on. Do not add sound while these are on.
 - The arcade is the way in (owner, 2026-11-15). It grades a run twice: a rank for the hands (S to D) and a mark for
   the words ("+" every word right, "−" under 80%; the mark outranks the rank, and a "+" stays on its stage). The
   mark is given on EASY only: EASY first for the words, the other difficulties stacked on top for their ranks. Words

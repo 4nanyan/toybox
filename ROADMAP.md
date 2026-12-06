@@ -1,5 +1,8 @@
 # Toybox roadmap and handoff
 
+> 2026-12-06 (owner): no sound anywhere and the arcade hidden (`SOUND_OFF`, `ARCADE_OFF` in shared/app.js; nothing
+> deleted). The site must not interrupt music on the phone. The arcade plans below are on hold.
+
 Read CLAUDE.md first; its rules always apply. This file says what exists, how apps are built,
 and what to build next, so any new session can continue without the earlier conversation.
 

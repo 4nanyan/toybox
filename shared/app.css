@@ -25,10 +25,10 @@
   color: var(--text-2, #5b554c); text-decoration: none; font-size: clamp(10px, 2.9vw, 11px); font-weight: 600; line-height: 1.2; letter-spacing: 0;
   border-radius: 27px; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
 }
-/* The highlight under the open tab: one pill placed by CSS alone (the five tabs are equal in width; shared/app.js
-   only sets --i, the open tab's index), so it is right from the first paint; it glides when the open tab changes */
+/* The highlight under the open tab: one pill placed by CSS alone (the tabs are equal in width; shared/app.js
+   only sets --i, the open tab's index, and --tabs, their number), so it is right from the first paint; it glides when the open tab changes */
 .tabbar .tab-pill {
-  position: absolute; z-index: 0; top: 5px; bottom: 5px; left: 5px; width: calc((100% - 10px) / 5); border-radius: 27px; pointer-events: none;
+  position: absolute; z-index: 0; top: 5px; bottom: 5px; left: 5px; width: calc((100% - 10px) / var(--tabs, 5)); border-radius: 27px; pointer-events: none;
   background: var(--surface-2, #eeeae2);
   transform: translate3d(calc(var(--i, 0) * 100%), 0, 0);
 }

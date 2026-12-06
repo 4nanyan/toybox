@@ -15,9 +15,28 @@
 (() => {
   'use strict';
   if (window.ToyboxApp) return;
+  // No sound anywhere (owner, 2026-12-06: the site must never stop the music playing on the phone). On iPhone even a
+  // silent sound takes over the phone's audio and pauses other apps, so nothing may make one: spoken words, effects
+  // and the arcade's music are all switched off here, before any page script can start them. SOUND_OFF = false
+  // brings them back (shared/cafe.js has its own switch)
+  const SOUND_OFF = true;
+  if (SOUND_OFF) {
+    const mute = { speak() {}, cancel() {}, pause() {}, resume() {}, getVoices: () => [], addEventListener() {}, removeEventListener() {}, speaking: false, pending: false, paused: false, onvoiceschanged: null };
+    try { Object.defineProperty(window, 'speechSynthesis', { value: mute, configurable: true }); } catch (e) {}
+    try { window.AudioContext = undefined; window.webkitAudioContext = undefined; window.OfflineAudioContext = undefined; } catch (e) {}
+    try { if (window.HTMLMediaElement) HTMLMediaElement.prototype.play = function () { return Promise.reject(new Error('sound off')); }; } catch (e) {}
+    try { if (navigator.audioSession) navigator.audioSession.type = 'ambient'; } catch (e) {}
+    // The sound buttons have nothing left to switch
+    const css = document.createElement('style');
+    css.textContent = '.set-sounds, #sound-btn, button[data-speak] { display: none !important; }';
+    (document.head || document.documentElement).appendChild(css);
+  }
+  // The arcade is hidden (owner, 2026-12-06, with the sound): no tab, no links, its page goes to Today. Nothing of it
+  // is deleted; ARCADE_OFF = false brings it back
+  const ARCADE_OFF = true;
   // The site's build: raised with every change pushed to the site (node shared/tools/bump_build.js), so Me shows one
   // number that tells whether a phone has the newest version
-  const BUILD = '2026-12-04.4';
+  const BUILD = '2026-12-06.2';
   const DAILY_KEY = 'toybox-daily-v1', LAST_KEY = 'toybox-last-v1', SHELL_KEY = 'toybox-shell-v1', HIDE_KEY = 'toybox-home-hidden';
   const GOALS = [10, 20, 40, 60], DEFAULT_GOAL = 20, KEEP_DAYS = 400, FREEZE_RUN = 7, FREEZE_MAX = 2;
   // The site root (absolute), read from this script's own address, so links work from any folder
@@ -224,7 +243,7 @@
     arcade: '<rect x="2.5" y="7" width="19" height="11" rx="5.5"/><path d="M7.5 10.5v4M5.5 12.5h4"/><circle cx="16" cy="11.5" r="1" fill="currentColor"/><circle cx="18" cy="13.8" r="1" fill="currentColor"/>',
     me: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'
   };
-  const HREF = { today: '', learn: 'learn/', review: 'review/', arcade: 'arcade/', me: 'me/' };
+  const HREF = ARCADE_OFF ? { today: '', learn: 'learn/', review: 'review/', me: 'me/' } : { today: '', learn: 'learn/', review: 'review/', arcade: 'arcade/', me: 'me/' };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   function tabsHtml(active, opts) {
     const L = text(), due = opts.due;
@@ -337,6 +356,7 @@
     }
     nav.className = 'tabbar' + (opts.dark ? ' dark' : '') + (nav.classList.contains('tb-live') ? ' tb-live' : '');
     nav.setAttribute('aria-label', text().tabsLabel);
+    nav.style.setProperty('--tabs', Object.keys(HREF).length);
     if (opts.due === undefined) opts.due = dueToday(opts.courseOf);
     // An update touches only what changed, so the tab under the finger (or the keyboard) stays the same element and
     // the highlight moves in the same frame as the page
@@ -369,7 +389,7 @@
       // Only when a tap on a tab loaded this page a moment ago (the arcade); any other way of opening a page shows
       // the pill in its place at once
       try { const m = /^(\d),(\d+)$/.exec(sessionStorage.getItem('toybox-tab') || ''); sessionStorage.removeItem('toybox-tab'); if (m && Date.now() - m[2] < 4000) from = +m[1]; } catch (err) {}
-      if (!(from >= 0 && from < 5) || from === at || at < 0) from = -1;
+      if (!(from >= 0 && from < Object.keys(HREF).length) || from === at || at < 0) from = -1;
       nav.addEventListener('click', e => {
         const a = e.target.closest && e.target.closest('a.tab');
         if (a && nav.tbAt >= 0) { try { sessionStorage.setItem('toybox-tab', nav.tbAt + ',' + Date.now()); } catch (err) {} }
@@ -601,7 +621,7 @@
     remove(ids) { const v = learnRead(); let n = 0; [].concat(ids).forEach(id => { if (v.items[id]) { delete v.items[id]; n++; } }); if (n) store.set(LEARN_KEY, v); return n; }
   };
   window.ToyboxApp = {
-    BUILD, offKinds: OFF_KINDS, learn,
+    BUILD, offKinds: OFF_KINDS, learn, soundOff: SOUND_OFF, arcadeOff: ARCADE_OFF,
     ROOT, DAILY_KEY, LAST_KEY, GOALS, FREEZE_MAX, text, today, numOf, isoFromNum,
     goal: () => read().goal, chosen: () => read().chosen, setGoal, count, answered, opened, named, last, courseOfKey,
     todayInfo, streak: streakInfo, week, dueToday, visit, mountTabs, moment, exportData, importData,
