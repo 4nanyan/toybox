@@ -8,21 +8,21 @@
       tldr: "Cloud computing rents software, platforms and servers over the internet: cheaper to start and easy to scale, but it depends on the provider.",
       icon: "layers",
       points: [
-        { h: "What the cloud is", t: "Computing resources (servers, storage, software) **owned and run by a provider** and reached **over the internet**, usually paid for **by subscription or by use**, instead of being bought and kept on the user's own premises." },
-        { h: "Three service models", t: "**Software as a service (SaaS)**: ready-made applications in a browser, such as cloud accounting or payroll. **Platform as a service (PaaS)**: tools to build and run your own apps. **Infrastructure as a service (IaaS)**: rented virtual servers and storage." },
-        { h: "Where it runs", t: "**Public cloud**: one provider's resources shared by many customers. **Private cloud**: used by **one organisation only**. **Hybrid cloud**: a mix, such as sensitive data private and email public." },
-        { h: "Benefits: cost and scale", t: "Large **upfront spending** on servers and licences becomes a **regular fee**. Capacity **scales** up or down quickly with demand. The provider maintains the hardware and installs **updates**." },
-        { h: "Benefits: access", t: "Staff reach the system **anywhere, on any device** with a connection. Accountant and client can work on **the same live records**, with bank feeds keeping figures current. Data held off-site helps **recovery after a disaster**." },
-        { h: "Risks", t: "**Dependence** on the internet connection and on the provider staying up (outages); **security and confidentiality** of data held by a third party; **less control** over where data sits; **vendor lock-in**; fees that keep running." },
-        { h: "Responsibility stays", t: "Outsourcing the computing does not outsource the **duty**: the business remains responsible for **confidentiality** and data protection, and where the provider stores data can affect **which rules apply**. Choose providers carefully and agree terms." }
+        { h: "What the cloud is", t: "Computing resources (servers, storage, software) **owned and run by a provider** and reached **over the internet**, usually paid for **by subscription or by use**, instead of being bought and kept on the user's own premises.", e: "Think of how a family watches films. They could buy every film on disc and keep them on a shelf at home. Or they could pay a monthly fee to a streaming service and watch over the internet. The films sit on the provider's computers, not in the house.\n**Cloud computing** works the same way for businesses. Instead of buying its own servers (powerful computers that store data and run programs), storage and software, a business uses ones **owned and run by a provider**. It reaches them **over the internet** and pays **by subscription or by use**.\nSo \"the cloud\" just means someone else's computers, rented over the internet." },
+        { h: "Three service models", t: "**Software as a service (SaaS)**: ready-made applications in a browser, such as cloud accounting or payroll. **Platform as a service (PaaS)**: tools to build and run your own apps. **Infrastructure as a service (IaaS)**: rented virtual servers and storage.", e: "Compare three ways to eat. You can go to a restaurant and get a ready meal. You can rent a fully equipped kitchen and cook your own recipe. Or you can rent an empty room with power and water and bring everything else yourself.\n**Software as a service (SaaS)** is the restaurant: a finished program, such as cloud accounting or payroll, used in a web browser. **Platform as a service (PaaS)** is the equipped kitchen: tools on which a business builds and runs its own apps. **Infrastructure as a service (IaaS)** is the empty room: rented virtual servers and storage, meaning computer power and space the business sets up itself." },
+        { h: "Where it runs", t: "**Public cloud**: one provider's resources shared by many customers. **Private cloud**: used by **one organisation only**. **Hybrid cloud**: a mix, such as sensitive data private and email public.", e: "Think about transport. A public bus is shared by many passengers. A private car is used by one family only. Some people drive to the station and then take the train: a mix.\nCloud services follow the same pattern. A **public cloud** is one provider's computers shared by many different customers. A **private cloud** is used by **one organisation only**, which gives it more control. A **hybrid cloud** mixes the two. For example, a clinic might keep patient records in a private cloud, because they are sensitive, but use a public cloud for staff email." },
+        { h: "Benefits: cost and scale", t: "Large **upfront spending** on servers and licences becomes a **regular fee**. Capacity **scales** up or down quickly with demand. The provider maintains the hardware and installs **updates**.", e: "A new accounting firm with 10 staff needs a computer system. Buying its own servers and software might cost $50,000 at the start: **upfront spending**. With the cloud, it might pay $500 a month instead, a **regular fee**.\nIf the firm grows to 30 staff in the busy tax season, it simply pays for more users that month, and drops back later. This is called **scaling**: making the system bigger or smaller as needed.\nThe provider also looks after the hardware and installs software **updates**, so the firm needs fewer information technology (IT) specialists of its own." },
+        { h: "Benefits: access", t: "Staff reach the system **anywhere, on any device** with a connection. Accountant and client can work on **the same live records**, with bank feeds keeping figures current. Data held off-site helps **recovery after a disaster**.", e: "Sofia runs a small design business and works from home, the office and sometimes a train. Because her accounts are in the cloud, she can open them **anywhere, on any device**: laptop, tablet or phone.\nHer accountant, Mr Okafor, logs in to **the same live records** at the same time, so they never email files back and forth. A **bank feed**, an automatic link from her bank, brings in each payment, so the figures are always up to date.\nAnd if her office flooded, her data would still be safe, because it is held off-site by the provider. That helps **recovery after a disaster**." },
+        { h: "Risks", t: "**Dependence** on the internet connection and on the provider staying up (outages); **security and confidentiality** of data held by a third party; **less control** over where data sits; **vendor lock-in**; fees that keep running.", e: "A small online shop moves its systems to the cloud. Then one day its internet connection fails, or the provider's computers break down (an **outage**). The shop cannot take orders. That is **dependence**. Its customer details are now held by another company, so it must trust that company's **security**. It may not even know which country the data sits in: **less control**.\nIf it later wants to change provider, moving all its data may be hard and costly. This is called **vendor lock-in**: being stuck with one supplier.\nAnd the monthly fees never stop, unlike equipment bought once." },
+        { h: "Responsibility stays", t: "Outsourcing the computing does not outsource the **duty**: the business remains responsible for **confidentiality** and data protection, and where the provider stores data can affect **which rules apply**. Choose providers carefully and agree terms.", e: "A dentist uses a cloud system to store patient records. One day the provider is hacked and the records leak. Can the dentist say, \"Not my fault, the provider held the data\"? No.\nThe business still has the **duty** to keep information private (**confidentiality**) and to follow data protection law. Handing the computing to a provider does not hand over that duty.\nAlso, if the provider stores the data in another country, different laws may apply. So a business should choose its provider with care and agree clear terms in the contract about security and where data is kept." }
       ],
       visual: {
         kind: "compare", title: "Cloud service models",
         cols: ["The provider supplies", "The user manages", "Accountancy example"],
         rows: [
-          { h: "SaaS", cells: ["The whole application, ready to use", "Its own data and settings", "Cloud bookkeeping or payroll"] },
-          { h: "PaaS", cells: ["Tools and environment to build apps", "The apps it builds", "A firm's own client portal"] },
-          { h: "IaaS", cells: ["Virtual servers, storage and networks", "Systems and software it installs", "Hosting a practice management system"] }
+          { h: "Software as a service (SaaS)", cells: ["The whole application, ready to use", "Its own data and settings", "Cloud bookkeeping or payroll"] },
+          { h: "Platform as a service (PaaS)", cells: ["Tools and environment to build apps", "The apps it builds", "A firm's own client portal"] },
+          { h: "Infrastructure as a service (IaaS)", cells: ["Virtual servers, storage and networks", "Systems and software it installs", "Hosting a practice management system"] }
         ]
       },
       terms: [
@@ -59,21 +59,21 @@
       }
     },
     c7b: {
-      cap: "Bots and AI",
-      tldr: "RPA bots repeat fixed rules; AI and machine learning learn from data. Both take routine work, so accountants check, interpret and advise.",
+      cap: "Bots and smart systems",
+      tldr: "Bots follow fixed rules and artificial intelligence (AI) learns from data; both take routine work, so accountants check and advise.",
       icon: "cpu",
       points: [
-        { h: "Robotic process automation", t: "**RPA**: software bots copy the **steps a person takes** on screen, such as copying data between systems. Best for **high-volume, repetitive, rule-based** tasks with **structured** data. A bot **does not learn**." },
-        { h: "RPA's weak spot", t: "A bot follows its script exactly. If an input changes (a new invoice layout, a new screen) it **fails or makes errors** until someone changes the rules. A wrong rule repeats the **same error on every item**." },
-        { h: "Artificial intelligence", t: "**AI**: systems that do tasks which seem to need human intelligence: recognising patterns, understanding language, making predictions. **Natural language processing** reads text such as contracts and emails, so AI can handle **unstructured** data." },
-        { h: "Machine learning", t: "A branch of AI that **learns patterns from data** (training data) instead of being given every rule, and **improves** as it sees more. Uses: spotting **unusual transactions**, predicting late payers, coding expenses." },
-        { h: "AI's limits", t: "Results can carry **bias** from the data it learned from; some models are a **black box** whose reasoning is hard to explain; a confident output can still be **wrong**. Outputs need review." },
-        { h: "What changes for accountants", t: "Less **data entry, matching and posting**. More **analysing, explaining and advising**; **checking and challenging** automated outputs; designing controls over bots; working with data specialists." },
-        { h: "What does not change", t: "**People stay accountable**: managers who choose and oversee a tool answer for its results. **Judgement, ethics and scepticism** stay with the accountant, as do decisions on estimates and strategy." }
+        { h: "Robotic process automation", t: "**Robotic process automation (RPA)**: software bots copy the **steps a person takes** on screen, such as copying data between systems. Best for **high-volume, repetitive, rule-based** tasks with **structured** data. A bot **does not learn**.", e: "Every morning, a clerk named Ravi opens 200 emails from suppliers, copies the invoice number and amount from each one, and types them into the accounts system. It takes hours, and the steps never change.\n**Robotic process automation (RPA)** is software, called a \"bot\", that copies the **steps a person takes** on a screen. It clicks, copies and types just as Ravi did, but much faster and without getting tired.\nIt works best for tasks that are **high-volume** (many items), **repetitive** and **rule-based**, using **structured** data, meaning data in fixed boxes or fields. But a bot only follows its rules: it **does not learn**." },
+        { h: "Where bots go wrong", t: "A bot follows its script exactly. If an input changes (a new invoice layout, a new screen) it **fails or makes errors** until someone changes the rules. A wrong rule repeats the **same error on every item**.", e: "A bot is set up to read supplier invoices. It is told that the amount is always in the bottom-right corner. Then a supplier changes its invoice design and moves the amount to the top. The bot cannot work this out. It either stops or copies the wrong number, until a person updates its instructions.\nWorse, suppose someone sets a rule wrongly, such as adding tax twice. The bot will repeat that **same error on every item**, perhaps thousands of times, before anyone notices.\nSo a bot that follows its script exactly can **fail or make errors** when inputs change." },
+        { h: "Artificial intelligence", t: "**Artificial intelligence (AI)**: systems that do tasks which seem to need human intelligence: recognising patterns, understanding language, making predictions. **Natural language processing** reads text such as contracts and emails, so AI can handle **unstructured** data.", e: "When you speak to a phone assistant, or your email sorts out junk messages by itself, you are using **artificial intelligence (AI)**. AI means computer systems that do tasks we usually think need a human brain: spotting patterns, understanding language and making predictions.\nOne kind is **natural language processing**: software that reads and understands ordinary human writing or speech, such as contracts and emails.\nThis matters because much business information is **unstructured**: it has no fixed format, unlike a table of numbers. Unlike a simple bot, AI can work with that kind of messy data." },
+        { h: "Machine learning", t: "A branch of artificial intelligence (AI) that **learns patterns from data** (training data) instead of being given every rule, and **improves** as it sees more. Uses: spotting **unusual transactions**, predicting late payers, coding expenses.", e: "A child learns what a cat is by seeing many cats, not by being given a list of rules. **Machine learning** works in a similar way. It is a branch of artificial intelligence where the computer is shown lots of examples, called **training data**, and finds the patterns itself. The more data it sees, the better it gets.\nFor example, a bank's system looks at millions of past payments. It learns what normal payments look like, so it can flag **unusual transactions** that may be fraud. Other uses include predicting which customers will pay late and sorting expenses into the right accounts." },
+        { h: "Limits of artificial intelligence", t: "Results can carry **bias** from the data it learned from; some models are a **black box** whose reasoning is hard to explain; a confident output can still be **wrong**. Outputs need review.", e: "Suppose a company trains an artificial intelligence system on ten years of hiring decisions, and in the past it mostly hired men. The system may learn to prefer men too. This is **bias**: unfairness carried over from the data it learned from.\nSome systems are a **black box**: they give an answer but cannot easily explain how they reached it. That makes it hard to check.\nAnd a system can sound very sure and still be **wrong**. For all these reasons, a person must review what the system produces before relying on it." },
+        { h: "What changes for accountants", t: "Less **data entry, matching and posting**. More **analysing, explaining and advising**; **checking and challenging** automated outputs; designing controls over bots; working with data specialists.", e: "In the past, an accounts clerk spent days typing invoices (**data entry**), ticking bank lines against the books (**matching**) and putting entries into accounts (**posting**). Bots and artificial intelligence now do much of this.\nSo accountants spend more time on work machines do poorly: **analysing** what the figures mean, **explaining** them to managers and **advising** on decisions. They also **check and challenge** what the automated tools produce, design controls so the bots run correctly, and work alongside data specialists.\nThe routine work shrinks; the thinking and checking work grows." },
+        { h: "What does not change", t: "**People stay accountable**: managers who choose and oversee a tool answer for its results. **Judgement, ethics and scepticism** stay with the accountant, as do decisions on estimates and strategy.", e: "A hospital buys a system that suggests how much medicine to order. If it orders far too much, can the manager blame the software? No. The managers who chose the tool and oversee it **stay accountable**: they must answer for its results.\nThe same is true in accounting. Machines can process figures, but **judgement** (deciding what is reasonable), **ethics** (doing what is right) and **scepticism** (a questioning mind) stay with the accountant. So do decisions about **estimates**, such as how much of a debt will never be paid, and about long-term strategy." }
       ],
       visual: {
-        kind: "compare", title: "RPA and AI side by side",
-        cols: ["Robotic process automation", "AI and machine learning"],
+        kind: "compare", title: "Robotic process automation (RPA) and artificial intelligence (AI) side by side",
+        cols: ["Robotic process automation", "Artificial intelligence (AI) and machine learning"],
         rows: [
           { h: "How it works", cells: ["Follows a fixed script of rules", "Learns patterns from data"] },
           { h: "Data it handles", cells: ["Structured, in a set format", "Also unstructured: text, images, speech"] },
@@ -85,15 +85,15 @@
       terms: [
         { t: "Robotic process automation (RPA)", d: "Software bots that repeat the rule-based steps a person takes on a computer." },
         { t: "Artificial intelligence (AI)", d: "Computer systems that perform tasks normally thought to need human intelligence, such as recognising patterns or language." },
-        { t: "Machine learning", d: "A form of AI that learns patterns from data and improves with experience, without every rule being programmed." },
+        { t: "Machine learning", d: "A form of artificial intelligence (AI) that learns patterns from data and improves with experience, without every rule being programmed." },
         { t: "Training data", d: "The past data a machine learning system learns its patterns from." },
-        { t: "Natural language processing", d: "AI that reads and interprets human language, such as emails or contracts." },
+        { t: "Natural language processing", d: "Artificial intelligence (AI) that reads and interprets human language, such as emails or contracts." },
         { t: "Black box", d: "A system whose internal reasoning cannot easily be explained to those who rely on it." }
       ],
       example: {
         scenario: "Hartwell Leisure's finance team spends days each month keying in supplier invoices and checking staff expense claims by hand.",
         steps: [
-          "Invoices arrive in a standard format and follow clear rules, so an RPA bot can post them.",
+          "Invoices arrive in a standard format and follow clear rules, so a robotic process automation (RPA) bot can post them.",
           "Expense claims vary and fraud has no fixed pattern, so a machine learning tool trained on past claims flags unusual ones.",
           "Staff who keyed invoices now review the bot's exceptions and the tool's flags.",
           "The finance manager checks the tool for bias and keeps the final decision on each flagged claim.",
@@ -102,16 +102,16 @@
         answer: "Each technology suits a different task; together they move the team from processing to reviewing, judging and advising, while people remain accountable."
       },
       traps: [
-        { wrong: "RPA learns from experience.", right: "RPA follows fixed rules; learning from data is machine learning." },
+        { wrong: "Robotic process automation (RPA) learns from experience.", right: "Robotic process automation (RPA) follows fixed rules; learning from data is machine learning." },
         { wrong: "If the software decided, no one is accountable.", right: "The people who choose, set up and oversee a tool are accountable for its results." },
-        { wrong: "AI output is objective, so it needs no review.", right: "It can be biased or wrong and must be checked and challenged." },
+        { wrong: "Artificial intelligence (AI) output is objective, so it needs no review.", right: "It can be biased or wrong and must be checked and challenged." },
         { wrong: "Automation ends the need for accountants.", right: "It shifts their work from processing to checking, interpreting and advising." }
       ],
       check: {
         q: "Which technology copies the same rule-based steps every night to move bank data into the ledger?",
         options: ["Robotic process automation", "Machine learning", "Blockchain"],
         answer: 0,
-        why: "A repetitive, rule-based routine with structured data is the task RPA bots are built for; no learning is involved."
+        why: "A repetitive, rule-based routine with structured data is the task robotic process automation (RPA) bots are built for; no learning is involved."
       }
     },
     c7c: {
@@ -119,13 +119,13 @@
       tldr: "Big data is huge, fast and varied; analytics turns it into insight, and auditors can test every transaction instead of a sample.",
       icon: "chart",
       points: [
-        { h: "What makes data big", t: "Data sets too large or complex for ordinary tools, usually described by **Vs**: **volume** (how much), **velocity** (how fast it arrives), **variety** (how many forms). Often added: **veracity** (how reliable) and **value** (how useful)." },
-        { h: "Structured or not", t: "**Structured** data sits in fixed fields (a ledger, a payroll table). **Unstructured** data has no set format: emails, call recordings, photos, social media posts. Big data mixes both." },
-        { h: "Four types of analytics", t: "**Descriptive**: what happened. **Diagnostic**: why it happened. **Predictive**: what is likely to happen. **Prescriptive**: what we should do. Each step adds more value and needs more skill." },
-        { h: "In the finance function", t: "Faster, sharper **forecasts**; **profitability** by product, customer or channel; spotting **unusual transactions** and fraud; **dashboards and visualisation** that show patterns and outliers at a glance." },
-        { h: "In audit", t: "Software tests the **whole population** instead of a sample: recalculating every charge, matching every invoice to a despatch, flagging items **posted at odd times** or **just under approval limits**. **Continuous auditing** tests as transactions happen." },
-        { h: "Judgement still needed", t: "Analytics points to **where to look**; the auditor still decides what the exceptions mean. Testing everything does not remove **audit risk** or the need for **scepticism**." },
-        { h: "Limits", t: "Results are only as good as the data: **incomplete or wrong data** gives wrong answers. Others: cost of tools, **skills**, **privacy and data protection**, many false alarms, and patterns that are **coincidence, not cause**." }
+        { h: "What makes data big", t: "Data sets too large or complex for ordinary tools, usually described by **Vs**: **volume** (how much), **velocity** (how fast it arrives), **variety** (how many forms). Often added: **veracity** (how reliable) and **value** (how useful).", e: "A corner shop has a notebook of sales: easy to read by hand. A huge online store records millions of clicks, orders and reviews every hour. Normal tools like a spreadsheet cannot cope. That is **big data**.\nIt is usually described with words starting with V. **Volume**: how much data there is. **Velocity**: how fast it arrives, often every second. **Variety**: how many forms it takes, such as numbers, text and images. Two more are often added: **veracity**, meaning how reliable or true it is, and **value**, meaning how useful it is." },
+        { h: "Structured or not", t: "**Structured** data sits in fixed fields (a ledger, a payroll table). **Unstructured** data has no set format: emails, call recordings, photos, social media posts. Big data mixes both.", e: "Think of a payroll table. Every row has the same boxes: name, hours, pay rate. That is **structured** data: it sits in fixed fields, so a computer can sort and add it easily.\nNow think of a company's customer emails, recorded phone calls, photos of damaged goods and posts on social media about the brand. None of these has a fixed format. That is **unstructured** data, and it is much harder for a computer to analyse.\nBig data usually mixes both kinds. Part of the challenge is making sense of the unstructured part." },
+        { h: "Four types of analytics", t: "**Descriptive**: what happened. **Diagnostic**: why it happened. **Predictive**: what is likely to happen. **Prescriptive**: what we should do. Each step adds more value and needs more skill.", e: "A café owner looks at last month's figures. Sales fell 10%. That answers \"what happened?\": **descriptive** analytics. She digs deeper and finds the fall was on rainy days, when fewer people walked past. That answers \"why?\": **diagnostic** analytics.\nUsing weather forecasts, she estimates next month's sales. That answers \"what is likely to happen?\": **predictive** analytics. Finally, the data suggests she should offer delivery on rainy days. That answers \"what should we do?\": **prescriptive** analytics.\nEach step is more useful than the last, but needs more skill and better tools." },
+        { h: "In the finance function", t: "Faster, sharper **forecasts**; **profitability** by product, customer or channel; spotting **unusual transactions** and fraud; **dashboards and visualisation** that show patterns and outliers at a glance.", e: "A clothing chain's finance team uses analytics in several ways. It produces quicker, more accurate **forecasts** of sales and cash. It works out **profitability**, or how much profit is made, for each product, each customer and each sales route, such as shops versus the website. It spots **unusual transactions** that may be fraud, such as a refund made at 3 a.m.\nIt also builds **dashboards**: screens with charts that show the key figures at a glance. These pictures, called **visualisation**, make patterns and odd figures (**outliers**) easy to see." },
+        { h: "In audit", t: "Software tests the **whole population** instead of a sample: recalculating every charge, matching every invoice to a delivery note, flagging items **posted at odd times** or **just under approval limits**. **Continuous auditing** tests as transactions happen.", e: "In the past, an auditor checking a company's 50,000 sales invoices might look at only 60 of them: a sample. With data analytics software, the auditor can test the **whole population**, meaning every single item.\nThe software can recalculate every charge, match every invoice to a delivery note, and flag suspicious items. Examples are entries **posted at odd times**, like 2 a.m. on a Sunday, or payments **just under approval limits**, such as many at $4,990 when $5,000 needs a manager.\n**Continuous auditing** goes further: transactions are tested automatically as they happen, not months later." },
+        { h: "Judgement still needed", t: "Analytics points to **where to look**; the auditor still decides what the exceptions mean. Testing everything does not remove **audit risk** or the need for **scepticism**.", e: "An auditor's software tests every payment a company made and flags 40 as unusual. Does that mean 40 frauds? Not necessarily. Some are just odd but genuine, like a one-off repair. The software shows **where to look**; the auditor must decide what each one means.\nAlso, testing every transaction does not make the audit perfect. The figures could still be wrong in ways the software cannot see, such as a sale that was never recorded at all. So **audit risk**, the risk of giving the wrong opinion, remains. The auditor still needs **scepticism**: a questioning mind." },
+        { h: "Limits", t: "Results are only as good as the data: **incomplete or wrong data** gives wrong answers. Others: cost of tools, **skills**, **privacy and data protection**, many false alarms, and patterns that are **coincidence, not cause**.", e: "A supermarket's analytics say sales of umbrellas rise when ice-cream sales fall. If half the till data is missing, or wrongly entered, the answer is worthless: **incomplete or wrong data** gives wrong answers.\nThere are other limits. The tools cost money, and staff need **skills** to use them. Personal data about customers must be handled within **privacy and data protection** laws. The software may raise many false alarms that waste time. And two things that move together are not always linked: that pattern may be **coincidence, not cause**. Both may simply follow the weather." }
       ],
       visual: {
         kind: "flow", title: "From what happened to what to do",
@@ -146,7 +146,7 @@
         { t: "Continuous auditing", d: "Testing transactions automatically as they happen, rather than only at set visits." }
       ],
       example: {
-        scenario: "Lowther Audit LLP audits Brindle Garden Centres, which processes 900,000 till transactions a year. In the past the team tested a sample of 60.",
+        scenario: "Lowther Audit audits Brindle Garden Centres, which processes 900,000 till transactions a year. In the past the team tested a sample of 60.",
         steps: [
           "The team imports every transaction into analytics software.",
           "It recalculates each sale and matches refunds to original sales: the whole population is tested.",
@@ -174,14 +174,14 @@
       tldr: "A blockchain is a shared, chained, hard-to-alter ledger agreed by its participants; it cuts reconciling but cannot check real-world truth.",
       icon: "lock",
       points: [
-        { h: "Distributed ledger", t: "A record of transactions with **copies held by many participants** (nodes) and kept in step, instead of one owner holding the master copy. A **blockchain** is the best-known kind." },
-        { h: "Blocks in a chain", t: "Transactions are grouped into **blocks**, each **time-stamped** and holding a **cryptographic hash** (a digital fingerprint) of the block before. Changing an old block would break every link after it." },
-        { h: "Decentralised, by consensus", t: "No **central authority** approves entries. Participants follow a **consensus** mechanism (such as proof of work or proof of stake) to agree that a new block is valid before it joins the chain." },
-        { h: "Immutable and transparent", t: "Once confirmed, entries are **practically impossible to alter or delete** (immutable), so the record is **tamper-evident**. Participants see **the same version**, giving a clear audit trail." },
-        { h: "Smart contracts", t: "Programs on the blockchain that **carry out an agreement automatically** when set conditions are met, such as releasing payment when a delivery is recorded." },
-        { h: "Public or permissioned", t: "**Public (permissionless)**: anyone may join and validate, as with cryptocurrencies. **Permissioned (private)**: only **approved participants** join, common between businesses." },
-        { h: "Uses in accountancy", t: "Both parties share **one record**, so less **reconciling** of separate ledgers; faster **settlement**; **tracing goods** through a supply chain; reliable evidence of when transactions were recorded." },
-        { h: "Limits", t: "It records what is entered: **wrong or false data is kept just as permanently**, and it cannot prove the goods exist. Others: **energy** use (proof of work), speed, cost, unsettled regulation. Judgement on valuation and classification stays with accountants." }
+        { h: "Distributed ledger", t: "A record of transactions with **copies held by many participants** (nodes) and kept in step, instead of one owner holding the master copy. A **blockchain** is the best-known kind.", e: "Picture a group of five friends sharing holiday costs. Instead of one person keeping the only list of who paid what, each friend keeps a copy. Every time someone pays, all five lists are updated together, so they always match.\nThat is a **distributed ledger**. A ledger is a record of transactions. \"Distributed\" means **copies are held by many participants**, called **nodes**, and kept in step, rather than one owner holding the master copy.\nA **blockchain** is the best-known kind of distributed ledger." },
+        { h: "Blocks in a chain", t: "Transactions are grouped into **blocks**, each **time-stamped** and holding a **cryptographic hash** (a digital fingerprint) of the block before. Changing an old block would break every link after it.", e: "Imagine a notebook where each page lists a day's payments. At the bottom of each page you write a special code made from everything on the page before. If someone secretly changed a figure on an old page, its code would no longer match, and every page after it would show the break.\nA blockchain works like this. Transactions are grouped into **blocks**. Each block is **time-stamped**, showing when it was made, and holds a **cryptographic hash** of the block before. A hash is a digital fingerprint: a short code that changes completely if the data changes even slightly.\nThis chaining makes old records very hard to alter secretly." },
+        { h: "Decentralised, by consensus", t: "No **central authority** approves entries. Participants follow a **consensus** mechanism (such as proof of work or proof of stake) to agree that a new block is valid before it joins the chain.", e: "With a normal bank transfer, the bank is the **central authority**: it checks and approves the payment. In a blockchain there is no such boss.\nInstead, the participants must agree among themselves that each new block of transactions is genuine before it is added. The method they use to agree is called a **consensus** mechanism. Two common ones are **proof of work**, where computers compete to solve a hard puzzle, and **proof of stake**, where participants who put up (stake) some of their own currency are chosen to check blocks.\nThis is what **decentralised** means: control is spread out, not held by one body." },
+        { h: "Immutable and transparent", t: "Once confirmed, entries are **practically impossible to alter or delete** (immutable), so the record is **tamper-evident**. Participants see **the same version**, giving a clear audit trail.", e: "Think of something written in permanent ink in a book that everyone holds a copy of. Once it is written, you cannot rub it out, and if you tried to change your copy, everyone else's would show the difference.\nBlockchain entries work like that. Once confirmed, they are **practically impossible to alter or delete**. The word for this is **immutable**, meaning unchangeable. Any attempt to change them would be obvious, so the record is **tamper-evident**.\nBecause all participants see **the same version**, anyone can follow the history of a transaction. That gives a clear **audit trail**." },
+        { h: "Smart contracts", t: "Programs on the blockchain that **carry out an agreement automatically** when set conditions are met, such as releasing payment when a delivery is recorded.", e: "Think of a vending machine. You put in $2 and press a button, and it gives you a drink. No shop assistant is needed: the rule \"if paid, then give drink\" runs by itself.\nA **smart contract** is a program on a blockchain that works like this. It **carries out an agreement automatically** once set conditions are met.\nFor example, a buyer and supplier agree that payment will be made when goods arrive. When the delivery is recorded on the blockchain, the smart contract releases the payment at once, with no one needing to approve it by hand." },
+        { h: "Public or permissioned", t: "**Public (permissionless)**: anyone may join and validate, as with cryptocurrencies. **Permissioned (private)**: only **approved participants** join, common between businesses.", e: "Compare a public park, which anyone can enter, with a members-only club, where only approved people get in.\nA **public** or **permissionless** blockchain is like the park: anyone may join, see the records and help check new blocks. Cryptocurrencies, digital money such as Bitcoin, use this kind.\nA **permissioned** or **private** blockchain is like the club: only **approved participants** can join. A group of companies trading with each other, such as a manufacturer, its suppliers and its bank, would usually choose this, because they want to know exactly who is on the network." },
+        { h: "Uses in accountancy", t: "Both parties share **one record**, so less **reconciling** of separate ledgers; faster **settlement**; **tracing goods** through a supply chain; reliable evidence of when transactions were recorded.", e: "Today a supplier keeps its own record of what a customer owes, and the customer keeps its own record of what it owes the supplier. Each month, someone compares the two and chases the differences. This is called **reconciling**.\nIf both share **one record** on a blockchain, there is nothing to compare, so less reconciling is needed. Payments can be completed faster (**settlement**). A food company can **trace goods** from the farm to the shop shelf, step by step. And the time-stamps give reliable evidence of exactly when each transaction was recorded." },
+        { h: "Limits", t: "It records what is entered: **wrong or false data is kept just as permanently**, and it cannot prove the goods exist. Others: **energy** use (proof of work), speed, cost, unsettled regulation. Judgement on valuation and classification stays with accountants.", e: "A blockchain records what is put into it. If a warehouse worker enters \"100 boxes received\" when only 60 arrived, the false figure is kept **just as permanently** as a true one. The blockchain cannot go and count the boxes, so it cannot prove the goods exist.\nThere are other limits. **Proof of work** uses a great deal of electricity (**energy**). Some blockchains are slow and costly to run, and the laws around them are still unclear.\nAnd accountants are still needed to decide what things are worth (**valuation**) and how to show them in the accounts (**classification**)." }
       ],
       visual: {
         kind: "flow", title: "How a transaction joins a blockchain",
@@ -195,7 +195,7 @@
       },
       terms: [
         { t: "Distributed ledger", d: "A record of transactions shared and kept in step across many participants, with no single master copy." },
-        { t: "Blockchain", d: "A distributed ledger in which transactions are grouped into time-stamped blocks, each linked to the one before by a cryptographic hash." },
+        { t: "Blockchain", d: "A distributed ledger in which transactions are grouped into time-stamped blocks, each linked to the one before by a cryptographic hash (a digital fingerprint of the earlier block)." },
         { t: "Consensus mechanism", d: "The rules by which participants agree that a new block is valid before it is added." },
         { t: "Immutable", d: "Unable, in practice, to be changed or deleted once recorded." },
         { t: "Smart contract", d: "Code on a blockchain that carries out the terms of an agreement automatically when set conditions are met." },
@@ -230,14 +230,14 @@
       tldr: "Cyber security protects systems and data from malware, phishing, denial of service and hacking, using layers of controls.",
       icon: "shield",
       points: [
-        { h: "What cyber security is", t: "Protecting **networks, devices, programs and data** from attack, damage or **unauthorised access**, so that information stays **confidential**, **accurate** and **available** when needed." },
-        { h: "Malware", t: "**Malicious software**. A **virus** attaches to a file and spreads when it is run; a **worm** copies itself across networks on its own; a **trojan** poses as useful software; **spyware** secretly gathers information." },
-        { h: "Ransomware", t: "Malware that **encrypts or locks** an organisation's files and **demands payment** to release them; attackers may also threaten to publish stolen data. Good **offline back-ups** are the main route to recovery." },
-        { h: "Phishing", t: "Messages that **pretend to come from a trusted source** to trick people into revealing passwords, clicking harmful links or making payments. **Spear phishing** targets particular people; aimed at senior executives it is called **whaling**." },
-        { h: "Denial of service", t: "A **denial of service** attack floods a website or system with traffic so **genuine users cannot reach it**. A **distributed** attack (DDoS) comes from many hijacked computers (a botnet) at once." },
-        { h: "Hacking", t: "Gaining **unauthorised access** to a system, often through **weak passwords** or **unpatched** software, to steal, change or destroy data." },
-        { h: "The risks", t: "**Theft or loss of data**, **financial loss** (fraud, ransom, recovery costs), **disruption** to operations, **damage to reputation** and customer trust, and **fines** for failing to protect personal data." },
-        { h: "Layers of protection", t: "**Firewalls** filter network traffic; **encryption** makes data unreadable without the key; **access control** (strong passwords, multi-factor authentication, least privilege); **staff training**; regular **back-ups**; prompt **updates**; anti-malware software." }
+        { h: "What cyber security is", t: "Protecting **networks, devices, programs and data** from attack, damage or **unauthorised access**, so that information stays **confidential**, **accurate** and **available** when needed.", e: "Think of how you protect your home: locks on doors, a safe for valuables, and care about who you let in. **Cyber security** is the same idea for computers. It protects **networks** (connected computers), **devices**, **programs** and **data** from attack, damage or **unauthorised access**, meaning people getting in without permission.\nThe aim is that information stays **confidential** (seen only by the right people), **accurate** (not secretly changed) and **available** (there when needed). For a shop, that means customer card details stay private, prices are correct and the website works." },
+        { h: "Malware", t: "**Malicious software**. A **virus** attaches to a file and spreads when it is run; a **worm** copies itself across networks on its own; a **trojan** poses as useful software; **spyware** secretly gathers information.", e: "**Malware** is short for **malicious software**: programs written to cause harm. There are several kinds.\nA **virus** attaches itself to a file, like a spreadsheet, and spreads when someone opens it. A **worm** spreads by itself from computer to computer across a network, with no one needing to open anything. A **trojan** pretends to be useful, like a free game, but secretly does harm once installed, just as the wooden horse in the old story hid soldiers inside. **Spyware** quietly watches what you do and collects information, such as passwords." },
+        { h: "Ransomware", t: "Malware that **encrypts or locks** an organisation's files and **demands payment** to release them; attackers may also threaten to publish stolen data. Good **offline back-ups** are the main route to recovery.", e: "One morning, staff at a small law firm switch on their computers and every file is locked. A message says: pay $20,000 to get them back. This is **ransomware**: malware that **encrypts** (scrambles) or locks the files and **demands payment** to release them. The attackers may also threaten to publish the stolen data.\nThe main route to recovery is good **offline back-ups**: copies of the data kept on a disk or system not connected to the network. Then the firm can wipe the computers and restore its files without paying." },
+        { h: "Phishing", t: "Messages that **pretend to come from a trusted source** to trick people into revealing passwords, clicking harmful links or making payments. **Spear phishing** targets particular people; aimed at senior executives it is called **whaling**.", e: "An office worker gets an email that looks like it is from her bank. It says her account is locked and asks her to click a link and type her password. The link leads to a fake site run by criminals. This is **phishing**: messages that **pretend to come from a trusted source** to trick people into giving away passwords, clicking harmful links or making payments.\n**Spear phishing** is aimed at one particular person, using details about them to look real. When the target is a senior boss, such as a finance director, it is called **whaling**." },
+        { h: "Denial of service", t: "A **denial of service** attack floods a website or system with traffic so **genuine users cannot reach it**. A **distributed denial of service (DDoS)** attack comes from many hijacked computers (a botnet) at once.", e: "Imagine 10,000 people crowding into a small shop's doorway, none of them wanting to buy. Real customers cannot get in. A **denial of service** attack does this to a website: it floods it with so much fake traffic that **genuine users cannot reach it**.\nA **distributed denial of service (DDoS)** attack comes from many computers at once. These are often ordinary people's computers that criminals have secretly taken over, without the owners knowing. A network of such hijacked computers is called a **botnet**.\nAn online shop under such an attack may lose a day's sales." },
+        { h: "Hacking", t: "Gaining **unauthorised access** to a system, often through **weak passwords** or **unpatched** software, to steal, change or destroy data.", e: "A burglar looks for an unlocked window. A hacker looks for a weak point in a computer system. **Hacking** means gaining **unauthorised access**: getting into a system without permission.\nCommon ways in are **weak passwords**, such as \"password123\", and **unpatched** software. A patch is an update that fixes a known security hole. If a company does not install it, hackers who know about the hole can walk straight in.\nOnce inside, a hacker may steal data, change it (for example, bank details for payments) or destroy it." },
+        { h: "The risks", t: "**Theft or loss of data**, **financial loss** (fraud, ransom, recovery costs), **disruption** to operations, **damage to reputation** and customer trust, and **fines** for failing to protect personal data.", e: "Suppose a small online shop is attacked. What could it lose?\nCustomer data could be stolen or lost. It could suffer **financial loss**: money taken by fraud, a ransom paid, or the cost of repairing systems. Its work could be **disrupted**: no orders for days. Customers who hear about it may stop trusting the shop and shop elsewhere: **damage to reputation**.\nAnd if personal data was not properly protected, the authorities may impose **fines**. These are the main risks a cyber attack brings." },
+        { h: "Layers of protection", t: "**Firewalls** filter network traffic; **encryption** makes data unreadable without the key; **access control** (strong passwords, multi-factor authentication, least privilege); **staff training**; regular **back-ups**; prompt **updates**; anti-malware software.", e: "A bank does not rely on one lock. It has guards, cameras, a vault and alarms. Cyber security also uses **layers**, so if one fails, another still protects.\nA **firewall** filters traffic in and out of a network. **Encryption** scrambles data so it is unreadable without a key. **Access control** includes strong passwords, **multi-factor authentication** (a second proof, such as a code sent to your phone) and **least privilege**: each person can reach only what their job needs.\nAdd to this **staff training**, regular **back-ups**, prompt software **updates** and anti-malware software." }
       ],
       visual: {
         kind: "compare", title: "Attacks and the defences that meet them",
@@ -253,7 +253,7 @@
       terms: [
         { t: "Cyber security", d: "Protecting networks, devices, programs and data from attack, damage or unauthorised access." },
         { t: "Malware", d: "Software designed to damage systems, steal data or give attackers control, such as viruses, worms and trojans." },
-        { t: "Ransomware", d: "Malware that locks or encrypts files and demands payment to release them." },
+        { t: "Ransomware", d: "Malware that locks or encrypts (scrambles) files and demands payment to release them." },
         { t: "Phishing", d: "Fraudulent messages that pretend to come from a trusted source to trick people into giving away access or money." },
         { t: "Denial of service attack", d: "Flooding a system with traffic so that genuine users cannot use it." },
         { t: "Firewall", d: "Hardware or software that controls traffic between a network and the outside world according to set rules." },
@@ -264,7 +264,7 @@
         scenario: "A clerk at Ostler Freight opens an email that looks like a courier's delivery notice and clicks its link. Overnight, ransomware encrypts the company's accounting files.",
         steps: [
           "Attack: phishing delivered the ransomware; the attack hits the availability of data.",
-          "Recovery: the IT manager restores the files from last night's back-up, kept offline so the ransomware could not reach it.",
+          "Recovery: the information technology (IT) manager restores the files from last night's back-up, kept offline so the ransomware could not reach it.",
           "Cause: the clerk was fooled and the software exploited had not been updated.",
           "Response: phishing training for all staff, prompt updates, multi-factor authentication and access limited to what each job needs."
         ],
@@ -274,7 +274,7 @@
         { wrong: "Encryption stops data being stolen.", right: "It makes stolen or intercepted data unreadable without the key." },
         { wrong: "A firewall stops every attack.", right: "It filters network traffic but cannot stop a member of staff being tricked." },
         { wrong: "Back-ups prevent ransomware.", right: "They do not stop the attack; they allow recovery, if kept apart from the network." },
-        { wrong: "Cyber security is only the IT department's job.", right: "Most attacks start with people, so every member of staff needs training." }
+        { wrong: "Cyber security is only the information technology (IT) department's job.", right: "Most attacks start with people, so every member of staff needs training." }
       ],
       check: {
         q: "An attacker floods a firm's online shop with traffic until customers cannot reach it. What kind of attack is this?",
@@ -300,13 +300,13 @@
       stem: "Which cloud service model gives a business a ready-to-use application, such as an accounting package, run entirely by the provider?",
       options: ["Infrastructure as a service", "Software as a service", "Platform as a service"],
       answer: 1,
-      wrong: { 0: "IaaS rents servers and storage; the user installs its own systems.", 2: "PaaS provides tools to build and run the user's own applications." },
+      wrong: { 0: "Infrastructure as a service (IaaS) rents servers and storage; the user installs its own systems.", 2: "Platform as a service (PaaS) provides tools to build and run the user's own applications." },
       why: "Software as a service (SaaS) delivers a complete application, such as cloud bookkeeping or payroll, which the provider runs and maintains.",
       rev: ['solve', 'fact']
     },
     {
       id: "c7a-03", o: "c7a", type: "mc", marks: 2, diff: 2,
-      stem: "Tamsin runs a four-person bookkeeping practice. She replaces the accounting software installed on the office PCs, and the server it ran on, with a cloud package charged at a monthly fee per user. What is the most likely financial effect?",
+      stem: "Tamsin runs a four-person bookkeeping practice. She replaces the accounting software installed on the office computers, and the server it ran on, with a cloud package charged at a monthly fee per user. What is the most likely financial effect?",
       options: [
         "The software becomes free once it has moved online",
         "Upfront costs are replaced by a regular fee",
@@ -350,7 +350,7 @@
     {
       id: "c7a-06", o: "c7a", type: "mc", marks: 1, diff: 1,
       stem: "Which of the following is a risk of cloud computing for a business?",
-      options: ["Dependence on a working internet connection", "Higher upfront spending on servers and licences", "Updates must be installed on each PC separately"],
+      options: ["Dependence on a working internet connection", "Higher upfront spending on servers and licences", "Updates must be installed on each computer separately"],
       answer: 0,
       wrong: { 1: "The cloud usually lowers upfront spending on servers and licences.", 2: "The provider installs updates centrally." },
       why: "Cloud systems are reached over the internet, so a lost connection, or an outage at the provider, can stop the business working.",
@@ -398,7 +398,7 @@
       ],
       cols: ["Software as a service", "Platform as a service", "Infrastructure as a service"],
       answer: [2, 0, 1],
-      why: "IaaS supplies raw computing capacity; SaaS supplies a finished application; PaaS supplies the tools and environment for the user to build its own applications.",
+      why: "Infrastructure as a service (IaaS) supplies raw computing capacity; software as a service (SaaS) supplies a finished application; platform as a service (PaaS) supplies the tools and environment for the user to build its own applications.",
       rev: ['solve', 'fact']
     },
     {
@@ -471,8 +471,8 @@
         "It learns patterns from data and improves"
       ],
       answer: 2,
-      wrong: { 0: "Following a fixed script describes RPA.", 1: "Needing data in a set format describes RPA; AI can handle unstructured data." },
-      why: "RPA repeats rules it is given; machine learning finds patterns in training data and improves as it sees more, without every rule being programmed.",
+      wrong: { 0: "Following a fixed script describes robotic process automation (RPA).", 1: "Needing data in a set format describes robotic process automation (RPA); artificial intelligence (AI) can handle unstructured data." },
+      why: "Robotic process automation (RPA) repeats rules it is given; machine learning finds patterns in training data and improves as it sees more, without every rule being programmed.",
       rev: ['solve', 'fact']
     },
     {
@@ -486,7 +486,7 @@
       ],
       cols: ["Robotic process automation", "Artificial intelligence"],
       answer: [0, 1, 1, 0],
-      why: "Repetitive tasks with structured data and fixed rules suit RPA. Reading varied text and recognising unusual patterns need AI, such as natural language processing and machine learning.",
+      why: "Repetitive tasks with structured data and fixed rules suit robotic process automation (RPA). Reading varied text and recognising unusual patterns need artificial intelligence (AI), such as natural language processing and machine learning.",
       rev: ['solve', 'fact']
     },
     {
@@ -499,15 +499,15 @@
         "It follows fixed rules and cannot adapt by itself"
       ],
       answer: 3,
-      wrong: { 0: "Learning from past data describes machine learning, not RPA.", 1: "A bot makes no choices beyond its rules.", 2: "RPA can work with installed or cloud systems." },
-      why: "An RPA bot repeats the steps it was set up for. When an input changes in a way its rules do not cover, it fails until someone updates the rules.",
+      wrong: { 0: "Learning from past data describes machine learning, not robotic process automation (RPA).", 1: "A bot makes no choices beyond its rules.", 2: "Robotic process automation (RPA) can work with installed or cloud systems." },
+      why: "A robotic process automation (RPA) bot repeats the steps it was set up for. When an input changes in a way its rules do not cover, it fails until someone updates the rules.",
       rev: ['solve', 'fact']
     },
     {
       id: "c7b-05", o: "c7b", type: "mr", marks: 2, diff: 2,
-      stem: "Which TWO of the following are likely effects of automation and AI on the work of accountants?",
+      stem: "Which TWO of the following are likely effects of automation and artificial intelligence (AI) on the work of accountants?",
       options: [
-        "Accountants are no longer responsible for figures produced by AI",
+        "Accountants are no longer responsible for figures produced by artificial intelligence (AI)",
         "Less time is spent on routine data entry",
         "Professional judgement matters less",
         "More time is spent analysing results and advising managers",
@@ -520,16 +520,16 @@
     },
     {
       id: "c7b-06", o: "c7b", type: "mc", marks: 2, diff: 3,
-      stem: "Consider the following statements about artificial intelligence:\n1. A machine learning system can give biased results if the data it learned from was biased.\n2. Because AI outputs are produced by software, they need no review by a person.\nWhich of the statements is/are correct?",
+      stem: "Consider the following statements about artificial intelligence (AI):\n1. A machine learning system can give biased results if the data it learned from was biased.\n2. Because AI outputs are produced by software, they need no review by a person.\nWhich of the statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
-      wrong: { 1: "Statement 2 is wrong: AI outputs can be wrong or biased and need review.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
+      wrong: { 1: "Statement 2 is wrong: artificial intelligence (AI) outputs can be wrong or biased and need review.", 2: "Statement 2 is wrong.", 3: "Statement 1 is correct." },
       why: "Machine learning copies patterns in its training data, including any bias in it, so its outputs must be checked and challenged by people.",
       rev: ['solve', 'fact']
     },
     {
       id: "c7b-07", o: "c7b", type: "mc", marks: 1, diff: 2,
-      stem: "An AI system whose reasoning cannot easily be explained to the people relying on it is often called a ________.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "An artificial intelligence (AI) system whose reasoning cannot easily be explained to the people relying on it is often called a ________.\n\nWhich word(s) correctly complete this sentence?",
       options: ["firewall", "black box", "smart contract"],
       answer: 1,
       wrong: { 0: "A firewall filters network traffic.", 2: "A smart contract is code on a blockchain that carries out an agreement." },
@@ -538,16 +538,16 @@
     },
     {
       id: "c7b-08", o: "c7b", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about automation and AI true or false?",
+      stem: "Are the following statements about automation and artificial intelligence (AI) true or false?",
       rows: [
-        "RPA suits high-volume, repetitive tasks with clear rules",
+        "Robotic process automation (RPA) suits high-volume, repetitive tasks with clear rules",
         "Machine learning needs every rule to be programmed in advance",
-        "AI can work with unstructured data such as text and images",
+        "Artificial intelligence (AI) can work with unstructured data such as text and images",
         "Automating a process removes the need for controls over it"
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "RPA suits rule-based, repetitive work. Machine learning learns patterns from data rather than being given every rule, and AI can handle text and images. Automated processes still need controls, since one wrong rule repeats on every item.",
+      why: "Robotic process automation (RPA) suits rule-based, repetitive work. Machine learning learns patterns from data rather than being given every rule, and artificial intelligence (AI) can handle text and images. Automated processes still need controls, since one wrong rule repeats on every item.",
       rev: ['solve', 'fact']
     },
     {
@@ -555,8 +555,8 @@
       stem: "Which of the following tasks is LEAST suitable for robotic process automation?",
       options: ["Judging whether a provision is reasonable", "Copying data between two separate systems each day", "Producing standard monthly reports"],
       answer: 0,
-      wrong: { 1: "Copying data by fixed steps is a typical RPA task.", 2: "Standard reports follow set rules, so they suit RPA." },
-      why: "Judging a provision needs professional judgement about uncertain future events; RPA can only repeat fixed rules.",
+      wrong: { 1: "Copying data by fixed steps is a typical robotic process automation (RPA) task.", 2: "Standard reports follow set rules, so they suit robotic process automation (RPA)." },
+      why: "Judging a provision needs professional judgement about uncertain future events; robotic process automation (RPA) can only repeat fixed rules.",
       rev: ['solve', 'fact']
     },
     {
@@ -575,11 +575,11 @@
     },
     {
       id: "c7b-11", o: "c7b", type: "mc", marks: 1, diff: 2,
-      stem: "AI that reads and interprets written language, such as customer emails or contracts, is known as ________ processing.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "Artificial intelligence (AI) that reads and interprets written language, such as customer emails or contracts, is known as ________ processing.\n\nWhich word(s) correctly complete this sentence?",
       options: ["natural language", "batch", "parallel"],
       answer: 0,
       wrong: { 1: "Batch processing handles transactions in groups at set times.", 2: "Parallel processing runs tasks at the same time on several processors." },
-      why: "Natural language processing lets AI read and interpret human language, so it can work with unstructured text such as emails and contracts.",
+      why: "Natural language processing lets artificial intelligence (AI) read and interpret human language, so it can work with unstructured text such as emails and contracts.",
       rev: ['solve', 'fact']
     },
     {
@@ -587,8 +587,8 @@
       stem: "Which TWO of the following are limitations of artificial intelligence in accounting?",
       options: ["Its output can reflect bias in its training data", "It cannot process large volumes of data", "It may not explain how it reached a result"],
       answer: [0, 2],
-      wrong: { 1: "Handling large volumes of data is a strength of AI." },
-      why: "AI learns from past data, so bias in that data carries into its results, and some models cannot easily show their reasoning (the black box problem).",
+      wrong: { 1: "Handling large volumes of data is a strength of artificial intelligence (AI)." },
+      why: "Artificial intelligence (AI) learns from past data, so bias in that data carries into its results, and some models cannot easily show their reasoning (the black box problem).",
       rev: ['solve', 'fact']
     },
     {
@@ -616,16 +616,16 @@
     },
     {
       id: "c7b-15", o: "c7b", type: "match", marks: 2, diff: 1,
-      stem: "As automation and AI spread, is each of the following tasks in a finance function likely to shrink or to grow?",
+      stem: "As automation and artificial intelligence (AI) spread, is each of the following tasks in a finance function likely to shrink or to grow?",
       rows: [
         "Manually posting routine journals",
-        "Checking and interpreting AI outputs",
+        "Checking and interpreting artificial intelligence (AI) outputs",
         "Advising managers on decisions",
         "Keying in sales invoices"
       ],
       cols: ["Likely to shrink", "Likely to grow"],
       answer: [0, 1, 1, 0],
-      why: "Routine posting and keying are what bots and AI take over. Reviewing outputs, interpreting them and advising managers need judgement, so they grow.",
+      why: "Routine posting and keying are what bots and artificial intelligence (AI) take over. Reviewing outputs, interpreting them and advising managers need judgement, so they grow.",
       rev: ['solve', 'fact']
     },
 
@@ -893,7 +893,7 @@
       stem: "Cryptocurrencies such as bitcoin are the best-known use of ________.\n\nWhich word(s) correctly complete this sentence?",
       options: ["cloud computing", "robotic process automation", "blockchain"],
       answer: 2,
-      wrong: { 0: "Cloud computing rents computing resources over the internet.", 1: "RPA uses bots to repeat rule-based tasks." },
+      wrong: { 0: "Cloud computing rents computing resources over the internet.", 1: "Robotic process automation (RPA) uses bots to repeat rule-based tasks." },
       why: "Cryptocurrencies record who owns what on public blockchains, which was the first widespread use of the technology.",
       rev: ['solve', 'fact']
     },
@@ -1116,7 +1116,7 @@
     },
     {
       id: "c7e-14", o: "c7e", type: "match", marks: 2, diff: 2,
-      stem: "Match each IT security measure to what it mainly does for the business.",
+      stem: "Match each information technology (IT) security measure to what it mainly does for the business.",
       rows: ["Back-ups", "Firewall", "Staff training", "Encryption"],
       cols: [
         "Blocks unwanted network traffic",
@@ -1142,7 +1142,7 @@
       stem: "Pinto & Hale, a firm of accountants, wants its two developers to build a budgeting app for clients. They will use a cloud provider's development tools and run the app on the provider's systems, without buying, setting up or maintaining any servers or operating systems of their own.\nWhich cloud service model fits?",
       options: ["Software as a service", "Infrastructure as a service", "Platform as a service"],
       answer: 2,
-      wrong: { 0: "SaaS gives a ready-made application to use; the firm wants to build its own.", 1: "IaaS rents servers and storage, which the firm would still have to set up and run." },
+      wrong: { 0: "Software as a service (SaaS) gives a ready-made application to use; the firm wants to build its own.", 1: "Infrastructure as a service (IaaS) rents servers and storage, which the firm would still have to set up and run." },
       why: "Platform as a service gives tools to build and run your own applications, with the provider managing the servers and operating systems underneath.",
       rev: ['solve', 'fact']
     },
@@ -1156,7 +1156,7 @@
         "A distributed ledger"
       ],
       answer: 2,
-      wrong: { 0: "RPA copies fixed steps on structured data and does not learn from examples.", 1: "A fixed macro cannot handle free text written in many different ways, and does not improve.", 3: "A distributed ledger records transactions; it does not read or sort text." },
+      wrong: { 0: "Robotic process automation (RPA) copies fixed steps on structured data and does not learn from examples.", 1: "A fixed macro cannot handle free text written in many different ways, and does not improve.", 3: "A distributed ledger records transactions; it does not read or sort text." },
       why: "Machine learning learns patterns from data and improves with more examples; with natural language processing it can handle unstructured text such as emails.",
       rev: ['solve', 'fact']
     },
@@ -1185,11 +1185,11 @@
     },
     {
       id: "c7e-16", o: "c7e", type: "mc", marks: 2, diff: 2,
-      stem: "On the busiest day of its winter sale, the website of Tilbury Outdoor slows and then stops responding. Its IT team finds that thousands of computers around the world, most of them hijacked home devices, are all sending requests to the site at the same time. No data has been taken or changed.\nWhich type of attack is this?",
-      options: ["Ransomware", "Spear phishing", "A DDoS attack", "Spyware"],
+      stem: "On the busiest day of its winter sale, the website of Tilbury Outdoor slows and then stops responding. Its information technology (IT) team finds that thousands of computers around the world, most of them hijacked home devices, are all sending requests to the site at the same time. No data has been taken or changed.\nWhich type of attack is this?",
+      options: ["Ransomware locking the site's files", "Spear phishing of the site's staff", "A distributed denial of service attack", "Spyware collecting customer data"],
       answer: 2,
       wrong: { 0: "Ransomware encrypts files and demands payment; nothing has been locked here.", 1: "Spear phishing is a targeted message to trick a person, not a flood of traffic.", 3: "Spyware secretly gathers information, and no data has been taken." },
-      why: "A denial of service attack floods a system so genuine users cannot reach it; when the traffic comes from many hijacked computers (a botnet) it is distributed (DDoS).",
+      why: "A denial of service attack floods a system so genuine users cannot reach it; when the traffic comes from many hijacked computers (a botnet) it is a distributed denial of service (DDoS) attack.",
       rev: ['solve', 'fact']
     },
     {
@@ -1223,7 +1223,7 @@
     },
     {
       id: "c7e-18", o: "c7e", type: "mr", marks: 2, diff: 1,
-      stem: "Which TWO of the following help protect a company's IT systems against cyber-attacks?",
+      stem: "Which TWO of the following help protect a company's information technology (IT) systems against cyber-attacks?",
       options: [
         "Sending new passwords to staff by unencrypted email",
         "Placing a firewall between the network and the internet",
@@ -1239,7 +1239,7 @@
   mtq: [
     {
       id: "mtq-c7-01", area: "c", o: ["c7a", "c7e"],
-      scenario: "Halberd & Lowe, an accountancy firm with 30 staff, is moving its client files and accounting software from its office server to a public cloud provider, paying a monthly fee per user. Staff will work from home and from client offices, and the firm takes on extra staff each spring. Priya, the partner in charge, has asked for advice because last month a member of staff typed her password into a fake login page that arrived in an email that looked like it came from the firm's IT supplier.",
+      scenario: "Halberd & Lowe, an accountancy firm with 30 staff, is moving its client files and accounting software from its office server to a public cloud provider, paying a monthly fee per user. Staff will work from home and from client offices, and the firm takes on extra staff each spring. Priya, the partner in charge, has asked for advice because last month a member of staff typed her password into a fake login page that arrived in an email that looked like it came from the firm's information technology (IT) supplier.",
       items: [
         {
           id: "mtq-c7-01-1", type: "match", marks: 2, diff: 2,
@@ -1276,7 +1276,7 @@
     },
     {
       id: "mtq-c7-02", area: "c", o: ["c7b", "c7c", "c7d"],
-      scenario: "Marrow Retail uses a software bot that posts supplier invoices each night by fixed rules, and a tool trained on five years of past claims that flags unusual staff expense claims. Its auditor, Quill Audit LLP, tests all 2.4 million of Marrow's sales transactions with analytics software instead of a sample. Marrow is also discussing with its main suppliers a shared, tamper-evident record of orders and deliveries that every party would hold.",
+      scenario: "Marrow Retail uses a software bot that posts supplier invoices each night by fixed rules, and a tool trained on five years of past claims that flags unusual staff expense claims. Its auditor, Quill Audit, tests all 2.4 million of Marrow's sales transactions with analytics software instead of a sample. Marrow is also discussing with its main suppliers a shared, tamper-evident record of orders and deliveries that every party would hold.",
       items: [
         {
           id: "mtq-c7-02-1", type: "match", marks: 2, diff: 2,
@@ -1289,7 +1289,7 @@
           ],
           cols: ["Robotic process automation", "Machine learning", "Data analytics", "Blockchain"],
           answer: [2, 0, 3, 1],
-          why: "Testing a whole population is data analytics; a bot repeating fixed rules is RPA; a shared, tamper-evident ledger is blockchain; a tool that learns from past claims is machine learning.",
+          why: "Testing a whole population is data analytics; a bot repeating fixed rules is robotic process automation (RPA); a shared, tamper-evident ledger is blockchain; a tool that learns from past claims is machine learning.",
           rev: ['solve', 'fact']
         },
         {
@@ -1303,7 +1303,7 @@
             "The bot will adapt by itself if suppliers change their invoice layout"
           ],
           answer: [1, 3],
-          wrong: { 0: "Auditors must still judge what the exceptions mean.", 2: "A blockchain records what is entered, not whether it is true.", 4: "RPA follows fixed rules and fails when inputs change." },
+          wrong: { 0: "Auditors must still judge what the exceptions mean.", 2: "A blockchain records what is entered, not whether it is true.", 4: "Robotic process automation (RPA) follows fixed rules and fails when inputs change." },
           why: "An automated rule repeats any error on every item it handles, and machine learning copies patterns, including bias, from its training data.",
           rev: ['solve', 'fact']
         }

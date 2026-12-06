@@ -6,14 +6,14 @@
       tldr: "Internal control is management's whole system for orderly running; internal check is the routine cross-checking of staff work within it.",
       icon: "shield",
       points: [
-        { h: "Internal control", t: "Everything management puts in place, in finance and beyond, so the business is **run as planned**: work goes smoothly, rules are kept, **assets are protected** and the **records can be trusted**." },
-        { h: "Two parts", t: "The **control environment**: the attitude, awareness and actions of directors and managers towards control (the **tone at the top**). **Control procedures**: the specific policies and steps, such as reconciliations and authorisation limits." },
-        { h: "Internal check", t: "Checks built into **everyday work** so that one person's work is **checked by someone else** or fits with theirs, catching errors and fraud **before they happen or soon after**. It is one part of internal control." },
-        { h: "Why controls matter", t: "They **safeguard assets**, **prevent and detect fraud and error**, give **reliable financial information** for decisions and reports, help the business **comply with laws** and support **efficient operations** towards its objectives." },
-        { h: "Weak controls", t: "Without them errors go uncorrected, fraud runs on for longer, the accounts may be **misstated** and managers decide on bad information. Losses and damage to **reputation** follow." },
-        { h: "Effect on external audit", t: "An external auditor who finds controls well designed and working may **rely on them** and do **fewer detailed tests**. Good controls never remove the audit or the auditor's own judgement." },
-        { h: "Reasonable assurance only", t: "Even a good system gives **reasonable, not absolute**, assurance: people make mistakes, staff can collude and managers can override controls." },
-        { h: "Wider than finance", t: "Internal control covers **operations and compliance** too, not only accounting. **Internal financial controls** are the part that protects assets and the accounting records." }
+        { h: "Internal control", t: "Everything management puts in place, in finance and beyond, so the business is **run as planned**: work goes smoothly, rules are kept, **assets are protected** and the **records can be trusted**.", e: "A phone shop owner wants the shop to run as she planned. Sales should be rung up properly, staff should follow the rules, phones should not go missing, and her weekly sales figures should be true.\nEverything she sets up to make that happen is **internal control**. It includes staff rules, locks on the stock cupboard, till checks and the way the books are kept. It also covers how the shop runs day to day, not only money.\nSo internal control means all the ways management keeps the business **run as planned**, with **assets protected** and **records that can be trusted**." },
+        { h: "Two parts", t: "The **control environment**: the attitude, awareness and actions of directors and managers towards control (the **tone at the top**). **Control procedures**: the specific policies and steps, such as reconciliations and authorisation limits.", e: "Picture two cafés with the same written rules. In the first, the owner checks the till every night and talks often about honesty. In the second, the owner never looks, and staff know it.\nThe owner's attitude and example is the **control environment**, often called the **tone at the top**. If the bosses take control seriously, staff do too. The written rules and steps are the **control procedures**. Examples are a rule that only the manager may approve refunds over $50 (an **authorisation limit**), or a monthly check that the bank statement agrees with the café's own cash book (a **reconciliation**). Internal control needs both parts." },
+        { h: "Internal check", t: "Checks built into **everyday work** so that one person's work is **checked by someone else** or fits with theirs, catching errors and fraud **before they happen or soon after**. It is one part of internal control.", e: "In a small office, Amina types up supplier bills for payment. Before any money goes out, her colleague Tomás checks each bill against the goods that actually arrived. If Amina makes a typing mistake, or tries to pay a fake bill, Tomás is likely to notice.\nThis kind of check is built into the normal flow of work. No one has to plan a special review: the job is simply arranged so one person's work is checked by another, or must agree with another's.\nThat is **internal check**. It catches errors and fraud **before they happen or soon after**. It is only one part of the wider internal control system." },
+        { h: "Why controls matter", t: "They **safeguard assets**, **prevent and detect fraud and error**, give **reliable financial information** for decisions and reports, help the business **comply with laws** and support **efficient operations** towards its objectives.", e: "Imagine a family-run hardware store. Why does it bother with controls at all?\nFirst, to **safeguard assets**: stop tools and cash from going missing. Second, to **prevent and detect fraud and error**, such as a wrong price or a dishonest worker. Third, to give **reliable financial information**, so the owners know their true profit and can make good decisions and correct reports. Fourth, to help them **comply with laws**, such as tax and safety rules. Fifth, to support **efficient operations**, so work flows smoothly.\nThese five aims together are why every business needs internal controls, not just large ones." },
+        { h: "Weak controls", t: "Without them errors go uncorrected, fraud runs on for longer, the accounts may be **misstated** and managers decide on bad information. Losses and damage to **reputation** follow.", e: "Suppose a small restaurant has no controls. A waiter keeps some cash each night, and no one checks. A cook orders too much food, and no one notices. The owner's figures say the business made $10,000 profit, but the true figure is $4,000.\nBecause nothing is checked, errors are never fixed and the fraud goes on for months. The accounts are **misstated**, which means they show wrong figures. The owner decides to open a second restaurant based on false numbers.\nIn the end money is lost, and when the story gets out, customers trust the business less. That is the damage to **reputation** that weak controls can cause." },
+        { h: "Effect on external audit", t: "An external auditor who finds controls well designed and working may **rely on them** and do **fewer detailed tests**. Good controls never remove the audit or the auditor's own judgement.", e: "A company's yearly accounts are checked by an **external auditor**, an independent accountant from outside the company. The auditor must decide how much checking to do.\nIf the auditor finds that the company's controls are well designed and really work, the auditor can **rely on them**. For example, if every invoice is already checked by two people, the auditor may test 30 invoices instead of 300. That means **fewer detailed tests**.\nBut good controls never remove the audit itself. The auditor still does some testing and still uses their own judgement before giving an opinion on the accounts." },
+        { h: "Reasonable assurance only", t: "Even a good system gives **reasonable, not absolute**, assurance: people make mistakes, staff can collude and managers can override controls.", e: "Think of a shop where two people must sign every cheque. That is a good control. But what if the two people are friends and agree to steal together? This is called **collusion**. Or what if the owner tells staff to skip the check \"just this once\"? That is a manager overriding the control. And a tired clerk can still miss a mistake.\nSo even the best system cannot promise that nothing will ever go wrong. It gives a high level of confidence, but not total certainty.\nThat is what the exam means by **reasonable, not absolute**, assurance." },
+        { h: "Wider than finance", t: "Internal control covers **operations and compliance** too, not only accounting. **Internal financial controls** are the part that protects assets and the accounting records.", e: "In a delivery company, controls are not only about money. There are rules that drivers check their vans before each trip, and rules that the company follows road-safety and employment laws. These are controls over **operations** (how the work is done) and **compliance** (keeping to laws and rules).\nThe part that deals with money and the books is narrower. Locking the cash box, matching the bank statement to the records, and approving payments are **internal financial controls**. They protect assets and keep the accounting records right.\nSo internal control is the whole picture, and internal financial controls are one piece of it." }
       ],
       visual: {
         kind: "compare", title: "Internal control and internal check",
@@ -60,14 +60,14 @@
       tldr: "Management owns internal control; good controls split duties, authorise, protect, check and supervise, yet collusion and override beat them.",
       icon: "lock",
       points: [
-        { h: "Management is responsible", t: "The **board and management** design, run and maintain internal control and are responsible for **preventing and detecting fraud**. The board should **review the controls' effectiveness** regularly. Auditors report and advise; they do not own the controls." },
-        { h: "Segregation and authorisation", t: "**Segregation of duties**: keep **authorising**, **recording** and **custody of assets** in different hands. **Authorisation and approval**: transactions are approved by someone with the right authority, often within set limits." },
-        { h: "Physical and arithmetic", t: "**Physical controls**: locks, safes, restricted access and counts of cash and inventory. **Arithmetic and accounting**: checking calculations, control accounts, reconciliations and sequence checks on documents." },
-        { h: "People and oversight", t: "**Supervision** of day-to-day work by a responsible official. **Personnel**: hiring staff with the right skills and character, training them. **Organisation**: clear structure and lines of responsibility. **Management controls**: budgets, reviews and internal audit." },
-        { h: "A memory aid", t: "The eight types are often remembered as **SPAMSOAP**: segregation, physical, authorisation, management, supervision, organisation, arithmetic and accounting, personnel." },
-        { h: "Preventive and detective", t: "**Preventive** controls stop errors or fraud before they happen (authorisation, passwords, segregation). **Detective** controls find them afterwards (reconciliations, inventory counts, exception reports). **Corrective** controls put things right." },
-        { h: "Features of good controls", t: "**Matched to the risk**, **worth their cost**, clearly **documented** and understood by staff, **built into** normal work, applied **consistently**, and **reviewed** and updated as the business changes." },
-        { h: "Limits of control", t: "**Collusion** between staff defeats segregation; **management override** bypasses controls; **human error** and fatigue; controls designed for **routine** transactions miss unusual ones; and a control may **cost more** than it saves." }
+        { h: "Management is responsible", t: "The **board and management** design, run and maintain internal control and are responsible for **preventing and detecting fraud**. The board should **review the controls' effectiveness** regularly. Auditors report and advise; they do not own the controls.", e: "In a small manufacturing firm, who is in charge of making sure staff do not steal and records are correct? It is the owners and managers, not the outside accountant.\nThe **board** (the top group of directors) and managers design the controls, run them and keep them up to date. They are also responsible for **preventing and detecting fraud**. The board should look at the controls regularly and ask whether they still work.\nAuditors, internal or external, test the controls and give advice. But the controls belong to management. If the controls fail, management cannot blame the auditor." },
+        { h: "Segregation and authorisation", t: "**Segregation of duties**: keep **authorising**, **recording** and **custody of assets** in different hands. **Authorisation and approval**: transactions are approved by someone with the right authority, often within set limits.", e: "In a busy shop, if one worker could order stock, record it in the books and also hold the keys to the stockroom, that worker could steal easily and hide it. So the jobs are split. One person approves orders, another records them, a third looks after the goods. That is **segregation of duties**: keeping **authorising**, **recording** and **custody of assets** apart.\n**Authorisation** means a person with the right power must approve a deal. For example, a team leader may approve spending up to $500, but anything above that needs the manager.\nBoth controls make it hard for one person to make or hide a mistake." },
+        { h: "Physical and arithmetic", t: "**Physical controls**: locks, safes, restricted access and counts of cash and inventory. **Arithmetic and accounting**: checking calculations, control accounts, reconciliations and sequence checks on documents.", e: "A jewellery shop keeps rings in a locked safe, only two staff have the key, and every Friday someone counts the stock. Those are **physical controls**: locks, safes, limited access and counts of cash and goods.\nThe shop's bookkeeper also checks that sums on invoices add up, compares the bank statement with the shop's own records (a **reconciliation**), and makes sure invoice numbers run in order with none missing (a **sequence check**). These are **arithmetic and accounting** controls.\nOne kind protects the things themselves; the other checks that the figures are correct." },
+        { h: "People and oversight", t: "**Supervision** of day-to-day work by a responsible official. **Personnel**: hiring staff with the right skills and character, training them. **Organisation**: clear structure and lines of responsibility. **Management controls**: budgets, reviews and internal audit.", e: "In a hotel, a duty manager walks around and watches how the front desk handles check-ins. That is **supervision**. When the hotel hires staff, it checks their references and trains them. That is a **personnel** control: the right people with the right skills.\nThe hotel has a clear chart showing who reports to whom and who is responsible for what. That is **organisation**. Finally, senior managers compare actual costs with the budget and use internal auditors to review the work. These are **management controls**.\nAll four rely on people overseeing people, rather than on locks or sums." },
+        { h: "A memory aid", t: "The eight types are often remembered as **SPAMSOAP**: segregation, physical, authorisation, management, supervision, organisation, arithmetic and accounting, personnel.", e: "Eight types of control are hard to remember, so students use a made-up word: **SPAMSOAP**. Each letter starts one type.\nS is segregation of duties: split jobs between people. P is physical: locks and counts. A is authorisation: the right person approves. M is management: budgets and reviews. S is supervision: someone watches the work. O is organisation: clear structure. A is arithmetic and accounting: checking sums and reconciling. P is personnel: hiring and training good staff.\nIn the exam, if you can recall SPAMSOAP, you can list all eight control types." },
+        { h: "Preventive and detective", t: "**Preventive** controls stop errors or fraud before they happen (authorisation, passwords, segregation). **Detective** controls find them afterwards (reconciliations, inventory counts, exception reports). **Corrective** controls put things right.", e: "Think about a home. A lock on the front door stops a thief getting in. That is a **preventive** control: it stops the problem before it happens. In a business, examples are needing a manager's approval or a password before a payment.\nA camera that records a break-in does not stop the thief, but it shows what happened. That is a **detective** control. In a business, examples are comparing the bank statement to the books, or counting the stock to find what is missing.\nFixing the broken window afterwards is a **corrective** control: it puts things right." },
+        { h: "Features of good controls", t: "**Matched to the risk**, **worth their cost**, clearly **documented** and understood by staff, **built into** normal work, applied **consistently**, and **reviewed** and updated as the business changes.", e: "A small bakery wants good controls, but it is not a bank. It should not spend $5,000 a year on a security guard to protect $200 of flour. A good control is **matched to the risk** and **worth its cost**.\nThe rules should be written down (**documented**) so every worker understands them. They should be **built into** normal work, like a till that will not open without a sale. They should be applied **consistently**, every day, not just when the owner is watching.\nAnd when the bakery opens a second shop or starts selling online, the controls should be **reviewed** and updated." },
+        { h: "Limits of control", t: "**Collusion** between staff defeats segregation; **management override** bypasses controls; **human error** and fatigue; controls designed for **routine** transactions miss unusual ones; and a control may **cost more** than it saves.", e: "A warehouse splits jobs so that one person orders goods and another receives them. But if those two people agree to cheat together, the split does not help. That is **collusion**. If the manager tells staff to skip the checks, the controls are bypassed. That is **management override**.\nPeople also make mistakes, especially when tired. Controls built for normal, daily orders (**routine** transactions) may miss a strange one-off deal.\nAnd some controls **cost more** than they save: checking every $1 stamp purchase is not worth it. These are the limits of any control system." }
       ],
       visual: {
         kind: "compare", title: "Preventive, detective, corrective",
@@ -110,33 +110,33 @@
       }
     },
     c6e: {
-      cap: "IT controls",
-      tldr: "General controls protect the whole IT environment; application controls check each system's input, processing, output and master files.",
+      cap: "Computer controls",
+      tldr: "General controls cover all information technology (IT); application controls check each system's input, processing, output and master files.",
       icon: "cpu",
       points: [
-        { h: "Two kinds of IT control", t: "**General controls** apply to the **whole IT environment** and every system in it. **Application controls** are built into **one application**, such as payroll or sales, and check its transactions." },
-        { h: "General: access", t: "**Physical access**: locked server rooms, key cards. **Logical access**: user IDs, **passwords**, access rights matched to each job. **Firewalls and anti-virus** software keep out intruders and malware." },
-        { h: "General: development", t: "New systems and program changes are **authorised, tested** and **documented** before they go live, and users are trained. This stops faulty or unauthorised programs reaching live data." },
-        { h: "General: back-up and continuity", t: "Regular **back-ups** held **off site** or in a separate location; a **disaster recovery** and **business continuity plan** setting out how systems and operations resume after fire, flood or attack." },
-        { h: "Application: input", t: "**Validation** checks: **range or limit**, **format**, **existence** (the code is on the file), **completeness**, **check digits**. **Batch totals** and **hash totals**. **Verification**: keying data twice or checking it to the source document." },
-        { h: "Validation is not correctness", t: "Validation checks data is **reasonable** and follows the rules; it cannot prove it is **right**. A valid but wrong customer code still passes. Verification compares data with its source." },
-        { h: "Application: processing", t: "**Control totals** agreed before and after processing, **run-to-run totals** (one run's closing total is the next run's opening total) and checks that every record was processed once." },
-        { h: "Output and master files", t: "**Output**: reconcile output to input totals, review for reasonableness, send reports only to **named users**. **Master files** (standing data such as prices, pay rates, bank details): changes **authorised**, logged and **independently reviewed**." }
+        { h: "Two kinds of IT control", t: "**General controls** apply to the **whole information technology (IT) environment** and every system in it. **Application controls** are built into **one application**, such as payroll or sales, and check its transactions.", e: "A school has many computer systems: one for pupil records, one for fees, one for staff pay. Some controls protect all of them at once, such as locking the server room and making every user log in. These are **general controls**: they cover the **whole information technology (IT) environment**.\nOther controls sit inside one program. The fees system might refuse a payment of a negative amount, or check that each pupil number exists. These are **application controls**: built into **one application** to check its own transactions.\nSo general controls protect everything; application controls check the data in one system." },
+        { h: "General: access", t: "**Physical access**: locked server rooms, key cards. **Logical access**: user names, **passwords**, access rights matched to each job. **Firewalls and anti-virus** software keep out intruders and malware.", e: "In an accounting firm, the room with the computer servers is locked, and only information technology (IT) staff have a key card. That is **physical access** control. Each employee also has a user name and **password**, and can only open the files their job needs. A trainee can view client invoices but cannot change the pay rates. That is **logical access** control: control through the software, not doors.\nA **firewall** is software or equipment that blocks unwanted outside traffic, and **anti-virus** software finds harmful programs (malware). Both keep intruders out. Together these are general controls over access." },
+        { h: "General: development", t: "New systems and program changes are **authorised, tested** and **documented** before they go live, and users are trained. This stops faulty or unauthorised programs reaching live data.", e: "A clothing company wants to change its online shop so it gives a 10% discount. If a programmer made the change straight on the live website without testing, a mistake could give away 100% instead.\nSo before any new system or program change goes live, a manager must **authorise** it, it is **tested** on sample data, and the change is **documented** (written down). Users are trained on the new version.\nThis general control stops faulty or unauthorised programs from touching the real, live data. It applies to all the company's systems, not just one." },
+        { h: "General: back-up and continuity", t: "Regular **back-ups** held **off site** or in a separate location; a **disaster recovery** and **business continuity plan** setting out how systems and operations resume after fire, flood or attack.", e: "Imagine a small travel agency. One night a fire destroys its office and computers. If all the booking data was on those computers, the business could not recover.\nSo it makes regular **back-ups** (copies of its data) and keeps them **off site**, in another building or online, so a fire in one place does not destroy both.\nIt also writes a **disaster recovery** plan, explaining how to get the computers working again, and a **business continuity plan**, explaining how the business keeps serving customers in the meantime, after a fire, flood or cyber attack." },
+        { h: "Application: input", t: "**Validation** checks: **range or limit**, **format**, **existence** (the code is on the file), **completeness**, **check digits**. **Batch totals** and **hash totals**. **Verification**: keying data twice or checking it to the source document.", e: "A payroll clerk keys in hours. **Validation** checks each: hours between 0 and 80 (a **range or limit check**); a date must be written in the right form, such as 06/12 (a **format check**). The employee number must be on the staff file (an **existence check**); no required box empty (a **completeness check**). A **check digit** is an extra digit that reveals typing errors.\nFor a batch of 20 timesheets, clerk and system each add the hours: the two **batch totals** must match. A **hash total** adds up a meaningless figure, like employee numbers, just to show nothing is missing. **Verification** means typing data twice, or comparing it with the original." },
+        { h: "Validation is not correctness", t: "Validation checks data is **reasonable** and follows the rules; it cannot prove it is **right**. A valid but wrong customer code still passes. Verification compares data with its source.", e: "A shop's system checks that each customer code has six digits and exists on the customer list. A clerk means to type code 100234 but types 100243. That code also has six digits and belongs to a real customer. The system accepts it, and the bill goes to the wrong person.\n**Validation** only checks that data is **reasonable** and follows the rules. It cannot prove that the data is **right**.\nTo catch this kind of mistake, you need **verification**: comparing the entry with the original document, or having someone type it again and checking the two match." },
+        { h: "Application: processing", t: "**Control totals** agreed before and after processing, **run-to-run totals** (one run's closing total is the next run's opening total) and checks that every record was processed once.", e: "A water company produces bills once a month. Before the billing run starts, it counts 1,000 customer records. After the run, it checks that exactly 1,000 bills were produced. If only 998 came out, something went wrong. These are **control totals**.\nAt the end of January, the total owed by all customers is $50,000. February's run must start from that same $50,000. This link from one run to the next is called a **run-to-run total**.\nThe system also checks that every record was processed once: no customer billed twice and none missed. These are application controls over processing." },
+        { h: "Output and master files", t: "**Output**: reconcile output to input totals, review for reasonableness, send reports only to **named users**. **Master files** (standing data such as prices, pay rates, bank details): changes **authorised**, logged and **independently reviewed**.", e: "A payroll system prints the monthly pay report. Before it is sent out, someone checks that the total pay on the report matches the hours put in, and that the figures look sensible. The report goes only to **named users**, such as the finance manager, not to the whole office. These are **output** controls.\n**Master files** hold standing data: information that stays the same for a long time, such as each worker's pay rate and bank details. If someone changed a bank account to their own, every pay run would send money there. So changes must be **authorised**, logged and **independently reviewed**." }
       ],
       visual: {
         kind: "compare", title: "General and application controls",
         cols: ["General controls", "Application controls"],
         rows: [
-          { h: "Scope", cells: ["The whole IT environment", "One system, such as payroll"] },
+          { h: "Scope", cells: ["The whole information technology (IT) environment", "One system, such as payroll"] },
           { h: "Protect", cells: ["Hardware, software and data generally", "Each system's transactions and records"] },
           { h: "Examples", cells: ["Passwords, testing new programs, back-ups", "Range checks, batch totals, distribution lists"] },
           { h: "Stages", cells: ["Access, development, back-up, continuity", "Input, processing, output, master files"] }
         ]
       },
       terms: [
-        { t: "General controls", d: "Controls over the whole IT environment, such as access, systems development and back-up." },
+        { t: "General controls", d: "Controls over the whole information technology (IT) environment, such as access, systems development and back-up." },
         { t: "Application controls", d: "Controls within one application over the input, processing and output of its data." },
-        { t: "Check digit", d: "An extra digit calculated from a code, used to detect keying and transposition errors." },
+        { t: "Check digit", d: "An extra digit calculated from a code, used to detect keying errors, such as two digits typed the wrong way round." },
         { t: "Hash total", d: "A total of a field with no meaning of its own, such as account numbers, used to check a batch is complete." },
         { t: "Verification", d: "Checking that data entered matches the source, for example by keying it twice." },
         { t: "Master file", d: "A file of standing data, such as customer details or pay rates, used again and again in processing." }
@@ -152,9 +152,9 @@
         answer: "Application controls catch keying errors in the purchase system, while the general control of back-up protects all of Larkspur's data."
       },
       traps: [
-        { wrong: "Back-up is an application control.", right: "It protects the whole IT environment, so it is a general control." },
+        { wrong: "Back-up is an application control.", right: "It protects the whole information technology (IT) environment, so it is a general control." },
         { wrong: "Validation proves data is correct.", right: "It shows data is reasonable; valid data can still be wrong." },
-        { wrong: "A password only protects one application.", right: "Logical access control is a general control over the IT environment." },
+        { wrong: "A password only protects one application.", right: "Logical access control is a general control over the information technology (IT) environment." },
         { wrong: "Master file data needs little control because it rarely changes.", right: "It is used in every transaction, so one wrong change, such as bank details, affects many." }
       ],
       check: {
@@ -525,11 +525,11 @@
     // c6e: general and application controls in IT systems
     {
       id: "c6e-01", o: "c6e", type: "mc", marks: 1, diff: 1,
-      stem: "Controls that apply to the whole IT environment, such as access controls and back-up, are ________ controls.\nWhich word correctly completes this sentence?",
+      stem: "Controls that apply to the whole information technology (IT) environment, such as access controls and back-up, are ________ controls.\nWhich word correctly completes this sentence?",
       options: ["application", "general", "output"],
       answer: 1,
       wrong: { 0: "Application controls are built into one system, such as payroll.", 2: "Output controls are one kind of application control, over reports and results." },
-      why: "General controls cover the whole IT environment: physical and logical access, systems development, back-up and business continuity. Application controls apply within each system.",
+      why: "General controls cover the whole information technology (IT) environment: physical and logical access, systems development, back-up and business continuity. Application controls apply within each system.",
       rev: ['solve', 'fact']
     },
     {
@@ -543,7 +543,7 @@
       ],
       cols: ["General", "Application"],
       answer: [0, 1, 0, 1],
-      why: "Back-up and the testing of new software protect the IT environment as a whole, so they are general controls. Existence checks and batch totals check the transactions of one system, so they are application controls.",
+      why: "Back-up and the testing of new software protect the information technology (IT) environment as a whole, so they are general controls. Existence checks and batch totals check the transactions of one system, so they are application controls.",
       rev: ['solve', 'fact']
     },
     {
@@ -580,7 +580,7 @@
         "Keying data twice and comparing the entries"
       ],
       answer: [0, 4],
-      wrong: { 1: "Off-site back-up is a general control over the whole IT environment.", 2: "A distribution list controls who receives output, so it is an output control.", 3: "Disaster recovery is a general control covering continuity." },
+      wrong: { 1: "Off-site back-up is a general control over the whole information technology (IT) environment.", 2: "A distribution list controls who receives output, so it is an output control.", 3: "Disaster recovery is a general control covering continuity." },
       why: "Input controls check data as it enters a system. A range check validates that values are reasonable, and double keying verifies that data matches its source.",
       rev: ['solve', 'fact']
     },
@@ -626,22 +626,22 @@
       stem: "Which of the following statements is/are correct?\n(1) Validation checks can ensure that the data entered is correct.\n(2) Back-up and disaster recovery plans are application controls.",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 3,
-      wrong: { 0: "Statement 1 is false: valid data, such as a real but wrong customer code, can still be incorrect.", 1: "Statement 2 is false: back-up and disaster recovery cover the whole IT environment, so they are general controls.", 2: "Neither statement is correct." },
+      wrong: { 0: "Statement 1 is false: valid data, such as a real but wrong customer code, can still be incorrect.", 1: "Statement 2 is false: back-up and disaster recovery cover the whole information technology (IT) environment, so they are general controls.", 2: "Neither statement is correct." },
       why: "Validation shows only that data is reasonable and follows the rules, not that it is right. Back-up and disaster recovery protect all systems and data, so they are general, not application, controls.",
       rev: ['solve', 'fact']
     },
     {
       id: "c6e-10", o: "c6e", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about IT controls true or false?",
+      stem: "Are the following statements about information technology (IT) controls true or false?",
       rows: [
-        "Application controls apply to the IT environment as a whole",
-        "Logical access controls include user IDs and passwords",
+        "Application controls apply to the information technology (IT) environment as a whole",
+        "Logical access controls include user names and passwords",
         "A business continuity plan sets out how operations resume after a disaster",
         "Master file data rarely changes, so it needs no special control"
       ],
       cols: ["True", "False"],
       answer: [1, 0, 0, 1],
-      why: "General, not application, controls cover the whole IT environment. User IDs and passwords are logical access controls. Continuity plans set out how to recover. Master file data is used in every transaction, so changes must be authorised and reviewed.",
+      why: "General, not application, controls cover the whole information technology (IT) environment. User names and passwords are logical access controls. Continuity plans set out how to recover. Master file data is used in every transaction, so changes must be authorised and reviewed.",
       rev: ['solve', 'fact']
     },
     {
@@ -650,7 +650,7 @@
       options: ["A range check on order quantities", "Firewall and anti-virus software", "A sequence check on invoice numbers"],
       answer: 1,
       wrong: { 0: "A range check validates input to one system, so it is an application control.", 2: "A sequence check tests the transactions of one system, so it is an application control." },
-      why: "Firewalls and anti-virus software protect every system and all data from intruders and malware, so they are general controls over the IT environment.",
+      why: "Firewalls and anti-virus software protect every system and all data from intruders and malware, so they are general controls over the information technology (IT) environment.",
       rev: ['solve', 'fact']
     },
     {
@@ -672,7 +672,7 @@
       stem: "Comparing the closing total of one processing run with the opening total of the next is an example of a(n) ________ control.\nWhich word correctly completes this sentence?",
       options: ["processing", "input", "general"],
       answer: 0,
-      wrong: { 1: "Input controls check data as it enters the system, before processing.", 2: "General controls cover the whole IT environment, not the totals of one system's runs." },
+      wrong: { 1: "Input controls check data as it enters the system, before processing.", 2: "General controls cover the whole information technology (IT) environment, not the totals of one system's runs." },
       why: "Run-to-run totals check that nothing has been lost, added or changed between processing runs, so they are processing controls, a kind of application control.",
       rev: ['solve', 'fact']
     },
@@ -700,7 +700,7 @@
       ],
       answer: 0,
       wrong: { 1: "Input validation checks data being keyed in; it does not recover lost data.", 2: "Output review checks results, not the recovery of systems.", 3: "Master file review checks changes to standing data, not recovery after a disaster." },
-      why: "Regular back-ups held off site, with a recovery plan, are general controls: they protect the whole IT environment, so systems can be restored after a disaster.",
+      why: "Regular back-ups held off site, with a recovery plan, are general controls: they protect the whole information technology (IT) environment, so systems can be restored after a disaster.",
       rev: ['solve', 'fact']
     },
     {
@@ -759,7 +759,7 @@
       ],
       cols: ["Yes", "No"],
       answer: [1, 1, 1],
-      why: "None is an application control. All three are general controls, which cover the whole IT environment: back-up, physical protection and systems development. Application controls work inside one application, such as input checks, batch totals and edit checks.",
+      why: "None is an application control. All three are general controls, which cover the whole information technology (IT) environment: back-up, physical protection and systems development. Application controls work inside one application, such as input checks, batch totals and edit checks.",
       rev: ['solve', 'fact']
     },
     {
@@ -816,7 +816,7 @@
     },
     {
       id: "mtq-c6-02", area: "c", o: ["c6e"],
-      scenario: "Fenwick Wholesale processes customer orders on its own sales system. Staff log on with their own user ID and password. New versions of the order software are tested by the IT team before they are used. Each order must carry a customer code that exists on the customer file, and order quantities above 500 units are rejected. Changes to the price list are approved by the sales director and a printout of the changes is checked. The closing total of each night's processing run is agreed to the opening total of the next. Daily sales reports go only to the named regional managers.",
+      scenario: "Fenwick Wholesale processes customer orders on its own sales system. Staff log on with their own user name and password. New versions of the order software are tested by the information technology (IT) team before they are used. Each order must carry a customer code that exists on the customer file, and order quantities above 500 units are rejected. Changes to the price list are approved by the sales director and a printout of the changes is checked. The closing total of each night's processing run is agreed to the opening total of the next. Daily sales reports go only to the named regional managers.",
       items: [
         {
           id: "mtq-c6-02-1", type: "match", marks: 2, diff: 2,
@@ -837,7 +837,7 @@
           stem: "Which TWO of the following controls at Fenwick are general controls?",
           options: [
             "The existence check on customer codes",
-            "Staff logging on with their own user ID and password",
+            "Staff logging on with their own user name and password",
             "Rejecting order quantities above 500 units",
             "Approval of changes to the price list",
             "Testing new versions of the order software before use",
@@ -845,7 +845,7 @@
           ],
           answer: [1, 4],
           wrong: { 0: "An existence check validates input to the sales system, so it is an application control.", 2: "A limit check on quantities is an input control within the application.", 3: "Approving price list changes is a master file control within the application.", 5: "Restricting the distribution of reports is an output control within the application." },
-          why: "Logical access controls (user IDs, passwords) and systems development controls (testing software before use) protect the IT environment as a whole, so they are general controls.",
+          why: "Logical access controls (user names, passwords) and systems development controls (testing software before use) protect the information technology (IT) environment as a whole, so they are general controls.",
           rev: ['solve', 'fact']
         }
       ],

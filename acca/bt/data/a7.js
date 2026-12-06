@@ -5,14 +5,14 @@
       tldr: "Technology changes what a firm sells, how it works and how it earns money, and e-commerce reshapes who sells to whom.",
       icon: "cpu",
       points: [
-        { h: "Products", t: "**Smart and connected** products and apps, **digital versions** of physical goods (e-books, streaming), more customisation, and **shorter product life cycles** as new versions arrive faster." },
-        { h: "Processes", t: "How work is done: **CAD/CAM**, robots, online ordering, linked systems and data analysis. They usually **cut costs**, raise **speed and accuracy** and improve **quality**." },
-        { h: "Information systems", t: "An integrated **(ERP)** system keeps **one shared database**: data is **entered once** and every department sees the same figures. Workflow software routes approvals; **cloud** systems give live data anywhere. Access controls are still needed." },
-        { h: "Types of information system", t: "**TPS**: records routine transactions (sales, purchases). **MIS**: regular summary reports for **middle managers**. **DSS**: **what-if** models for semi-structured decisions. **EIS**: summarised internal and **external** data for **senior managers**. Also **office automation** and **expert systems** (specialist rules)." },
-        { h: "New business models", t: "**Subscription** (regular, predictable revenue instead of one-off sales), **freemium** (free basic service, paid extras), **platforms** and marketplaces earning a commission, and **pay-per-use**." },
-        { h: "Types of e-commerce", t: "Buying and selling over the internet: **B2B** (business to business), **B2C** (business to consumer), **C2C** (consumer to consumer, such as an auction site) and **B2G** (business to government)." },
-        { h: "E-commerce: gains and risks", t: "Gains: a **wider, even global, market**, trading **24 hours a day**, a **lower cost per transaction**, **customer data**. Risks: buyers **compare prices instantly**, **lower barriers to entry**, cyber fraud, delivery and returns costs." },
-        { h: "Cutting out the middle", t: "**Disintermediation**: the producer sells **direct**, removing intermediaries (an airline's own website instead of travel agents). **Reintermediation**: **new online intermediaries** appear, such as price comparison and booking sites." }
+        { h: "Products", t: "**Smart and connected** products and apps, **digital versions** of physical goods (e-books, streaming), more customisation, and **shorter product life cycles** as new versions arrive faster.", e: "Think of what a family buys today compared with twenty years ago. The television connects to the internet and the heating is controlled from a phone app: **smart and connected** products. Books and films come as files or streams instead of paper and discs: **digital versions** of physical goods. Trainers can be ordered in your own colours: more customisation.\nAnd phones get a new model every year. The **product life cycle**, the time from a product's launch until it stops selling, has become shorter, because new versions arrive faster.\nThese are the ways technology changes the **products** a firm sells." },
+        { h: "Processes", t: "How work is done: **computer-aided design and manufacturing**, robots, online ordering, linked systems and data analysis. They usually **cut costs**, raise **speed and accuracy** and improve **quality**.", e: "Picture a furniture maker. Designers now draw chairs on a computer instead of paper: **computer-aided design (CAD)**. The design goes straight to machines that cut the wood: **computer-aided manufacturing (CAM)**. Robots sand and paint. Customers order online, and the order, stock and delivery systems are linked so nobody types the order twice. Data shows which chairs sell best.\nThese are changes to **processes**: how the work is done. They usually **cut costs**, make work faster and more accurate, and raise **quality**, because machines repeat a task the same way every time." },
+        { h: "Information systems", t: "An integrated **enterprise resource planning** system keeps **one shared database**: data is **entered once** and every department sees the same figures. Workflow software routes approvals; **cloud** systems give live data anywhere. Access controls are still needed.", e: "Imagine a company where sales, the warehouse and accounts each keep their own spreadsheet. A sale is typed three times, and the three figures never quite agree.\nAn **enterprise resource planning (ERP)** system fixes this: one integrated system with **one shared database**. A sale is **entered once**, and every department sees the same figures straight away. Workflow software then sends approvals to the right person automatically, and **cloud** systems (run on the internet rather than on the firm's own computers) let staff see live data from anywhere.\nEveryone still needs the right access only, so **access controls** decide who may see or change what." },
+        { h: "Types of information system", t: "**Transaction processing**: records routine transactions (sales, purchases). **Management information**: summary reports for **middle managers**. **Decision support**: **what-if** models for semi-structured decisions. **Executive information**: internal and **external** summaries for **senior managers**. Also **office automation** and **expert systems** (specialist rules).", e: "Think of a chain of shops. At the till, every sale is recorded by a **transaction processing system (TPS)**: routine, high-volume records. Each week, a **management information system (MIS)** turns those records into summary reports, such as sales by shop, for **middle managers**.\nTo test a choice with no fixed rule (a **semi-structured** decision), such as what happens to profit if prices rise 5%, a manager uses a **decision support system (DSS)**: a **what-if** model. The directors look at an **executive information system (EIS)**: a summary of the firm's own data plus **external** data, such as market trends.\n**Office automation** covers email and documents; **expert systems** give advice using a specialist's rules." },
+        { h: "New business models", t: "**Subscription** (regular, predictable revenue instead of one-off sales), **freemium** (free basic service, paid extras), **platforms** and marketplaces earning a commission, and **pay-per-use**.", e: "Technology lets firms earn money in new ways. A music service charges $10 a month instead of selling albums: a **subscription**, giving steady, predictable income. A photo app is free, but extra storage costs money: **freemium**, a free basic service with paid extras.\nA website that lets people rent out spare rooms takes 10% of each booking: a **platform** or marketplace earning a commission (a share of each sale) for bringing buyers and sellers together. A scooter you unlock with your phone charges by the minute: **pay-per-use**.\nThese are **new business models**: new ways of earning revenue." },
+        { h: "Types of e-commerce", t: "Buying and selling over the internet: **B2B** (business to business), **B2C** (business to consumer), **C2C** (consumer to consumer, such as an auction site) and **B2G** (business to government).", e: "**E-commerce** means buying and selling over the internet. The letters say who sells to whom: B for business, C for consumer (an ordinary buyer), G for government, and 2 for to.\nA factory ordering parts online from a supplier is **B2B**, business to business. A family buying shoes from a shop's website is **B2C**, business to consumer. A student selling her old bike to another person on an auction site is **C2C**, consumer to consumer. A firm selling office supplies to a city council through an online system is **B2G**, business to government." },
+        { h: "E-commerce: gains and risks", t: "Gains: a **wider, even global, market**, trading **24 hours a day**, a **lower cost per transaction**, **customer data**. Risks: buyers **compare prices instantly**, **lower barriers to entry**, cyber fraud, delivery and returns costs.", e: "Imagine a small tea shop that opens a website. Now people in other countries can buy: a **wider, even global, market**. The site takes orders at night: trading **24 hours a day**. Each online order costs less to handle than a sale in a shop: a lower cost per transaction. And the site records what customers buy: useful **customer data**.\nBut there are risks. Buyers can **compare prices instantly** with rivals. Anyone can open a web shop cheaply, so new rivals appear: **lower barriers to entry**. Fraudsters attack online payments. And posting parcels and handling returns costs money." },
+        { h: "Cutting out the middle", t: "**Disintermediation**: the producer sells **direct**, removing intermediaries (an airline's own website instead of travel agents). **Reintermediation**: **new online intermediaries** appear, such as price comparison and booking sites.", e: "Think about booking a flight. Years ago you went to a travel agent, a middle firm that sold the airline's seats for a fee. Now you can book on the airline's own website. The airline sells **direct**, and the middle firm is cut out. This is **disintermediation**: removing intermediaries, the businesses that stand between producer and customer.\nBut then new online middle firms appeared: price comparison sites and booking websites that show many airlines at once and take a fee. This is **reintermediation**: **new online intermediaries** taking the place of the old ones." }
       ],
       visual: {
         kind: "compare",
@@ -59,14 +59,14 @@
       tldr: "Technology lets firms automate, cut levels and staff and buy work in, giving flatter, leaner and more flexible organisations.",
       icon: "layers",
       points: [
-        { h: "Automation", t: "Machines and software do **routine, repetitive** tasks people did (assembly, data entry, invoice matching). It **cuts costs and errors** and works **round the clock**." },
-        { h: "Artificial intelligence", t: "AI handles tasks that seemed to need judgement: **chatbots**, fraud spotting, forecasting. **Fewer staff** handle routine work; the rest take **complex cases** and need **new skills**; new technical roles appear." },
-        { h: "Platforms and gig work", t: "**Digital platforms** match supply and demand online. They support the **gig economy**: work arranged **task by task**, often by **self-employed** workers with flexible but insecure hours and few benefits." },
-        { h: "Remote working", t: "For the employer: **lower office costs**, a **wider pool of recruits**, flexibility. Drawbacks: harder supervision and **team building**, less informal knowledge sharing, **data security risks**, isolation for staff." },
-        { h: "Delayering", t: "Removes **levels of management**; systems now deliver the data middle managers once gathered. Remaining managers get **wider spans of control**; decisions are **faster** and costs lower, but workloads rise and promotion steps fall." },
-        { h: "Downsizing", t: "Cuts the **total number of employees** to save cost. Risks: **lost skills and knowledge**, **lower morale** among those who stay (survivor syndrome) and **redundancy costs**." },
-        { h: "Outsourcing", t: "An **outside provider** does an in-house activity. Gains: **specialist skills**, fixed staff costs become **variable fees**, focus on the core. Risks: **less control** over quality, **dependence** on the supplier, lost expertise, confidentiality." },
-        { h: "Offshoring and the result", t: "**Offshoring** moves an activity **abroad**. Together these changes make organisations **flatter, leaner and more flexible**, but each can harm quality, morale or control if badly managed." }
+        { h: "Automation", t: "Machines and software do **routine, repetitive** tasks people did (assembly, data entry, invoice matching). It **cuts costs and errors** and works **round the clock**.", e: "Picture an accounts office where a clerk checks each supplier's bill against the order, line by line, 200 times a day. Now software does it in seconds, all night, and does not get tired or make typing mistakes.\nThis is **automation**: machines and software doing **routine, repetitive** tasks that people used to do, such as assembly in a factory, typing in data, or matching invoices (bills) to orders. It **cuts costs and errors**, and it can run **round the clock**, all day and all night." },
+        { h: "Artificial intelligence", t: "Artificial intelligence handles tasks that seemed to need judgement: **chatbots**, fraud spotting, forecasting. **Fewer staff** handle routine work; the rest take **complex cases** and need **new skills**; new technical roles appear.", e: "Think of a bank's help line. Simple questions, such as opening hours, are now answered by a **chatbot**: a computer program that chats in writing. Software spots card payments that look like fraud, and other software forecasts how much cash each branch needs. This is **artificial intelligence**: computers doing tasks that seemed to need human judgement.\nSo the bank needs **fewer staff** for routine work. Those who stay handle the **complex cases** the computer cannot, and they need **new skills**. New technical jobs, such as building and checking these systems, also appear." },
+        { h: "Platforms and gig work", t: "**Digital platforms** match supply and demand online. They support the **gig economy**: work arranged **task by task**, often by **self-employed** workers with flexible but insecure hours and few benefits.", e: "Imagine a food delivery app. A restaurant needs a delivery; a rider nearby wants work. The app matches them in seconds and takes a fee. That app is a **digital platform**: an online service that matches supply and demand.\nMany riders are **self-employed**: they work for themselves, not as the app's employees. They choose when to work, job by job. This is the **gig economy**: work arranged **task by task**. It is flexible, but the hours and income are uncertain, and riders usually get few benefits such as sick pay or holiday pay." },
+        { h: "Remote working", t: "For the employer: **lower office costs**, a **wider pool of recruits**, flexibility. Drawbacks: harder supervision and **team building**, less informal knowledge sharing, **data security risks**, isolation for staff.", e: "Imagine a design firm lets its 20 staff work from home. It moves to a smaller office and saves rent: **lower office costs**. It can hire a great designer who lives 300 kilometres away: a **wider pool of recruits**. Staff can fit work around their lives: flexibility.\nBut managers find it harder to see how work is going. New staff struggle to feel part of a team, and the quick chats where people learn from each other happen less. Laptops at home can leak data, a **data security risk**. Some staff feel lonely and cut off." },
+        { h: "Delayering", t: "Removes **levels of management**; systems now deliver the data middle managers once gathered. Remaining managers get **wider spans of control**; decisions are **faster** and costs lower, but workloads rise and promotion steps fall.", e: "Picture a company with five layers: director, senior manager, middle manager, supervisor, worker. Middle managers used to collect figures and pass them up. Now a computer system gives the director those figures directly, so the middle layer is removed. This is **delayering**: removing **levels of management**.\nThe managers who remain each look after more people: a **wider span of control** (the number of staff one manager directly supervises). With fewer layers, decisions are made **faster** and salary costs fall. But each manager has more work, and staff have fewer steps to be promoted to." },
+        { h: "Downsizing", t: "Cuts the **total number of employees** to save cost. Risks: **lost skills and knowledge**, **lower morale** among those who stay (survivor syndrome) and **redundancy costs**.", e: "Imagine a company with 1,000 staff that needs to save money. It decides to cut 200 jobs. This is **downsizing**: reducing the **total number of employees** to cut costs.\nThe risks: people who leave take their **skills and knowledge** with them. The 800 who stay may feel worried, guilty or overworked, so their morale falls; this is sometimes called **survivor syndrome**. And the firm must pay **redundancy costs**: payments to staff who lose their jobs because their work is no longer needed." },
+        { h: "Outsourcing", t: "An **outside provider** does an in-house activity. Gains: **specialist skills**, fixed staff costs become **variable fees**, focus on the core. Risks: **less control** over quality, **dependence** on the supplier, lost expertise, confidentiality.", e: "Think of a hotel that used to employ its own cleaners. Now it pays a cleaning company to do the work. That is **outsourcing**: an **outside provider** does an activity the firm used to do in-house, itself.\nThe gains: the cleaning company has **specialist skills**; the hotel pays a fee only for what it uses, so a fixed staff cost becomes a **variable fee**; and managers can focus on the core, running the hotel.\nThe risks: **less control** over how well rooms are cleaned, **dependence** on one supplier, lost know-how inside the hotel, and outsiders seeing private guest information." },
+        { h: "Offshoring and the result", t: "**Offshoring** moves an activity **abroad**. Together these changes make organisations **flatter, leaner and more flexible**, but each can harm quality, morale or control if badly managed.", e: "Imagine a bank that moves its customer call centre from its home country to another country where wages are lower. That is **offshoring**: moving an activity **abroad**. It may stay inside the bank or be outsourced to a firm there.\nPut all of this lesson's changes together: automation, artificial intelligence, gig work, remote working, delayering, downsizing, outsourcing and offshoring. Firms become **flatter** (fewer levels), **leaner** (fewer staff and lower costs) and **more flexible**. But if any change is badly managed, it can hurt quality, staff morale or the firm's control of its work." }
       ],
       visual: {
         kind: "compare",
@@ -115,14 +115,14 @@
       tldr: "As technology takes over routine bookkeeping, accountants move to analysis, advice, controls and constant learning.",
       icon: "chart",
       points: [
-        { h: "Routine work automated", t: "Accounting software, bank feeds, invoice scanning, automatic matching and **robotic process automation (RPA)** do data entry faster with fewer errors. Routine teams shrink, often into **shared service centres** or outsourced." },
-        { h: "AI supports, people decide", t: "AI automates **rule-based work** (coding invoices, matching) and supports decisions by **flagging unusual items** and **forecasting**. **Strategy, judgement and ethics stay with people**. Demand **rises** for programmers, data scientists and output checkers." },
-        { h: "From records to advice", t: "Less time recording what happened, more **explaining why** and advising what next. **Business partnering**: finance staff work alongside managers on pricing, investment and performance decisions." },
-        { h: "Real-time reporting", t: "**Cloud accounting** and integrated systems keep sales, costs and cash **up to date on a dashboard**. Month-end closing is **faster** and reporting becomes continuous, not monthly." },
-        { h: "Data analytics", t: "Turns large data into insight: **descriptive**, **diagnostic**, **predictive** and **prescriptive**. Auditors can test **whole populations** of transactions instead of samples." },
-        { h: "Skills needed", t: "IT and systems knowledge; **data skills** (cleaning, analysing, visualising); **communication** with non-finance managers; commercial awareness; professional judgement and scepticism." },
-        { h: "Controls and cyber risk", t: "Accountants help design system controls: **access matched to each job**, segregation of duties, **audit trails**, review of exceptions. Watch for **phishing** and payment fraud: one set-up or input error **repeats across thousands** of transactions." },
-        { h: "Lifelong learning", t: "Tools and roles change fast, so **continuing professional development (CPD)** keeps skills current **every year** of a career; professional bodies, ACCA included, require it." }
+        { h: "Routine work automated", t: "Accounting software, bank feeds, invoice scanning, automatic matching and **robotic process automation (RPA)** do data entry faster with fewer errors. Routine teams shrink, often into **shared service centres** or outsourced.", e: "Picture a small firm's accounts team. Bills used to be typed in by hand, and bank statements ticked off line by line. Now accounting software reads the bank's data directly (a **bank feed**), scans invoices, and matches payments to bills automatically. **Robotic process automation** (software robots that copy routine screen work) handles the rest.\nData entry is faster and has fewer errors. So routine teams get smaller. Often their remaining work is moved into a **shared service centre**, one central team serving the whole group, or handed to an outside firm." },
+        { h: "Artificial intelligence supports, people decide", t: "Artificial intelligence automates **rule-based work** (coding invoices, matching) and supports decisions by **flagging unusual items** and **forecasting**. **Strategy, judgement and ethics stay with people**. Demand **rises** for programmers, data scientists and output checkers.", e: "Think of a firm's accounts. **Artificial intelligence**, software that learns from data, can code each invoice to the right account and match payments, because this work follows clear rules. It can also **flag unusual items**, such as a payment twice the normal size, and **forecast** next month's sales.\nBut deciding the firm's strategy, using judgement and making ethical choices still need people. The software only suggests.\nAs artificial intelligence spreads, demand **rises** for programmers who build it, data scientists who prepare and study the data it learns from, and staff who check its output." },
+        { h: "From records to advice", t: "Less time recording what happened, more **explaining why** and advising what next. **Business partnering**: finance staff work alongside managers on pricing, investment and performance decisions.", e: "Imagine a finance manager in a chain of cafés. She once spent most of her week recording last month's costs. Now software does the recording. Instead, she explains **why** profit fell in one café and advises on what to do next: change the menu prices? Open a new branch?\nThis is the move from records to advice. **Business partnering** means finance staff work side by side with managers in other areas, helping them decide on pricing, investment and performance." },
+        { h: "Real-time reporting", t: "**Cloud accounting** and integrated systems keep sales, costs and cash **up to date on a dashboard**. Month-end closing is **faster** and reporting becomes continuous, not monthly.", e: "Think of a shop owner who used to wait until the end of each month for her accountant's report. By the time she saw a problem, it was weeks old.\nWith **cloud accounting**, accounting software run over the internet, and linked systems, every sale, cost and payment is recorded as it happens. She opens a **dashboard**, a screen of key figures and charts, and sees today's sales, costs and cash.\nClosing the books at month-end is **faster**, and reporting becomes continuous instead of once a month." },
+        { h: "Data analytics", t: "Turns large data into insight: **descriptive**, **diagnostic**, **predictive** and **prescriptive**. Auditors can test **whole populations** of transactions instead of samples.", e: "Imagine an online shop with millions of sales records. **Data analytics** turns this mass of data into useful insight, in four steps.\n**Descriptive**: what happened? Sales fell 10% in March. **Diagnostic**: why? A rival cut prices. **Predictive**: what will happen? Sales will fall another 5% unless we act. **Prescriptive**: what should we do? Cut the price of the ten best sellers.\nAuditors, who check a firm's accounts, gain too: instead of testing a sample of 100 transactions, software can test **whole populations**, every single one." },
+        { h: "Skills needed", t: "Information technology and systems knowledge; **data skills** (cleaning, analysing, visualising); **communication** with non-finance managers; commercial awareness; professional judgement and scepticism.", e: "Picture an accountant in a modern firm. She needs to know how the firm's information technology systems, its computers and software, work. She needs **data skills**: tidying messy data, analysing it and showing it in clear charts. She must **communicate**, explaining figures simply to managers who are not accountants. She needs commercial awareness: an understanding of how the business makes money. And she needs professional judgement and **scepticism**: a questioning mind that does not simply accept what the numbers seem to say.\nThese are the skills accountants now need." },
+        { h: "Controls and cyber risk", t: "Accountants help design system controls: **access matched to each job**, segregation of duties, **audit trails**, review of exceptions. Watch for **phishing** and payment fraud: one set-up or input error **repeats across thousands** of transactions.", e: "Imagine a company's payment system. Accountants help set its **controls**. Each person can reach only what their job needs (**access matched to each job**). One person sets up a new supplier, and a different person approves payments (**segregation of duties**). Every change is logged (**audit trails**). Unusual items are reviewed.\nWhy so careful? A fake email, called **phishing**, may trick staff into paying a fraudster. And in an automated system, one wrong setting, such as a wrong tax rate, **repeats across thousands** of transactions before anyone notices." },
+        { h: "Lifelong learning", t: "Tools and roles change fast, so **continuing professional development (CPD)** keeps skills current **every year** of a career; professional bodies, ACCA (the Association of Chartered Certified Accountants) included, require it.", e: "Think of an accountant who qualified ten years ago. Since then, cloud software, automation and data analytics have changed her job completely. What she learned for her exams is not enough.\nSo she keeps learning every year: courses, reading, webinars and new skills on the job. This is **continuing professional development (CPD)**: planned learning that keeps a professional's skills up to date throughout a career. Professional bodies, the organisations that qualify and regulate accountants such as ACCA (the Association of Chartered Certified Accountants), require their members to do it **every year**." }
       ],
       visual: {
         kind: "compare",
@@ -151,14 +151,14 @@
           "The team trains in the new system, data analysis and presenting results.",
           "New controls follow: user access rights, review of unmatched items, checks on bank detail changes."
         ],
-        answer: "Technology moves Fenwick's accountants from recording transactions to analysing them and advising managers, and makes skills, controls and CPD more important."
+        answer: "Technology moves Fenwick's accountants from recording transactions to analysing them and advising managers, and makes skills, controls and continuing professional development (CPD) more important."
       },
       traps: [
         { wrong: "Technology makes accountants unnecessary", right: "It removes routine work but raises the need for analysis, judgement and advice." },
         { wrong: "Automated output can be trusted unchecked", right: "A wrong rule or bad input produces the same error many times." },
-        { wrong: "IT skills are enough", right: "Accountants also need to communicate results and understand the business." },
-        { wrong: "CPD is a one-off course after qualifying", right: "It continues every year of a professional career." },
-        { wrong: "AI can set strategy and take final decisions", right: "It automates rule-based work and supports decisions; strategy, judgement and ethics stay with people." }
+        { wrong: "Information technology skills are enough", right: "Accountants also need to communicate results and understand the business." },
+        { wrong: "Continuing professional development (CPD) is a one-off course after qualifying", right: "It continues every year of a professional career." },
+        { wrong: "Artificial intelligence can set strategy and take final decisions", right: "It automates rule-based work and supports decisions; strategy, judgement and ethics stay with people." }
       ],
       check: {
         q: "A finance team uses last year's figures to show how much each product sold. Which type of analytics is this?",
@@ -272,26 +272,26 @@
       id: "a7a-12", o: "a7a", type: "match", marks: 1, diff: 1,
       stem: "Match each transaction to its type of e-commerce.",
       rows: ["A shopper buys shoes from a retailer's app", "A manufacturer orders parts on a supplier's online portal", "A student sells an old textbook to another student online"],
-      cols: ["B2B", "B2C", "C2C"],
+      cols: ["Business to business (B2B)", "Business to consumer (B2C)", "Consumer to consumer (C2C)"],
       answer: [1, 0, 2],
-      why: "Retailer to shopper is B2C, manufacturer to supplier is B2B, and student to student is C2C.",
+      why: "Retailer to shopper is business to consumer (B2C), manufacturer to supplier is business to business (B2B), and student to student is consumer to consumer (C2C).",
       rev: ["solve", "fact"]
     },
     {
       id: "a7a-13", o: "a7a", type: "match", marks: 2, diff: 2,
       stem: "Are the following statements about e-commerce and information systems true or false?",
-      rows: ["Cloud systems let staff and suppliers work on live data from anywhere", "Selling online makes it harder for buyers to compare prices", "An integrated (ERP) system lets data entered once be seen by every department", "Disintermediation adds new online agents between producer and customer"],
+      rows: ["Cloud systems let staff and suppliers work on live data from anywhere", "Selling online makes it harder for buyers to compare prices", "An integrated enterprise resource planning (ERP) system lets data entered once be seen by every department", "Disintermediation adds new online agents between producer and customer"],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Cloud systems give live shared data, and an ERP system shares one database across departments. Online, buyers compare prices at once. Adding new online agents is reintermediation, not disintermediation.",
+      why: "Cloud systems give live shared data, and an enterprise resource planning (ERP) system shares one database across departments. Online, buyers compare prices at once. Adding new online agents is reintermediation, not disintermediation.",
       rev: ["solve", "fact"]
     },
     {
       id: "a7a-14", o: "a7a", type: "mc", marks: 2, diff: 2,
-      stem: "Olu manages purchasing at Denholm Engineering, which has just installed an integrated (ERP) system. He makes two claims:\n1. Because every department shares one database, controls over who can change the data are no longer needed.\n2. Each purchase order is now entered once and seen at the same time by stores, production and finance.\nWhich of his claims is/are correct?",
+      stem: "Olu manages purchasing at Denholm Engineering, which has just installed an integrated enterprise resource planning (ERP) system. He makes two claims:\n1. Because every department shares one database, controls over who can change the data are no longer needed.\n2. Each purchase order is now entered once and seen at the same time by stores, production and finance.\nWhich of his claims is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
-      wrong: { 0: "Claim 2 is correct: one shared database means data is entered once and seen by all.", 2: "Claim 1 is wrong: a shared database makes access controls more important, not less.", 3: "Claim 2 is correct: that is the main way an ERP system changes the process." },
+      wrong: { 0: "Claim 2 is correct: one shared database means data is entered once and seen by all.", 2: "Claim 1 is wrong: a shared database makes access controls more important, not less.", 3: "Claim 2 is correct: that is the main way an enterprise resource planning (ERP) system changes the process." },
       why: "An integrated system holds one shared database, so data is entered once and every department sees the same figures. One error or misuse then reaches everyone, so access controls still matter.",
       rev: ["solve", "fact"]
     },
@@ -319,7 +319,7 @@
       options: ["outsourcing", "downsizing", "delayering"],
       answer: 0,
       wrong: { 1: "Downsizing cuts the total number of employees; no outside firm is needed.", 2: "Delayering removes levels of management." },
-      why: "Outsourcing hands an activity, such as payroll or IT support, to an external provider under a contract.",
+      why: "Outsourcing hands an activity, such as payroll or information technology support, to an external provider under a contract.",
       rev: ["solve", "fact"]
     },
     {
@@ -351,8 +351,8 @@
     },
     {
       id: "a7b-06", o: "a7b", type: "mc", marks: 2, diff: 3,
-      stem: "Delwyn Clothing outsources its IT helpdesk to a specialist provider under a three-year contract. Its IT manager, Sean, will no longer manage the helpdesk staff, who now work for the provider and serve several other clients too. Which of the following is the most significant risk for Delwyn?",
-      options: ["Its fixed staff costs for IT support will rise sharply each year", "It loses direct control of quality and relies on the provider", "It can no longer use specialist IT skills", "It must buy more computer equipment of its own"],
+      stem: "Delwyn Clothing outsources its information technology helpdesk to a specialist provider under a three-year contract. Its information technology manager, Sean, will no longer manage the helpdesk staff, who now work for the provider and serve several other clients too. Which of the following is the most significant risk for Delwyn?",
+      options: ["Its fixed staff costs for information technology support will rise sharply each year", "It loses direct control of quality and relies on the provider", "It can no longer use specialist information technology skills", "It must buy more computer equipment of its own"],
       answer: 1,
       wrong: { 0: "Outsourcing usually turns fixed staff costs into contract fees.", 2: "Gaining specialist skills is a reason to outsource.", 3: "The provider supplies the helpdesk, so Delwyn's equipment need does not rise." },
       why: "When an activity is outsourced the firm no longer manages the people doing it, so it loses direct control of quality and becomes dependent on the supplier.",
@@ -378,11 +378,11 @@
     },
     {
       id: "a7b-09", o: "a7b", type: "mr", marks: 2, diff: 3,
-      stem: "Ferrisholm Bank introduces an AI chatbot that answers routine customer questions, such as balance checks and card replacements, at any hour. Leona, head of customer service, must now plan the future work of her team of advisers. Which TWO effects on work at the bank are most likely?",
+      stem: "Ferrisholm Bank introduces an artificial intelligence chatbot that answers routine customer questions, such as balance checks and card replacements, at any hour. Leona, head of customer service, must now plan the future work of her team of advisers. Which TWO effects on work at the bank are most likely?",
       options: ["Fewer staff are needed to handle routine queries", "Advisers spend more of their time on routine queries", "Remaining advisers handle more complex cases and need new skills", "Spans of control for customer service managers narrow"],
       answer: [0, 2],
       wrong: { 1: "The chatbot takes over routine queries, so advisers spend less time on them.", 3: "Nothing here adds managers, so spans of control would not narrow." },
-      why: "AI takes over routine tasks, reducing staff needed for them, while the people who remain deal with harder cases that need judgement and new skills.",
+      why: "Artificial intelligence takes over routine tasks, reducing staff needed for them, while the people who remain deal with harder cases that need judgement and new skills.",
       rev: ["solve", "fact"]
     },
     {
@@ -507,8 +507,8 @@
       stem: "Why does continuing professional development (CPD) matter more as technology advances?",
       options: ["It replaces the need for professional exams", "It is required only in the first year after qualifying", "It keeps skills current as tools and roles change"],
       answer: 2,
-      wrong: { 0: "CPD builds on qualification; it does not replace it.", 1: "CPD continues throughout a professional career." },
-      why: "Technology changes the tools and the work quickly, so accountants must keep learning to stay competent. Professional bodies require CPD every year.",
+      wrong: { 0: "Continuing professional development (CPD) builds on qualification; it does not replace it.", 1: "Continuing professional development (CPD) continues throughout a professional career." },
+      why: "Technology changes the tools and the work quickly, so accountants must keep learning to stay competent. Professional bodies require continuing professional development (CPD) every year.",
       rev: ["solve", "fact"]
     },
     {
@@ -558,38 +558,38 @@
     },
     {
       id: "a7c-13", o: "a7c", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about artificial intelligence (AI) in the finance function true or false?",
-      rows: ["AI can automate high-volume, rule-based tasks such as coding invoices", "AI can support data-driven decisions by spotting patterns and making forecasts", "AI increases the need for specialist programmers and data staff", "AI can be left to set the organisation's long-term strategy"],
+      stem: "Are the following statements about artificial intelligence in the finance function true or false?",
+      rows: ["Artificial intelligence can automate high-volume, rule-based tasks such as coding invoices", "Artificial intelligence can support data-driven decisions by spotting patterns and making forecasts", "Artificial intelligence increases the need for specialist programmers and data staff", "Artificial intelligence can be left to set the organisation's long-term strategy"],
       cols: ["True", "False"],
       answer: [0, 0, 0, 1],
-      why: "AI automates rule-based work and supports decisions with patterns and forecasts, and it needs specialists to build, run and check it. Long-term strategy needs judgement and accountability, which stay with people.",
+      why: "Artificial intelligence automates rule-based work and supports decisions with patterns and forecasts, and it needs specialists to build, run and check it. Long-term strategy needs judgement and accountability, which stay with people.",
       rev: ["solve", "fact"]
     },
     {
       id: "a7c-14", o: "a7c", type: "mc", marks: 2, diff: 2,
-      stem: "Marta, finance director of Kellbrook Retail, is introducing an AI tool. She tells the board:\n1. Once it is running, the tool can decide the company's long-term strategy, so the board will need less advice from finance.\n2. The tool will take over routine, rule-based work such as matching payments to invoices.\nWhich of her statements is/are correct?",
+      stem: "Marta, finance director of Kellbrook Retail, is introducing an artificial intelligence tool. She tells the board:\n1. Once it is running, the tool can decide the company's long-term strategy, so the board will need less advice from finance.\n2. The tool will take over routine, rule-based work such as matching payments to invoices.\nWhich of her statements is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
-      wrong: { 0: "Statement 2 is correct: matching payments is rule-based work AI handles well.", 2: "Statement 1 is wrong: AI supports decisions but does not set strategy.", 3: "Statement 2 is correct: automating rule-based work is a main use of AI." },
-      why: "AI automates rule-based processing and supports data-driven decisions. It does not set long-term strategy: the board decides, and finance advice built on AI output matters more, not less.",
+      wrong: { 0: "Statement 2 is correct: matching payments is rule-based work artificial intelligence handles well.", 2: "Statement 1 is wrong: artificial intelligence supports decisions but does not set strategy.", 3: "Statement 2 is correct: automating rule-based work is a main use of artificial intelligence." },
+      why: "Artificial intelligence automates rule-based processing and supports data-driven decisions. It does not set long-term strategy: the board decides, and finance advice built on artificial intelligence output matters more, not less.",
       rev: ["solve", "fact"]
     },
     {
       id: "a7c-15", o: "a7c", type: "mc", marks: 1, diff: 2,
-      stem: "Which of the following tasks is LEAST suitable to hand over to an AI system?",
+      stem: "Which of the following tasks is LEAST suitable to hand over to an artificial intelligence system?",
       options: ["Flagging unusual transactions for review", "Forecasting next month's sales from past data", "Choosing which markets to enter over the next ten years"],
       answer: 2,
-      wrong: { 0: "Spotting unusual patterns in large data sets is a strength of AI.", 1: "Forecasting from past data is a data-driven task AI supports well." },
-      why: "Long-term strategic choices need judgement, values and accountability, so they stay with the board. AI is suited to rule-based and data-driven tasks such as flagging and forecasting.",
+      wrong: { 0: "Spotting unusual patterns in large data sets is a strength of artificial intelligence.", 1: "Forecasting from past data is a data-driven task artificial intelligence supports well." },
+      why: "Long-term strategic choices need judgement, values and accountability, so they stay with the board. Artificial intelligence is suited to rule-based and data-driven tasks such as flagging and forecasting.",
       rev: ["solve", "fact"]
     },
     {
       id: "a7c-16", o: "a7c", type: "mc", marks: 1, diff: 1,
-      stem: "As AI and automation spread through finance functions, the demand for staff with specialist programming and data skills is most likely to ________.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "As artificial intelligence and automation spread through finance functions, the demand for staff with specialist programming and data skills is most likely to ________.\n\nWhich word(s) correctly complete this sentence?",
       options: ["rise", "fall", "stay the same"],
       answer: 0,
       wrong: { 1: "Automation cuts routine processing roles, but someone must build, run and check the systems.", 2: "New systems create new technical roles, so demand changes." },
-      why: "AI removes much routine work but creates roles for programmers, data scientists and staff who design and check systems and their controls.",
+      why: "Artificial intelligence removes much routine work but creates roles for programmers, data scientists and staff who design and check systems and their controls.",
       rev: ["solve", "fact"]
     },
     {
@@ -648,7 +648,7 @@
     },
     {
       id: "a7a-22", o: "a7a", type: "mr", marks: 2, diff: 3,
-      stem: "Fenmoor Insurance plans three new systems: (1) software that records each premium received and each claim paid; (2) a system that applies rules drawn from its senior underwriters' knowledge to recommend whether to accept a new policy and at what premium; (3) shared calendars, email and document software for office staff. Rosa, the IT director, must explain to the board what kind of system each one is. Which TWO statements are correct?",
+      stem: "Fenmoor Insurance plans three new systems: (1) software that records each premium received and each claim paid; (2) a system that applies rules drawn from its senior underwriters' knowledge to recommend whether to accept a new policy and at what premium; (3) shared calendars, email and document software for office staff. Rosa, the information technology director, must explain to the board what kind of system each one is. Which TWO statements are correct?",
       options: ["System 1 is a management information system", "System 1 is a transaction processing system", "System 3 is a decision support system", "System 2 is an expert system", "System 3 is an executive information system"],
       answer: [1, 3],
       wrong: { 0: "System 1 records individual transactions; a management information system summarises them into reports.", 2: "Calendars, email and document software are office automation, not decision models.", 4: "System 3 supports office staff with documents and communication; it gives the board no summarised data." },
@@ -661,12 +661,12 @@
       rows: ["A management information system draws mainly on data captured by transaction processing systems", "An executive information system mainly gives supervisors detailed lists of transactions", "A decision support system takes the final decision in place of the manager", "An expert system holds specialist knowledge as rules to give advice in a narrow field"],
       cols: ["True", "False"],
       answer: [0, 1, 1, 0],
-      why: "MIS reports summarise transaction data. An EIS gives senior managers summarised internal and external data, not detail. A DSS models options but the manager decides. An expert system applies stored specialist rules.",
+      why: "Management information system (MIS) reports summarise transaction data. An executive information system (EIS) gives senior managers summarised internal and external data, not detail. A decision support system (DSS) models options but the manager decides. An expert system applies stored specialist rules.",
       rev: ['solve', 'fact']
     },
     {
       id: "a7b-17", o: "a7b", type: "mr", marks: 2, diff: 2,
-      stem: "Palmyra Insurance has brought in a system that lets customers make claims online, and claims handlers now approve most claims on screen. As a result it has removed two layers of middle managers who used to check claim files and pass them up the line. It has also handed its IT help desk to a specialist firm under a five-year contract; the help desk staff still work in Palmyra's home city. Which TWO of the following changes has Palmyra made?",
+      stem: "Palmyra Insurance has brought in a system that lets customers make claims online, and claims handlers now approve most claims on screen. As a result it has removed two layers of middle managers who used to check claim files and pass them up the line. It has also handed its information technology help desk to a specialist firm under a five-year contract; the help desk staff still work in Palmyra's home city. Which TWO of the following changes has Palmyra made?",
       options: [
         "Centralisation",
         "Delayering",

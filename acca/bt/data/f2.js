@@ -6,14 +6,14 @@
       tldr: "Ethical codes are principles-based or rules-based; professional bodies set them, train and guide members, and discipline wrongdoing.",
       icon: "shield",
       points: [
-        { h: "Codes of ethics and conduct", t: "A **code of ethics** states the values members must live by; a **code of conduct** turns them into expected behaviour. Many accountancy bodies combine both into one code binding on their members and students." },
-        { h: "Principles-based codes", t: "Set **fundamental principles** (integrity, objectivity, professional competence and due care, confidentiality, professional behaviour) and a **conceptual framework**: identify threats, evaluate their significance, then apply safeguards or decline the work." },
-        { h: "Rules-based codes", t: "List **what is allowed and forbidden**. Compliance is **easy to check**, but rules cannot foresee every case, invite **loopholes** and can turn ethics into ticking boxes: keeping to the letter while breaking the spirit." },
-        { h: "Why principles are preferred", t: "Accountancy codes are **mainly principles-based**: they work in **new situations**, need **judgement** and are hard to dodge. A missing rule never makes an action acceptable. Specific requirements may still sit on top." },
-        { h: "What a professional body does", t: "Sets **entry exams** and experience needs, admits members, issues the **code** and guidance, requires **CPD**, runs **ethics helplines**, and investigates complaints and **disciplines** members." },
-        { h: "Disciplinary process", t: "A **complaint** is assessed, then **investigated**; serious cases go to a **disciplinary hearing**, and the member can **appeal**. The body acts on breaches of its code, not only on crimes." },
-        { h: "Ladder of sanctions", t: "From mild to severe: **reprimand**, **fine and costs**, conditions or extra training, **suspension**, withdrawal of a practising certificate, and **exclusion** from membership. Prison is for courts, never a professional body." },
-        { h: "Regulators and oversight", t: "Laws and **independent regulators** can add rules, inspect firms' work and **oversee** how professional bodies regulate members, so self-regulation serves the **public interest**, not only the profession." }
+        { h: "Codes of ethics and conduct", t: "A **code of ethics** states the values members must live by; a **code of conduct** turns them into expected behaviour. Many accountancy bodies combine both into one code binding on their members and students.", e: "A sports club writes down what it stands for: 'We value fair play and respect.' That is like a **code of ethics**: a statement of the values members must live by.\nThe club also lists what this means in practice: 'Shake hands after every match. Never shout at the referee.' That is like a **code of conduct**: the values turned into expected behaviour.\nAccountancy bodies, the organisations that train and admit accountants, often put both into one document. Every member and every student must follow it." },
+        { h: "Principles-based codes", t: "Set **fundamental principles** (integrity, objectivity, professional competence and due care, confidentiality, professional behaviour) and a **conceptual framework**: identify threats, evaluate their significance, then apply safeguards or decline the work.", e: "A principles-based code gives accountants five broad **fundamental principles**: integrity (honesty), objectivity (fairness), professional competence and due care, confidentiality, and professional behaviour.\nIt adds a **conceptual framework**, a three-step method. Say an accountant, Pablo, is offered a free holiday by a client. Step 1: **identify the threat**: the gift could make him less fair. Step 2: **evaluate** it: how serious is it? A holiday is serious. Step 3: apply a **safeguard**, an action that reduces the threat, such as refusing the gift, or else **decline the work**." },
+        { h: "Rules-based codes", t: "List **what is allowed and forbidden**. Compliance is **easy to check**, but rules cannot foresee every case, invite **loopholes** and can turn ethics into ticking boxes: keeping to the letter while breaking the spirit.", e: "Imagine a school rule: 'No phones in class.' It is easy to check: a teacher just looks. That is the strength of a **rules-based** code: it lists **what is allowed and forbidden**, so obeying it is **easy to check**.\nBut a student brings a smartwatch and sends messages on it. No rule was broken, yet the purpose of the rule was defeated. That gap is a **loophole**.\nRules cannot foresee (plan for) every case. People may just tick boxes, keeping to the exact words (the **letter**) while breaking the purpose (the **spirit**)." },
+        { h: "Why principles are preferred", t: "Accountancy codes are **mainly principles-based**: they work in **new situations**, need **judgement** and are hard to dodge. A missing rule never makes an action acceptable. Specific requirements may still sit on top.", e: "An accountant, Ines, faces a new kind of deal that no rulebook mentions. Under a rules-based code she might say, 'Nothing forbids it, so it is fine.' Under a principles-based code she must ask, 'Is this honest? Is it fair?'\nThat is why accountancy codes are **mainly principles-based**. Principles still work in **new situations**, they make people use **judgement**, and they are hard to get around. A missing rule never makes an action acceptable.\nSome specific rules may still be added on top, for example on gifts from audit clients." },
+        { h: "What a professional body does", t: "Sets **entry exams** and experience needs, admits members, issues the **code** and guidance, requires **continuing professional development (CPD)**, runs **ethics helplines**, and investigates complaints and **disciplines** members.", e: "Think of what a body for accountants does over a member's career.\nBefore joining: it sets **entry exams** and requires work experience, then admits those who qualify as members.\nWhile they work: it publishes the **code** of ethics and guidance on using it. It requires **continuing professional development (CPD)**, meaning learning every year to stay up to date. It runs **ethics helplines**, phone or online services where members get private advice.\nWhen things go wrong: it looks into complaints and **disciplines** (punishes) members who break the code." },
+        { h: "Disciplinary process", t: "A **complaint** is assessed, then **investigated**; serious cases go to a **disciplinary hearing**, and the member can **appeal**. The body acts on breaches of its code, not only on crimes.", e: "A client complains that her accountant, Marek, shared her private details. Here is what happens.\nFirst, the professional body looks at the **complaint** to see whether it is serious enough. Then it **investigates**: it gathers documents and asks questions. If the case is serious, it goes to a **disciplinary hearing**, a formal meeting like a small court, which decides what happened and what penalty to give. If Marek thinks the decision is wrong, he can **appeal**: ask for it to be looked at again.\nThe body acts on any breach of its code, not only on crimes." },
+        { h: "Ladder of sanctions", t: "From mild to severe: **reprimand**, **fine and costs**, conditions or extra training, **suspension**, withdrawal of a practising certificate, and **exclusion** from membership. Prison is for courts, never a professional body.", e: "Penalties from a professional body go from mild to severe, like the steps of a ladder.\n1. **Reprimand**: a formal written telling-off.\n2. **Fine and costs**: pay money, plus the cost of the case.\n3. **Conditions** or extra training, such as taking an ethics course.\n4. **Suspension**: not allowed to act as a member for a time.\n5. Losing the **practising certificate**, the licence to offer services to the public.\n6. **Exclusion**: removed from membership of the body.\nA professional body can never send someone to prison. Only courts can do that." },
+        { h: "Regulators and oversight", t: "Laws and **independent regulators** can add rules, inspect firms' work and **oversee** how professional bodies regulate members, so self-regulation serves the **public interest**, not only the profession.", e: "If accountants only checked themselves, people might worry that they would go easy on each other. This system, where a profession sets and enforces its own rules, is called **self-regulation**.\nSo laws and **independent regulators**, official bodies outside the profession, add another layer. They can set extra rules, inspect the work of accounting firms, and **oversee** (watch over) how professional bodies discipline their members.\nThis makes sure the system serves the **public interest**, the good of everyone who relies on accountants, and not only the interests of accountants themselves." }
       ],
       visual: {
         kind: "compare", title: "Principles-based or rules-based?",
@@ -32,7 +32,7 @@
         { t: "Rules-based code", d: "A code that lists specific actions that are required or forbidden." },
         { t: "Conceptual framework", d: "The steps for applying principles: identify threats, evaluate them, and respond with safeguards or by declining." },
         { t: "Safeguard", d: "An action or measure that removes a threat or reduces it to an acceptable level." },
-        { t: "CPD", d: "Continuing professional development: the ongoing learning members must do to stay competent." },
+        { t: "Continuing professional development (CPD)", d: "The ongoing learning members must do to stay competent." },
         { t: "Exclusion", d: "The removal of a person from membership of a professional body, its most severe sanction." }
       ],
       example: {
@@ -64,14 +64,14 @@
       tldr: "A profession has expert knowledge, qualified entry, a code, self-regulation and a public duty; accountants model and defend ethics.",
       icon: "book",
       points: [
-        { h: "Body of knowledge", t: "A profession rests on a **systematic body of knowledge** and skill, learned through study and kept up to date throughout a career by **CPD**." },
-        { h: "Qualified entry", t: "Entry is **restricted to those who qualify**, through exams and supervised **practical experience**. Paying a fee alone never makes someone a member." },
-        { h: "Code and self-regulation", t: "Members are bound by a **code of ethics**. A **professional body** sets standards and disciplines members, often under the eye of an independent regulator." },
-        { h: "The public interest", t: "Professionals serve the **public interest**: the collective well-being of everyone who relies on their work (investors, lenders, staff, government, the public), not only the client or employer who pays." },
-        { h: "Why trust matters", t: "Markets and governments rely on **accountants' information**. If it cannot be trusted, decisions go wrong and the profession loses the **public confidence** its status depends on." },
-        { h: "The accountant's part", t: "Act with the **fundamental principles**, **set an example** to colleagues, give **reliable information**, **challenge** practices that look wrong and **raise concerns** through the proper routes." },
-        { h: "Professional scepticism", t: "A **questioning mind** and critical assessment of evidence. It means staying alert, not assuming that people are dishonest." },
-        { h: "Law and ethics", t: "Ethics asks more than the law: an act can be **legal but still unethical**. Professionals follow the **spirit** of their code, not only the minimum the law demands." }
+        { h: "Body of knowledge", t: "A profession rests on a **systematic body of knowledge** and skill, learned through study and kept up to date throughout a career by **continuing professional development (CPD)**.", e: "Anyone can try to fix a leaking tap, but you would not let just anyone do surgery on you. A doctor has years of organised study behind her: a **systematic body of knowledge** and skill.\nAccountancy is similar. It rests on a large, organised set of knowledge, such as accounting rules, tax and law, learned through study.\nThat knowledge keeps changing, so professionals must keep learning throughout their careers. This is called **continuing professional development (CPD)**: ongoing learning after qualifying." },
+        { h: "Qualified entry", t: "Entry is **restricted to those who qualify**, through exams and supervised **practical experience**. Paying a fee alone never makes someone a member.", e: "Anyone can join a gym by paying a fee. A profession is different. To become a chartered accountant, a person must pass exams and complete a set period of **practical experience**, real work checked by a qualified supervisor.\nOnly people who meet these tests are let in: entry is **restricted to those who qualify**. Paying money alone never makes someone a member.\nThis protects the public: when they hire a qualified accountant, they know that person has been tested." },
+        { h: "Code and self-regulation", t: "Members are bound by a **code of ethics**. A **professional body** sets standards and disciplines members, often watched over by an independent regulator.", e: "Members of a profession must follow a **code of ethics**, a written set of values and expected behaviour.\nA **professional body**, the organisation that admits members, sets the standards they must meet and **disciplines** (punishes) those who break them. The profession largely runs and polices itself: this is called **self-regulation**.\nBut it is not left entirely alone. An **independent regulator**, an official body outside the profession, often watches over how the professional body does this job." },
+        { h: "The public interest", t: "Professionals serve the **public interest**: the collective well-being of everyone who relies on their work (investors, lenders, staff, government, the public), not only the client or employer who pays.", e: "A builder works for the family who pays him. But if he builds a weak wall, people walking past could also be hurt. His work affects more people than his customer.\nAccountants are the same. Their work is used by **investors** (who put money into firms), **lenders** (such as banks), staff, the government and the public.\nThe **public interest** means the well-being of all these people together. A professional serves it, not only the client or employer who pays the fee." },
+        { h: "Why trust matters", t: "Markets and governments rely on **accountants' information**. If it cannot be trusted, decisions go wrong and the profession loses the **public confidence** its status depends on.", e: "A bank decides whether to lend a company $1 million by looking at its accounts. Investors decide whether to buy its shares the same way. The government uses accounts to collect tax. All of these depend on **accountants' information**.\nIf that information cannot be trusted, people make the wrong decisions: banks lend to failing firms and savers lose money.\nAccountants enjoy respect and a special status because the public trusts them. If that **public confidence** is lost, the profession loses its status too." },
+        { h: "The accountant's part", t: "Act with the **fundamental principles**, **set an example** to colleagues, give **reliable information**, **challenge** practices that look wrong and **raise concerns** through the proper routes.", e: "In daily work, an accountant, Nadia, has five jobs here.\nShe follows the **fundamental principles**, such as honesty and fairness.\nShe **sets an example**: junior staff watch how she behaves.\nShe gives **reliable information**: figures others can trust.\nWhen she sees a colleague recording sales too early to look good, she **challenges** it and asks why.\nIf it does not stop, she **raises her concern** through the proper routes, for example with a senior manager.\nThis is the accountant's part in supporting ethics." },
+        { h: "Professional scepticism", t: "A **questioning mind** and critical assessment of evidence. It means staying alert, not assuming that people are dishonest.", e: "A car dealer tells an accountant, Omar, 'We sold 500 cars this year.' Omar does not just write it down. He asks for the sales records and checks them against the bank statements.\nThis is **professional scepticism**: a **questioning mind** that assesses evidence critically, which means testing whether the evidence really proves what is claimed.\nOmar is not accusing the dealer of lying. He is simply staying alert and checking, rather than taking every claim on trust." },
+        { h: "Law and ethics", t: "Ethics asks more than the law: an act can be **legal but still unethical**. Professionals follow the **spirit** of their code, not only the minimum the law demands.", e: "A firm finds a way to pay almost no tax by moving its profit through a tiny overseas office. Every step is within the law. But it is clearly against the purpose of the tax rules. The act is **legal but still unethical**.\nThe law sets the minimum that everyone must do. Ethics often asks for more.\nProfessionals follow the **spirit** of their code, meaning its purpose, not just its exact words and not just the bare minimum the law demands." }
       ],
       visual: {
         kind: "compare", title: "Profession and ordinary trade",
@@ -82,7 +82,7 @@
           { h: "Conduct", cells: ["Binding code of ethics", "General law only"] },
           { h: "Regulation", cells: ["Professional body, with oversight", "Market and general law"] },
           { h: "Duty", cells: ["Client and the public interest", "Mainly the customer"] },
-          { h: "Learning", cells: ["Required CPD for life", "Up to the individual"] }
+          { h: "Learning", cells: ["Required continuing professional development (CPD) for life", "Up to the individual"] }
         ]
       },
       terms: [
@@ -106,7 +106,7 @@
         { wrong: "A professional serves whoever pays.", right: "Duties run to the client and to the public interest." },
         { wrong: "Legal means ethical.", right: "An act can be legal yet unethical; the code asks more than the law." },
         { wrong: "Scepticism means distrusting everyone.", right: "It means a questioning mind and checking evidence, not assuming dishonesty." },
-        { wrong: "Qualifying ends the learning.", right: "CPD is required for as long as one is a member." },
+        { wrong: "Qualifying ends the learning.", right: "Continuing professional development (CPD) is required for as long as one is a member." },
         { wrong: "Ethics is the board's job alone.", right: "Every accountant models, challenges and reports." }
       ],
       check: {
@@ -121,14 +121,14 @@
       tldr: "Report suspected illegal or unethical conduct: check facts, raise it internally first, take advice, and go outside only when needed.",
       icon: "warning",
       points: [
-        { h: "When to act", t: "Suspected **fraud** or theft, **breaches of law** or of the code, **danger** to people or the environment, misleading information, or someone **covering up** any of these." },
-        { h: "Check and record", t: "First **check the facts** as far as you properly can, and keep **notes** of what you found, when, and whom you told. Concern should rest on evidence, not rumour." },
-        { h: "Internal routes first", t: "Normally raise it with your **line manager**. If they are involved, go **higher**: a senior manager, the compliance or ethics officer, or the organisation's **whistleblowing** channel." },
-        { h: "When the top is involved", t: "If directors or senior management may be implicated, go to the **audit committee** or **non-executive directors**, who are independent of management." },
-        { h: "Take advice", t: "The **professional body's ethics helpline** gives confidential advice. Legal advice may also help before any outside report." },
-        { h: "External reporting", t: "Report to an appropriate **regulator or authority** when internal routes fail or are compromised, when there is serious danger, or when the **law requires** it. Disclose only what is needed, to the right body." },
-        { h: "Whistleblowing", t: "**Whistleblowing** is disclosing wrongdoing to someone able to act. Many countries protect those who report **honestly and reasonably** through proper channels; details differ by country." },
-        { h: "Confidentiality and tipping off", t: "Confidential information may be disclosed with **consent**, when the **law requires** it, or under a **professional duty or right**. Never **tip off** a suspect, and never disclose for curiosity or gain." }
+        { h: "When to act", t: "Suspected **fraud** or theft, **breaches of law** or of the code, **danger** to people or the environment, misleading information, or someone **covering up** any of these.", e: "An accountant, Grace, works at a furniture company. When should she speak up?\nWhen she suspects **fraud** (deliberate cheating for gain) or theft, such as a manager paying a fake supplier.\nWhen she sees a **breach** (a breaking) of the law or of the ethics code.\nWhen people or the environment are in **danger**, such as unsafe factory machines.\nWhen information is misleading, such as false sales figures.\nAnd when someone is **covering up** any of these, that is, hiding them.\nAll of these are reasons to act." },
+        { h: "Check and record", t: "First **check the facts** as far as you properly can, and keep **notes** of what you found, when, and whom you told. Concern should rest on evidence, not rumour.", e: "Grace notices that payments go to a supplier she has never heard of. Before accusing anyone, she **checks the facts** as far as her job allows: she looks at the invoices and whether goods were delivered. She does not snoop where she has no right to.\nShe also keeps **notes**: what she found, when, and whom she told.\nWhy? A concern should rest on **evidence**, real facts, not on rumour or office gossip. And notes protect her if questions are asked later." },
+        { h: "Internal routes first", t: "Normally raise it with your **line manager**. If they are involved, go **higher**: a senior manager, the compliance or ethics officer, or the organisation's **whistleblowing** channel.", e: "Grace has found evidence. The normal first step is to tell her **line manager**, her direct boss.\nBut what if her boss is the one paying the fake supplier? Then she goes **higher**: to a senior manager, to the compliance or ethics officer (a person whose job is to make sure rules are followed), or to the firm's **whistleblowing** channel. This is a special, often private, way for staff to report wrongdoing inside the organisation.\nRaising it inside the firm first gives it a chance to fix the problem." },
+        { h: "When the top is involved", t: "If directors or senior management may be involved, go to the **audit committee** or **non-executive directors**, who are independent of management.", e: "Suppose Grace finds that the directors themselves, the people who run the company, are involved. Telling another manager will not help, because managers report to them.\nShe can go to the **audit committee**, a small group of board members that checks the accounts and controls. Or she can go to the **non-executive directors**: board members who do not run the business day to day.\nBecause these people are **independent of management**, they can look into the matter without protecting the directors." },
+        { h: "Take advice", t: "The **professional body's ethics helpline** gives confidential advice. Legal advice may also help before any outside report.", e: "Before Grace takes a big step, she wants to be sure she is doing the right thing. She calls her **professional body's ethics helpline**, a service run by the organisation for accountants, where members get advice in private (confidentially).\nShe may also speak to a lawyer. Legal advice can tell her what the law requires and how she is protected, before she reports anything outside the company." },
+        { h: "External reporting", t: "Report to an appropriate **regulator or authority** when internal routes fail or are compromised, when there is serious danger, or when the **law requires** it. Disclose only what is needed, to the right body.", e: "Grace has raised the matter inside the company, but nothing happens, or the wrongdoers are blocking it. Now she may report to an outside **regulator or authority**, an official body with power to act, such as the tax office or the financial regulator.\nShe should also go outside when there is serious danger, such as to public safety, or when the **law requires** her to report, as with some crimes.\nEven then, she tells only what is needed, and only to the right body, not to the newspapers or on social media." },
+        { h: "Whistleblowing", t: "**Whistleblowing** is disclosing wrongdoing to someone able to act. Many countries protect those who report **honestly and reasonably** through proper channels; details differ by country.", e: "A referee blows a whistle to stop the game when a rule is broken. In the same way, **whistleblowing** means telling someone who can act about wrongdoing, such as a senior manager or a regulator.\nWhistleblowers can face anger or lose their jobs. So many countries have laws to protect those who report **honestly and reasonably**, meaning they truly believe it and have good grounds, and who use proper channels. The exact protection differs from country to country." },
+        { h: "Confidentiality and tipping off", t: "Confidential information may be disclosed with **consent**, when the **law requires** it, or under a **professional duty or right**. Never **tip off** a suspect, and never disclose for curiosity or gain.", e: "Grace knows private things about her company. She may share them only in three cases: the company agrees (**consent**), the **law requires** it, or her profession gives her a **duty or right** to do so, for example to defend herself in a disciplinary case.\nShe must never **tip off** the suspect, that is, warn the person under suspicion that they are being reported, because they could destroy evidence.\nAnd she must never share information just out of curiosity or for her own gain." }
       ],
       visual: {
         kind: "flow", title: "The escalation path",
@@ -277,7 +277,7 @@
       ],
       answer: [1, 3],
       wrong: { 0: "Laws are passed by legislatures, not professional bodies.", 2: "Tax rates are set by government.", 4: "Criminal prosecution is for the state; a body runs its own disciplinary process." },
-      why: "A professional body controls entry through exams and admission, sets the code and CPD requirements, and investigates and disciplines members who breach its code.",
+      why: "A professional body controls entry through exams and admission, sets the code and continuing professional development (CPD) requirements, and investigates and disciplines members who breach its code.",
       rev: ['solve', 'fact']
     },
     {
@@ -353,7 +353,7 @@
       options: ["set of trading rules", "network of clients", "body of knowledge"],
       answer: 2,
       wrong: { 0: "Trading rules apply to any business, not only professions.", 1: "Clients do not define a profession." },
-      why: "A profession is built on a recognised, systematic body of knowledge and skill, tested at entry and kept up to date through CPD.",
+      why: "A profession is built on a recognised, systematic body of knowledge and skill, tested at entry and kept up to date through continuing professional development (CPD).",
       rev: ['solve', 'fact']
     },
     {
@@ -393,7 +393,7 @@
       ],
       answer: [1, 2],
       wrong: { 0: "Professionals are subject to the law like everyone else, and their code adds duties on top." },
-      why: "Professions restrict entry to the qualified and require members to keep up their competence through CPD. They do not stand above the law.",
+      why: "Professions restrict entry to the qualified and require members to keep up their competence through continuing professional development (CPD). They do not stand above the law.",
       rev: ['solve', 'fact']
     },
     {
@@ -463,7 +463,7 @@
       ],
       cols: ["True", "False"],
       answer: [0, 0, 1, 1],
-      why: "Professions self-regulate through their bodies and require CPD. Duties extend to the public interest, and members who breach the code can be disciplined or excluded.",
+      why: "Professions self-regulate through their bodies and require continuing professional development (CPD). Duties extend to the public interest, and members who breach the code can be disciplined or excluded.",
       rev: ['solve', 'fact']
     },
     {
@@ -502,13 +502,13 @@
       id: "f2c-15", o: "f2c", type: "mc", marks: 2, diff: 1,
       stem: "Marta Quist has just qualified as an accountant. She tells a friend: \"Now I have passed my exams, my learning is finished.\" Which response is correct?",
       options: [
-        "She need study again only if she changes job",
-        "Her employer, not she, is responsible for her competence",
-        "She must resit the exams every few years",
-        "She must keep developing through CPD while a member"
+        "She need study again only if she moves to a different kind of job",
+        "Her employer, not she, is now responsible for keeping her competent",
+        "She must resit the qualifying exams every few years to stay a member",
+        "She must keep learning through continuing professional development"
       ],
       answer: 3,
-      wrong: { 0: "CPD is required whether or not she changes job.", 1: "Each member is personally responsible for keeping competent.", 2: "Professions use CPD, not repeated entry exams, to keep members competent." },
+      wrong: { 0: "Continuing professional development (CPD) is required whether or not she changes job.", 1: "Each member is personally responsible for keeping competent.", 2: "Professions use continuing professional development (CPD), not repeated entry exams, to keep members competent." },
       why: "Lifelong learning is a feature of a profession: members must keep their knowledge and skills up to date through continuing professional development for as long as they remain members.",
       rev: ['solve', 'fact']
     },
@@ -725,7 +725,7 @@
   mtq: [
     {
       id: "mtq-f2-01", area: "f", o: ["f2a", "f2c"],
-      scenario: "The Institute of Northmere Accountants has a principles-based code of ethics. It has received a complaint that one of its members, Darnell Okafor, approved management accounts for Ashby Textiles that he knew hid a large loss from the company's lenders. Darnell replies that the code contains no rule about management accounts, so he has done nothing wrong. While looking into the complaint, the Institute also finds that Darnell has done no CPD for three years. The matter has been sent for investigation, and the case may go to a disciplinary hearing, after which either side could appeal. No criminal charges have been brought.",
+      scenario: "The Institute of Northmere Accountants has a principles-based code of ethics. It has received a complaint that one of its members, Darnell Okafor, approved management accounts for Ashby Textiles that he knew hid a large loss from the company's lenders. Darnell replies that the code contains no rule about management accounts, so he has done nothing wrong. While looking into the complaint, the Institute also finds that Darnell has done no continuing professional development (CPD) for three years. The matter has been sent for investigation, and the case may go to a disciplinary hearing, after which either side could appeal. No criminal charges have been brought.",
       items: [
         {
           id: "mtq-f2-01-1", type: "match", marks: 2, diff: 2,
@@ -733,12 +733,12 @@
           rows: [
             "The Institute can act even though no specific rule covers his conduct",
             "If the hearing finds against him, the Institute could exclude him",
-            "His lack of CPD is a private matter between him and his employer",
+            "His lack of continuing professional development (CPD) is a private matter between him and his employer",
             "The Institute can fine him only after a criminal court convicts him"
           ],
           cols: ["True", "False"],
           answer: [0, 0, 1, 1],
-          why: "A principles-based code covers conduct without a specific rule, and exclusion is the most severe sanction. CPD is a membership requirement the Institute enforces, and its disciplinary process does not depend on a criminal conviction.",
+          why: "A principles-based code covers conduct without a specific rule, and exclusion is the most severe sanction. Continuing professional development (CPD) is a membership requirement the Institute enforces, and its disciplinary process does not depend on a criminal conviction.",
           rev: ['solve', 'fact']
         },
         {

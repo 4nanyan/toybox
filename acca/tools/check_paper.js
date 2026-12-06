@@ -178,6 +178,8 @@ function checkLesson(id, L) {
   if (!isStr(L.cap) || L.cap.length > 22 || words(L.cap).length > 4) e('cap: at most 4 words and 22 characters');
   if (!ICONS.includes(L.icon)) e(`icon ${L.icon}`);
   if (!Array.isArray(L.points) || L.points.length < 3 || L.points.length > 8 || !L.points.every(p => ht(p, 40) && isStr(p.t))) e('points: 3-8 of { h, t }');
+  // A point's plain-English explanation (optional; FORMAT.md): 40-130 words, no HTML
+  (L.points || []).forEach((p, i) => { if (p && p.e != null && !(isStr(p.e) && words(p.e).length >= 40 && words(p.e).length <= 130 && !/<[a-z]/i.test(p.e))) e(`points[${i}].e: 40-130 words of plain text`); });
   if (L.terms && !(Array.isArray(L.terms) && L.terms.every(t => isStr(t.t) && isStr(t.d)))) e('terms');
   if (L.example && !(isStr(L.example.scenario) && Array.isArray(L.example.steps) && L.example.steps.every(isStr) && isStr(L.example.answer))) e('example');
   if (L.traps && !(Array.isArray(L.traps) && L.traps.every(t => t && isStr(t.wrong) && isStr(t.right)))) e('traps: { wrong, right }');

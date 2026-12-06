@@ -71,6 +71,11 @@
 .lc-points h3 { margin: 4px 0 6px; font-family: var(--ff-display); font-size: 20px; font-weight: 500; line-height: 1.25; }
 .lc-points p { margin: 0; font-size: 16px; line-height: 1.55; }
 .lc-points b, .vx b { color: var(--c-ink); }
+/* The point in plain words, from zero with an everyday example (a point's e) */
+.lc-plain { margin-top: 14px; padding: 12px 0 0; border-top: 1px dashed var(--line-strong); }
+.lc-plain p { color: var(--text-2); font-size: 16px; line-height: 1.6; }
+.lc-plain p + p { margin-top: 8px; }
+.lc-points .lc-plain-k { margin: 0 0 6px; font-size: var(--label-size); letter-spacing: var(--label-track); text-transform: uppercase; font-weight: 700; color: var(--c-ink); }
 
 /* Pictures */
 .vx { display: grid; gap: 3px; }

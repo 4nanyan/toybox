@@ -51,6 +51,11 @@ As of 2026-11-22 (UTC):
 - **Pages at a glance** (2026-11-24): the paper's page (a cell per part, a chip per area, the exam date as one row),
   the part's page (outcomes headed by the lesson's `cap`), papers grouped by exam level (ROADMAP.md, "ACCA pages
   read at a glance"). A new paper needs nothing extra for these; a lesson without `cap` shows the syllabus' sentence.
+- **Plain words** (2026-12-06, owner: the points were too terse to follow with no background): every live BT key
+  point has `e`, the idea in plain words from an everyday example (FORMAT.md), and no learner-facing BT text uses an
+  abbreviation without its full name. Written by six agents, then a fact check and a read by a no-background reader
+  per batch; the 293 questions whose wording changed were solved blind again (all agree). Briefs kept in the
+  session's notes. Next: the same for each other paper when the owner starts it (MA, FA next).
 - **Next**: the Strategic Professional papers (SBL, SBR) or AI marking of written answers.
 - **Not verified for any paper**: a real phone or Safari, and difficulty against the real exam (the owner sits
   ACCA's own specimen exam and compares).

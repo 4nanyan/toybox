@@ -6,14 +6,14 @@
       tldr: "Committees pool skills to decide, advise or coordinate: standing or ad hoc, joint, sub-committees, executive or advisory.",
       icon: "people",
       points: [
-        { h: "What a committee is", t: "A **committee** is a group given authority by a larger body (often the board) to deal with a defined area of work. Its **terms of reference** set out its purpose, its powers and to whom it reports." },
-        { h: "Why businesses use them", t: "To **pool expertise** from several areas, **coordinate** departments, **consult** and involve the people affected, **share the workload** of the board, and act as a **check** on the power of any one person." },
-        { h: "Standing or ad hoc", t: "A **standing** committee is permanent and meets regularly on a continuing matter (audit, health and safety). An **ad hoc** (special) committee is set up for one task and **disbanded** once it has reported." },
-        { h: "Joint committees", t: "A **joint** committee brings together representatives of **two or more groups**, such as managers and employee representatives, or two organisations working on a shared project." },
-        { h: "Sub-committees", t: "A **sub-committee** is appointed by a committee to handle part of its work in detail. It **reports back** to the committee that set it up, which keeps responsibility for the outcome." },
-        { h: "Executive or advisory", t: "An **executive** committee has delegated power to **decide and act**. An **advisory** committee only **recommends**: the body that set it up makes the decision." },
-        { h: "Two separate questions", t: "Standing or ad hoc is about **how long** a committee lasts; executive or advisory is about its **power**. So one committee can be, for example, both ad hoc and advisory." },
-        { h: "Board committees", t: "Listed companies' boards delegate oversight to standing committees of non-executive directors: **audit**, **remuneration** and **nomination** (taught in B4(f))." }
+        { h: "What a committee is", t: "A **committee** is a group given authority by a larger body (often the board) to deal with a defined area of work. Its **terms of reference** set out its purpose, its powers and to whom it reports.", e: "A school's board of governors, the group that oversees the school, is too busy to look closely at every topic. So it picks five people to deal with buildings and safety, and gives them the right to act on that area. That small group is a **committee**: a group given authority by a larger body to deal with a defined area of work.\nA written document says what the group is for, what it may decide, and who it reports to. This document is called its **terms of reference**." },
+        { h: "Why businesses use them", t: "To **pool expertise** from several areas, **coordinate** departments, **consult** and involve the people affected, **share the workload** of the board, and act as a **check** on the power of any one person.", e: "A hospital wants to cut waiting times. It forms a group of a doctor, a nurse, a manager and a computer systems specialist. Together they know far more than any one of them: they **pool expertise**. They also link their departments (**coordinate**), ask the staff affected for views (**consult**), and take work off the busy board (**share the workload**).\nAnd because the group decides together, no single powerful person can do whatever they like: the committee acts as a **check** on individual power." },
+        { h: "Standing or ad hoc", t: "A **standing** committee is permanent and meets regularly on a continuing matter (audit, health and safety). An **ad hoc** (special) committee is set up for one task and **disbanded** once it has reported.", e: "A factory has a health and safety committee that meets every month, year after year, because safety never stops mattering. It is permanent, so it is a **standing** committee. An audit committee, which checks the accounts, is another example.\nThe same factory sets up a group just to plan its 50th anniversary party. Once the party is planned and the group reports back, it is closed down (**disbanded**). That is an **ad hoc** committee, also called a special committee: set up for one task only." },
+        { h: "Joint committees", t: "A **joint** committee brings together representatives of **two or more groups**, such as managers and employee representatives, or two organisations working on a shared project.", e: "A city bus company wants to agree new shift patterns. It forms a committee of three managers and three representatives chosen by the drivers. Because it brings together people from **two or more groups**, it is a **joint** committee.\nAnother example: two universities running a shared research centre might form a joint committee with members from each. The point is that the committee's members come from different sides and work together on a common issue." },
+        { h: "Sub-committees", t: "A **sub-committee** is appointed by a committee to handle part of its work in detail. It **reports back** to the committee that set it up, which keeps responsibility for the outcome.", e: "A charity's fundraising committee has a big job: plan the whole year's fundraising. It asks three of its members to work out the details of the summer fun run. That smaller group is a **sub-committee**: appointed by a committee to handle part of its work in detail.\nWhen the plan is ready, the sub-committee **reports back** to the fundraising committee. If the fun run fails, the fundraising committee is still answerable, because it set the sub-committee up and keeps responsibility for the outcome." },
+        { h: "Executive or advisory", t: "An **executive** committee has delegated power to **decide and act**. An **advisory** committee only **recommends**: the body that set it up makes the decision.", e: "A company board gives one committee the power to choose and hire a new cleaning contractor. It can decide and sign the contract without asking anyone: it is an **executive** committee, with delegated power, meaning power handed down to it, to **decide and act**.\nAnother committee studies whether the firm should move offices. It writes a report saying yes or no, but the board makes the final decision. That one is **advisory**: it only **recommends**." },
+        { h: "Two separate questions", t: "Standing or ad hoc is about **how long** a committee lasts; executive or advisory is about its **power**. So one committee can be, for example, both ad hoc and advisory.", e: "A sports club sets up a group to look at building a new clubhouse. It will close once it reports: so it is ad hoc, not standing. It can only suggest a plan to the club's main board: so it is advisory, not executive.\nThese are two separate questions. Standing or ad hoc asks **how long** a committee lasts. Executive or advisory asks how much **power** it has. Any mix is possible, so one committee can be both ad hoc and advisory." },
+        { h: "Board committees", t: "Listed companies' boards delegate oversight to standing committees of non-executive directors: **audit**, **remuneration** and **nomination** (taught in B4(f)).", e: "A large company whose shares are sold on a stock exchange (a listed company) has a board of directors. The board hands three areas to permanent committees made up of non-executive directors, part-time directors who are not employees. The **audit** committee watches over the accounts and checks. The **remuneration** committee sets the pay of top directors. The **nomination** committee leads the choice of new directors.\nThese are standing committees used for oversight, which means watching over how the company is run. They are covered in more detail in section B4(f)." }
       ],
       visual: {
         kind: "compare", title: "Types of committee",
@@ -24,7 +24,7 @@
           { h: "Joint", cells: ["Members from two or more groups", "Managers and union representatives"] },
           { h: "Sub-committee", cells: ["Handles part of a committee's work", "Budget group of a finance committee"] },
           { h: "Executive", cells: ["Has power to decide and act", "Committee running a members' club"] },
-          { h: "Advisory", cells: ["Recommends only; others decide", "Panel advising on a new IT system"] }
+          { h: "Advisory", cells: ["Recommends only; others decide", "Panel advising on a new information technology system"] }
         ]
       },
       terms: [
@@ -65,13 +65,13 @@
       tldr: "Committees pool views and win commitment but are slow and costly; the chair runs the meeting, the secretary its administration.",
       icon: "scale",
       points: [
-        { h: "Advantages", t: "**Pooled knowledge** and a wider range of views; better **coordination** across departments; **participation** that builds commitment to decisions; a **check** on individual power; work **shared out**." },
-        { h: "Disadvantages", t: "**Slow** and **costly** in managers' time; decisions may be weak **compromises**; **responsibility is diluted**, so no one is accountable; **dominant** members or **groupthink** can sway the outcome." },
-        { h: "Making them work", t: "Clear **terms of reference**, a **small** membership with the right skills, an **agenda** with time limits, a firm chair, and **minutes** recording each action, who owns it and by when." },
-        { h: "Chair before the meeting", t: "Agrees the **agenda** with the secretary and makes sure the meeting is properly called and members have the papers they need." },
-        { h: "Chair during the meeting", t: "Checks a **quorum** is present, keeps **order** and to the agenda, follows the **standing orders**, makes sure **every member is heard**, sums up and **puts matters to the vote**; may have a **casting vote** if the rules allow." },
-        { h: "Chair after the meeting", t: "**Signs the minutes** once the committee has approved them as a correct record, and checks that agreed actions are carried out." },
-        { h: "The secretary", t: "Runs the **administration**: books the venue, sends the **notice** and **agenda**, circulates papers, records attendance, takes and circulates the **minutes**, advises the chair on procedure and follows up actions." }
+        { h: "Advantages", t: "**Pooled knowledge** and a wider range of views; better **coordination** across departments; **participation** that builds commitment to decisions; a **check** on individual power; work **shared out**.", e: "A college forms a committee to choose a new computer system. Teachers, office staff and technicians each know different things, so the decision uses **pooled knowledge** and many views. Departments work together better: **coordination**. Because staff took part (**participation**), they support the final choice.\nNo single manager can push through their favourite system alone, so the committee is a **check** on individual power. And the work of reading proposals is split among members: it is **shared out**." },
+        { h: "Disadvantages", t: "**Slow** and **costly** in managers' time; decisions may be weak **compromises**; **responsibility is diluted**, so no one is accountable; **dominant** members or **groupthink** can sway the outcome.", e: "Eight managers spend three hours in a committee meeting. That is 24 hours of managers' time, which is **costly**, and it takes weeks of meetings to agree: **slow**. To please everyone they may choose a middle option nobody really likes: a weak **compromise**.\nIf the decision fails, each person says the committee decided, not them: **responsibility is diluted**, so nobody is truly answerable. One loud member may push everyone along (**dominant** members), or all may agree just to avoid conflict: **groupthink**." },
+        { h: "Making them work", t: "Clear **terms of reference**, a **small** membership with the right skills, an **agenda** with time limits, a firm chair, and **minutes** recording each action, who owns it and by when.", e: "A good committee knows its job: it has clear **terms of reference**, a written statement of its purpose and powers. It is **small**, perhaps five people, with the right skills. It works from an **agenda**, a list of topics for the meeting, with time limits for each.\nIt has a firm chair, the person running the meeting. And it keeps **minutes**, a written record of the meeting, listing each action agreed, who will do it, and by what date." },
+        { h: "Chair before the meeting", t: "Agrees the **agenda** with the secretary and makes sure the meeting is properly called and members have the papers they need.", e: "Before a club's committee meets, the chair, the person who leads the meeting, sits down with the secretary to agree the **agenda**: the list of things to discuss, in order.\nThe chair then makes sure the meeting is properly called, meaning every member was told the date, time and place in the correct way and in time. The chair also checks that members have received the papers they need to read beforehand, so they arrive ready to decide." },
+        { h: "Chair during the meeting", t: "Checks a **quorum** is present, keeps **order** and to the agenda, follows the **standing orders**, makes sure **every member is heard**, sums up and **puts matters to the vote**; may have a **casting vote** if the rules allow.", e: "At the meeting, the chair first checks a **quorum** is present: the smallest number of members allowed to make a decision, say five out of nine. The chair keeps **order**, keeps to the agenda and follows the **standing orders**, the written rules for how meetings run.\nThe chair makes sure **every member is heard**, not just the loudest. At the end of each item the chair sums up and **puts the matter to the vote**. If the vote is tied and the rules allow, the chair may have a **casting vote** that decides it." },
+        { h: "Chair after the meeting", t: "**Signs the minutes** once the committee has approved them as a correct record, and checks that agreed actions are carried out.", e: "After the meeting, the secretary writes the minutes, the record of what was said and decided. At the next meeting, members check them. If they agree the minutes are a correct record, the chair **signs the minutes**.\nThe chair also follows up between meetings: did the treasurer get the three price quotes she promised? Has the new sign been ordered? The chair checks that the actions agreed are actually carried out." },
+        { h: "The secretary", t: "Runs the **administration**: books the venue, sends the **notice** and **agenda**, circulates papers, records attendance, takes and circulates the **minutes**, advises the chair on procedure and follows up actions.", e: "The secretary handles the paperwork and practical tasks: the **administration**. Before a meeting, she books a room, sends the **notice** (a message telling members when and where it is) and the **agenda**, and sends out papers to read.\nDuring the meeting she notes who came and writes the **minutes**. She also tells the chair the correct procedure when asked. Afterwards she sends the minutes to everyone and reminds members of the actions they agreed to do." }
       ],
       visual: {
         kind: "compare", title: "Chair and secretary",
@@ -121,13 +121,13 @@
       tldr: "In listed companies shareholders own but directors control; governance seeks goal congruence so directors act for the owners.",
       icon: "handshake",
       points: [
-        { h: "Ownership and control split", t: "In a listed company, thousands of **shareholders** own the shares but the **directors** run the business. Ownership is **separated** from control: the shareholders are principals and the directors their agents (A2(a))." },
-        { h: "Why it causes problems", t: "Directors know far more than dispersed shareholders (**information asymmetry**) and have aims of their own: high pay, status, job security, growth for its own sake, or a quiet life." },
-        { h: "Agency costs", t: "Shareholders bear **monitoring costs** (audit, non-executive directors, reports); directors take on **bonding costs** (contract terms, extra disclosure); and a **residual loss** remains despite both." },
-        { h: "Goal congruence", t: "**Goal congruence** means the goals of directors and managers point the same way as those of the shareholders, so pursuing their own interests also serves the owners." },
-        { h: "Aligning incentives", t: "Pay linked to **long-term performance**, and **shares** or **share options** that make directors owners too. Badly designed targets can invite short-termism or the massaging of reported profit." },
-        { h: "Monitoring and control", t: "**Independent NEDs** and board committees, **external audit**, governance codes and disclosure, shareholders' **votes** on directors and pay, and the threat of a **takeover** if the share price lags." },
-        { h: "Size of the problem", t: "Where owners are also the directors, as in many private companies, the problem is small. It grows as ownership spreads and owners stand back from the business." }
+        { h: "Ownership and control split", t: "In a listed company, thousands of **shareholders** own the shares but the **directors** run the business. Ownership is **separated** from control: the shareholders are principals and the directors their agents (A2(a)).", e: "A big supermarket company is owned by 50,000 **shareholders**, people who each hold a few shares. Most never visit the head office. A small team of **directors** runs the business day to day. So owning and controlling are **separated**.\nIn this relationship the shareholders are the **principals**: the people whose interests should be served. The directors are their **agents**: the people hired to act for them. Section A2(a) covers this in full." },
+        { h: "Why it causes problems", t: "Directors know far more than dispersed shareholders (**information asymmetry**) and have aims of their own: high pay, status, job security, growth for its own sake, or a quiet life.", e: "A director at the supermarket company knows its true costs, plans and problems. A shareholder in another city knows only what the yearly report tells her. This gap in knowledge is **information asymmetry**: one side knows much more than the other.\nAnd directors have their own wishes: high pay, status, a safe job, running a bigger company just to feel important, or simply an easy life. Because shareholders cannot see everything, directors can follow these wishes instead of the owners' interests." },
+        { h: "Agency costs", t: "Shareholders bear **monitoring costs** (audit, non-executive directors, reports); directors take on **bonding costs** (contract terms, extra disclosure); and a **residual loss** remains despite both.", e: "Shareholders who cannot trust the directors fully must pay to check on them. They pay for an audit (independent checking of the accounts), for non-executive directors (part-time board members who are not employees), and for reports. These are **monitoring costs**.\nDirectors may also accept limits on themselves to win the owners' trust, such as contract terms or publishing extra information. These are **bonding costs**. Even with both, directors still sometimes act against owners' interests, and the value lost is the **residual loss**. Together these are the agency costs." },
+        { h: "Goal congruence", t: "**Goal congruence** means the goals of directors and managers point the same way as those of the shareholders, so pursuing their own interests also serves the owners.", e: "Imagine the boss of a shoe company owns many of its shares. When she works hard to raise profits, the shares rise and she becomes richer too. What is good for her is also good for the other owners.\nThat is **goal congruence**: the goals of directors and managers point the same way as those of the shareholders. Each person can follow their own interest, and by doing so they also serve the owners. The aim of governance, the system of rules for how companies are run and checked, is to create this." },
+        { h: "Aligning incentives", t: "Pay linked to **long-term performance**, and **shares** or **share options** that make directors owners too. Badly designed targets can invite short-termism or the massaging of reported profit.", e: "A phone company wants its chief executive to act like an owner. So part of her pay depends on how well the company does over five years: pay linked to **long-term performance**. She is also given **shares**, or **share options**, the right to buy shares later at a fixed price, which become valuable only if the share price rises.\nBut targets must be well designed. A bonus based on this year's profit alone may tempt her to cut research or bend the figures (massage the profit) to look better now. Chasing quick results like this is called short-termism." },
+        { h: "Monitoring and control", t: "**Independent non-executive directors** and board committees, **external audit**, governance codes and disclosure, shareholders' **votes** on directors and pay, and the threat of a **takeover** if the share price lags.", e: "Several checks help owners keep directors honest. **Independent non-executive directors**, part-time directors with no ties to the firm, sit on the board and its committees. **External auditors** from outside check the accounts. Governance codes, written guides to good board behaviour, and published information show what is happening.\nShareholders can **vote** to remove directors or reject their pay. And if directors run the company badly, its share price falls, and another company may buy it cheaply and replace them: the threat of a **takeover**." },
+        { h: "Size of the problem", t: "Where owners are also the directors, as in many private companies, the problem is small. It grows as ownership spreads and owners stand back from the business.", e: "A small family bakery company has three shareholders, and all three are also its directors. They know everything and want the same things, so there is almost no gap between owners and managers. The problem is **small**.\nNow think of a company with a million shareholders, none of whom work there. They know little and cannot watch the directors. The problem **grows** as ownership spreads out and owners stand back from the business." }
       ],
       visual: {
         kind: "flow", title: "From separation to goal congruence",
@@ -136,7 +136,7 @@
           { h: "Directors control", t: "The board runs the company for them as agents" },
           { h: "Interests differ", t: "Directors' own aims and an information gap" },
           { h: "Agency costs", t: "Monitoring, bonding and the residual loss" },
-          { h: "Align and monitor", t: "Long-term incentives, independent NEDs, audit, shareholder votes" },
+          { h: "Align and monitor", t: "Long-term incentives, independent non-executive directors, audit, shareholder votes" },
           { h: "Goal congruence", t: "Directors gain most by serving the owners" }
         ]
       },
@@ -154,7 +154,7 @@
           "The shareholders (principals) have handed control to the directors (agents).",
           "The directors avoid risks that owners with spread investments would accept: there is no goal congruence.",
           "Align: pay part of the directors' reward in shares held for several years, linked to long-term returns.",
-          "Monitor: add independent NEDs, and shareholders use their votes on directors' re-election and pay."
+          "Monitor: add independent non-executive directors, and shareholders use their votes on directors' re-election and pay."
         ],
         answer: "Orlen's directors are serving their own interests; long-term share-based pay and stronger monitoring bring their goals closer to the owners'."
       },
@@ -173,24 +173,24 @@
     },
     b4f: {
       cap: "Good governance",
-      tldr: "Good governance means a balanced board with independent NEDs, audit, pay and nomination committees, a split chair and CEO, and oversight.",
+      tldr: "Good governance needs independent non-executives, audit, pay and nomination committees, a split chair and chief executive, and oversight.",
       icon: "shield",
       points: [
-        { h: "What governance covers", t: "**Corporate governance** is how a company is run and held to account: how the board leads it, who checks the board, and how the owners are kept informed." },
-        { h: "Executives and NEDs", t: "**Executive directors** are employees who run the business full-time. **Non-executive directors** (NEDs) are part-time, are not employees, and bring outside experience, **scrutiny** of the executives and challenge on strategy." },
-        { h: "Independence", t: "An **independent** NED has no ties that could cloud judgement: not a recent employee, no material business link, no close family ties to directors, no share options, not representing a major shareholder, not on the board too long." },
-        { h: "A balanced board", t: "The board needs enough **independent NEDs** that no individual or small group can dominate its decisions. All directors, executive or not, share the board's **collective responsibility**." },
-        { h: "Split chair and CEO", t: "The **chair** leads the board; the **chief executive** runs the business. Different people should hold the two roles so that **power is not concentrated** in one person." },
-        { h: "Three board committees", t: "**Audit**: oversees reporting, controls, internal audit and the external auditor. **Remuneration**: sets executive pay, so no one decides their own. **Nomination**: leads board appointments and succession. Mainly or wholly independent NEDs." },
-        { h: "Public oversight", t: "Bodies independent of companies and auditors write and monitor governance codes, supervise the **audit profession** and review company reports; stock exchange **listing rules** add requirements for listed companies." },
-        { h: "Rules or principles", t: "**Rules-based** systems (such as the US Sarbanes-Oxley Act) put requirements in **law**, with penalties. **Principles-based** codes use **comply or explain**: follow each provision or explain to shareholders why not." }
+        { h: "What governance covers", t: "**Corporate governance** is how a company is run and held to account: how the board leads it, who checks the board, and how the owners are kept informed.", e: "A football club company is run by its board. But who checks that the board does a good job, and how do the club's owners learn what is going on? The answers to these questions together are **corporate governance**.\nIt covers how a company is directed (how the board leads it), how it is held to account (who checks the board), and how the owners are kept informed, for example through honest yearly reports." },
+        { h: "Executives and non-executives", t: "**Executive directors** are employees who run the business full-time. **Non-executive directors** (NEDs) are part-time, are not employees, and bring outside experience, **scrutiny** of the executives and challenge on strategy.", e: "A clothing company's board has six members. Three are **executive directors**: full-time employees, such as the finance director, who run the business every day. Three are **non-executive directors**: they come a few days a month, are not employees, and may have run other companies.\nThe non-executives bring outside experience, look closely at what the executives do (**scrutiny**), and question the strategy. They ask the awkward questions an insider might avoid." },
+        { h: "Independence", t: "An **independent** non-executive director has no ties that could cloud judgement: not a recent employee, no material business link, no close family ties to directors, no share options, not representing a major shareholder, not on the board too long.", e: "A company wants a new non-executive director. Ali was its sales manager until last year: not independent. Sofia's firm sells it most of its packaging: not independent. Ben is the chief executive's brother: not independent. Lena represents a large shareholder: not independent.\nAn **independent** director has none of these ties, so nothing can affect her judgement. Other things also count against independence: holding share options, or sitting on the board for too long." },
+        { h: "A balanced board", t: "The board needs enough **independent non-executive directors** that no individual or small group can dominate its decisions. All directors, executive or not, share the board's **collective responsibility**.", e: "Imagine a board of nine where the chief executive and two loyal friends could push through anything. That is dangerous. A balanced board includes enough **independent non-executive directors** that no one person or small group can dominate decisions.\nAll directors, whether full-time executives or part-time non-executives, share the board's **collective responsibility**: they are all jointly answerable for the board's decisions, so none can say that a decision was not their concern." },
+        { h: "Split chair and chief executive", t: "The **chair** leads the board; the **chief executive** runs the business. Different people should hold the two roles so that **power is not concentrated** in one person.", e: "In a large retailer, the **chair** leads the board: runs its meetings and makes sure directors are well informed and challenge each other. The **chief executive** runs the business day to day.\nIf one person did both jobs, she would run the business and also lead the board that is supposed to check her. That gives too much power to one person. So good governance says two different people should hold the two roles, so that **power is not concentrated**." },
+        { h: "Three board committees", t: "**Audit**: oversees reporting, controls, internal audit and the external auditor. **Remuneration**: sets executive pay, so no one decides their own. **Nomination**: leads board appointments and succession. Members are mainly or wholly independent non-executive directors.", e: "A big company's board hands three jobs to its committees. The **audit** committee watches the accounts, the internal checks (controls), the internal auditors who test them, and the outside auditors. The **remuneration** committee sets the pay of top directors, so nobody decides their own pay. The **nomination** committee leads the search for new directors and plans who will replace current ones (succession).\nThese committees are made up mainly or entirely of independent non-executive directors, part-time board members with no ties to the company." },
+        { h: "Public oversight", t: "Bodies independent of companies and auditors write and monitor governance codes, supervise the **audit profession** and review company reports; stock exchange **listing rules** add requirements for listed companies.", e: "Who checks that companies and their auditors follow the rules? In many countries, an official body that is independent of both writes the governance codes and checks they are followed. It also supervises the **audit profession**, the accountants who check company accounts, and reviews the reports companies publish.\nOn top of this, the stock exchange where a company's shares are bought and sold has its own **listing rules**, extra requirements that every listed company must follow." },
+        { h: "Rules or principles", t: "**Rules-based** systems (such as the United States Sarbanes-Oxley Act) put requirements in **law**, with penalties. **Principles-based** codes use **comply or explain**: follow each provision or explain to shareholders why not.", e: "There are two ways to make companies behave well. One is a **rules-based** system: the requirements are written into **law**, and breaking them brings fines or prison. The Sarbanes-Oxley Act, a United States law on company reporting, works this way.\nThe other is **principles-based**: a code sets out good practice, and a company must **comply or explain**. Either it follows each provision (each point in the code), or it tells shareholders why it does not. Shareholders can then judge whether the reason is acceptable." }
       ],
       visual: {
         kind: "compare", title: "Rules-based or principles-based",
         cols: ["Rules-based", "Principles-based"],
         rows: [
           { h: "Basis", cells: ["Law, with penalties for breach", "A code: comply or explain"] },
-          { h: "Example", cells: ["US Sarbanes-Oxley Act", "UK Corporate Governance Code"] },
+          { h: "Example", cells: ["United States Sarbanes-Oxley Act", "United Kingdom Corporate Governance Code"] },
           { h: "Who judges", cells: ["Regulators and courts", "Shareholders, reading the explanations"] },
           { h: "Strength", cells: ["Clear, certain and enforceable", "Flexible; fits each company"] },
           { h: "Weakness", cells: ["Box-ticking, costly and inflexible", "Explanations may be weak or vague"] }
@@ -200,29 +200,29 @@
         { t: "Corporate governance", d: "The way a company is led, controlled and held to account to its owners and others." },
         { t: "Executive director", d: "A director who is also an employee and manages part of the business." },
         { t: "Non-executive director", d: "A part-time director who is not an employee and brings independent scrutiny and outside experience to the board." },
-        { t: "Independent NED", d: "A non-executive director with no relationship to the company that could affect their judgement." },
-        { t: "Audit committee", d: "A board committee of independent NEDs that oversees financial reporting, internal control, internal audit and the external auditor." },
-        { t: "Remuneration committee", d: "A board committee of independent NEDs that sets the pay of executive directors." },
+        { t: "Independent non-executive director", d: "A non-executive director with no relationship to the company that could affect their judgement." },
+        { t: "Audit committee", d: "A board committee of independent non-executive directors that oversees financial reporting, internal control, internal audit and the external auditor." },
+        { t: "Remuneration committee", d: "A board committee of independent non-executive directors that sets the pay of executive directors." },
         { t: "Nomination committee", d: "A board committee that leads the appointment of new directors and plans succession." },
         { t: "Comply or explain", d: "The rule that a company follows each provision of a governance code or explains publicly why it does not." },
         { t: "Public oversight", d: "Supervision of governance and auditing by bodies independent of the companies and auditors concerned." }
       ],
       example: {
-        scenario: "Tamsin Okoro is both chair and chief executive of Ravelin Tools plc. Its board has six executive directors and two NEDs, one of whom was Ravelin's finance director until last year. Tamsin sets the other executives' bonuses herself, and there is no audit committee.",
+        scenario: "Tamsin Okoro is both chair and chief executive of Ravelin Tools plc. Its board has six executive directors and two non-executive directors, one of whom was Ravelin's finance director until last year. Tamsin sets the other executives' bonuses herself, and there is no audit committee.",
         steps: [
           "One person as chair and chief executive: power is concentrated; split the roles.",
-          "Two NEDs, one a recent employee: only one is independent, so the board lacks balance; appoint more independent NEDs.",
-          "Executive pay set by an executive: a remuneration committee of independent NEDs should set it.",
-          "No audit committee: form one of independent NEDs to oversee reporting, controls and the auditor."
+          "Two non-executive directors, one a recent employee: only one is independent, so the board lacks balance; appoint more independent non-executive directors.",
+          "Executive pay set by an executive: a remuneration committee of independent non-executive directors should set it.",
+          "No audit committee: form one of independent non-executive directors to oversee reporting, controls and the auditor."
         ],
         answer: "Under a comply-or-explain code, Ravelin must either change these practices or explain to its shareholders why it departs from the code."
       },
       traps: [
-        { wrong: "NEDs carry no responsibility because they are part-time.", right: "They are full members of the board and share its collective responsibility." },
+        { wrong: "Non-executive directors carry no responsibility because they are part-time.", right: "They are full members of the board and share its collective responsibility." },
         { wrong: "Comply or explain lets companies ignore the code.", right: "Any departure must be explained to shareholders, who judge whether the reason is good." },
         { wrong: "The audit committee carries out the external audit.", right: "It oversees the external auditor, who is independent and does the audit." },
-        { wrong: "The chief executive should sit on the remuneration committee.", right: "It is made up of independent NEDs; no director takes part in setting their own pay." },
-        { wrong: "Splitting chair and CEO is about workload.", right: "It is mainly to stop one person holding too much power." }
+        { wrong: "The chief executive should sit on the remuneration committee.", right: "It is made up of independent non-executive directors; no director takes part in setting their own pay." },
+        { wrong: "Splitting chair and chief executive is about workload.", right: "It is mainly to stop one person holding too much power." }
       ],
       check: {
         q: "Which board committee normally oversees the relationship with the external auditor?",
@@ -793,11 +793,11 @@
         "Long-term share awards for directors",
         "Independent external audit",
         "Bonuses tied to five-year growth in earnings per share",
-        "Independent NEDs scrutinising the executives"
+        "Independent non-executive directors scrutinising the executives"
       ],
       cols: ["Aligning incentives", "Monitoring"],
       answer: [0, 1, 0, 1],
-      why: "Share awards and long-term bonuses make directors gain when owners gain, aligning incentives. Audit and independent NEDs check what the executives do, which is monitoring.",
+      why: "Share awards and long-term bonuses make directors gain when owners gain, aligning incentives. Audit and independent non-executive directors check what the executives do, which is monitoring.",
       rev: ['solve', 'fact']
     },
     {
@@ -809,7 +809,7 @@
         "Requiring directors to hold a large number of shares in the company"
       ],
       answer: 1,
-      wrong: { 0: "Independent NEDs monitor the executives, which reduces the problem.", 2: "Holding shares makes directors owners too, which aligns their interests." },
+      wrong: { 0: "Independent non-executive directors monitor the executives, which reduces the problem.", 2: "Holding shares makes directors owners too, which aligns their interests." },
       why: "A bonus paid regardless of results gives directors no reason to act for the shareholders, so it does nothing to align interests.",
       rev: ['solve', 'fact']
     },
@@ -830,7 +830,7 @@
       options: ["The remuneration committee", "The audit committee", "The nomination committee"],
       answer: 0,
       wrong: { 1: "The audit committee oversees reporting, controls and the auditor.", 2: "The nomination committee leads appointments to the board." },
-      why: "A remuneration committee of independent NEDs sets executive directors' pay, so that no director decides their own reward.",
+      why: "A remuneration committee of independent non-executive directors sets executive directors' pay, so that no director decides their own reward.",
       rev: ['solve', 'fact']
     },
     {
@@ -842,8 +842,8 @@
         "She has run a business in another industry"
       ],
       answer: [0, 1],
-      wrong: { 2: "Outside business experience is what NEDs are expected to bring; it is no threat to independence." },
-      why: "Recent employment ties a NED to the executives she must judge, and share options link her reward to the results she should scrutinise. Both threaten independence.",
+      wrong: { 2: "Outside business experience is what non-executive directors are expected to bring; it is no threat to independence." },
+      why: "Recent employment ties a non-executive director to the executives she must judge, and share options link her reward to the results she should scrutinise. Both threaten independence.",
       rev: ['solve', 'fact']
     },
     {
@@ -867,7 +867,7 @@
       answer: 0,
       wrong: {
         1: "Holding two roles need not raise total pay; the concern is power.",
-        2: "The arrangement says nothing about the number of NEDs.",
+        2: "The arrangement says nothing about the number of non-executive directors.",
         3: "A chief executive should not sit on the audit committee in any case."
       },
       why: "The chair leads and checks the board, while the chief executive runs the business. One person in both roles leaves no one to challenge them, so the roles should be split.",
@@ -884,7 +884,7 @@
       ],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "Audit committees are made up of independent NEDs. Executives stay off the remuneration committee so no one sets their own pay. The nomination committee leads board appointments. The external auditor does the audit; the audit committee oversees it.",
+      why: "Audit committees are made up of independent non-executive directors. Executives stay off the remuneration committee so no one sets their own pay. The nomination committee leads board appointments. The external auditor does the audit; the audit committee oversees it.",
       rev: ['solve', 'fact']
     },
     {
@@ -907,7 +907,7 @@
       options: ["True", "False"],
       answer: 1,
       wrong: { 0: "Explaining a departure is the principles-based approach; under rules, requirements are law and must be met." },
-      why: "A rules-based system, such as the US Sarbanes-Oxley Act, makes requirements legally binding, with penalties for breach. Comply or explain belongs to principles-based codes.",
+      why: "A rules-based system, such as the United States Sarbanes-Oxley Act, makes requirements legally binding, with penalties for breach. Comply or explain belongs to principles-based codes.",
       rev: ['solve', 'fact']
     },
     {
@@ -916,11 +916,11 @@
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: {
-        1: "Statement 2 is incorrect: NEDs are part-time and not employees; statement 1 is correct.",
+        1: "Statement 2 is incorrect: non-executive directors are part-time and not employees; statement 1 is correct.",
         2: "Statement 2 is incorrect: being employees would undermine their independence.",
-        3: "Statement 1 is correct: NEDs are full members of the board."
+        3: "Statement 1 is correct: non-executive directors are full members of the board."
       },
-      why: "NEDs sit on the board and share responsibility for its decisions, but they are part-time and not employees, which helps them judge the executives independently.",
+      why: "Non-executive directors sit on the board and share responsibility for its decisions, but they are part-time and not employees, which helps them judge the executives independently.",
       rev: ['solve', 'fact']
     },
     {
@@ -936,10 +936,10 @@
       answer: [0, 2],
       wrong: {
         1: "Running a division is an executive task.",
-        3: "Preparing the accounts is management's job; NEDs on the audit committee review them.",
-        4: "Staff pay is a management matter, not a board role for NEDs."
+        3: "Preparing the accounts is management's job; non-executive directors on the audit committee review them.",
+        4: "Staff pay is a management matter, not a board role for non-executive directors."
       },
-      why: "NEDs hold executives to account and contribute an independent, outside view to strategy. They do not manage the business.",
+      why: "Non-executive directors hold executives to account and contribute an independent, outside view to strategy. They do not manage the business.",
       rev: ['solve', 'fact']
     },
     {
@@ -1004,10 +1004,10 @@
       id: "b4f-15", o: "b4f", type: "mc", marks: 2, diff: 2,
       stem: "Olusegun Bakare, chief executive of Pellmont Homes plc, decides the bonuses of his fellow executive directors each year. Which change would best meet good governance practice?",
       options: [
-        "Let each executive director set their own bonus each year",
-        "Ask the external auditor to set the bonuses",
-        "Have independent NEDs on a remuneration committee set them",
-        "Publish the bonuses but leave the decision with Olusegun himself"
+        "Let each executive director set their own bonus each year instead",
+        "Ask the company's external auditor to set the directors' bonuses",
+        "Have independent non-executive directors on a remuneration committee set them",
+        "Publish the bonuses in the annual report but leave the decision with Olusegun"
       ],
       answer: 2,
       wrong: {
@@ -1015,7 +1015,7 @@
         1: "Setting pay would compromise the auditor's independence and is not its role.",
         3: "Disclosure helps, but an executive still decides executives' pay."
       },
-      why: "A remuneration committee of independent NEDs removes the conflict of interest in executives deciding each other's pay and can link rewards to the shareholders' interests.",
+      why: "A remuneration committee of independent non-executive directors removes the conflict of interest in executives deciding each other's pay and can link rewards to the shareholders' interests.",
       rev: ['solve', 'fact']
     },
     {
@@ -1065,7 +1065,7 @@
       options: ["Rhona, who was Stellan's finance director until last year", "Piet, who represents a fund owning 25% of Stellan's shares", "Mei, a retired banker with no ties to Stellan", "Arjun, whose consultancy earns large fees from Stellan"],
       answer: 2,
       wrong: { 0: "A recent employee is not independent.", 1: "A person representing a major shareholder is not independent.", 3: "A material business link with the company impairs independence." },
-      why: "An independent NED has no relationship that could cloud judgement: no recent employment, no material business link, no family ties and no role representing a major shareholder. Only Mei is free of these.",
+      why: "An independent non-executive director has no relationship that could cloud judgement: no recent employment, no material business link, no family ties and no role representing a major shareholder. Only Mei is free of these.",
       rev: ['solve', 'fact']
     },
     {
@@ -1155,7 +1155,7 @@
           id: "mtq-b4-02-1", type: "match", marks: 2, diff: 2,
           stem: "Are the following statements about Northam true or false?",
           rows: [
-            "The former sales director can be regarded as an independent NED",
+            "The former sales director can be regarded as an independent non-executive director",
             "Cutting research to lift profit suggests a lack of goal congruence",
             "Combining the roles of chair and chief executive concentrates power in Gwen",
             "Because the code is principles-based, Northam may depart from it without telling shareholders"
@@ -1171,8 +1171,8 @@
           options: [
             "Basing bonuses on performance over several years",
             "Raising the directors' fixed salaries",
-            "Asking the external auditor to approve research spending",
-            "Having a remuneration committee of independent NEDs set bonuses",
+            "Asking the external auditor to approve all research spending in future",
+            "Having independent non-executive directors set bonuses in committee",
             "Appointing more executive directors to the board"
           ],
           answer: [0, 3],

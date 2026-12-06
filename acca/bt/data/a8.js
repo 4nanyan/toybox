@@ -2,17 +2,17 @@
   lessons: {
     a8a: {
       cap: "Six outside forces",
-      tldr: "PESTEL sorts the outside world a firm cannot control into six headings, to find its opportunities and threats.",
+      tldr: "A political, economic, social, technological, environmental and legal (PESTEL) analysis finds outside opportunities and threats.",
       icon: "globe",
       points: [
-        { h: "What PESTEL is", t: "A checklist for the **general (macro) environment**: Political, Economic, Social, Technological, Environmental, Legal. The firm **cannot control** these factors; it scans them for **opportunities and threats**. It is **external only**." },
-        { h: "Political", t: "Government **stability** and **elections**, government **policy** and priorities, **grants** and state support, trade policy and relations with other countries. A policy **promise not yet law** is political." },
-        { h: "Economic", t: "**Growth** and the business cycle, **interest rates**, **inflation**, **exchange rates**, **unemployment**, incomes and spending. A **stronger home currency** makes exports **dearer** for overseas buyers." },
-        { h: "Social", t: "Attitudes, **values**, lifestyles, **tastes**, education, and **demographics** such as age structure and migration (see A6)." },
-        { h: "Technological", t: "New **products and materials**, **automation**, the **internet and e-commerce**, communications and the speed of technical change (see A7)." },
-        { h: "Environmental", t: "The **natural world**: climate change and **weather**, **floods and droughts**, **pollution**, waste, and **scarce resources** such as water and energy (see A8)." },
-        { h: "Legal", t: "Laws and regulations **in force** or passed and due: **employment** law, **health and safety**, **consumer protection**, **data protection**, competition law." },
-        { h: "How to classify", t: "Ask what the change is **about**. A law is **legal** even if its topic is the environment; prices, incomes or rates are **economic**. Industry forces go to **five forces**; internal resources to the **value chain** and **SWOT**." }
+        { h: "What PESTEL is", t: "A checklist for the **general (macro) environment**: Political, Economic, Social, Technological, Environmental, Legal. The firm **cannot control** these factors; it scans them for **opportunities and threats**. It is **external only**.", e: "Imagine you run a small hotel. Many things outside the hotel affect it, and you cannot change any of them: a new government, interest rates, holiday fashions, booking websites, floods, new laws.\n**PESTEL** is a checklist for this **general (macro) environment**, the big outside world. The letters stand for Political, Economic, Social, Technological, Environmental and Legal. You go through each heading and ask: what here could help us (an **opportunity**) or hurt us (a **threat**)?\nPESTEL looks **outside only**. Anything inside the hotel, such as its staff or rooms, does not belong in it." },
+        { h: "Political", t: "Government **stability** and **elections**, government **policy** and priorities, **grants** and state support, trade policy and relations with other countries. A policy **promise not yet law** is political.", e: "Think of a bus company. An election is coming. One party promises free bus travel for students; another plans to cut grants for rural routes. Is the government stable, or might it fall? Is the country on good terms with the countries that sell it buses?\nAll of these are **political** factors: government **stability** and **elections**, **policy** and priorities, **grants** and state support, trade policy and relations with other countries.\nNote: a promise that has not yet become law is political. Once it is passed as law, it becomes a legal factor." },
+        { h: "Economic", t: "**Growth** and the business cycle, **interest rates**, **inflation**, **exchange rates**, **unemployment**, incomes and spending. A **stronger home currency** makes exports **more expensive** for overseas buyers.", e: "Think of a car dealer. When the economy grows, people earn and spend more, and car sales rise. When **interest rates**, the cost of borrowing, go up, car loans cost more and sales fall. **Inflation**, prices rising in general, pushes up costs. High **unemployment** means fewer buyers.\n**Exchange rates**, the price of one currency in another, matter too. If the home currency gets stronger, a car made at home and sold abroad costs foreign buyers more in their own money. So a **stronger home currency** makes exports **more expensive** for overseas buyers.\nAll of these are **economic** factors." },
+        { h: "Social", t: "Attitudes, **values**, lifestyles, **tastes**, education, and **demographics** such as age structure and migration (see A6).", e: "Imagine a toy company. Parents now prefer wooden toys to plastic ones: a change in **values** and **tastes**. More parents work from home: a change in **lifestyle**. Fewer babies are born each year, while more grandparents buy gifts: changes in **demographics**, the size and age make-up of the population, including migration.\nAll of these are **social** factors: how people think and live, plus who they are. In PESTEL (Political, Economic, Social, Technological, Environmental, Legal), social factors include demographics. The syllabus covers them in more detail in A6, Social and demographic factors." },
+        { h: "Technological", t: "New **products and materials**, **automation**, the **internet and e-commerce**, communications and the speed of technical change (see A7).", e: "Picture a bank. Customers now use phone apps instead of branches: the **internet and e-commerce**, buying and selling online. Machines and software do work that clerks once did: **automation**. New payment cards are made from new materials. Messages travel instantly. And all of this keeps changing faster each year.\nThese are **technological** factors: new **products and materials**, automation, the internet, communications and the speed of technical change. A firm must keep up, or rivals with better technology will win its customers. The syllabus covers them in more detail in A7, Technological factors." },
+        { h: "Environmental", t: "The **natural world**: climate change and **weather**, **floods and droughts**, **pollution**, waste, and **scarce resources** such as water and energy (see A8).", e: "Think of a farm. A hotter climate changes which crops grow. A dry summer (a **drought**) ruins the harvest; heavy rain **floods** the fields. Nearby factories **pollute** the river. Water and energy become **scarce**, harder to get and so more expensive. And the farm must deal with its own waste.\nThese are **environmental** factors: anything about the **natural world**, such as climate change and **weather**, floods and droughts, pollution, waste and scarce resources.\nThey affect every kind of business, not just farms. The syllabus covers them in more detail in A8, Environmental and sustainability factors." },
+        { h: "Legal", t: "Laws and regulations **in force** or passed and due: **employment** law, **health and safety**, **consumer protection**, **data protection**, competition law.", e: "Imagine a cleaning company. It must follow **employment law** (rules on pay and hours), **health and safety** law (safe chemicals, training), **consumer protection** law (honest prices and contracts), **data protection** law (how it keeps customer details) and **competition law** (no secret price-fixing with rivals).\nThese are **legal** factors: laws and regulations already **in force**, or passed and due to start.\nCompare with political factors: a government's plan or promise is political. Once it becomes law, even if it has not started yet, it is legal." },
+        { h: "How to classify", t: "Ask what the change is **about**. A law is **legal** even if its topic is the environment; prices, incomes or rates are **economic**. Industry forces: **five forces**; internal resources: the **value chain** and **SWOT** (strengths, weaknesses, opportunities, threats).", e: "Imagine a new law that taxes plastic packaging. Is it environmental or legal? Ask what the change itself is. It is a law, so it is **legal**, even though its topic is the environment. If instead plastic simply costs more to buy, that is about prices, so it is **economic**.\nSome factors do not belong in PESTEL (Political, Economic, Social, Technological, Environmental, Legal) at all. Pressure from rivals, buyers and suppliers in the firm's own industry belongs to Porter's **five forces**. The firm's own resources belong to the **value chain** (a map of its own activities) and to **SWOT** (Strengths, Weaknesses, Opportunities, Threats), the summary of the firm's inside and outside position." }
       ],
       visual: {
         kind: "compare",
@@ -40,16 +40,16 @@
           "A new labelling law is a law: legal.",
           "Droughts are part of the natural environment: environmental."
         ],
-        answer: "Each item fits one PESTEL heading once you ask what the change is about."
+        answer: "Each item fits one political, economic, social, technological, environmental and legal (PESTEL) heading once you ask what the change is about."
       },
       traps: [
         { wrong: "Interest or exchange rates are political", right: "They are economic, even when a central bank or government influences them." },
         { wrong: "An environmental law is environmental", right: "A law in force is legal, whatever its topic." },
         { wrong: "A planned law is already legal", right: "A government statement of intent, not yet law, is political." },
-        { wrong: "PESTEL lists the firm's own strengths", right: "PESTEL is external only; a skilled workforce belongs in SWOT as a strength." }
+        { wrong: "A political, economic, social, technological, environmental and legal (PESTEL) analysis lists the firm's own strengths", right: "A political, economic, social, technological, environmental and legal (PESTEL) analysis is external only; a skilled workforce is a strength in a strengths, weaknesses, opportunities and threats (SWOT) analysis." }
       ],
       check: {
-        q: "More young people choose to rent rather than buy their homes. Under which PESTEL heading does this belong?",
+        q: "More young people choose to rent rather than buy their homes. Under which political, economic, social, technological, environmental and legal (PESTEL) heading does this belong?",
         options: ["Social", "Legal", "Technological"],
         answer: 0,
         why: "A change in people's lifestyles and attitudes is a social factor."
@@ -60,13 +60,13 @@
       tldr: "Five forces set how much profit an industry allows: the stronger they are, the lower the profit potential.",
       icon: "arrows",
       points: [
-        { h: "The model's purpose", t: "**Porter's five forces** assess the **profit potential** (attractiveness) of an industry. The **stronger** the forces, the **lower** the profits firms can earn. Government regulation is not a separate force." },
-        { h: "New entrants", t: "Set by **barriers to entry**: **economies of scale**, high **capital cost**, **brand loyalty**, access to **distribution**, **switching costs**, **patents** and know-how, **licences**. **High barriers mean a low threat**." },
-        { h: "Substitutes", t: "A **different product from another industry** meeting the **same need** (rail for short flights, video calls for business trips). The threat is high when the substitute is good value and switching is easy." },
-        { h: "Buyer power", t: "High when buyers are **few or take much of the output**, the product is **standard**, **switching is cheap**, buyers could make it themselves (**backward integration**), or they are well informed and price-sensitive." },
-        { h: "Supplier power", t: "High when suppliers are **few**, their input has **no substitute**, **switching is costly**, they could enter the industry (**forward integration**), or the industry is a **small customer** for them. **Many suppliers** of a standard input means **weak** power." },
-        { h: "Competitive rivalry", t: "Intense with **many rivals of similar size**, **slow market growth**, **high fixed costs**, products hard to tell apart, **low switching costs** and **high exit barriers**. Fast growth, low exit barriers and strong differentiation **reduce** rivalry." },
-        { h: "Using the analysis", t: "Choose which industries to **enter**, and **weaken the forces**: build brand loyalty, secure several suppliers, raise customers' switching costs." }
+        { h: "The model's purpose", t: "**Porter's five forces** assess the **profit potential** (attractiveness) of an industry. The **stronger** the forces, the **lower** the profits firms can earn. Government regulation is not a separate force.", e: "Imagine you could invest in a new coffee shop or a new water company. Which industry lets firms earn more? Michael Porter's **five forces** help answer this. They measure an industry's **profit potential**: how attractive it is.\nThe five are: new firms entering, substitute products, the power of buyers, the power of suppliers, and rivalry between existing firms. Where these forces are **strong**, firms are squeezed and earn **lower profits**. Where they are weak, firms earn more.\nGovernment rules may affect each force, but they are not a sixth force of their own." },
+        { h: "New entrants", t: "Set by **barriers to entry**: **economies of scale**, high **capital cost**, **brand loyalty**, access to **distribution**, **switching costs**, **patents** and know-how, **licences**. **High barriers mean a low threat**.", e: "Why do few people open a new airline, but many open a new café? Starting an airline needs huge money for planes (**capital cost**). Big airlines fly so much that each seat costs them less (**economies of scale**). Travellers stick with airlines they know (**brand loyalty**). Airport slots (set times to take off and land) and licences are hard to get. Switching costs (the cost or trouble for customers of moving to a new supplier) can lock customers in.\nThese are **barriers to entry**: things that make it hard for new firms to join. When barriers are high, the **threat of new entrants** is low." },
+        { h: "Substitutes", t: "A **different product from another industry** meeting the **same need** (rail for short flights, video calls for business trips). The threat is high when the substitute is good value and switching is easy.", e: "A substitute is not a rival making the same thing. It is a **different product from another industry** that meets the **same need**.\nTake a short business trip. The need is to meet a client. A plane does it, but so does a fast train, and so does a video call. For an airline, the train and the video call are substitutes.\nThe threat is high when the substitute is good value, for example the video call is free and saves a day, and when switching is easy. Then the airline cannot raise its fares much without losing customers." },
+        { h: "Buyer power", t: "High when buyers are **few or take much of the output**, the product is **standard**, **switching is cheap**, buyers could make it themselves (**backward integration**), or they are well informed and price-sensitive.", e: "Imagine a small farm that sells all its milk to one big supermarket chain. The supermarket is the farm's main buyer and can demand low prices: if the farm refuses, it loses most of its sales. Milk is a **standard** product, the same from any farm, so the supermarket can switch to another farm cheaply. It could even buy its own farms: **backward integration**, a buyer moving back into making what it buys.\nThat is high **buyer power**. Buyers are also strong when they are well informed and care a lot about price." },
+        { h: "Supplier power", t: "High when suppliers are **few**, their input has **no substitute**, **switching is costly**, they could enter the industry (**forward integration**), or the industry is a **small customer** for them. **Many suppliers** of a standard input means **weak** power.", e: "Think of a phone maker that needs a special chip that only one company makes. The chip has no substitute, and redesigning the phone around another chip would cost a fortune. The chip maker could even start making phones itself: **forward integration**, a supplier moving forward into its customers' business. And the phone maker buys only a few chips, so it is a **small customer** for the supplier.\nHere **supplier power** is high, and the supplier can charge more. But where many suppliers sell a standard input, such as plain cardboard boxes, supplier power is **weak**." },
+        { h: "Competitive rivalry", t: "Intense with **many rivals of similar size**, **slow market growth**, **high fixed costs**, products hard to tell apart, **low switching costs** and **high exit barriers**. Fast growth, low exit barriers and strong differentiation **reduce** rivalry.", e: "Picture a street with ten pizza shops of similar size. Few new people move to the area (**slow market growth**). Every shop's rent and ovens must be paid whatever it sells (**high fixed costs**). The pizzas are much the same, and customers switch freely. Closing down is costly because of long leases, rental contracts that run for years (**high exit barriers**). So the shops fight hard on price: **rivalry** is intense.\nIf the market were growing fast, there would be enough customers for all. If shops could leave easily, or if each sold something truly different, rivalry would be weaker." },
+        { h: "Using the analysis", t: "Choose which industries to **enter**, and **weaken the forces**: build brand loyalty, secure several suppliers, raise customers' switching costs.", e: "Imagine a firm finds that its industry has strong buyers and many substitutes. What now?\nFirst, the analysis helps choose which industries to **enter**: an industry where the forces are weak offers more profit.\nSecond, a firm already in an industry can try to **weaken the forces** against it. It can build brand loyalty so customers will not switch. It can use several suppliers so no single one has power. It can make switching harder for its customers, for example with a loyalty scheme or systems that fit only its products.\nThat is how the five forces are used." }
       ],
       visual: {
         kind: "forces",
@@ -112,14 +112,14 @@
       tldr: "The value chain splits a firm into five primary and four support activities whose value, less their cost, is the margin.",
       icon: "factory",
       points: [
-        { h: "Model and margin", t: "**Porter's value chain** splits an organisation into the activities that create value. **Margin** = the value customers place on the output (what they will pay) **minus the cost of all** the activities." },
-        { h: "Inbound logistics", t: "**Receiving, checking, storing** and handling inputs and controlling stocks of materials. **Buying** them is **procurement**, not inbound logistics." },
-        { h: "Operations and outbound", t: "**Operations** turn inputs into the product: making, assembling, **packing**, testing (or delivering the core service). **Outbound logistics** stores finished goods, processes orders and **delivers to customers**." },
-        { h: "Marketing, sales, service", t: "**Marketing and sales**: advertising, promotion, pricing, sales force, sales channels. **Service** keeps or adds value **after the sale**: installation, **repairs**, warranty work, spare parts, customer help." },
-        { h: "Procurement and technology", t: "Support activities serve the whole chain. **Procurement**: buying inputs (choosing suppliers, negotiating prices). **Technology development**: research, product and process **design**, and **IT systems**." },
-        { h: "HRM and infrastructure", t: "**Human resource management**: recruiting, **training**, appraising, rewarding, staff relations (pay talks). **Firm infrastructure**: general management, **planning**, **finance and accounting**, **legal** work, quality management." },
-        { h: "Primary or support?", t: "Does it **handle, make, deliver, sell or look after** the product? Primary. Does it **enable** those activities? Support. Support activities **add value** by making primary ones possible; importance never decides the category." },
-        { h: "Linkages", t: "**Linkages** connect activities inside the chain (better design cuts service calls) and with the **value system**: suppliers', distributors' and customers' chains. Look for activities adding most value or costing too much." }
+        { h: "Model and margin", t: "**Porter's value chain** splits an organisation into the activities that create value. **Margin** = the value customers place on the output (what they will pay) **minus the cost of all** the activities.", e: "Think of a bakery. It buys flour, bakes bread, sells it and serves customers. Each of these **activities** adds value. Michael Porter's **value chain** splits a business into these value-creating activities.\nSay customers will pay $5 for a cake. Buying ingredients, baking, selling, paying staff and running the shop cost $4 in total. The difference, $1, is the **margin**.\nSo margin = the value customers place on the output, meaning what they will pay, **minus the cost of all** the activities. The aim is to add more value than the activities cost." },
+        { h: "Inbound logistics", t: "**Receiving, checking, storing** and handling inputs and controlling stocks of materials. **Buying** them is **procurement**, not inbound logistics.", e: "Picture a furniture factory. A lorry delivers wood. Staff unload it, check it for damage, store it in the warehouse, move it to the workshop when needed, and keep track of how much is left. All of this is **inbound logistics**: **receiving, checking, storing** and handling inputs, and controlling stocks (the amounts of materials held).\nNote one trap: choosing the wood supplier and agreeing the price is buying, which is called **procurement**. That is a different activity, a support activity, not inbound logistics." },
+        { h: "Operations and outbound", t: "**Operations** turn inputs into the product: making, assembling, **packing**, testing (or delivering the core service). **Outbound logistics** stores finished goods, processes orders and **delivers to customers**.", e: "Back at the furniture factory. Workers cut, assemble, test and pack the tables. This is **operations**: turning inputs into the finished product. In a service business, such as a hair salon, operations is delivering the service itself, the haircut.\nThen the packed tables wait in a store until ordered. Staff take the orders, load the lorries and **deliver to customers**. This is **outbound logistics**: storing finished goods, processing orders and delivery.\nSo operations makes the product; outbound logistics gets it to the customer." },
+        { h: "Marketing, sales, service", t: "**Marketing and sales**: advertising, promotion, pricing, sales force, sales channels. **Service** keeps or adds value **after the sale**: installation, **repairs**, warranty work, spare parts, customer help.", e: "Picture a firm that sells washing machines. It advertises on television, runs special offers, sets its prices, has a team of sales staff, and chooses which shops and websites sell its machines. All of this is **marketing and sales**.\nAfter a family buys a machine, the firm installs it, repairs it under the warranty (its promise to fix faults for free), sells spare parts and answers questions on a help line. This is **service**: activities that keep or add value **after the sale**.\nBoth are primary activities of the value chain." },
+        { h: "Procurement and technology", t: "Support activities serve the whole chain. **Procurement**: buying inputs (choosing suppliers, negotiating prices). **Technology development**: research, product and process **design**, and **information technology systems**.", e: "Some activities do not touch the product directly but help the whole chain work. These are **support activities**.\nThink of a bicycle maker. The buying team chooses suppliers for steel, tyres and paint and agrees prices: **procurement**, buying the inputs. The engineers design a lighter frame, find faster ways to make it, and run the firm's computer systems: **technology development**, which covers research, design of products and processes, and information technology systems.\nNeither builds a bicycle, but without them the factory could not build good bicycles cheaply." },
+        { h: "Human resources and infrastructure", t: "**Human resource management**: recruiting, **training**, appraising, rewarding, staff relations (pay talks). **Firm infrastructure**: general management, **planning**, **finance and accounting**, **legal** work, quality management.", e: "Two more support activities. Think of a hospital. Its **human resource management** team recruits nurses, trains them, reviews their work (**appraisal**), sets pay and rewards, and handles staff relations such as talks about pay. In short, everything to do with managing people.\n**Firm infrastructure** is the structure that holds the whole organisation together: senior management, **planning**, **finance and accounting**, **legal** work and quality management.\nThese activities serve every part of the hospital, from the wards to the canteen, which is why they are support activities." },
+        { h: "Primary or support?", t: "Does it **handle, make, deliver, sell or look after** the product? Primary. Does it **enable** those activities? Support. Support activities **add value** by making primary ones possible; importance never decides the category.", e: "To sort an activity, ask one question. Does it **handle, make, deliver, sell or look after** the product itself? Then it is **primary**. Does it **enable** those activities, making them possible? Then it is **support**.\nIn a pizza shop, baking the pizza is primary (operations). Delivering it is primary (outbound logistics). Training the drivers is support (human resource management). Buying the cheese is support (procurement).\nA common trap: the accounts department may be vital, but importance does not decide the category. It enables, so it is support. Support activities **add value** too." },
+        { h: "Linkages", t: "**Linkages** connect activities inside the chain (better design cuts service calls) and with the **value system**: suppliers', distributors' and customers' chains. Look for activities adding most value or costing too much.", e: "Imagine a kettle maker that spends more on good design. Fewer kettles break, so fewer repair calls come in. One activity, design, has lowered the cost of another, service. Such a connection is a **linkage**.\nLinkages also run outside the firm, into the **value system**: the chains of its suppliers, distributors and customers. A supplier that delivers parts on time lets the factory hold less stock.\nWhen studying a value chain, look for the activities that add the most value and those that cost too much for what they give. Linkages are often where savings and gains are found." }
       ],
       visual: {
         kind: "chain",
@@ -134,7 +134,7 @@
         support: [
           { h: "Firm infrastructure", t: "Management, planning, finance, legal" },
           { h: "Human resource management", t: "Recruit, train, reward" },
-          { h: "Technology development", t: "Research, design, IT" },
+          { h: "Technology development", t: "Research, design, information technology" },
           { h: "Procurement", t: "Buying inputs, choosing suppliers" }
         ],
         end: "Margin"
@@ -161,7 +161,7 @@
         { wrong: "Purchasing is inbound logistics", right: "Buying is procurement; inbound logistics handles the goods once they arrive." },
         { wrong: "After-sales repairs are marketing and sales", right: "Work after the sale is service." },
         { wrong: "Support activities add no value", right: "They add value by enabling every primary activity." },
-        { wrong: "Vital activities such as IT or accounts are primary", right: "Technology development, HRM and firm infrastructure are support, however much value they add." },
+        { wrong: "Vital activities such as information technology or accounts are primary", right: "Technology development, human resource management (HRM) and firm infrastructure are support, however much value they add." },
         { wrong: "Margin is price less raw materials", right: "Margin is what customers will pay less the cost of all value activities." }
       ],
       check: {
@@ -173,17 +173,17 @@
     },
     a8d: {
       cap: "SWOT and strategy",
-      tldr: "SWOT sums up internal strengths and weaknesses against external opportunities and threats; Porter's generic strategies show how to win.",
+      tldr: "A strengths, weaknesses, opportunities and threats (SWOT) analysis sums up a firm's position; Porter's generic strategies show how to win.",
       icon: "target",
       points: [
-        { h: "SWOT in two halves", t: "**Strengths** and **weaknesses** are **internal**: resources, skills, assets, reputation, costs. **Opportunities** and **threats** are **external**: market and environment changes, often found with **PESTEL** and the **five forces**." },
-        { h: "Internal or external?", t: "Could the organisation **change it by its own decisions**? Staff skills, systems, brand, old equipment: **internal**. A new rival, a new law, interest rates, a new market: **external**." },
-        { h: "Using SWOT", t: "**Build on strengths** that match opportunities, **fix or avoid** weaknesses, and **defend against threats**, especially where they hit a weakness." },
-        { h: "Two choices", t: "**Porter's generic strategies**: advantage comes from **lower cost** or **differentiation**, pursued across a **broad market** or in a **narrow segment**." },
-        { h: "Cost leadership", t: "Be the **lowest-cost producer** across a broad market: **economies of scale**, **standard products**, efficient processes, **tight cost control**. Charge about the market price for a higher margin, or cut prices; **not necessarily the lowest price**." },
-        { h: "Differentiation", t: "Offer a product customers across a **broad market** see as **different or better** (design, quality, brand, service, innovation), so they pay a **premium price**." },
-        { h: "Focus", t: "Serve a **narrow segment (niche)** only: with lower cost than rivals there (**cost focus**) or with a product tailored to it (**differentiation focus**)." },
-        { h: "Stuck in the middle", t: "A firm that achieves **none** of these clearly, for example by trying for low cost and uniqueness at once, is likely to earn **below-average profits**." }
+        { h: "Strengths, weaknesses, opportunities, threats", t: "**Strengths** and **weaknesses** are **internal**: resources, skills, assets, reputation, costs. **Opportunities** and **threats** are **external**: market and environment changes, often found with **PESTEL** (political, economic, social, technological, environmental, legal factors) and the **five forces**.", e: "Picture a family restaurant reviewing its position. **SWOT** stands for Strengths, Weaknesses, Opportunities and Threats.\n**Strengths** and **weaknesses** are **internal**: inside the restaurant. A great chef and a loyal following are strengths; an old kitchen and high costs are weaknesses.\n**Opportunities** and **threats** are **external**: outside it. A new office block nearby, full of hungry workers, is an opportunity; a big chain opening across the road is a threat. These outside factors are often found with **PESTEL** (political, economic, social, technological, environmental and legal factors) and Porter's **five forces**." },
+        { h: "Internal or external?", t: "Could the organisation **change it by its own decisions**? Staff skills, systems, brand, old equipment: **internal**. A new rival, a new law, interest rates, a new market: **external**.", e: "Here is a simple test for SWOT (Strengths, Weaknesses, Opportunities, Threats). Could the business **change it by its own decisions**?\nA bookshop can train its staff, upgrade its computer system, improve its brand or replace its old shelves. These are under its control, so they are **internal**: strengths or weaknesses.\nThe bookshop cannot stop an online rival, change a new law, set interest rates, or create a new market. These are **external**: opportunities or threats.\nSo staff skills, systems, brand and old equipment are internal; a new rival, a new law, interest rates and a new market are external." },
+        { h: "Using SWOT", t: "**Build on strengths** that match opportunities, **fix or avoid** weaknesses, and **defend against threats**, especially where they hit a weakness.", e: "SWOT (Strengths, Weaknesses, Opportunities, Threats) is only useful if it leads to action. Imagine a small bakery. Its strength is excellent bread; an opportunity is a new farmers' market nearby. So it **builds on the strength** by selling there.\nIts weakness is that it has no website. It can **fix** this by building one, or **avoid** situations where the weakness matters.\nA threat is a supermarket opening next door. This is most dangerous where it hits a weakness, such as high prices. So the bakery **defends** itself, for example with a loyalty card." },
+        { h: "Two choices", t: "**Porter's generic strategies**: advantage comes from **lower cost** or **differentiation**, pursued across a **broad market** or in a **narrow segment**.", e: "How does a firm beat its rivals? Michael Porter said there are two basic routes to **competitive advantage** (an edge over rivals). Either make the product at a **lower cost** than rivals, or offer something customers see as different and better: **differentiation**.\nThen there is a second choice: aim at the whole market (a **broad market**), or at one small group of customers (a **narrow segment**).\nThink of clothing. A huge chain selling cheap basics to everyone takes the low-cost, broad route. A small shop selling expensive suits to tall men takes the differentiated, narrow route. These are **Porter's generic strategies**." },
+        { h: "Cost leadership", t: "Be the **lowest-cost producer** across a broad market: **economies of scale**, **standard products**, efficient processes, **tight cost control**. Charge about the market price for a higher margin, or cut prices; **not necessarily the lowest price**.", e: "Think of a supermarket chain that sells to everyone. It buys in enormous amounts, so suppliers give it lower prices (**economies of scale**). It sells **standard products**, runs efficient stores and checks every cost. As a result it makes each item more cheaply than any rival. This is **cost leadership**: being the **lowest-cost producer** across a broad market.\nNote the trap: cost leadership is about cost, not price. The chain may charge about the same as rivals and enjoy a bigger margin (profit on each item), or it may cut prices. It does **not necessarily** charge the lowest price." },
+        { h: "Differentiation", t: "Offer a product customers across a **broad market** see as **different or better** (design, quality, brand, service, innovation), so they pay a **premium price**.", e: "Picture a phone maker whose phones are known for beautiful design, a strong brand and excellent service. People across the whole market see its phones as **different or better**. So they happily pay $1,000, while similar phones from other makers cost $600. That extra amount is a **premium price**.\nThis is **differentiation**: offering a product that customers across a **broad market** value for its design, quality, brand, service or innovation, so they will pay more for it.\nThe firm must make sure the extra price is more than the extra cost of being different." },
+        { h: "Focus", t: "Serve a **narrow segment (niche)** only: with lower cost than rivals there (**cost focus**) or with a product tailored to it (**differentiation focus**).", e: "Some firms serve only one small group of customers, a **narrow segment** or **niche**.\nImagine a company that makes only shoes for runners. It can win in two ways. It can make basic running shoes more cheaply than anyone else serving runners: **cost focus**. Or it can design special shoes for marathon runners, with features general shoe makers do not offer: **differentiation focus**.\nEither way, the firm does not try to serve the whole market. It wins by knowing its small group better than broad-market rivals do." },
+        { h: "Stuck in the middle", t: "A firm that achieves **none** of these clearly, for example by trying for low cost and uniqueness at once, is likely to earn **below-average profits**.", e: "Imagine a restaurant that tries to be cheap and also luxurious. Its prices are low, but it pays for fine furniture and top chefs, so its costs are not low. Its food is good, but not special enough for diners to pay more. Budget diners go to cheaper places; diners who want something special go to a better one.\nThis firm is **stuck in the middle**: it has achieved **none** of the generic strategies clearly, neither lowest cost nor real difference. Porter says such a firm is likely to earn **below-average profits**." }
       ],
       visual: {
         kind: "matrix",
@@ -222,7 +222,7 @@
         { wrong: "Low cost and uniqueness together are best", right: "Porter warns that chasing both usually leaves a firm stuck in the middle." }
       ],
       check: {
-        q: "A café chain learns that a large office block will open next to one of its sites. In its SWOT analysis this is:",
+        q: "A café chain learns that a large office block will open next to one of its sites. In its strengths, weaknesses, opportunities and threats (SWOT) analysis this is:",
         options: ["A strength", "An opportunity", "A weakness"],
         answer: 1,
         why: "It is an external change the chain does not control that could bring more customers: an opportunity."
@@ -233,14 +233,14 @@
       tldr: "The value a customer gets is built by a network of suppliers, partners, distributors and even customers, not by one firm alone.",
       icon: "handshake",
       points: [
-        { h: "Beyond one firm", t: "The end customer's value is built by **many organisations**: suppliers, the firm, distributors and retailers, and the customer. The **value chain** covers activities inside **one** organisation only." },
-        { h: "Value system", t: "Porter's **chain of value chains**: suppliers' chains feed the firm's, which feeds distributors' and customers'. **Each margin** forms part of the **price the end customer pays**." },
-        { h: "Upstream and downstream", t: "**Upstream** runs towards **suppliers** (and their suppliers). **Downstream** runs towards **distributors, retailers and customers**." },
-        { h: "Value network", t: "The same idea as a **web**: every partner adding value, including **outsourced providers**, makers of products that work with yours (app developers for a phone) and **customers** adding reviews or user communities." },
-        { h: "How value is created", t: "Each partner **specialises** in what it does best, flows of goods and **information are coordinated**, and **waste and duplication** are cut (no longer both firms holding the same buffer stock)." },
-        { h: "Linkages between chains", t: "**Sharing sales or stock data** so a supplier delivers **just in time** or a distributor's shelves stay full, and **joint design** with suppliers. Shared IT systems and platforms make this easier." },
-        { h: "Partnerships", t: "From **long-term contracts** and preferred supplier status to **strategic alliances** (independent firms cooperating for a shared aim, no new company) and **joint ventures**. Gains: lower costs, shared risk, skills, markets, faster innovation." },
-        { h: "Risks of partners", t: "**Dependence** on few partners, **less control** over quality, **confidential data leaking**, **reputation harm**: customers blame the brand they bought. **Outsourcing** lets a firm focus on its core, but the activity **stays in the network** and needs managing." }
+        { h: "Beyond one firm", t: "The end customer's value is built by **many organisations**: suppliers, the firm, distributors and retailers, and the customer. The **value chain** covers activities inside **one** organisation only.", e: "Think about a cup of coffee in a café. The value you get was built by many organisations: the farmer who grew the beans, the shipping firm, the roaster, the café, the maker of the cup. You even add value yourself, by choosing and mixing your drink.\nThe end customer's value is built by **many organisations**, not one. Remember the difference: a **value chain** covers the activities inside **one** organisation only. Looking beyond one firm means looking at how all these organisations together create value for the final customer." },
+        { h: "Value system", t: "Porter's **chain of value chains**: suppliers' chains feed the firm's, which feeds distributors' and customers'. **Each margin** forms part of the **price the end customer pays**.", e: "Follow a wooden table. A forest company has its own value chain and sells timber with a profit margin. A furniture maker has its chain and adds its margin. A shop has its chain and adds its margin. Then a family buys the table.\nPorter called this linked series a **value system**: a **chain of value chains**. Say the timber firm's margin is $20, the maker's $50 and the shop's $80. **Each margin** is part of the **price the end customer pays**.\nSo the family's price includes every firm's costs and margins along the way." },
+        { h: "Upstream and downstream", t: "**Upstream** runs towards **suppliers** (and their suppliers). **Downstream** runs towards **distributors, retailers and customers**.", e: "Imagine a chocolate factory. Moving **upstream** means going towards its **suppliers**: the sugar mill, the cocoa trader, and further back, the cocoa farmers. These are the firms that come before it.\nMoving **downstream** means going towards the people who sell and use its chocolate: **distributors** (wholesalers who move goods to shops), **retailers** (the shops) and finally **customers**.\nThe words come from a river: upstream is towards where things start, downstream towards where they end up." },
+        { h: "Value network", t: "The same idea as a **web**: every partner adding value, including **outsourced providers**, makers of products that work with yours (app developers for a phone) and **customers** adding reviews or user communities.", e: "Instead of a straight line of firms, picture a **web**. This is a **value network**: every partner that adds value, linked to many others.\nTake a smartphone. The phone maker works with suppliers, but also with **outsourced providers** (outside firms doing work it once did, such as assembly), with app developers whose apps make the phone more useful, and with **customers** who write reviews and help each other in online forums.\nAll of them add value to what the buyer gets. A value network is the same idea as the value system, but drawn as a web." },
+        { h: "How value is created", t: "Each partner **specialises** in what it does best, flows of goods and **information are coordinated**, and **waste and duplication** are cut (no longer both firms holding the same buffer stock).", e: "Imagine a supermarket and its bread supplier working as partners. Each **specialises** in what it does best: the baker bakes, the supermarket sells. They share information: the supermarket tells the baker each evening how much bread it sold, so the baker knows how much to bake. Goods and **information are coordinated**.\nThis cuts **waste and duplication**. Before, both firms kept a store of extra bread just in case (a **buffer stock**). Now one shared plan replaces two stores.\nThat is how a value network creates value: specialisation, coordination and less waste." },
+        { h: "Linkages between chains", t: "**Sharing sales or stock data** so a supplier delivers **just in time** or a distributor's shelves stay full, and **joint design** with suppliers. Shared information technology systems and platforms make this easier.", e: "Picture a car factory and its seat supplier. The factory shares its production plan and stock levels through a shared computer system. So the supplier delivers seats **just in time**: exactly when needed, not weeks early, so neither side holds a large store. A drinks maker can likewise watch a shop's stock levels and refill the shelves before they empty.\nThe car maker and supplier also design new seats together: **joint design**.\nThese are **linkages between chains**: connections between one firm's activities and another's. Shared information technology systems and platforms make them easier." },
+        { h: "Partnerships", t: "From **long-term contracts** and preferred supplier status to **strategic alliances** (independent firms cooperating for a shared aim, no new company) and **joint ventures**. Gains: lower costs, shared risk, skills, markets, faster innovation.", e: "Firms can work together in different ways, from loose to close. A **long-term contract**, or **preferred supplier** status, gives a supplier regular business for years.\nCloser still, a **strategic alliance**: two independent firms cooperate for a shared aim, such as two airlines sharing routes, without forming a new company. Closest is a **joint venture**: the partners create a new company that they own together.\nWhy work together? Lower costs, **shared risk**, access to each other's skills and markets, and faster innovation, meaning new ideas brought out sooner." },
+        { h: "Risks of partners", t: "**Dependence** on few partners, **less control** over quality, **confidential data leaking**, **reputation harm**: customers blame the brand they bought. **Outsourcing** lets a firm focus on its core, but the activity **stays in the network** and needs managing.", e: "Imagine a clothing brand that relies on one factory abroad. If the factory closes, the brand has nothing to sell: **dependence**. It cannot watch every stitch: **less control** over quality. Its designs might leak to rivals: **confidential data**. And if the factory treats workers badly, customers blame the brand they bought, not the factory: **reputation harm**.\n**Outsourcing**, paying an outside firm to do an activity, lets the brand focus on its core, design and marketing. But the activity still **stays in the network**: the brand must manage the partner carefully." }
       ],
       visual: {
         kind: "flow",
@@ -287,14 +287,14 @@
       tldr: "A firm stays competitive through what it does well day after day: products, quality, cost, brand, service, people and supply.",
       icon: "flag",
       points: [
-        { h: "Competitiveness", t: "The ability to **win and keep customers** against rivals while earning an **acceptable return**. It rests on what the firm does, day after day, as well as or better than rivals; **not only on price**." },
-        { h: "New products and processes", t: "**Product innovation**: new or improved products, brought out **quickly**. **Process innovation**: better ways of making or delivering (automation, **digital channels**, data). Short life cycles punish firms that stop updating." },
-        { h: "Quality", t: "**Consistently meeting customers' needs** (fitness for purpose), not luxury. Poor quality brings **rework, returns, repairs**, complaints and **reputation damage**. ISO 9001 and total quality management aim for **right first time**." },
-        { h: "Cost control and efficiency", t: "Producing each unit with **fewer resources**: efficient processes, **less waste**, economies of scale, **good buying**. Lower costs allow **lower prices or a higher margin**." },
-        { h: "Marketing and brand", t: "Understanding customers, **setting prices**, promoting and **choosing channels** (which shops sell it). A **trusted brand** builds loyalty and supports a **premium price**." },
-        { h: "Customer service", t: "Help before, during and after the sale: speed, accuracy, **quick complaint handling**. It keeps customers and earns recommendations; **keeping a customer is often cheaper** than winning a new one." },
-        { h: "People and skills", t: "Recruiting, **training**, motivating and keeping capable staff. Skills, know-how and culture are **hard for rivals to copy quickly**." },
-        { h: "Supply chain", t: "**Reliable suppliers** (a second source in case one fails), good stock control and **fast, accurate delivery**. A firm is only as reliable as its suppliers. Each activity also has a place in the value chain." }
+        { h: "Competitiveness", t: "The ability to **win and keep customers** against rivals while earning an **acceptable return**. It rests on what the firm does, day after day, as well as or better than rivals; **not only on price**.", e: "Imagine two hairdressers on the same street. Both charge $30. One keeps winning customers and they keep coming back; the other is half empty. The busy one is more **competitive**: able to **win and keep customers** against rivals while earning an **acceptable return**, meaning enough profit to make the business worthwhile.\nWhy? Not price, since both charge the same. It is what the busy one does, day after day, as well as or better than the rival: good cuts, friendly staff, short waits, easy booking.\nCompetitiveness does **not rest only on price**." },
+        { h: "New products and processes", t: "**Product innovation**: new or improved products, brought out **quickly**. **Process innovation**: better ways of making or delivering (automation, **digital channels**, data). Short life cycles punish firms that stop updating.", e: "Think of a sports shoe brand. Every season it brings out new and improved shoes, and brings them out **quickly**: **product innovation**. It also finds better ways to make and sell them: robots in the factory, an app for ordering, data on what customers like. That is **process innovation**.\nThe **product life cycle**, how long a product sells before it is replaced, is short for shoes, as it is for phones. A brand that stops updating soon looks old, and customers move to rivals.\nSo innovation in products and processes keeps a firm competitive." },
+        { h: "Quality", t: "**Consistently meeting customers' needs** (fitness for purpose), not luxury. Poor quality brings **rework, returns, repairs**, complaints and **reputation damage**. The quality standard ISO 9001 (from the International Organization for Standardization) and total quality management aim for **right first time**.", e: "Quality does not mean luxury. A cheap umbrella is good quality if it keeps you dry and does not break. **Quality** means **consistently meeting customers' needs**: being fit for purpose, every time.\nPoor quality costs money: work done again (**rework**), goods sent back (**returns**), repairs, complaints and damage to the firm's reputation.\nTo avoid this, firms use systems such as ISO 9001, the quality standard of the International Organization for Standardization, and **total quality management**, a whole-firm effort to improve quality. Both aim for **right first time**: doing it correctly the first time, so nothing needs fixing." },
+        { h: "Cost control and efficiency", t: "Producing each unit with **fewer resources**: efficient processes, **less waste**, economies of scale, **good buying**. Lower costs allow **lower prices or a higher margin**.", e: "Imagine two bakeries making the same cake. Bakery A uses $2 of ingredients, power and labour per cake; Bakery B, through careful buying, less waste and better ovens, uses $1.50. Bakery B is more **efficient**: it makes each unit with **fewer resources**.\nWays to get there: efficient processes, **less waste**, **economies of scale** (lower cost per unit from making more) and **good buying**, getting good inputs at low prices.\nThe saving gives a choice. Bakery B can charge less than A, or charge the same and keep a **higher margin**, more profit per cake." },
+        { h: "Marketing and brand", t: "Understanding customers, **setting prices**, promoting and **choosing channels** (which shops sell it). A **trusted brand** builds loyalty and supports a **premium price**.", e: "Think of a juice company. It studies what customers want (more fruit, less sugar). It **sets prices**. It promotes its juice with adverts and offers. It **chooses channels**: which shops, cafés and websites will sell it. All this is **marketing**.\nOver time, people come to trust the brand, the name and image customers know. A **trusted brand** builds **loyalty**: customers buy it again without comparing. It also supports a **premium price**: they pay $3 for it while an unknown brand at $2 stays on the shelf.\nThat is how marketing and brand keep a firm competitive." },
+        { h: "Customer service", t: "Help before, during and after the sale: speed, accuracy, **quick complaint handling**. It keeps customers and earns recommendations; **keeping a customer is often cheaper** than winning a new one.", e: "Imagine ordering a laptop online. Before you buy, a helpful agent answers your questions. The order arrives on time and correct. When a key breaks, the firm sorts it out in two days. That is good **customer service**: help **before, during and after** the sale.\nYou buy there again and tell friends. Good service keeps customers and earns recommendations.\nWhy does this matter so much? Winning a new customer costs money on adverts and offers. **Keeping a customer is often cheaper** than winning a new one." },
+        { h: "People and skills", t: "Recruiting, **training**, motivating and keeping capable staff. Skills, know-how and culture are **hard for rivals to copy quickly**.", e: "Picture a small software firm. It hires carefully, trains staff well, motivates them and keeps them for years. Over time they learn how the firm's systems work, how customers think, and how to work well together. This becomes its culture, the shared way of doing things.\nA rival can copy the firm's prices in a day, or buy similar computers in a week. But it cannot copy years of skill, know-how and culture quickly.\nThat is why **people and skills**, **recruiting, training, motivating and keeping** capable staff, are a lasting source of competitiveness." },
+        { h: "Supply chain", t: "**Reliable suppliers** (a second source in case one fails), good stock control and **fast, accurate delivery**. A firm is only as reliable as its suppliers. Each activity also has a place in the value chain.", e: "Imagine a restaurant whose only fish supplier has a broken lorry. No fish, half the menu gone, customers disappointed. The restaurant is only as reliable as its supplier.\nSo a competitive firm needs a strong **supply chain**: **reliable suppliers**, with a second source ready in case one fails; good **stock control**, holding enough but not too much; and **fast, accurate delivery** to its own customers.\nEach of these activities also has a place in the **value chain**: buying is procurement, storing inputs is inbound logistics, delivering is outbound logistics." }
       ],
       visual: {
         kind: "compare",
@@ -341,7 +341,7 @@
   questions: [
     {
       id: "a8a-01", o: "a8a", type: "mc", marks: 1, diff: 1,
-      stem: "In a PESTEL analysis, a rise in interest rates is classified as a(n) ________ factor.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "In a political, economic, social, technological, environmental and legal (PESTEL) analysis, a rise in interest rates is classified as a(n) ________ factor.\n\nWhich word(s) correctly complete this sentence?",
       options: ["economic", "political", "legal"],
       answer: 0,
       wrong: { 1: "Interest rates are an economic variable, even when policy sets them.", 2: "A change in a rate is not a new law." },
@@ -350,7 +350,7 @@
     },
     {
       id: "a8a-02", o: "a8a", type: "mc", marks: 1, diff: 1,
-      stem: "A data protection law that has just come into force, limiting how firms may use customer data, is a(n) ________ factor in a PESTEL analysis.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "A data protection law that has just come into force, limiting how firms may use customer data, is a(n) ________ factor in a political, economic, social, technological, environmental and legal (PESTEL) analysis.\n\nWhich word(s) correctly complete this sentence?",
       options: ["legal", "technological", "economic"],
       answer: 0,
       wrong: { 1: "The topic is data, but the change itself is a law.", 2: "It is not about prices, incomes or rates." },
@@ -359,7 +359,7 @@
     },
     {
       id: "a8a-03", o: "a8a", type: "mc", marks: 2, diff: 2,
-      stem: "Garnet Wines grows grapes in a region that now suffers droughts far more often, cutting its harvests. Under which PESTEL heading should Garnet record this?",
+      stem: "Garnet Wines grows grapes in a region that now suffers droughts far more often, cutting its harvests. Under which political, economic, social, technological, environmental and legal (PESTEL) heading should Garnet record this?",
       options: ["Economic", "Political", "Technological", "Environmental"],
       answer: 3,
       wrong: { 0: "Lower harvests have economic results, but the cause is the weather.", 1: "No government action is involved.", 2: "No new technology is involved." },
@@ -368,16 +368,16 @@
     },
     {
       id: "a8a-04", o: "a8a", type: "mc", marks: 1, diff: 2,
-      stem: "What does a PESTEL analysis examine?",
+      stem: "What does a political, economic, social, technological, environmental and legal (PESTEL) analysis examine?",
       options: ["The internal strengths and weaknesses of a firm", "The wide environment outside the firm's control", "The forces shaping profit in one industry"],
       answer: 1,
-      wrong: { 0: "Internal factors are the strengths and weaknesses in SWOT.", 2: "That is Porter's five forces." },
-      why: "PESTEL scans the wide external environment, which affects all organisations and which no single firm controls, to find opportunities and threats.",
+      wrong: { 0: "Internal factors are the strengths and weaknesses in a strengths, weaknesses, opportunities and threats (SWOT) analysis.", 2: "That is Porter's five forces." },
+      why: "A political, economic, social, technological, environmental and legal (PESTEL) analysis scans the wide external environment, which affects all organisations and which no single firm controls, to find opportunities and threats.",
       rev: ["solve", "fact"]
     },
     {
       id: "a8a-05", o: "a8a", type: "mc", marks: 2, diff: 2,
-      stem: "A newly elected government announces that it intends to stop grants to solar panel installers next year. For an installer, under which PESTEL heading does this belong?",
+      stem: "A newly elected government announces that it intends to stop grants to solar panel installers next year. For an installer, under which political, economic, social, technological, environmental and legal (PESTEL) heading does this belong?",
       options: ["Political", "Environmental", "Social", "Technological"],
       answer: 0,
       wrong: { 1: "The topic is energy, but the change is a government decision about state support.", 2: "It is not a change in attitudes or lifestyles.", 3: "No change in technology is involved." },
@@ -404,7 +404,7 @@
     },
     {
       id: "a8a-08", o: "a8a", type: "match", marks: 2, diff: 2,
-      stem: "Is each of the following an environmental factor in a PESTEL analysis?",
+      stem: "Is each of the following an environmental factor in a political, economic, social, technological, environmental and legal (PESTEL) analysis?",
       rows: ["More frequent flooding near the firm's factories", "A rise in the rate of sales tax", "Growing scarcity of fresh water in the region", "A change in employment law on holiday pay"],
       cols: ["Yes", "No"],
       answer: [0, 1, 0, 1],
@@ -413,7 +413,7 @@
     },
     {
       id: "a8a-09", o: "a8a", type: "mr", marks: 1, diff: 2,
-      stem: "Which TWO of the following are legal factors in a PESTEL analysis?",
+      stem: "Which TWO of the following are legal factors in a political, economic, social, technological, environmental and legal (PESTEL) analysis?",
       options: ["A rise in inflation", "A new health and safety regulation for warehouses", "A change in consumer protection law on refunds"],
       answer: [1, 2],
       wrong: { 0: "Inflation is an economic factor." },
@@ -431,7 +431,7 @@
     },
     {
       id: "a8a-11", o: "a8a", type: "match", marks: 2, diff: 1,
-      stem: "Match each factor to its PESTEL heading.",
+      stem: "Match each factor to its political, economic, social, technological, environmental and legal (PESTEL) heading.",
       rows: ["Average wages are rising faster than prices", "An election is expected next year", "Grocery orders by voice assistant are becoming common", "More people prefer to cook meals at home"],
       cols: ["Political", "Economic", "Social", "Technological"],
       answer: [1, 0, 3, 2],
@@ -440,7 +440,7 @@
     },
     {
       id: "a8a-12", o: "a8a", type: "match", marks: 2, diff: 2,
-      stem: "A retailer lists four changes in its environment. Classify each under the correct PESTEL heading.",
+      stem: "A retailer lists four changes in its environment. Classify each under the correct political, economic, social, technological, environmental and legal (PESTEL) heading.",
       rows: ["A new law requires large firms to report their gender pay gap", "Severe storms disrupt shipping routes more often", "Interest grows in buying from firms that treat staff fairly", "Unemployment falls to a twenty-year low"],
       cols: ["Economic", "Social", "Environmental", "Legal"],
       answer: [3, 2, 1, 0],
@@ -449,16 +449,16 @@
     },
     {
       id: "a8a-13", o: "a8a", type: "match", marks: 2, diff: 2,
-      stem: "Are the following statements about PESTEL analysis true or false?",
-      rows: ["PESTEL is used to identify opportunities and threats", "A firm's own skilled workforce is listed under social factors", "A consumer protection law now in force is a legal factor", "Exchange rates are political factors because governments influence them"],
+      stem: "Are the following statements about political, economic, social, technological, environmental and legal (PESTEL) analysis true or false?",
+      rows: ["A political, economic, social, technological, environmental and legal (PESTEL) analysis is used to identify opportunities and threats", "A firm's own skilled workforce is listed under social factors", "A consumer protection law now in force is a legal factor", "Exchange rates are political factors because governments influence them"],
       cols: ["True", "False"],
       answer: [0, 1, 0, 1],
-      why: "PESTEL scans the external environment for opportunities and threats. A firm's own staff are internal (a strength in SWOT). A law in force is legal, and exchange rates are economic.",
+      why: "A political, economic, social, technological, environmental and legal (PESTEL) analysis scans the external environment for opportunities and threats. A firm's own staff are internal: a strength in a strengths, weaknesses, opportunities and threats (SWOT) analysis. A law in force is legal, and exchange rates are economic.",
       rev: ["solve", "fact"]
     },
     {
       id: "a8a-14", o: "a8a", type: "mc", marks: 2, diff: 3,
-      stem: "Kofi is preparing a PESTEL analysis for Tarrow Hotels. He classifies:\n1. A forecast fall in foreign visitors caused by a stronger home currency as an economic factor.\n2. A government statement that it plans to raise tourist taxes next year as a legal factor.\nWhich of his classifications is/are correct?",
+      stem: "Kofi is preparing a political, economic, social, technological, environmental and legal (PESTEL) analysis for Tarrow Hotels. He classifies:\n1. A forecast fall in foreign visitors caused by a stronger home currency as an economic factor.\n2. A government statement that it plans to raise tourist taxes next year as a legal factor.\nWhich of his classifications is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 0,
       wrong: { 1: "Classification 1 is correct: exchange rates are economic.", 2: "Classification 2 is wrong: a plan that is not yet law is political.", 3: "Classification 1 is correct: a change caused by the exchange rate is economic." },
@@ -605,7 +605,7 @@
       stem: "According to Porter, which of the following is a primary activity in the value chain?",
       options: ["Procurement", "Human resource management", "Operations"],
       answer: 2,
-      wrong: { 0: "Procurement is a support activity.", 1: "HRM is a support activity." },
+      wrong: { 0: "Procurement is a support activity.", 1: "Human resource management (HRM) is a support activity." },
       why: "The primary activities are inbound logistics, operations, outbound logistics, marketing and sales, and service.",
       rev: ["solve", "fact"]
     },
@@ -650,7 +650,7 @@
       stem: "Tamsin Hotels has a head office team led by Marcus. The team prepares budgets, runs the accounts, handles legal matters and draws up the five-year plan for all the group's hotels. Which value chain activity does this team perform?",
       options: ["Human resource management", "Marketing and sales", "Firm infrastructure", "Technology development"],
       answer: 2,
-      wrong: { 0: "HRM covers recruiting, training and rewarding staff.", 1: "Marketing and sales persuade customers to buy.", 3: "Technology development covers research, design and IT systems." },
+      wrong: { 0: "Human resource management (HRM) covers recruiting, training and rewarding staff.", 1: "Marketing and sales persuade customers to buy.", 3: "Technology development covers research, design and information technology systems." },
       why: "General management, planning, finance, accounting and legal work make up firm infrastructure.",
       rev: ["solve", "fact"]
     },
@@ -687,7 +687,7 @@
       options: ["Researching a new production process", "Recruiting new warehouse staff", "Preparing the annual budget", "Designing a staff training programme"],
       answer: [1, 3],
       wrong: { 0: "Research into processes is technology development.", 2: "Budgeting is part of firm infrastructure." },
-      why: "HRM covers recruiting, training, appraising and rewarding staff across the organisation.",
+      why: "Human resource management (HRM) covers recruiting, training, appraising and rewarding staff across the organisation.",
       rev: ["solve", "fact"]
     },
     {
@@ -705,7 +705,7 @@
       rows: ["Negotiating pay with a trade union", "Agreeing contracts with suppliers of parts", "General management and accounting", "Developing software for production planning"],
       cols: ["Procurement", "Technology development", "Human resource management", "Firm infrastructure"],
       answer: [2, 0, 3, 1],
-      why: "Pay negotiations are HRM; supplier contracts are procurement; management and accounting are firm infrastructure; new software is technology development.",
+      why: "Pay negotiations are human resource management (HRM); supplier contracts are procurement; management and accounting are firm infrastructure; new software is technology development.",
       rev: ["solve", "fact"]
     },
     {
@@ -723,7 +723,7 @@
       rows: ["Advertising weekend breaks online", "Preparing the annual budget", "Recruiting and training reception staff", "Cleaning and preparing guest rooms"],
       cols: ["Primary activity", "Support activity"],
       answer: [0, 1, 1, 0],
-      why: "Advertising is marketing and sales, and preparing rooms is operations for a hotel: both primary. Budgeting is firm infrastructure and recruiting is HRM: both support.",
+      why: "Advertising is marketing and sales, and preparing rooms is operations for a hotel: both primary. Budgeting is firm infrastructure and recruiting is human resource management (HRM): both support.",
       rev: ["solve", "fact"]
     },
     {
@@ -746,7 +746,7 @@
     },
     {
       id: "a8d-01", o: "a8d", type: "mc", marks: 1, diff: 1,
-      stem: "In a SWOT analysis, strengths and ________ are internal to the organisation.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "In a strengths, weaknesses, opportunities and threats (SWOT) analysis, strengths and ________ are internal to the organisation.\n\nWhich word(s) correctly complete this sentence?",
       options: ["weaknesses", "opportunities", "threats"],
       answer: 0,
       wrong: { 1: "Opportunities are external.", 2: "Threats are external." },
@@ -755,7 +755,7 @@
     },
     {
       id: "a8d-02", o: "a8d", type: "mc", marks: 2, diff: 2,
-      stem: "Kestrel Bakeries runs high-street bakeries. Its owner, Aidan, learns that a large supermarket chain will open in-store bakeries in Kestrel's three main towns next year, selling bread at lower prices. How should Aidan record this in Kestrel's SWOT analysis?",
+      stem: "Kestrel Bakeries runs high-street bakeries. Its owner, Aidan, learns that a large supermarket chain will open in-store bakeries in Kestrel's three main towns next year, selling bread at lower prices. How should Aidan record this in Kestrel's strengths, weaknesses, opportunities and threats (SWOT) analysis?",
       options: ["As a strength", "As a weakness", "As an opportunity", "As a threat"],
       answer: 3,
       wrong: { 0: "Strengths are internal advantages; this comes from outside.", 1: "Weaknesses are internal; a rival's plan is external.", 2: "A new rival in Kestrel's towns is harmful, not helpful." },
@@ -764,7 +764,7 @@
     },
     {
       id: "a8d-03", o: "a8d", type: "mc", marks: 1, diff: 2,
-      stem: "Kestrel Bakeries' own ovens are old and use far more energy than modern ones. In its SWOT analysis this is a ________.\n\nWhich word(s) correctly complete this sentence?",
+      stem: "Kestrel Bakeries' own ovens are old and use far more energy than modern ones. In its strengths, weaknesses, opportunities and threats (SWOT) analysis this is a ________.\n\nWhich word(s) correctly complete this sentence?",
       options: ["weakness", "threat", "opportunity"],
       answer: 0,
       wrong: { 1: "Threats are external; the ovens belong to Kestrel.", 2: "Opportunities are external and favourable." },
@@ -809,7 +809,7 @@
     },
     {
       id: "a8d-08", o: "a8d", type: "match", marks: 2, diff: 2,
-      stem: "Would each of the following be an opportunity in a firm's SWOT analysis?",
+      stem: "Would each of the following be an opportunity in a firm's strengths, weaknesses, opportunities and threats (SWOT) analysis?",
       rows: ["A new overseas market opening after trade barriers fall", "A highly skilled workforce", "A well-known brand name", "Growing consumer demand for its type of product"],
       cols: ["Yes", "No"],
       answer: [0, 1, 1, 0],
@@ -827,7 +827,7 @@
     },
     {
       id: "a8d-10", o: "a8d", type: "mr", marks: 1, diff: 1,
-      stem: "Which TWO of the following are internal factors in a SWOT analysis?",
+      stem: "Which TWO of the following are internal factors in a strengths, weaknesses, opportunities and threats (SWOT) analysis?",
       options: ["High staff turnover", "A new competitor entering the market", "A patented production process"],
       answer: [0, 2],
       wrong: { 1: "A new competitor is external: a threat." },
@@ -836,7 +836,7 @@
     },
     {
       id: "a8d-11", o: "a8d", type: "match", marks: 2, diff: 2,
-      stem: "Gravel Gym is preparing a SWOT analysis. Match each item to its SWOT category.",
+      stem: "Gravel Gym is preparing a strengths, weaknesses, opportunities and threats (SWOT) analysis. Match each item to its SWOT category.",
       rows: ["The council plans a large housing estate nearby", "Its coaches hold well-regarded qualifications", "A budget gym chain is opening in the same street", "Its main site has very little parking"],
       cols: ["Strength", "Weakness", "Opportunity", "Threat"],
       answer: [2, 0, 3, 1],
@@ -863,7 +863,7 @@
     },
     {
       id: "a8d-14", o: "a8d", type: "mc", marks: 2, diff: 2,
-      stem: "Leah owns Brook Lane Cycles, a bike shop known for its expert mechanics. A large online retailer has begun selling bikes at low prices with free delivery in her area. In her SWOT analysis Leah records:\n1. The online retailer's arrival as a weakness.\n2. The expert mechanics as a strength.\nWhich of her entries is/are correct?",
+      stem: "Leah owns Brook Lane Cycles, a bike shop known for its expert mechanics. A large online retailer has begun selling bikes at low prices with free delivery in her area. In her strengths, weaknesses, opportunities and threats (SWOT) analysis Leah records:\n1. The online retailer's arrival as a weakness.\n2. The expert mechanics as a strength.\nWhich of her entries is/are correct?",
       options: ["1 only", "2 only", "Both 1 and 2", "Neither 1 nor 2"],
       answer: 1,
       wrong: { 0: "Entry 2 is correct: skilled staff are an internal advantage.", 2: "Entry 1 is wrong: a new rival is external, so it is a threat.", 3: "Entry 2 is correct: the mechanics are an internal strength." },
@@ -872,8 +872,8 @@
     },
     {
       id: "a8d-15", o: "a8d", type: "mc", marks: 1, diff: 1,
-      stem: "Which of the following would NOT appear as a strength or a weakness in a SWOT analysis?",
-      options: ["A loyal and skilled workforce", "An outdated IT system", "A fall in interest rates"],
+      stem: "Which of the following would NOT appear as a strength or a weakness in a strengths, weaknesses, opportunities and threats (SWOT) analysis?",
+      options: ["A loyal and skilled workforce", "An outdated information technology system", "A fall in interest rates"],
       answer: 2,
       wrong: { 0: "A skilled workforce is internal: a strength.", 1: "An outdated system is internal: a weakness." },
       why: "Strengths and weaknesses are internal. A change in interest rates is external, so it is an opportunity or a threat.",
@@ -1146,7 +1146,7 @@
       rows: ["Agreeing a new price for steel tubing with a mill abroad", "Unloading tubing at the factory, checking it and putting it into store", "Upgrading the software that plans the production schedule", "Sending a mechanic to repair a bike still under warranty"],
       cols: ["Inbound logistics", "Service", "Procurement", "Technology development"],
       answer: [2, 0, 3, 1],
-      why: "Buying inputs and negotiating prices is procurement; receiving and storing them is inbound logistics. Improving IT systems is technology development. Work after the sale, such as warranty repairs, is service.",
+      why: "Buying inputs and negotiating prices is procurement; receiving and storing them is inbound logistics. Improving information technology systems is technology development. Work after the sale, such as warranty repairs, is service.",
       rev: ['solve', 'fact']
     },
     {
