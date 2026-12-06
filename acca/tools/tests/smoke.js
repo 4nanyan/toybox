@@ -63,9 +63,16 @@ async function answer(page, bad, how) {
   ok(rowsOk, 'the part\'s page names each outcome by its lesson');
   await page.screenshot({ path: SHOTS + '/overview.png' });
   await page.click('#po-next');
-  // No try before the lesson (owner, 2026-12-06): the outcome opens on its lesson
+  // A try before the lesson: one question, nothing kept, no explanation; then the lesson
+  await page.waitForSelector('.aq-pre');
+  ok(await page.locator('#check').isDisabled() && await page.locator('#unsure').isDisabled(), 'Sure and Not sure wait for an answer');
+  await page.locator('#ans .ac-opt').first().click();
+  ok(!(await page.locator('#sheet.up').count()) && !(await page.locator('#check').isDisabled()), 'a tap on an option only chooses it');
+  await page.click('#check'); await page.waitForSelector('#sheet.up');
+  const pre = await page.evaluate(([p, paper]) => ({ why: document.querySelectorAll('#sheet .aq-why, #sheet .ac-steps').length, prog: JSON.parse(localStorage.getItem(`acca-${paper}-${p}-v1`)), miss: localStorage.getItem(`acca-${paper}-missed-v1`), conf: localStorage.getItem(`acca-${paper}-conf-v1`) }), [PART, PAPER]);
+  ok(pre.why === 0 && pre.prog && Object.keys(pre.prog.pre || {}).length === 1 && !Object.keys(pre.prog.st || {}).length && !pre.miss && !pre.conf, 'the try before the lesson explains nothing and counts for nothing');
+  await page.click('#next');
   await page.waitForSelector('.deck');
-  ok(!(await page.locator('.aq-pre').count()), 'the outcome opens on its lesson, with no question before it');
   await page.screenshot({ path: SHOTS + '/lesson.png' });
   // The lesson: its key points come back from memory near the end, and an unfinished lesson opens where it was left
   const rc = page.locator('.card-recall .lc-rc');
@@ -82,7 +89,6 @@ async function answer(page, bad, how) {
   await page.click('#lc-action');
   // One wrong answer, then right ones until the outcome is learnt
   await page.waitForSelector('.aq-ask');
-  ok(await page.locator('#check').isDisabled() && await page.locator('#unsure').isDisabled(), 'Sure and Not sure wait for an answer');
   await answer(page, true);
   await page.waitForSelector('#sheet.up');
   ok((await page.textContent('.aq-verdict')).includes('Not quite'), 'a wrong answer says so');

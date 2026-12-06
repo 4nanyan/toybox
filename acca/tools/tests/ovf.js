@@ -20,7 +20,7 @@ const PAPER = process.argv[2] || 'bt', W = Number(process.argv[3] || 320), H = N
     Object.keys(D).forEach(p => { const os = Object.keys(D[p].lessons || {}); if (os.length) out.push([p, os[os.length - 1]]); }); return out; });
   for (const [p, last] of outs) {
     await page.goto(U + `study/?set=${p}`); await page.waitForSelector('.po-hero'); await check('overview ' + p);
-    // (the try before the lesson, when PRETEST is on in study.js; then back to the part's page)
+    // (the try before the lesson, then back to the part's page)
     if (await page.locator('#po-next').count()) { await page.click('#po-next'); if (await page.locator('.aq-pre').count()) { await check('before the lesson ' + p); await page.click('#idk'); await page.waitForSelector('#sheet.up'); await page.waitForTimeout(300); await check('before the lesson, answered ' + p); }
       await page.goto(U + `study/?set=${p}`); await page.waitForSelector('.po-hero'); }
     // an outcome outside the syllabus (off) keeps its lesson but has no row: take the part's last shown outcome

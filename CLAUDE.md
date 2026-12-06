@@ -115,9 +115,8 @@ https://4nanyan.github.io/toybox/). Never put personal or sensitive information 
   table or a chart drawn from data; an outcome's row and its lesson's first card offer OpenTuition's lectures on it
   (data/lectures.js: video ids and chapter links only, built from acca/tools/lectures/: fetch.js, a map per paper
   matched and checked by two agents as match.md says, build.js; check_paper.js checks it); MA's, PM's and FM's pages offer the exam's formulae and tables and TX's its tax rates (acca/shared/formulae.js). Practice
-  (acca/shared/study.js) follows the research on learning named in ROADMAP.md ("How ACCA practice teaches"), except
-  the try before each lesson, off since 2026-12-06 (owner: nothing may come before its explanation; `PRETEST` in
-  study.js; every outcome opens on its lesson, every key point has a plain-words explanation `e`, FORMAT.md); answers given as Sure / Not sure / I don't know, misses that come back (keys `acca-<paper>-missed-v1`,
+  (acca/shared/study.js) follows the research on learning named in ROADMAP.md ("How ACCA practice teaches"): a try before
+  each lesson, answers given as Sure / Not sure / I don't know, misses that come back (keys `acca-<paper>-missed-v1`,
   `acca-<paper>-conf-v1`), the key points recalled from memory near the end of a lesson, an unfinished lesson
   reopened where it was left (`acca-<paper>-lesson-v1`); keep these when changing the study page or the deck. An outcome is
   learnt after three different questions right and sure in a row (a 2-mark one, and a case where `exam.caseShare` is

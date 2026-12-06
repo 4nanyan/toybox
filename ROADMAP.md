@@ -1182,8 +1182,6 @@ effect (Richland, Kornell and Kao 2009) and the hypercorrection effect (Butterfi
 retrieval after each lesson, the spaced review, mixed practice weighted to weak outcomes. Added in acca/shared/study.js:
 - A try before the lesson: one easy question, once per outcome, never counted; only the verdict and answer are
   shown, the lesson is the explanation (`pre` in the part's progress).
-  Switched off 2026-12-06 (owner: a learner starting from nothing must never meet something before its
-  explanation): `PRETEST = false` in study.js; the outcome opens on its lesson.
 - One row to answer with: "I don't know", "Not sure", "Sure" (the last two check the answer; a tap on an option now
   only chooses it). Right but not sure does not build the run of three and comes back another day; wrong while sure
   is met again first. The paper's page shows "How sure, how right" once 20 answers were given as Sure

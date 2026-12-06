@@ -15,7 +15,9 @@ const ok = (c, m) => { console.log(`${c ? 'ok  ' : 'FAIL'} ${m}`); if (!c) bad++
   const U0 = ORIGIN + `/toybox/acca/${PAPER}/`;
   await page.goto(U0 + `study/?set=${PART}`); await page.waitForSelector('.po-hero'); await page.waitForSelector('.po-terms', { timeout: 5000 }).catch(() => {});
   ok(await page.locator('.po-terms summary').count() === 1, `part ${PART} lists its key terms`);
-  await page.click('#po-next'); await page.waitForSelector('.deck'); await page.waitForTimeout(800);
+  await page.click('#po-next'); await page.waitForSelector('.aq-pre');
+  ok(await page.locator('.aq .gl').count() === 0, 'the try before the lesson marks no terms');
+  await page.click('#idk'); await page.waitForSelector('#sheet.up'); await page.click('#next'); await page.waitForTimeout(800);
   const n = await page.locator('.gl').count();
   ok(n > 0, `the lesson marks terms (${n})`);
   ok(await page.locator('button .gl, a .gl').count() === 0, 'no term marked inside a button or a link');
